@@ -14,3 +14,14 @@ Barry go on the dated note: t4464u (29 November 2026 04:20 CST), "Go lift the fi
 
 RULE: R-2026-10-26-A, RULES-2026-10-26c.md (a finding about a row's evidence is recorded in a new dated line naming the URL and the supporting words; the row's own cells are not edited). Desk rulebook archive-at-entry addition of 2026-11-11 (Barry t3300u): capture is an archive link when it works, else a screenshot plus saved page text; a note on a row already live needs Barry's go for that row.
 LIVE: no entry is quoted or changed by this note.
+
+
+Dated correction, 29 November 2026: the RULE line above cites the wrong rule
+
+The RULE line above is left as it was uploaded on 29 November 2026 (update 2026-11-29a). Its citation "R-2026-10-26-A, RULES-2026-10-26c.md" was wrong. That file opens "Rule entry of 26 October 2026 (update 2026-10-26c, DRAFT, not live)", and the entry it cites is "Provenance: posts and press are leads only". That is not the rule this note followed.
+
+The rule this note followed is the desk rulebook archive-at-entry rule, addition of 11 November 2026 (Barry t3300u), later recorded as absorbed into the capture rule. The governing capture line, replacement of 24 November 2026 05:11 CST, read from the desk rulebook on 29 November 2026, says: "if it is DEAD or UNVERIFIED the row goes in only with a saved screenshot and saved page text and the dated row note "archive link not opened at entry (VERDICT, read HH:MM CST date); record rests on screenshot + saved page text"; no new archive save is taken to cover a dead link, and a note on a live row needs Barry's go."
+
+No entry in data/entries.csv was edited by this correction. EU-ICSU-EUCO-20261127-SCORED-20261128 is not edited and its FAILED result is unchanged. The public display note NOTE-EU-ICSU-EUCO-SCORED-ARCHIVE-20261129 carries no rule id and is unchanged.
+
+Barry go on this correction: t4469u (29 November 2026, about 05:00 CST), "Go: dated RULE correction on the next upload". GO-0854. Further go, 29 November 2026: "Go: RULE correction option A, plain words with no rule id".
