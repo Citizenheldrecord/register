@@ -1,0 +1,446 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-11-30T19:25:27Z
+WARC-Record-ID: <urn:uuid:ec2c56c1-1f8f-4c17-8f72-e782e913a6fc>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:V2KKHJXMDAFZZ7OI2GSCGVBWVGP3FRT2
+Content-Length: 450
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors234-eng.html" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors234-eng.html>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-11-30T19:25:27Z
+WARC-Record-ID: <urn:uuid:a562b498-49e7-429a-beb0-0f3e6b08f9a6>
+WARC-IP-Address: 198.18.0.1
+WARC-Warcinfo-ID: <urn:uuid:ec2c56c1-1f8f-4c17-8f72-e782e913a6fc>
+WARC-Block-Digest: sha1:NH55Y7Y5GCG75B7QSRRYRA6LKKUU6NXJ
+Content-Length: 240
+
+GET /rp-pr/p2/2026/2026-11-18/html/sor-dors234-eng.html HTTP/1.1
+Host: gazette.gc.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:53947340-327a-4361-a6fc-e8aeebcab79b>
+WARC-Warcinfo-ID: <urn:uuid:ec2c56c1-1f8f-4c17-8f72-e782e913a6fc>
+WARC-Concurrent-To: <urn:uuid:a562b498-49e7-429a-beb0-0f3e6b08f9a6>
+WARC-Target-URI: <https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors234-eng.html>
+WARC-Date: 2026-11-30T19:25:27Z
+WARC-IP-Address: 198.18.0.1
+WARC-Block-Digest: sha1:EF72MUYJFDIKXVKGWOAGZXYU6YJFFCMK
+WARC-Payload-Digest: sha1:5GT3BDXQOAGLIF7W5DWPJDQBJK5JX7Q2
+Content-Type: application/http;msgtype=response
+Content-Length: 38754
+
+HTTP/1.1 200 OK
+Date: Mon, 30 Nov 2026 19:25:27 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 38236
+Connection: keep-alive
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Server: Apache/2.4.71 (Unix)
+X-Powered-By: PHP/8.5.12
+Set-Cookie: cookiesession1=678A3F4C43FEED053D4625945E086F12;Expires=Tue, 30 Nov 2027 19:25:27 GMT;Path=/;HttpOnly
+Set-Cookie: cookiesession1=678A3E23D11EABB916089F977262BF85;Expires=Tue, 30 Nov 2027 19:25:27 GMT;Path=/;HttpOnly
+
+<!DOCTYPE html>
+<!--[if lt IE 9]><html class="no-js lt-ie9" lang="en" dir="ltr"><![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="en" dir="ltr">
+<!--<![endif]-->
+	<head>
+	<meta charset="utf-8">
+		<!-- Web Experience Toolkit (WET) / Bo�te � outils de l'exp�rience Web (BOEW)
+		wet-boew.github.io/wet-boew/License-en.html / wet-boew.github.io/wet-boew/Licence-fr.html -->
+		<title>Canada Gazette, Part 2, Volume 160, Number 23:&nbsp;Regulations Amending the Special Economic Measures (Iran) Regulations</title>
+
+<meta name="description" content="November 18, 2026, Part 2, Volume 160, Number 23, Canada Gazette"/>
+<meta name="keywords" content="Canada Gazette, Part 2, Volume 160, Number 23:&nbsp;Regulations Amending the Special Economic Measures (Iran) Regulations"/>
+
+<meta name="dcterms.description" content="November 18, 2026, Part 2, Volume 160, Number 23, Canada Gazette"/>
+<meta name="dcterms.title" content="Canada Gazette, Part 2, Volume 160, Number 23:&nbsp;Regulations Amending the Special Economic Measures (Iran) Regulations"/>
+<meta name="dcterms.language" content="eng" title="ISO639-2"/>
+<meta name="dcterms.publisher" content="Government of Canada, Public Works and Government Services Canada, Integrated Services Branch, Canada Gazette"/>
+<meta name="dcterms.subject" content="Regulations; Parliament; Law; Government Communications; Appointments; Consultations; Public Notices; Media; Governor General; Cabinet;" title="gccore"/>
+<meta name="dcterms.creator" content="Government of Canada, Public Works and Government Services Canada, Public Services and Procurement Canada, Integrated Services Branch, Canada Gazette"/>
+
+<meta name="dcterms.issued" content="2026-11-18" title="W3CDTF"/>
+<meta name="dcterms.modified" content="2026-11-10" title="W3CDTF"/>
+
+<meta name="pwgsc.contact.email" content="questions@pwgsc-tpsgc.gc.ca"/>
+
+<!-- AA-V4-DEV --> 
+<script src="//assets.adobedtm.com/be5dfd287373/0127575cd23a/launch-f7c3e6060667.min.js"></script><!-- AA-V4 -->
+<meta property="dcterms:service" content="PSPC-SPAC"/>
+<meta property="dcterms:accessRights" content="2" /><!-- Start of tete-head.html / Début de tete-head.html -->
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<!--#include virtual="/includes/aa/AA_header_v4.html" -->
+<!--#include virtual="/includes/aa/AA_metadata_v4.html" -->
+<link href="/boew-wet/wet4.0ca/GCWeb/assets/favicon.ico" rel="icon" type="image/x-icon">
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+<link rel="stylesheet" href="/boew-wet/wet4.0ca/GCWeb/css/theme.min.css">
+<noscript>
+    <link rel="stylesheet" href="/boew-wet/wet4.0ca/wet-boew/css/noscript.min.css" />
+</noscript>
+<!--PSPC plugin Files -->
+<link rel="stylesheet" href="/site/wb-pspc-plugins/css/wb-pspc-plugins.css" />
+<!-- End of tete-head.html / Fin De tete-head.html -->        <link rel="stylesheet" href="/css/gazette.css" />
+		<!--[if lte IE 8]><link rel="stylesheet" href="/css/gazette-ie.css" /><![endif]-->
+		<!-- ORCS Start -->
+				<!-- ORCS End -->
+
+	</head>
+	<body vocab="http://schema.org/" typeof="WebPage">
+		
+		<ul id="wb-tphp">
+			<li class="wb-slc">
+				<a class="wb-sl" href="#wb-cont">Skip to main content</a>
+			</li>
+			<li class="wb-slc visible-sm visible-md visible-lg">
+				<a class="wb-sl" href="#wb-info">Skip to "About this site"</a>
+			</li>
+		</ul>
+		<header role="banner">
+			<!-- Start of header-eng.html / Début de header-eng.html -->
+<div id="wb-bnr" class="container">
+    <div class="row">
+        <section id="wb-lng" class="col-xs-3 col-sm-12 pull-right text-right">
+            <h2 class="wb-inv">Language selection</h2>
+            <ul class="list-inline mrgn-bttm-0">
+                <li> <a lang="fr" href="/cgi-bin/language.pl"><span class="hidden-xs">Français</span> <abbr title="Français" class="visible-xs h3 mrgn-tp-sm mrgn-bttm-0 text-uppercase">fr</abbr> </a> </li>
+            </ul>
+        </section>
+        <div class="brand col-xs-9 col-sm-5 col-md-4" property="publisher" typeof="GovernmentOrganization"> <a href="https://www.canada.ca/en.html" property="url"><img src="/boew-wet/wet4.0ca/GCWeb/assets/sig-blk-en.svg" alt="Government of Canada" property="logo"><span class="wb-inv"> / <span lang="fr">Gouvernement du Canada</span></span></a>
+            <meta property="name" content="Government of Canada">
+            <meta property="areaServed" typeof="Country" content="Canada">
+            <link property="logo" href="/boew-wet/wet4.0ca/GCWeb/assets/wmms-blk.svg">
+        </div>
+        <section id="wb-srch" class="col-lg-offset-4 col-md-offset-4 col-sm-offset-2 col-xs-12 col-sm-5 col-md-4">
+            <h2>Search</h2>
+            <form id="searchForm" action="https://www.canada.ca/en/public-services-procurement/gazette/advanced-search.html" method="get" role="search" class="form-inline" >
+                <div style="display: flex; align-items: center; gap: 0px;">
+                    <div class="form-group wb-srch-qry">
+                        <label for="wb-srch-q" class="wb-inv" id="searchLabel">Search Canada Gazette</label>
+                        <input id="wb-srch-q" name="q" type="search" class="form-control" size="34" maxlength="170" placeholder="Search Canada Gazette">
+                    </div>
+                    <div class="form-group col-md-12">
+                        <select id="searchTarget" class="form-control">
+                            <option value="https://www.canada.ca/en/public-services-procurement/gazette/advanced-search.html" selected>gazette.gc.ca</option>
+                            <option value="https://www.canada.ca/en/public-services-procurement/search.html">canada.ca</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" id="wb-srch-sub" class="btn btn-primary btn-small" name="wb-srch-sub"> <span class="glyphicon-search glyphicon"></span> <span class="wb-inv">Search</span> </button>
+                    </div>
+                </div>
+            </form>
+            <script>
+const searchForm = document.getElementById('searchForm');
+const searchTarget = document.getElementById('searchTarget');
+const searchLabel = document.getElementById('searchLabel');
+const searchInput = document.getElementById('wb-srch-q');
+
+searchTarget.addEventListener('change', function() {
+    searchForm.action = this.value;
+
+    if (this.value.includes("gazette")) {
+        searchLabel.textContent = "Search Canada Gazette";
+        searchInput.placeholder = "Search Canada Gazette";
+    } else {
+        searchLabel.textContent = "Search Canada.ca";
+        searchInput.placeholder = "Search Canada.ca";
+    }
+});
+</script> 
+        </section>
+    </div>
+</div>
+<nav class="gcweb-menu" typeof="SiteNavigationElement" aria-label="Theme and topic menu">
+    <div class="container">
+        <h2 class="wb-inv">Menu</h2>
+        <button type="button" aria-haspopup="true" aria-expanded="false"><span class="wb-inv">Main </span>Menu <span class="expicon glyphicon glyphicon-chevron-down"></span></button>
+        <ul role="menu" aria-orientation="vertical" data-ajax-replace="https://www.canada.ca/content/dam/canada/sitemenu/sitemenu-v2-en.html">
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/jobs.html">Jobs and the workplace</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/immigration-citizenship.html">Immigration and citizenship</a></li>
+            <li role="presentation"><a role="menuitem" href="https://travel.gc.ca/">Travel and tourism</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/business.html">Business and industry</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/benefits.html">Benefits</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/health.html">Health</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/taxes.html">Taxes</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/environment.html">Environment and natural resources</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/defence.html">National security and defence</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/culture.html">Culture, history and sport</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/policing.html">Policing, justice and emergencies</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/transport.html">Transport and infrastructure</a></li>
+            <li role="presentation"><a role="menuitem" href="https://international.gc.ca/world-monde/index.aspx?lang=eng">Canada and the world</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/finance.html">Money and finances</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/science.html">Science and innovation</a></li>
+        </ul>
+    </div>
+</nav>
+<!-- End of header-eng.html / Fin De header-eng.html --> 
+
+						<nav role="navigation" id="wb-bc" property="breadcrumb">
+							<h2 class="wb-inv">Topics menu</h2>
+							<div class="container">
+								<div class="row">
+									<ol class="breadcrumb">
+										<li><a href="https://www.canada.ca/en.html">Canada.ca</a></li>
+<!--<li><a href="https://www.canada.ca/en/government/system.html">How government works</a></li>
+<li><a href="https://www.canada.ca/en/government/system/laws.html">Treaties, laws and regulations</a></li>-->
+
+<li><a href='/accueil-home-eng.html'>Canada Gazette</a></li>
+<li><a href="/rp-pr/publications-eng.html">Publications</a></li>
+<li><a href="/rp-pr/p2/2026/index-eng.html">Part&nbsp;II: Vol. 160 (2026)</a></li>
+<li><a href="/rp-pr/p2/2026/2026-11-18/html/index-eng.html">November 18, 2026</a></li>
+
+									</ol>
+								</div>
+							</div>
+						</nav>
+
+
+
+
+
+		</header>
+		<!-- MainContentStart -->
+		<main role="main" property="mainContentOfPage" class="container">
+<!--CONTENT BEGINS | DEBUT DU CONTENU -->
+
+<div id="content">
+    <h1 id="wb-cont">Regulations Amending the Special Economic Measures (Iran) Regulations:&nbsp;SOR/2026-234</h1>
+    <p>Canada Gazette, Part II, Volume 160, Number 23</p>
+    <p>RegistrationSOR/2026-234&nbsp;November&nbsp;5,&nbsp;2026</p>
+    <p>SPECIAL ECONOMIC MEASURES ACT</p>
+    <p>P.C. 2026-1072&nbsp;November&nbsp;5,&nbsp;2026</p>
+    <p>Whereas the Governor in Council is of the opinion that the actions of the Islamic Republic of Iran constitute a grave breach of international peace and security that has resulted or is likely to result in a serious international crisis;</p>
+    <p>Therefore, Her Excellency the Governor General in Council, on the recommendation of the Minister of Foreign Affairs, makes the annexed <cite>Regulations Amending the Special Economic Measures (Iran) Regulations</cite> under 4(1)(a)<sup id="fna-1-rf"><a class="fn-lnk" href="#fna"><span class="wb-inv">footnote </span>a</a></sup> and subsections&nbsp;4(1.1)<sup id="fnb-1-rf"><a class="fn-lnk" href="#fnb"><span class="wb-inv">footnote </span>b</a></sup>, (2)<sup id="fnc-1-rf"><a class="fn-lnk" href="#fnc"><span class="wb-inv">footnote </span>c</a></sup> and (3) of the <cite>Special Economic Measures Act</cite> <sup id="fnd-1-rf"><a class="fn-lnk" href="#fnd"><span class="wb-inv">footnote </span>d</a></sup>.</p>
+    <h2>Regulations Amending the Special Economic Measures (Iran) Regulations</h2>
+    <h3>Amendment</h3>
+    <p><strong>1 Part&nbsp;1 of Schedule&nbsp;1 to the <cite>Special Economic Measures (Iran) Regulations</cite></strong> <sup id="fn1-1-rf"><a class="fn-lnk" href="#fn1"><span class="wb-inv">footnote </span>1</a></sup><strong> is amended by adding the following in numerical order:</strong></p>
+    <ul class="lst-spcd mrgn-lft-lg list-unstyled">
+        <li>242	Kala Naft</li>
+        <li>243	Naftiran Intertrade Company</li>
+        <li>244	National Iranian Oil Company</li>
+        <li>245	National Iranian Tanker Company</li>
+        <li>246	Nuclear Reactors Fuel Company</li>
+        <li>247	Nuclear Fuel Production and Procurement Company</li>
+        <li>248	Bank Mellat</li>
+        <li>249	Bank Melli Iran</li>
+        <li>250	Bank of Industry and Mine</li>
+        <li>251	Export Development Bank of Iran</li>
+        <li>252	Iran Insurance Company</li>
+    </ul>
+    <h3>Application Before Publication</h3>
+    <p><strong>2 For the purpose of paragraph&nbsp;11(2)(a) of the Statutory Instruments Act, these Regulations apply according to their terms before they are published in the <cite>Canada Gazette</cite>.</strong></p>
+    <h3>Coming into Force</h3>
+    <p><strong>3 These Regulations come into force on the day on which they are registered.</strong></p>
+    <h2>REGULATORY IMPACT ANALYSIS STATEMENT</h2>
+    <p>(<cite>This statement is not part of the Regulations.</cite>)</p>
+    <h3>Issues</h3>
+    <p>The Islamic Republic of Iran (Iran), as a non-nuclear weapon state under the Treaty on the Non-Proliferation of Nuclear Weapons (NPT), is obligated not to develop or acquire nuclear weapons. Following years of insufficient cooperation with the International Atomic Energy Agency (IAEA), the IAEA Board of Governors found Iran to be in non-compliance with its safeguard obligations in June&nbsp;2025 and reported the matter to the United Nations Security Council (UNSC) in September&nbsp;2026. Furthermore, Iran continues to use key sectors of its economy, including the oil and banking sectors, to evade multilateral sanctions and to generate resources for its nuclear and ballistic missile programs and malign activities.</p>
+    <h3>Background</h3>
+    <p>Canada has implemented multilateral sanctions into domestic law since February&nbsp;2007 under the <cite>Regulations implementing the United Nations Resolution on Iran</cite> (the UN Iran Regulations), including (i) prohibitions on exports to, and exports from, Iran of nuclear, dual-use, and ballistic-missile-related materials, equipment and technology; (ii)&nbsp;prohibitions on technical and financial assistance related to restricted goods; (iii) a comprehensive arms embargo; and iv) prohibitions on certain services for Iranian vessels.</p>
+    <p>In July&nbsp;2010, Canada imposed sanctions on Iran in close consultation with like-minded partners, including the United States (U.S.) and the European Union (EU), under the <cite>Special Economic Measures (Iran) Regulations</cite> (the Iran Regulations) following Iran’s failure to meet its international obligations related to its nuclear program. These Regulations were increasingly tightened through amendments made in October&nbsp;2011, November&nbsp;2011, January&nbsp;2012, December&nbsp;2012, and May&nbsp;2013, resulting in a broad prohibition on exports to and imports from Iran, subject to certain exceptions, and on financial transactions.</p>
+    <p>On July&nbsp;14,&nbsp;2015, the five permanent members of the UNSC (China, France, Russia, the United Kingdom [UK], and the United States) plus Germany, known as the &ldquo;P5+1,&rdquo; led by the EU, concluded an agreement with Iran on its nuclear program, the Joint Comprehensive Plan of Action (JCPOA), which was endorsed by UNSC 2231 (2015). A key milestone for the nuclear deal was reached on January&nbsp;16,&nbsp;2016, known as &ldquo;Implementation Day,&rdquo; following confirmation by the IAEA that Iran had fulfilled the prescribed commitments under the JCPOA, rolling back Iran’s nuclear program and subjecting it to extensive and ongoing IAEA verification. Implementation Day also triggered immediate changes to sanctions imposed by the UN, the United States, and the EU against Iran, resulting in significant nuclear sanctions relief for Iran.</p>
+    <p>On February&nbsp;5,&nbsp;2016, Canada amended the UN Iran Regulations in order to implement the decisions of the Security Council under Resolution 2231. In addition, amendments were made to Canada’s autonomous sanctions against Iran under the Iran Regulations in order to contribute to international efforts to recognize the progress made under the JCPOA, while restricting Iran’s access to sensitive goods from Canada, especially with respect to nuclear proliferation and the development of ballistic missiles. The amendments removed the blanket prohibition on imports from and exports to Iran (except for goods listed in Schedule&nbsp;2); prohibitions on the transfer, provision or communication of certain technical data to Iran (except technical data related to goods listed in Schedule&nbsp;2); broad prohibitions on providing or acquiring financial or other services to or from Iran; the prohibition on making investments in entities in Iran; and the prohibitions related to the provision of services to certain Iranian vessels.</p>
+    <p>In 2018, the United States withdrew from the JCPOA. Thereafter, Iran began to incrementally reduce its compliance with the JCPOA, including by frustrating the IAEA’s efforts to verify its program, expanding its enrichment capabilities and increasing its stockpile of highly enriched uranium. On February&nbsp;23,&nbsp;2021, Iran suspended its implementation of the Additional Protocol and other transparency measures, significantly reducing the IAEA’s visibility into Iran’s nuclear program.</p>
+    <p>On October&nbsp;18,&nbsp;2023, some of the provisions under UNSCR 2231 expired. This resulted in the lifting of some sanctions and prohibitions related to Iran’s nuclear program under the UN Iran Regulations. In order to address ongoing concerns about Iran’s nuclear and ballistic missile programs, the expired UNSCR 2231 provisions were therefore transferred to Canada’s autonomous regime.</p>
+    <p>In June&nbsp;2025, the IAEA Board of Governors adopted a resolution finding that Iran was not complying with its safeguard obligations and calling on Iran to cooperate fully with the IAEA. Shortly thereafter, Israel and the United States conducted military strikes against Iranian nuclear facilities, which they stated was aimed at preventing Iran from developing a nuclear weapon. In July&nbsp;2025, Iran suspended cooperation with the IAEA, preventing the IAEA from carrying out key verification and monitoring activities and deepening international concerns regarding Iran’s proliferation-sensitive nuclear activities.</p>
+    <p>On August&nbsp;28,&nbsp;2025, France, Germany, and the UK (collectively the &ldquo;E3&rdquo;) triggered the snapback mechanism under UNSCR 2231, citing Iran’s failure to meet its nuclear-related commitments. The mechanism provides for the reimposition of previous UN sanctions through a procedure that cannot be blocked by a Security Council veto. This led to the reimposition of UN sanctions on Iran on September&nbsp;28,&nbsp;2025, which obligated UN Member States to implement them. On September&nbsp;28,&nbsp;2025, the &ldquo;snapback&rdquo; came into effect, resulting in the automatic reimposition of some UN sanctions on Iran.</p>
+    <p>On September&nbsp;30,&nbsp;2025, Canada amended its UN Iran Regulations to comply with the UNSC decision to reimpose previously terminated UN sanctions that were not automatically incorporated, following the invocation of the sanctions &ldquo;snapback&rdquo; mechanism contained in the JCPOA and associated UNSC Resolution 2231.</p>
+    <p>Over the past year, like-minded partners such as the UK and the EU have re-imposed sanctions under their respective autonomous sanctions regimes that were related to Iran’s nuclear activities.</p>
+    <p>Amid heightened regional tensions, including the 2026&nbsp;Iran-Israel-United States conflict, concerns over Iran’s proliferation-sensitive nuclear activities have intensified in 2026, particularly over the status of approximately 440&nbsp;kg of highly enriched uranium that remains outside IAEA verification. In June&nbsp;2026, the G7 reaffirmed that Iran must not develop or acquire a nuclear weapon and emphasized the importance of limits on uranium enrichment and effective IAEA verification.</p>
+    <p>With the implementation of these measures, Canada is reimposing some autonomous nuclear-related sanctions against Iran that were lifted in February&nbsp;2016 to signal ongoing concern with Iran’s proliferation-sensitive nuclear activities, in line with those of like-minded partners. With these amendments, a total of 237&nbsp;Iranian individuals and 276&nbsp;Iranian entities are listed under the <cite>Special Economic Measures Act</cite> (SEMA) and the <cite>Justice for Victims of Corrupt Foreign Officials Act</cite> (JVCFOA).</p>
+    <h4><cite>Special Economic Measures (Iran) Regulations</cite></h4>
+    <p>Enacted in 2010 under SEMA, the Iran Regulations prohibit anyone in Canada or Canadians abroad from conducting financial or property transactions with listed Iranian individuals and entities linked to nuclear proliferation, regional aggression, or human rights violations.</p>
+    <h4><cite>International response</cite></h4>
+    <p>Iran’s proliferation-sensitive nuclear activities remain of significant concern to the international community. Following the reinstatement of UN sanctions related to Iran’s nuclear program in September&nbsp;2025, Canada and its G7 partners expressed support for the &ldquo;snapback&rdquo; process, while the EU and the UK also reimposed previously lifted autonomous sanctions.</p>
+    <p>Gulf Cooperation Council (GCC) partners have similarly underscored the need to prevent Iran from acquiring a nuclear weapon and have raised concerns regarding Iran’s broader destabilizing activities, including its ballistic missile and drone programs.</p>
+    <p>In addition, on September&nbsp;6,&nbsp;2026, Canada announced its support for the United States-led Operation Economic Outcast initiative aimed at maintaining pressure on Iran, including by disrupting its ability to finance its proliferation-sensitive nuclear and other malign activities.</p>
+    <p>On September&nbsp;9,&nbsp;2026, the IAEA Board of Governors adopted a resolution reporting Iran’s non-compliance with its NPT-required Comprehensive Safeguards Agreement to the UNSC.</p>
+    <h3>Objective</h3>
+    <p>These amendments advance Canada’s foreign policy efforts to address malign behaviour by Iran. Specifically, they signal Canada’s ongoing concerns about Iran’s proliferation-sensitive nuclear activities, including how its nuclear program is funded, developed, and expanded. Finally, the amendments also demonstrate that Canada remains concerned that Iran is not meeting its international obligations and is not fully cooperating with the International Atomic Energy Agency (IAEA).</p>
+    <h3>Description</h3>
+    <p>These amendments add eleven (11) entities to Schedule&nbsp;1 of the Iran Regulations for their actions, which have contributed to Iran’s proliferation-sensitive nuclear activities and for generating resources for its nuclear program and funding for its malign activities.</p>
+    <p>The entities were previously listed by Canada in 2013 and subsequently delisted in 2016 in response to Iran’s cooperation under the JCPOA. Following the invocation of the JCPOA &ldquo;snapback&rdquo; mechanism, and Iran’s continued non-compliance with its international nuclear obligations, these entities are being relisted under Canada’s autonomous sanctions regime, the Iran Regulations.</p>
+    <p>These measures impose a dealings prohibition, which effectively freezes any assets that sanctioned entities may hold in Canada, and prohibits individuals in Canada and Canadians abroad from making property available to sanctioned entities.</p>
+    <h3>Regulatory development</h3>
+    <h4><cite>Consultation</cite></h4>
+    <p>Global Affairs Canada regularly engages with relevant stakeholders, including civil society organizations, cultural communities, and other like-minded governments, regarding Canada’s approach to sanctions implementation.</p>
+    <p>With respect to these amendments, public consultation would not have been appropriate, given that publicizing the names of the persons targeted by sanctions would have likely resulted in asset flight prior to the coming into force of the amendments.</p>
+    <h4><cite>Indigenous engagement, consultation, and modern treaty obligations</cite></h4>
+    <p>In accordance with the <cite>Cabinet Directive on the Federal Approach to Modern Treaty Implementation</cite>, an analysis was undertaken to determine whether the amendments are likely to give rise to modern treaty obligations. The assessment examined the geographic scope and subject matter of the amendments in relation to modern treaties in effect and no modern treaty obligations were identified.</p>
+    <h4><cite>Instrument choice</cite></h4>
+    <p>The imposition of sanctions against foreign states and non-state actors is a key tool for the international community to support peace and security and enforce international norms and laws. The Parliament of Canada has enacted legislation authorizing the imposition of sanctions through the <cite>United Nations Act</cite>, the SEMA, and the JVCFOA.</p>
+    <p>Canada has established a rigorous due diligence process to consider and evaluate possible cases that may warrant the use of sanctions. Given the elements proposed in the amendments, the SEMA was identified as the instrument of choice.</p>
+    <p>Sanctions measures under the SEMA are imposed by the Governor in Council, on the recommendation of the Minister of Foreign Affairs, through a regulatory process. Regulations are the only option to enact sanctions in Canada. No other instruments could be considered.</p>
+    <h3>Regulatory analysis</h3>
+    <h4><cite>Benefits and costs</cite></h4>
+    <p>The incremental cost to the Government of Canada to administer and enforce these additional sanctions measures is minimal. The Canada Border Services Agency, the Royal Canadian Mounted Police, Immigration, Refugees and Citizenship Canada, and other departments and agencies will incur a small cost to ensure their relevant systems include the persons listed through these amendments.</p>
+    <p>The amendments target specific entities, and as such have less impact on Canadian businesses than traditional broad-based economic sanctions and have a limited impact on the citizens of the country of the listed individuals. Based on the initial assessment of available open-source information, it is believed that the newly listed entities have limited linkages with Canada and therefore do not have business dealings that are significant to the Canadian economy. Therefore, it is anticipated that there will be no significant impacts on Canadians and Canadian businesses as a result of these amendments.</p>
+    <p>Canadian banks and financial institutions are required to comply with sanctions. They will do so by adding the newly listed entities to their existing monitoring systems, which may result in a minor compliance cost.</p>
+    <h4><cite>Small business lens</cite></h4>
+    <p>Analysis under the small business lens concludes that the amendments will have minimal impact on Canadian small businesses. The amendments listing new entities do not impose any new compliance or administrative burden on small businesses in Canada. These amendments prohibit Canadian businesses from dealing with, providing services to, or otherwise making goods available to listed persons, but do not create obligations related to them. While Canadian businesses may seek permits under the <cite>Special Economic Measures Permit Authorization Order</cite>, Global Affairs Canada does not anticipate any applications resulting from listing these persons. Thus, there would be no incremental administrative burden arising from this requirement. Canadian small businesses are also subject to the duty to disclose under the Iran Regulations, which would represent a direct compliance requirement. However, as the newly listed persons have limited known linkages with Canada, Global Affairs Canada does not anticipate any disclosures resulting from the amendments.</p>
+    <h4><cite>One-for-one rule</cite></h4>
+    <p>The one-for-one rule does not apply, as there is no incremental change in administrative burden on businesses. The permitting process for businesses meets the definitions of &ldquo;administrative burden&rdquo; in the <cite>Red Tape Reduction Act</cite>; however, while permits may be granted under the <cite>Special Economic Measures Permit Authorization Order</cite> on an exceptional basis, given that the listed entities have limited business ties to the Canadian economy, Global Affairs Canada does not anticipate any permit application with respect to the amendments.</p>
+    <h4><cite>Regulatory cooperation and alignment</cite></h4>
+    <p>While the amendments are not related to a work plan or a commitment under a formal regulatory cooperation forum, they align with actions taken by Canada’s allies such as the EU, the UK, and the United States.</p>
+    <h4><cite>International obligations</cite></h4>
+    <p>Compliance with Canada’s international commitments was considered in the development of this proposal.</p>
+    <h4><cite>Effects on the environment</cite></h4>
+    <p>The amendments are unlikely to result in important environmental effects. In accordance with <cite>the Cabinet Directive on Strategic Environmental and Economic Assessment</cite> (SEEA Directive), a preliminary scan concluded that a strategic environmental and economic assessment is not required.</p>
+    <h4><cite>Gender-based analysis plus</cite></h4>
+    <p>None of the newly listed individuals have Canadian citizenship. As a result, the scope of the gender-based analysis plus (GBA+) is limited.</p>
+    <p>The subject of economic sanctions has previously been assessed for effects on gender and diversity. Although intended to facilitate a change in behaviour through economic pressure on individuals and entities in foreign states, sanctions under the SEMA can nevertheless have an unintended impact on certain groups and individuals in vulnerable situations. Rather than affecting Iran as a whole, these targeted sanctions impact entities believed to be engaged in activities that present an ongoing breach of international peace and security. Therefore, these targeted sanctions limit the collateral effects to those dependent on listed individuals and entities and are unlikely to have a significant impact on vulnerable groups as compared to traditional broad-based economic sanctions directed toward a state.</p>
+    <h3>Implementation, compliance and enforcement, and service standards</h3>
+    <p>The amendments come into force on the day they are registered.</p>
+    <p>The names of the listed entities will be available online for financial institutions to review and will be added to the <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng">Consolidated Canadian Autonomous Sanctions List</a>. This will help to facilitate compliance with the Iran Regulations.</p>
+    <p>The <a href="https://www.tradecommissioner.gc.ca/en.html">Trade Commissioner Service (TCS) at Global Affairs Canada</a> continues to assist clients in understanding Canadian sanctions regulations and, notably, the impact of the Iran Regulations on any activities in which Canadians may be engaged, abroad and in Canada<a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/contact_us-communiquez_avec_nous.aspx?lang=eng">. Global Affairs Canada</a> is also increasing outreach efforts across Canada&nbsp;&mdash;&nbsp;including engaging with businesses, universities, and provincial and territorial governments&nbsp;&mdash;&nbsp;to enhance national awareness of and compliance with Canadian sanctions.</p>
+    <p>Under the SEMA, both Royal Canadian Mounted Police and Canada Border Services Agency officers have the power to enforce sanctions violations through their authorities, as defined under the <cite>Customs Act</cite>, the <cite>Excise Act</cite> or the <cite>Excise Act, 2001</cite>, and sections&nbsp;487 to 490, 491.1 and 491.2 of the <cite>Criminal Code</cite>.</p>
+    <p>In accordance with section&nbsp;8 of the SEMA, every person who knowingly contravenes or fails to comply with the Iran Regulations is liable, upon summary conviction, to a fine of not more than $25,000 or to imprisonment for a term of not more than one year, or to both; or, upon conviction on indictment, to imprisonment for a term of not more than five years.</p>
+    <h3 id="contact">Contact</h3>
+    <p>Global Affairs Canada<br>
+        Sanctions Bureau<br>
+        125 Sussex Drive<br>
+        Ottawa, Ontario<br>
+        K1A&nbsp;0G2<br>
+        Telephone (toll-free): 1&#8209;833&#8209;352&#8209;0769<br>
+        Telephone (local): 343&#8209;203&#8209;3975<br>
+        Fax: 613&#8209;995&#8209;9085<br>
+        Email: <a href="mailto:sanctions@international.gc.ca">sanctions@international.gc.ca</a></p>
+    <aside class="wb-fnote" role="note">
+        <h2 id="fn">Footnotes</h2>
+        <dl>
+            <dt>Footnote a</dt>
+            <dd id="fna">
+                <p>S.C. 2022, c. 10, s. 438(1)</p>
+                <p class="fn-rtn"><a href="#fna-1-rf"> <span class="wb-inv">Return to footnote </span>a <span class="wb-inv"> referrer</span></a></p>
+            </dd>
+            <dt>Footnote b</dt>
+            <dd id="fnb">
+                <p>S.C. 2017, c. 21, s. 17(2)</p>
+                <p class="fn-rtn"><a href="#fnb-1-rf"> <span class="wb-inv">Return to footnote </span>b <span class="wb-inv"> referrer</span></a></p>
+            </dd>
+            <dt>Footnote c</dt>
+            <dd id="fnc">
+                <p>S.C. 2023, c. 26, ss. 254(2) to (4)</p>
+                <p class="fn-rtn"><a href="#fnc-1-rf"> <span class="wb-inv">Return to footnote </span>c <span class="wb-inv"> referrer</span></a></p>
+            </dd>
+            <dt>Footnote d</dt>
+            <dd id="fnd">
+                <p>S.C. 1992, c. 17</p>
+                <p class="fn-rtn"><a href="#fnd-1-rf"> <span class="wb-inv">Return to footnote </span>d <span class="wb-inv"> referrer</span></a></p>
+            </dd>
+            <dt>Footnote 1</dt>
+            <dd id="fn1">
+                <p>SOR/2010-165</p>
+                <p class="fn-rtn"><a href="#fn1-1-rf"> <span class="wb-inv">Return to footnote </span>1 <span class="wb-inv"> referrer</span></a></p>
+            </dd>
+        </dl>
+    </aside>
+</div>
+<!-- CONTENT ENDS | FIN DU CONTENU -->
+
+			<!-- MainContentEnd -->
+		</main>
+		<!-- Start of footer-eng.html / Début de footer-eng.html -->
+<footer id="wb-info">
+	<div class="landscape">
+		<nav class="container wb-navcurr">
+			<h2 class="wb-inv">About government</h2>
+			<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+				<li><a href="https://www.canada.ca/en/contact.html">Contact us</a></li>
+				<li><a href="https://www.canada.ca/en/government/dept.html">Departments and agencies</a></li>
+				<li><a href="https://www.canada.ca/en/government/publicservice.html">Public service and military</a></li>
+				<li><a href="https://www.canada.ca/en/news.html">News</a></li>
+				<li><a href="https://www.canada.ca/en/government/system/laws.html">Treaties, laws and regulations</a></li>
+				<li><a href="https://www.canada.ca/en/transparency/reporting.html">Government-wide reporting</a></li>
+				<li><a href="https://pm.gc.ca/en">Prime Minister</a></li>
+				<li><a href="https://www.canada.ca/en/government/system.html">How government works</a></li>
+				<li><a href="https://open.canada.ca/en/">Open government</a></li>
+			</ul>
+		</nav>
+	</div>
+	<div class="brand">
+		<div class="container">
+			<div class="row">
+				<nav class="col-md-9 col-lg-10 ftr-urlt-lnk" aria-label="footer">
+					<h2 class="wb-inv">About this site</h2>
+					<ul>
+						<li><a href="https://www.canada.ca/en/social.html">Social media</a></li>
+						<li><a href="https://www.canada.ca/en/mobile.html">Mobile applications</a></li>
+						<li><a href="https://www1.canada.ca/en/newsite.html">About Canada.ca</a></li>
+						<li><a href="https://www.canada.ca/en/transparency/terms.html">Terms and conditions</a></li>
+						<li><a href="https://www.canada.ca/en/transparency/privacy.html">Privacy</a></li>
+					</ul>
+				</nav>
+				<div class="col-xs-6 visible-sm visible-xs tofpg"> <a href="#wb-cont">Top of page <span class="glyphicon glyphicon-chevron-up"></span></a> </div>
+				<div class="col-xs-6 col-md-3 col-lg-2 text-right"> <img src="/boew-wet/wet4.0ca/GCWeb/assets/wmms-blk.svg" alt="Symbol of the Government of Canada"> </div>
+			</div>
+		</div>
+	</div>
+</footer>
+<!-- End of footer-eng.html / Fin De footer-eng.html --> 
+
+<!-- AA-V4 --> <script type="text/javascript">_satellite.pageBottom();</script><!-- Start of script_pied-script_footer.html / Début de script_pied-script_footer.html -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.js"></script>
+<script src="/boew-wet/wet4.0ca/wet-boew/js/wet-boew.min.js"></script>
+<script src="/boew-wet/wet4.0ca/GCWeb/js/theme.min.js"></script>
+<!--#include virtual="/includes/aa/AA_footer_v4.html" -->
+<!-- PSPC Wet-Boew Plugins -->
+<script src="/site/wb-pspc-plugins/wb-pspc-plugins.min.js"></script>
+<!-- End PSPC Wet-Boew Plugins -->
+<!-- End of script_pied-script_footer.html / Fin De script_pied-script_footer.html -->
+
+	</body>
+</html>
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:9e1d6b24-ca88-4a99-915d-579aaafefd24>
+WARC-Warcinfo-ID: <urn:uuid:ec2c56c1-1f8f-4c17-8f72-e782e913a6fc>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-11-30T19:25:27Z
+WARC-Block-Digest: sha1:6UEBS5IML4K5R727HHZCPGEEREEW6ZT3
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:ec2c56c1-1f8f-4c17-8f72-e782e913a6fc>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:6d087bf3-1800-44c2-8633-767a42d58fd7>
+WARC-Warcinfo-ID: <urn:uuid:ec2c56c1-1f8f-4c17-8f72-e782e913a6fc>
+WARC-Concurrent-To: <urn:uuid:9e1d6b24-ca88-4a99-915d-579aaafefd24>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-11-30T19:25:27Z
+WARC-Block-Digest: sha1:QSOWMFGEGXUT5IZTHOXEPM5ERV6FIQ3Y
+Content-Type: text/plain
+Content-Length: 270
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors234-eng.html" 
+
+

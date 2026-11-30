@@ -1,0 +1,15 @@
+{
+  "url": "https://www.alberta.ca/release.cfm?xID=98152307CC832-0497-C4E1-56376B0A4C28F5AD",
+  "row_id": "AB-CAREFIRST-20270101",
+  "read_time_cst": "2026-11-30 13:27 CST",
+  "read_time_utc": "2026-11-30T19:27:42Z",
+  "http_status": "200",
+  "tools": {
+    "wget": "GNU Wget 1.25.0 built on linux-gnu.",
+    "chrome": "Google Chrome 156.0.8078.47",
+    "openssl": "OpenSSL 3.5.9 29 Sep 2026 (Library: OpenSSL 3.5.9 29 Sep 2026)"
+  },
+  "screenshot": "1280 px wide, top 6000 px of the page",
+  "notes": [],
+  "made_by": "tools/archive_self.py, Citizen Held Record desk (AS-347, Barry go t4571u)"
+}

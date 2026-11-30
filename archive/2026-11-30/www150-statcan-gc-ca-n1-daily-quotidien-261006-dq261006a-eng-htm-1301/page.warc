@@ -1,0 +1,712 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-11-30T19:01:49Z
+WARC-Record-ID: <urn:uuid:740646dd-0c06-471f-8e5a-e9dd1ce0c0b8>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:44TABO5XSH65KAGDDN2STJOGA53SJQE6
+Content-Length: 450
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www150.statcan.gc.ca/n1/daily-quotidien/261006/dq261006a-eng.htm" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://www150.statcan.gc.ca/n1/daily-quotidien/261006/dq261006a-eng.htm>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-11-30T19:01:49Z
+WARC-Record-ID: <urn:uuid:27b9db07-8da7-4f89-bffb-a31170b28297>
+WARC-IP-Address: 198.18.0.1
+WARC-Warcinfo-ID: <urn:uuid:740646dd-0c06-471f-8e5a-e9dd1ce0c0b8>
+WARC-Block-Digest: sha1:PFZUD2G5NJOVOHKYGMXS4JCZBVOXPHIM
+Content-Length: 240
+
+GET /n1/daily-quotidien/261006/dq261006a-eng.htm HTTP/1.1
+Host: www150.statcan.gc.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:abd037bc-a849-4819-9d99-d856071ff5c4>
+WARC-Warcinfo-ID: <urn:uuid:740646dd-0c06-471f-8e5a-e9dd1ce0c0b8>
+WARC-Concurrent-To: <urn:uuid:27b9db07-8da7-4f89-bffb-a31170b28297>
+WARC-Target-URI: <https://www150.statcan.gc.ca/n1/daily-quotidien/261006/dq261006a-eng.htm>
+WARC-Date: 2026-11-30T19:01:49Z
+WARC-IP-Address: 198.18.0.1
+WARC-Block-Digest: sha1:YS7YV7Q4BE7MCWTJAY4FPAG4WD466PJJ
+WARC-Payload-Digest: sha1:USOUC2SRANF7UXZY3QJIKC2CZU43VZ32
+Content-Type: application/http;msgtype=response
+Content-Length: 42328
+
+HTTP/1.1 200 OK
+Date: Mon, 30 Nov 2026 19:01:49 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: cloudflare
+set-cookie: __cf_bm=uexoeq.XEl3B7TeDeZTHEb.HkRqQZlAPTWCh6wzeGi0-1796065309.8179588-1.0.1.1-HYhUe4qrgSDRLbkRC4UOP6RYkNRBYgdEuaKggP8a6D0Rq6aRFRJK918ykbPm7dfdIwFSaPL2oLR_yGOLRKlyrYlmOnNPCQvxdagYgLkX93texkT_hpimV9ifP_X1LaMj; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=www150.statcan.gc.ca; Expires=Mon, 30 Nov 2026 19:31:49 GMT
+Vary: Accept-Encoding
+X-Powered-By: PHP/8.3.36
+Cache-Control: max-age=120
+Cache-Control: public
+Content-language: en
+X-Content-Type-Options: nosniff
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+X-Frame-Options: SAMEORIGIN
+X-Frame-Options: SAMEORIGIN
+Expires: Mon, 30 Nov 2026 19:03:49 GMT
+X-Generator: Drupal 11 (https://www.drupal.org)
+X-Drupal-Cache: UNCACHEABLE (no cacheability)
+X-XSS-Protection: 1; mode=block
+Content-Security-Policy: default-src 'self' 'unsafe-inline' *.statcan.gc.ca *.statcan.ca *.stc.ca  *.demdex.net *.omtrdc.net *.everesttech.net blob:; style-src 'self' 'unsafe-inline' *.statcan.gc.ca *.statcan.ca https://fonts.googleapis.com blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' *.statcan.gc.ca *.statcan.ca *.googletagmanager.com *.adobedtm.com *.jsdelivr.net *.mathjax.org cdnjs.cloudflare.com blob:; connect-src 'self' *.statcan.gc.ca *.statcan.ca *.stc.ca  *.demdex.net *.omtrdc.net https://api.mapbox.com/ https://events.mapbox.com/ https://energy-information.canada.ca; img-src 'self' *.statcan.gc.ca *.statcan.ca *.stc.ca  *.demdex.net *.omtrdc.net *.everesttech.net *.jsdelivr.net data: blob:; font-src 'self' *.statcan.gc.ca *.statcan.ca https://fonts.gstatic.com; worker-src 'self' 'unsafe-inline' 'unsafe-eval' *.statcan.gc.ca *.statcan.ca blob:; frame-src 'self' 'unsafe-inline' *.statcan.gc.ca *.statcan.ca *.stc.ca https://dv-vd.shinyapps.io *.demdex.net blob:;
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-Proxy-Cache: HIT
+cf-cache-status: DYNAMIC
+CF-RAY: a62c1a5a5a581ee9-IAD
+
+9d19
+<!DOCTYPE html>
+<!--[if lt IE 9]><html class="no-js lt-ie9" lang="en" dir="ltr"><![endif]--><!--[if gt IE 8]><!-->
+<html class="no-js" lang="en" dir="ltr">
+<!--<![endif]-->
+<head>
+<meta charset="utf-8" />
+<!-- Web Experience Toolkit (WET) / Bo&#238;te &#224; outils de l'exp&#233;rience Web (BOEW)
+     wet-boew.github.io/wet-boew/License-en.html / wet-boew.github.io/wet-boew/Licence-fr.html -->
+<title>The Daily&#160;&#8212;&#160;Canadian international merchandise trade, August 2026</title>
+<meta name="dcterms.title" content="The Daily &#8212; Canadian international merchandise trade, August 2026" />
+<meta name="dcterms.description" content="In August, Canada's merchandise exports rose 2.5%, while imports were down 2.0%. As a result, Canada's merchandise trade surplus with the world widened from $787 million in July to $4.2 billion in August. This was the sixth consecutive monthly trade surplus." />
+<meta name="description" content="In August, Canada's merchandise exports rose 2.5%, while imports were down 2.0%. As a result, Canada's merchandise trade surplus with the world widened from $787 million in July to $4.2 billion in August. This was the sixth consecutive monthly trade surplus." />
+<meta name="STCkeywords" content="Merchandise imports and exports, Trade patterns, International merchandise trade price indexes, Economic impacts of COVID-19, stcfree" />
+<meta name="dcterms.creator" content="Government of Canada, Statistics Canada" />
+<meta name="dcterms.issued" title="W3CDTF" content="2026-10-06" />
+<meta name="dcterms.modified" title="W3CDTF" content="2026-10-06" />
+<meta name="dcterms.subject" title="gcstc" content="none" />
+<meta name="dcterms.language" title="ISO639-2" content="eng" />
+<meta name="STCtopic" content="International trade; Prices and price indexes" />
+<meta name="STCtopicID" content="12 ; 18" />
+<meta name="STCsubtopic" content="Merchandise imports and exports; Trade patterns; International merchandise trade price indexes; Economic impacts of COVID-19" />
+<meta name="STCsubtopicID" content="1201 ; 1203 ; 1804 ; 451003" />
+<meta name="STCtype" content="none" />
+<meta name="STCsource" content="none" />
+<meta name="STCstatus" content="none" />
+<meta name="STClist" content="none" />
+
+<meta content="width=device-width,initial-scale=1" name="viewport" />
+<meta property="dcterms:service" content="StatCan"/> 
+<meta property="dcterms:accessRights" content="2"/>
+
+<link href="/wet-boew4b/assets/favicon.ico" rel="icon" type="image/x-icon">
+<link rel="stylesheet" href="/wet-boew4b/css/wet-boew.min.css">
+<script src="/wet-boew4b/js/jquery.min.js"></script>
+
+<link rel="stylesheet" href="/wet-boew4b/css/theme.min.css">
+<link rel="stylesheet" href="/wet-boew4b/css/statcan.css">
+<link rel="stylesheet" href="/wet-boew4b/invitation-manager/Overlay.css"> 
+
+<noscript><link rel="stylesheet" href="/wet-boew4b/css/noscript.min.css" /></noscript>
+<!-- Adobe Analytics v5 production version --><!--script src="//assets.adobedtm.com/be5dfd287373/8cdb3d539c44/launch-6df9e9b447f9.min.js"></script-->
+<!-- Adobe Analytics v5 staging version --><!--script src="//assets.adobedtm.com/be5dfd287373/8cdb3d539c44/launch-dfa8abb35555-staging.min.js"></script-->
+<!-- Adobe Analytics v10 production version --><script src="//assets.adobedtm.com/be5dfd287373/8f0ead8a37e7/launch-09394abc039d.min.js"></script>
+
+<script>dataLayer1 = [];</script>
+
+<link rel="stylesheet" href="/DailyWet4b/css/daily-wet4b-min.css" /><!-- CustomScriptsCSSEnd -->
+<script src="/wet-boew4b/js/jquery.min.js"></script>
+<script src="/DailyWet4b/js/jquery-ui.widget.min.js"></script>
+<script src="/DailyWet4b/js/dailyWet4b-min.js"></script>
+<link rel="canonical" href="https://www150.statcan.gc.ca/n1/daily-quotidien/261006/dq261006a-eng.htm" />
+</head>
+<body vocab="http://schema.org/" typeof="WebPage">
+<ul id="wb-tphp">
+<li class="wb-slc">
+<a class="wb-sl" href="#wb-cont">Skip to main content</a>
+</li>
+<li class="wb-slc visible-sm visible-md visible-lg">
+<a class="wb-sl" href="#wb-info">Skip to "About this site"</a>
+</li>
+</ul>
+<header role="banner">
+<div id="wb-bnr" class="container">
+<section id="wb-lng" class="visible-md visible-lg text-right">
+<h2 class="wb-inv">Language selection</h2>
+<div class="row">
+<div class="col-md-12">
+<ul class="list-inline margin-bottom-none">
+<li><a lang="fr" href="/cgi-bin/change.cgi">Fran&#231;ais</a></li>
+</ul>
+</div>
+</div>
+</section>
+<div class="row">
+<div class="brand col-xs-9 col-sm-5 col-md-4">
+<a href="https://www.canada.ca/en.html"><img src="/wet-boew4b/assets/sig-blk-gov-en.svg" alt="Government of Canada"><span class="wb-inv"> / <span lang="fr">Gouvernement du Canada</span></span></a>
+</div>
+<section class="wb-mb-links col-sm-offset-4 col-xs-4 col-sm-3 visible-sm visible-xs" id="wb-glb-mn">
+<h2>Search and menus</h2>
+<ul class="list-inline text-right chvrn">
+<li><a href="#mb-pnl" title="Search and menus" aria-controls="mb-pnl" class="overlay-lnk" role="button"><span class="glyphicon glyphicon-search"><span class="glyphicon glyphicon-th-list"><span class="wb-inv">Search and menus</span></span></span></a></li>
+</ul>
+<div id="mb-pnl"></div>
+</section>
+
+<section id="wb-srch" class="col-lg-offset-2 col-md-offset-2 col-xs-6 text-right visible-md visible-lg">
+<h2 class="wb-inv">Search</h2>
+<form action="https://www.statcan.gc.ca/search/results/site-search" method="get" name="cse-search-box" role="search" class="form-inline">
+<div class="form-group wb-srch-qry">
+<label for="wb-srch-q" class="wb-inv">Search Statistics Canada</label>
+<input type="hidden" name="fq" value="stclac:2" />
+<input id="wb-srch-q" list="wb-srch-q-ac" class="wb-srch-q form-control" name="q" type="search" value="" size="27" maxlength="150" placeholder="Search Statistics Canada">
+<datalist id="wb-srch-q-ac">
+</datalist>
+</div>
+<div class="form-group submit">
+<button type="submit" id="wb-srch-sub" class="btn btn-primary btn-small" name="wb-srch-sub"><span class="glyphicon-search glyphicon"></span><span class="wb-inv">Search</span></button>
+</div>
+</form>
+</section>
+</div>
+</div>
+
+<nav role="navigation" id="wb-sm" class="wb-menu visible-md visible-lg" data-trgt="mb-pnl" data-ajax-replace="/wet-boew4b/ajax/sitemenu-en.html" typeof="SiteNavigationElement">
+	<div class="container nvbar">
+		<h2 class="wb-inv">Topics menu</h2>
+		<div class="row">
+			<ul class="list-inline menu">
+				<li><a href="https://www150.statcan.gc.ca/n1/en/subjects?MM=1">Subjects</a></li>
+				<li><a href="https://www150.statcan.gc.ca/n1/en/type/data?MM=1">Data</a></li>
+				<li><a href="https://www150.statcan.gc.ca/n1/en/type/analysis?MM=1">Analysis</a></li>
+				<li><a href="https://www.statcan.gc.ca/en/reference?MM=1">Reference</a></li>
+				<li><a href="https://www.statcan.gc.ca/en/geography?MM=1">Geography</a></li>
+				<li><a href="https://www.statcan.gc.ca/en/census?MM=1">Census</a></li>
+				<li><a href="https://www.statcan.gc.ca/en/surveys?MM=1">Surveys and statistical programs</a></li>
+				<li><a href="https://www.statcan.gc.ca/en/about/statcan?MM=1">About StatCan</a></li>
+				<li><a href="https://www.canada.ca/en.html">Canada.ca</a></li>
+			</ul>
+		</div>
+	</div>
+</nav>
+
+<nav role="navigation" id="wb-bc" class="" property="breadcrumb">
+	<div class="container">
+		<div class="row">
+<!-- Breadcrumb trail -->
+<ol class="breadcrumb">
+<li><a href="/start-debut-eng.html">Home</a></li>
+<li><em>The Daily</em></li>
+</ol>
+</div>
+</div>
+</nav>
+</header>
+
+<main role="main" property="mainContentOfPage" class="container">
+
+<div class="moduleHeading">
+  <div class="DailyHeading">The Daily</div>	
+  <div class="DailySeperator">|</div>
+  <div class="DailySearch">
+    <a title="Search The Daily" href="#search01" aria-controls="search01" class="wb-lbx btn DailySearchLink" role="button">
+       <span class="glyphicon glyphicon-search"></span>
+    </a>
+  </div>
+
+  <section id="search01" class="mfp-hide modal-dialog modal-content overlay-def">
+    <header class="modal-header">
+      <h2 class="modal-title">Search <em>The Daily</em></h2>
+    </header>
+    <div class="modal-body">
+      <form action="//www.statcan.gc.ca/search/results/module-search" method="get" name="daily-search-box" role="search" class="form-inline">
+        <label for="daily-srch-q" class="wb-inv">Search website</label>
+        <input id="daily-srch-q" list="wb-srch-q-ac" class="wb-srch-q form-control daily-search-input" name="q" type="search" value="" size="27" maxlength="150" placeholder="Search The Daily">
+	    <input type="hidden" name="mc" value="dailyle" />
+        <button type="submit" class="btn btn-primary daily-search-btn">Search</button>
+      </form>
+    </div>
+  </section>
+</div>
+
+<div class="btn-group btn-group-justified" role="group">
+	<a class="btn btn-default" href="/dai-quo/index-eng.htm"><span class="glyphicon glyphicon-flash"></span>&nbsp;In the news</a>
+	<a class="btn btn-default" href="/dai-quo/ind1-eng.htm"><span class="glyphicon glyphicon-star"></span>&nbsp;Indicators</a>
+	<a class="btn btn-default" href="/dai-quo/subjects_sujets-eng.htm"><span class="glyphicon glyphicon-book"></span>&nbsp;Releases by subject</a>
+</div>
+
+<div class="btn-group btn-group-justified" role="group">
+	<a class="btn btn-default" href="/dai-quo/special-eng.htm"><span class="glyphicon glyphicon-link"></span>&nbsp;Special interest</a>
+	<a class="btn btn-default" href="/dai-quo/cal3-eng.htm"><span class="glyphicon glyphicon-calendar"></span>&nbsp;Release schedule</a>
+	<a class="btn btn-default" href="/dai-quo/info1-eng.htm"><span class="glyphicon glyphicon-info-sign"></span>&nbsp;Information</a>	
+</div>
+
+
+<h1 property="name" id="wb-cont">Canadian international merchandise trade, August 2026</h1>
+<section>
+<div class="release_nav">
+   <a class="btn btn-default btn-primary btn-sm" href="dq261006a-eng.htm">Text<span class="wb-inv">&#160;- Selected</span></a>   <a class="btn btn-default btn-sm" href="dq261006a-cansim-eng.htm">Tables</a>   <a class="btn btn-default btn-sm" href="dq261006a-info-eng.htm">Related information</a>   <a class="btn btn-default btn-sm" href="/dai-quo/cal1-eng.htm?sk=3612">Release schedule</a>
+   <a class="btn btn-default btn-sm" href="/daily-quotidien/260903/dq260903a-eng.htm">Previous release</a>
+   <a class="btn btn-default btn-sm" href="dq261006a-eng.pdf">PDF (319 KB)</a>
+</div>
+
+<p class="sd-release-date">Released:&#160;2026-10-06</p>
+<div class="panel panel-default sd-thumbnail">
+  <div class="wb-tabs carousel-s1 playing">
+    <ul role="tablist">
+      <li class="active"><a href="#panel1-0">Tab&#160;1</a></li>
+      <li><a href="#panel2-0">Tab&#160;2</a></li>
+      <li><a href="#panel3-0">Tab&#160;3</a></li>
+    </ul>
+
+    <div class="tabpanels">
+      <div role="tabpanel" id="panel1-0" class="in fade">
+<div class="indicator-box">
+<div class="panel-heading sd-indicator-heading">
+Imports of goods
+</div>
+<div class="panel-body sd-indicator-body">
+<p class="sd-indicator-value">$73.7 billion</p>
+<p class="sd-indicator-refper">August&#160;2026</p>
+<p class="sd-indicator-divider"></p>
+<p class="sd-indicator-growth"><span class="nowrap">-2</span>.0%&#160;<img src="/DailyWet4b/img/down.png" alt="decrease" /></p>
+<p class="sd-indicator-growth-details">(monthly change)</p>
+</div>
+<div class="panel-footer sd-indicator-source"> <strong>Source(s): </strong>Table <a class="hyperlink" href=/t1/tbl1/en/tv.action?pid=1210001101>12-10-0011-01</a>.
+</div>
+</div>
+      </div>
+      <div role="tabpanel" id="panel2-0" class="out fade">
+<div class="indicator-box">
+<div class="panel-heading sd-indicator-heading">
+Exports of goods
+</div>
+<div class="panel-body sd-indicator-body">
+<p class="sd-indicator-value">$77.9 billion</p>
+<p class="sd-indicator-refper">August&#160;2026</p>
+<p class="sd-indicator-divider"></p>
+<p class="sd-indicator-growth">2.5%&#160;<img src="/DailyWet4b/img/up.png" alt="increase" /></p>
+<p class="sd-indicator-growth-details">(monthly change)</p>
+</div>
+<div class="panel-footer sd-indicator-source"> <strong>Source(s): </strong>Table <a class="hyperlink" href=/t1/tbl1/en/tv.action?pid=1210001101>12-10-0011-01</a>.
+</div>
+</div>
+      </div>
+      <div role="tabpanel" id="panel3-0" class="out fade">
+<div class="indicator-box">
+<div class="panel-heading sd-indicator-heading">
+Goods trade balance
+</div>
+<div class="panel-body sd-indicator-body">
+<p class="sd-indicator-value">$4.2 billion</p>
+<p class="sd-indicator-refper">August&#160;2026</p>
+</div>
+<div class="panel-footer sd-indicator-source"> <strong>Source(s): </strong>Table <a class="hyperlink" href=/t1/tbl1/en/tv.action?pid=1210001101>12-10-0011-01</a>.
+</div>
+</div>
+      </div>
+    </div>
+  </div>
+</div>
+<p>In August, Canada's merchandise exports rose&#160;2.5%, while imports were down&#160;2.0%. As a result, Canada's merchandise trade surplus with the world widened from $787&#160;million in July to $4.2&#160;billion in August. This was the sixth consecutive monthly trade surplus.</p><p>Consult the "<a href="/en/catalogue/71-607-X2020013">International trade monthly interactive dashboard</a>" to explore the most recent results of Canada's international trade in an interactive format. </p>
+<div class="panel panel-default sd-thumbnail">
+  <div class="panel-heading">
+  <h2 class="chartt"><strong>Chart&#160;1&#160;</strong> 
+  <a href="cg-a001-eng.htm"> 
+  <img class="pull-right" src="/dai-quo/img/magnify-clip.png" title="Enlarge chart 1" alt="Chart 1: Merchandise exports and imports" /></a><br />
+Merchandise exports and imports
+</h2>
+  </div>
+  <div class="panel-body">
+  <a href="cg-a001-eng.htm">
+    <img src="cg261006a001-eng.png" class="sd-chart-thumbnail" title="Enlarge chart 1" alt="Chart 1: Merchandise exports and imports" />
+  </a>
+  </div>
+</div>
+<h2>The appreciation of the Canadian dollar and its impacts on import and export values</h2><p>A large proportion of import and export transactions are completed in <a class="acro01-tooltip">US</a> dollars and must be converted to Canadian dollars to compile monthly trade statistics. All other things being equal, when the Canadian dollar appreciates against the <a class="acro02-tooltip">US</a> dollar, monthly trade values expressed in Canadian dollars are lower.</p><p>In August, the average value of the Canadian dollar increased&#160;1.1&#160;<a class="acro03-tooltip">US</a> cents compared with the average value in July. This was the strongest monthly increase since December&#160;2025. When expressed in <a class="acro04-tooltip">US</a> dollars, Canadian exports rose&#160;4.0% in August&#160;2026, while imports were down&#160;0.6%.</p><h2>Exports of energy products rise for the first time since April&#160;2026</h2><p>After falling&#160;2.6% in July, total exports increased&#160;2.5% in August. Overall, gains were observed in&#160;8&#160;of the&#160;11&#160;product sections. Excluding energy products, exports were up&#160;1.8%. In real (or volume) terms, total exports rose&#160;2.5%.</p>
+<div class="panel panel-default sd-thumbnail">
+  <div class="panel-heading">
+  <h2 class="chartt"><strong>Chart&#160;2&#160;</strong> 
+  <a href="cg-a002-eng.htm"> 
+  <img class="pull-right" src="/dai-quo/img/magnify-clip.png" title="Enlarge chart 2" alt="Chart 2: Contribution to the monthly change in exports, by product, August 2026" /></a><br />
+Contribution to the monthly change in exports, by product, August&#160;2026
+</h2>
+  </div>
+  <div class="panel-body">
+  <a href="cg-a002-eng.htm">
+    <img src="cg261006a002-eng.png" class="sd-chart-thumbnail" title="Enlarge chart 2" alt="Chart 2: Contribution to the monthly change in exports, by product, August 2026" />
+  </a>
+  </div>
+</div>
+<p>Exports of energy products were up&#160;4.7% in August, the first increase since April. Exports of refined petroleum energy products posted the largest monthly gain (+17.4%), driven by a rise in diesel exports to Peru, the United Kingdom, the United States and the Netherlands. Year over year, prices for exports of refined petroleum energy products were up more than&#160;50%. Crude oil exports (+2.1%) also rose in August&#160;2026, due to higher prices. Exports of nuclear fuel and other energy products increased&#160;58.4%, driven by higher shipments to Germany and the United Kingdom.</p>
+<div class="panel panel-default sd-thumbnail">
+  <div class="panel-heading">
+  <h2 class="chartt"><strong>Chart&#160;3&#160;</strong> 
+  <a href="cg-a003-eng.htm"> 
+  <img class="pull-right" src="/dai-quo/img/magnify-clip.png" title="Enlarge chart 3" alt="Chart 3: Exports of energy products" /></a><br />
+Exports of energy products
+</h2>
+  </div>
+  <div class="panel-body">
+  <a href="cg-a003-eng.htm">
+    <img src="cg261006a003-eng.png" class="sd-chart-thumbnail" title="Enlarge chart 3" alt="Chart 3: Exports of energy products" />
+  </a>
+  </div>
+</div>
+<p>Exports of consumer goods increased&#160;6.6% in August. Higher exports of miscellaneous goods and supplies (+43.3%) contributed the most to the growth, in part because of an increase in shipments of gold and silver coins to the United States. Exports of other products, including some that were targeted by new import tariffs in the United States, also contributed to the increase in exports of miscellaneous goods and supplies in August.</p><p>Exports of industrial machinery, equipment and parts rose&#160;10.1% in August, reaching their highest level since January&#160;2025. Exports of other general-purpose machinery and equipment (+12.6%) increased the most in August&#160;2026, mainly on higher exports to the United States. Exports of heating, cooling and air purification equipment (+26.5%) contributed to the gain in this product section as well, also because of higher shipments to the United States. </p>
+<div class="panel panel-default sd-thumbnail">
+  <div class="panel-heading">
+  <h2 class="chartt"><strong>Chart&#160;4&#160;</strong> 
+  <a href="cg-a004-eng.htm"> 
+  <img class="pull-right" src="/dai-quo/img/magnify-clip.png" title="Enlarge chart 4" alt="Chart 4: Exports of industrial machinery, equipment and parts" /></a><br />
+Exports of industrial machinery, equipment and parts
+</h2>
+  </div>
+  <div class="panel-body">
+  <a href="cg-a004-eng.htm">
+    <img src="cg261006a004-eng.png" class="sd-chart-thumbnail" title="Enlarge chart 4" alt="Chart 4: Exports of industrial machinery, equipment and parts" />
+  </a>
+  </div>
+</div>
+<p>Exports of electronic and electrical equipment and parts increased&#160;11.0% in August. While gains were observed in all product groups, electrical components (+24.3%) posted the largest increase in August. Various products within this category were targeted by new tariffs in the United States in August and significantly contributed to the increase in the month. Some of these tariffs were subsequently removed in September.</p><h2>Merchandise imports post first decrease in seven months</h2><p>Total imports decreased&#160;2.0% in August, the first decline since January. Despite the decrease, gains were observed in&#160;6&#160;of the&#160;11&#160;product sections. Imports of motor vehicles and parts posted the largest decline in August. Excluding this product section, imports fell&#160;0.5%. In real (or volume) terms, total imports were down&#160;1.1%.</p>
+<div class="panel panel-default sd-thumbnail">
+  <div class="panel-heading">
+  <h2 class="chartt"><strong>Chart&#160;5&#160;</strong> 
+  <a href="cg-a005-eng.htm"> 
+  <img class="pull-right" src="/dai-quo/img/magnify-clip.png" title="Enlarge chart 5" alt="Chart 5: Contribution to the monthly change in imports, by product, August 2026" /></a><br />
+Contribution to the monthly change in imports, by product, August&#160;2026
+</h2>
+  </div>
+  <div class="panel-body">
+  <a href="cg-a005-eng.htm">
+    <img src="cg261006a005-eng.png" class="sd-chart-thumbnail" title="Enlarge chart 5" alt="Chart 5: Contribution to the monthly change in imports, by product, August 2026" />
+  </a>
+  </div>
+</div>
+<p>Following an&#160;8.3% increase in July, imports of motor vehicles and parts fell&#160;8.8% in August. After reaching an all-time high in July due to shorter seasonal production stoppages in the United States this year, imports of passenger cars and light trucks decreased&#160;15.4% on a seasonally adjusted basis in August.</p>
+<div class="panel panel-default sd-thumbnail">
+  <div class="panel-heading">
+  <h2 class="chartt"><strong>Chart&#160;6&#160;</strong> 
+  <a href="cg-a006-eng.htm"> 
+  <img class="pull-right" src="/dai-quo/img/magnify-clip.png" title="Enlarge chart 6" alt="Chart 6: Imports of passenger cars and light trucks" /></a><br />
+Imports of passenger cars and light trucks
+</h2>
+  </div>
+  <div class="panel-body">
+  <a href="cg-a006-eng.htm">
+    <img src="cg261006a006-eng.png" class="sd-chart-thumbnail" title="Enlarge chart 6" alt="Chart 6: Imports of passenger cars and light trucks" />
+  </a>
+  </div>
+</div>
+<p>Imports of metal and non-metallic mineral products (<span class="nowrap">-7</span>.0%) were also down in August. The main contributor to the decline was imports of unwrought gold, silver and platinum group metals and their alloys (<span class="nowrap">-4</span>0.0%), due to lower purchases of gold in Canada held by <a class="acro05-tooltip">US</a> residents.</p><p>In August&#160;2026, imports of metal ores and non-metallic minerals decreased&#160;15.5% to their lowest level since November&#160;2025. Imports of other metal ores and concentrates (<span class="nowrap">-1</span>7.1%) posted the largest monthly decline in August&#160;2026. Decreases in imports of lead and zinc ores and concentrates from Australia and Per<span class="nowrap">u&#8212;a</span>nd in imports of gold, silver, and platinum group metal ores and concentrates from Brazil, Peru and Mauritani<span class="nowrap">a&#8212;c</span>ontributed the most to the decline in this product group.</p><h2>Exports to the United States rebound amid new tariffs</h2><p>Exports to the United States rose&#160;8.1% in August, while imports were down&#160;2.5%. As a result, Canada's trade surplus with the United States widened from $6.1&#160;billion in July to $11.2&#160;billion in August. This is the largest positive monthly change ever observed in Canada's trade balance with the United States.</p>
+<div class="panel panel-default sd-thumbnail">
+  <div class="panel-heading">
+  <h2 class="chartt"><strong>Chart&#160;7&#160;</strong> 
+  <a href="cg-a007-eng.htm"> 
+  <img class="pull-right" src="/dai-quo/img/magnify-clip.png" title="Enlarge chart 7" alt="Chart 7: Merchandise trade with the United States" /></a><br />
+Merchandise trade with the United States
+</h2>
+  </div>
+  <div class="panel-body">
+  <a href="cg-a007-eng.htm">
+    <img src="cg261006a007-eng.png" class="sd-chart-thumbnail" title="Enlarge chart 7" alt="Chart 7: Merchandise trade with the United States" />
+  </a>
+  </div>
+</div>
+<p>On July&#160;22, the United States announced its intentions to impose new tariffs on a range of Canadian products and raise tariff rates on others. These took effect at the end of August. The announcement of tariffs may influence trade patterns and prompt importers to increase shipments before the tariffs take effect in order to avoid additional costs. New Canadian tariffs on select American goods were subsequently announced at the end of August. </p><h2>After posting a record high, exports to countries other than the United States fall in August</h2><p>After increasing&#160;8.2% in July, exports to countries other than the United States fell&#160;8.5% in August. The largest contributors to this decline were exports to the United Kingdom (unwrought gold), the Netherlands (energy products) and France (aircraft and crude oil). The share of Canadian exports destined to countries other than the United States stood at&#160;30.2% in August, down from&#160;33.9% in July. </p><p>Imports from countries other than the United States decreased&#160;1.4% in August. Lower imports from Saudi Arabia (crude oil), Japan (passenger cars and light trucks) and South Korea (passenger cars and light trucks) were partly offset by higher imports from Germany (aircraft and passenger cars) and China (various products).</p><p>Canada's trade deficit with countries other than the United States widened from $5.3&#160;billion in July to $7.0&#160;billion in August.</p>
+<div class="panel panel-default sd-thumbnail">
+  <div class="panel-heading">
+  <h2 class="chartt"><strong>Chart&#160;8&#160;</strong> 
+  <a href="cg-a008-eng.htm"> 
+  <img class="pull-right" src="/dai-quo/img/magnify-clip.png" title="Enlarge chart 8" alt="Chart 8: Merchandise trade with countries other than the United States" /></a><br />
+Merchandise trade with countries other than the United States
+</h2>
+  </div>
+  <div class="panel-body">
+  <a href="cg-a008-eng.htm">
+    <img src="cg261006a008-eng.png" class="sd-chart-thumbnail" title="Enlarge chart 8" alt="Chart 8: Merchandise trade with countries other than the United States" />
+  </a>
+  </div>
+</div>
+
+<div class="panel panel-default sd-thumbnail">
+  <div class="panel-heading">
+  <h2 class="chartt"><strong>Chart&#160;9&#160;</strong> 
+  <a href="cg-a009-eng.htm"> 
+  <img class="pull-right" src="/dai-quo/img/magnify-clip.png" title="Enlarge chart 9" alt="Chart 9: International merchandise trade balance" /></a><br />
+International merchandise trade balance
+</h2>
+  </div>
+  <div class="panel-body">
+  <a href="cg-a009-eng.htm">
+    <img src="cg261006a009-eng.png" class="sd-chart-thumbnail" title="Enlarge chart 9" alt="Chart 9: International merchandise trade balance" />
+  </a>
+  </div>
+</div>
+<h2>Revisions to July merchandise export and import data</h2><p>Imports in July, originally reported at $75.4&#160;billion in the previous release, were revised to $75.2&#160;billion in the current reference month's release. Exports in July, originally reported at $76.1&#160;billion in the previous release, were revised to $76.0&#160;billion in the current reference month's release. </p><h2>Monthly trade in services</h2><p>In August, <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261006/dq261006b-eng.htm">monthly service exports</a> rose&#160;0.7% to $21.1&#160;billion. Meanwhile, imports of services decreased&#160;0.4% to $20.7&#160;billion.</p><p>When international trade in goods and services are combined, exports increased&#160;2.1% to $99.1&#160;billion in August, while imports decreased&#160;1.7% to $94.4&#160;billion. Canada's total trade surplus with the world went from $988&#160;million in July to $4.6&#160;billion in August.</p>
+<div class="tablebtn btn-group btn-group-justified">
+  <a href="t001a-eng.htm" class="btn btn-default">
+  <span class="glyphicon glyphicon-lg glyphicon-th pull-left sd-tableicon"></span>
+  <span class="sd-tablet">Table&#160;1<br />Merchandise trade: Canada's&#160;10&#160;principal trading partners &#8211; Balance-of-payments basis, seasonally adjusted, current dollars</span></a>
+</div>
+<br />
+
+<div class="tablebtn btn-group btn-group-justified">
+  <a href="t002a-eng.htm" class="btn btn-default">
+  <span class="glyphicon glyphicon-lg glyphicon-th pull-left sd-tableicon"></span>
+  <span class="sd-tablet">Table&#160;2<br />Merchandise trade: North American Product Classification System<sup></sup> &#8211; Balance-of-payments basis, seasonally adjusted, current dollars</span></a>
+</div>
+<br />
+
+<div class="tablebtn btn-group btn-group-justified">
+  <a href="t003a-eng.htm" class="btn btn-default">
+  <span class="glyphicon glyphicon-lg glyphicon-th pull-left sd-tableicon"></span>
+  <span class="sd-tablet">Table&#160;3<br />Canada's international trade in goods and services &#8211; Balance-of-payments basis, seasonally adjusted, current dollars</span></a>
+</div>
+<br />
+<div class="panel panel-Default sd-noteuser">
+  <div class="panel-heading sd-noteuser-heading">
+    <h3 class="panel-title">&nbsp;&nbsp;Note to readers</h3>
+  </div>
+  <div class=" panel-body sd-noteuser-body">
+<p class="sd-first-para">Information on concepts and methods used for the monthly release of Canada's international merchandise trade is now available online. Please see "<a href="https://www.statcan.gc.ca/en/statistical-programs/document/2201_D17_V2">Notes on the monthly release of Canadian international merchandise trade</a>" for more details. </p><p>For a detailed overview of the Canadian International Merchandise Trade program, please see "<a href="/en/catalogue/13-605-X202500100003">Reference Guide to Canadian International Merchandise Trade Statistics</a>."</p><h3>Real-time data table</h3><p>The real-time data table&#160;12-10-0165-01&#160;is scheduled to be updated on October&#160;19. </p><h3>Next release</h3><p>Data on Canadian international merchandise trade for September are scheduled to be released on November&#160;4.</p>
+  </div>
+</div>
+
+<h2>Products</h2>
+<p>The <a href="https://www.statcan.gc.ca/en/subjects-start/international_trade">International trade statistics</a> portal is now available on the Statistics Canada website.</p><p>The product "<a href="/en/catalogue/71-607-X2020013">International trade monthly interactive dashboard</a>" (<a href="/en/catalogue/71-607-X" title="Catalogue number 71-607-X"><span class="navaid">Catalogue number</span>71-607-X</a>) is now available. This interactive dashboard is a comprehensive analytical tool that presents monthly changes in Canada's international merchandise trade data on a balance-of-payments basis, fully supporting the information presented every month in the <i>Daily</i> release.</p><p>The product "<a href="/en/catalogue/71-607-X2019005">The International Trade Explorer</a>" (<a href="/en/catalogue/71-607-X" title="Catalogue number 71-607-X"><span class="navaid">Catalogue number</span>71-607-X</a>) is now available online.</p><p>The updated "<a href="https://www.statcan.gc.ca/en/stathub">Canada and the World Statistics Hub</a>" (<a href="/en/catalogue/13-609-X" title="Catalogue number 13-609-X"><span class="navaid">Catalogue number</span>13-609-X</a>) is available online. This product illustrates the nature and extent of Canada's economic and financial relationship with the world using interactive charts and tables. It provides easy access to information on trade, investment, employment and travel between Canada and a number of countries, including the United States, Mexico, China, Japan, Belgium, Italy, the Netherlands and Spain.</p><p>The product "<a href="/en/catalogue/71-607-X2020001">Canada's international trade and investment country fact sheet</a>" (<a href="/en/catalogue/71-607-X" title="Catalogue number 71-607-X"><span class="navaid">Catalogue number</span>71-607-X</a>) is also available. </p><p>The online Canadian International Merchandise Trade Database is no longer available. It has been replaced by the <a href="/en/catalogue/71-607-X2021004">Canadian International Merchandise Trade Web Application</a> (<a href="/en/catalogue/71-607-X" title="Catalogue number 71-607-X"><span class="navaid">Catalogue number</span>71-607-X</a>), a modern tool that provides trade data users with a number of enhancements.</p><h2>Contact information</h2><p>For more information, or to enquire about the concepts, methods or data quality of this release, contact us (toll-free <span class="phone">1-800-263-1136</span>; <span class="phone">514-283-8300</span>; <a href="/cdn-cgi/l/email-protection#adc4c3cbc2ded9ccd9deedded9ccd9ceccc383cace83cecc"><span class="__cf_email__" data-cfemail="70191e161f0304110403300304110413111e5e17135e1311">[email&#160;protected]</span></a>) or Media Relations (<a href="/cdn-cgi/l/email-protection#98ebecf9ecfbf9f6b6f5fdfcf1f9f0f7ecf4f1f6fdb5f4f1fff6fdf1f6fef7f5fdfcf1f9ebb6ebecf9ecfbf9f6d8ebecf9ecfbf9f6b6fffbb6fbf9"><span class="__cf_email__" data-cfemail="c0b3b4a1b4a3a1aeeeada5a4a9a1a8afb4aca9aea5edaca9a7aea5a9aea6afada5a4a9a1b3eeb3b4a1b4a3a1ae80b3b4a1b4a3a1aeeea7a3eea3a1">[email&#160;protected]</span></a>).</p>
+</section>
+<div class="pagedetails">
+	<dl id="wb-dtmd">
+		<dt>Date modified:&#32;</dt>
+		<dd><time property="dateModified">
+  2026-10-06
+</time></dd>
+	</dl>
+</div>
+</main>
+<footer id="wb-info">
+	<h2 class="wb-inv">About this site</h2>
+	<div class="gc-contextual">
+		<div class="container">
+			<nav>
+				<h3>Statistics Canada</h3>
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+					<li><a href="https://www.statcan.gc.ca/en/reference/refcentre/index">Contact StatCan</a></li>
+					<li><a href="https://www.statcan.gc.ca/en/trust">Trust Centre</a></li>
+				</ul>
+			</nav>
+		</div>
+	</div>
+	<div class="gc-main-footer">
+		<div class="container">
+			<nav>
+				<h3>Government of Canada</h3>
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+					<li><a href="https://www.canada.ca/en/contact.html">All contacts</a></li>
+					<li><a href="https://www.canada.ca/en/government/dept.html">Departments and agencies</a></li>
+					<li><a href="https://www.canada.ca/en/government/system.html">About government</a></li>
+				</ul>
+				<h4><span class="wb-inv">Themes and topics</span></h4>
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+					<li><a href="https://www.canada.ca/en/services/jobs.html">Jobs</a></li>
+					<li><a href="https://www.canada.ca/en/services/immigration-citizenship.html">Immigration and citizenship</a></li>
+					<li><a href="https://travel.gc.ca/">Travel and tourism</a></li>
+					<li><a href="https://www.canada.ca/en/services/business.html">Business</a></li>
+					<li><a href="https://www.canada.ca/en/services/benefits.html">Benefits</a></li>
+					<li><a href="https://www.canada.ca/en/services/health.html">Health</a></li>
+					<li><a href="https://www.canada.ca/en/services/taxes.html">Taxes</a></li>
+					<li><a href="https://www.canada.ca/en/services/environment.html">Environment and natural resources</a></li>
+					<li><a href="https://www.canada.ca/en/services/defence.html">National security and defence</a></li>
+					<li><a href="https://www.canada.ca/en/services/culture.html">Culture, history and sport</a></li>
+					<li><a href="https://www.canada.ca/en/services/policing.html">Policing, justice and emergencies</a></li>
+					<li><a href="https://www.canada.ca/en/services/transport.html">Transport and infrastructure</a></li>
+					<li><a href="https://international.gc.ca/world-monde/index.aspx?lang=eng">Canada and the world</a></li>
+					<li><a href="https://www.canada.ca/en/services/finance.html">Money and finance</a></li>
+					<li><a href="https://www.canada.ca/en/services/science.html">Science and innovation</a></li>
+					<li><a href="https://www.canada.ca/en/services/indigenous-peoples.html">Indigenous peoples</a></li>
+					<li><a href="https://www.canada.ca/en/services/veterans.html">Veterans and military</a></li>
+					<li><a href="https://www.canada.ca/en/services/youth.html">Youth</a></li>
+					<li><a href="https://www.canada.ca/en/services/life-events.html">Manage life events</a></li>
+				</ul>
+			</nav>
+		</div>
+	</div>
+	<div class="gc-sub-footer">
+		<div class="container d-flex align-items-center">
+			<nav>
+				<h3 class="wb-inv">Government of Canada Corporate</h3>
+				<ul>
+					<li><a href="https://www.canada.ca/en/social.html">Social media</a></li>
+					<li><a href="https://www.canada.ca/en/mobile.html">Mobile applications</a></li>
+					<li><a href="https://www.canada.ca/en/government/about-canada-ca.html">About Canada.ca</a></li>
+					<li><a href="https://www.statcan.gc.ca/en/terms-conditions">Terms and conditions</a></li>
+					<li><a href="https://www.statcan.gc.ca/en/about/transparency/privacy">Privacy</a></li>
+				</ul>
+			</nav>
+			<div class="wtrmrk align-self-end">
+				<img src="/wet-boew4b/assets/wmms-blk.svg" alt="Symbol of the Government of Canada">
+			</div>
+		</div>
+	</div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+
+    modifyBreadCrum();
+    
+
+    function modifyBreadCrum(){
+        
+    let dailyEn = "n1/dai-quo/index-eng.htm";
+    let dailyFr = "n1/dai-quo/index-fra.htm";
+ 
+    let breadcrumb = document.querySelector("#wb-bc ol.breadcrumb");
+        
+    if(breadcrumb === undefined || breadcrumb === null || breadcrumb.children.length == 0){
+        return;
+    } 
+        
+    let lastListNode = breadcrumb.children[breadcrumb.children.length -1];
+    
+    if(window.location.href.indexOf("daily-quotidien") != -1 || window.location.href.indexOf("dai-quo") != -1){
+        let href = window.location.href;
+        let env = href.split("n1")[0];
+        href = href.indexOf("eng") != -1 ? env + dailyEn : env + dailyFr;
+
+        createBreadcrumAnchor(href);
+    }
+    else{
+        removeBreadcrumNotAnchor();
+    }
+
+    return;
+
+    function createBreadcrumAnchor(href){
+
+        let anchor = document.createElement("a");
+    
+        if(lastListNode.lastChild !== undefined && lastListNode.lastChild !== null){
+            if(lastListNode.lastChild.nodeName === anchor.nodeName){
+                return;
+            } 
+
+            anchor.innerHTML = lastListNode.innerHTML;
+            anchor.href = href;
+            lastListNode.innerHTML = anchor.outerHTML; 
+        }
+    }
+
+    function removeBreadcrumNotAnchor(){
+
+        let anchor = document.createElement("a");
+
+        if(lastListNode.lastChild !== undefined && lastListNode.lastChild !== null){
+            if(lastListNode.lastChild.nodeName === anchor.nodeName){
+                return;
+            } 
+        
+            breadcrumb.removeChild(lastListNode);
+        }
+
+    }
+
+    }
+
+</script>
+
+<!--[if gte IE 9 | !IE ]><!-->
+<script src="/wet-boew4b/js/wet-boew.min.js"></script>
+<script src="/wet-boew4b/js/theme.min.js"></script>
+<!--<![endif]-->
+<!--[if lt IE 9]>
+<script src="/wet-boew4b/js/ie8-wet-boew2.min.js"></script>
+<![endif]-->
+<!-- InvitationManager -->
+<script src="/wet-boew4b/invitation-manager/Overlay.js"></script>
+<script src="/wet-boew4b/invitation-manager/InvitationManager.js"></script>
+<!-- End InvitationManager -->
+<script type="text/javascript">_satellite.pageBottom();</script>
+<!-- CustomScriptsJSStart -->
+<script>
+  CurrentLang=0;
+</script>	
+<!-- CustomScriptsJSEnd -->
+<script type="text/javascript">
+  $('.acro01-tooltip').tooltipster({
+    content: $('<p>United States of America</p>')
+  });
+
+  $('.acro02-tooltip').tooltipster({
+    content: $('<p>United States of America</p>')
+  });
+
+  $('.acro03-tooltip').tooltipster({
+    content: $('<p>United States of America</p>')
+  });
+
+  $('.acro04-tooltip').tooltipster({
+    content: $('<p>United States of America</p>')
+  });
+
+  $('.acro05-tooltip').tooltipster({
+    content: $('<p>United States of America</p>')
+  });
+
+</script>
+<script>
+var curGeo = '0';
+ function geoChange() {
+ var myselect = document.getElementById("select_geo");
+ var myGeo = myselect.options[myselect.selectedIndex].value;
+ //hide curGeo
+ var myIndicator = document.getElementById("geo" + curGeo);
+ myIndicator.setAttribute('class', 'indicator-box indicator-hide');
+ curGeo = myGeo;
+ //display curGeo
+ myIndicator = document.getElementById("geo" + curGeo);
+ myIndicator.setAttribute('class', 'indicator-box indicator-show');
+}
+</script>
+<script>window.__CF$cv$params={r:'a62c1a5a5a581ee9',t:'MTc5NjA2NTMwOQ==',u:'01a22dd5b4a57151b0676e5fc8c9e8fb',ut:'aMCTuz76_3uE_PV3qPxd5f1CwM5KzOx6RsjbemxvEcM-1796065309-1.2.1.1-k_mXT709Z6c305G8Dq90N.zyYALTPcrlv6ucTKbXN7NBBCndRdkinE4IJ2pm0o3Rc_F9tPQOKhF_ePbDzd2MyQbF98VZQG3LIcS8itquFTY',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a62c1a5a5a581ee9',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>
+
+0
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:764231f6-2637-4e3c-8330-f3911f97adb6>
+WARC-Warcinfo-ID: <urn:uuid:740646dd-0c06-471f-8e5a-e9dd1ce0c0b8>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-11-30T19:01:49Z
+WARC-Block-Digest: sha1:C4OQ6HQ7HREOAW4WNE6WYUTZUREGY46O
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:740646dd-0c06-471f-8e5a-e9dd1ce0c0b8>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:975b1b8c-fc73-41f1-846a-af832d42de94>
+WARC-Warcinfo-ID: <urn:uuid:740646dd-0c06-471f-8e5a-e9dd1ce0c0b8>
+WARC-Concurrent-To: <urn:uuid:764231f6-2637-4e3c-8330-f3911f97adb6>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-11-30T19:01:49Z
+WARC-Block-Digest: sha1:DEHCQKBGNJWOUEIVKCWXGD4NEUJ3F7WB
+Content-Type: text/plain
+Content-Length: 270
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www150.statcan.gc.ca/n1/daily-quotidien/261006/dq261006a-eng.htm" 
+
+

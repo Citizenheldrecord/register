@@ -1,0 +1,19 @@
+{
+  "tried_at_cst": "2026-11-30 13:26 CST",
+  "witnesses": [
+    {
+      "witness": "wayback",
+      "held": false,
+      "status": "FAILED",
+      "url": "",
+      "note": "no capture (curl rc=35) curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading"
+    },
+    {
+      "witness": "archive.today",
+      "held": false,
+      "status": "FAILED",
+      "url": "",
+      "note": "no capture (curl rc=28) curl: (28) Connection timed out after 45003 milliseconds"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-24/html/2026-17294.htm",
+  "row_id": "TAR1",
+  "read_time_cst": "2026-11-30 13:01 CST",
+  "read_time_utc": "2026-11-30T19:01:58Z",
+  "http_status": "200",
+  "tools": {
+    "wget": "GNU Wget 1.25.0 built on linux-gnu.",
+    "chrome": "Google Chrome 156.0.8078.47",
+    "openssl": "OpenSSL 3.5.9 29 Sep 2026 (Library: OpenSSL 3.5.9 29 Sep 2026)"
+  },
+  "screenshot": "1280 px wide, top 6000 px of the page",
+  "notes": [],
+  "made_by": "tools/archive_self.py, Citizen Held Record desk (AS-347, Barry go t4571u)"
+}
