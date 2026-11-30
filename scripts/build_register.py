@@ -371,7 +371,7 @@ SOURCES_NOTE = ("Note, 27 Oct 2026: This register's rule is that every row rests
     "On 27 Oct the desk began a row-by-row audit of that rule. It found that many rows were checked against wire reports such as Reuters "
     "rather than against the body that made the decision, and that in a few rows the wording went further than the source. "
     "Each row now gets its own sources record, listing the primary, the exact line it supports and the date it was read. "
-    "A row shows as sourced only when that record backs its whole claim. As of this build: {S} rows are sourced, {X} secondary-sourced, {O} have their promise sourced with the outcome pending, {Q} have their promise sourced with the outcome scored, "
+    "A row shows as sourced only when that record backs its whole claim. As of this build, checked {D}: {S} rows are sourced, {X} secondary-sourced, {O} have their promise sourced with the outcome pending, {Q} have their promise sourced with the outcome scored, "
     "{P} partly sourced and {U} unsourced, and {M} do not yet have a record. These counts will be updated with each build until every row is done. "
     "Corrections from the audit are entered as new dated lines, and no score has been changed.")
 
@@ -390,7 +390,7 @@ def sources_note(iso):
     k = dict(S=int(c["sourced"]), X=int(c.get("secondary_sourced") or 0), O=int(c.get("promise_outcome_pending") or 0),
              Q=int(c.get("promise_outcome_scored") or 0), P=int(c["partly_sourced"]), U=int(c["unsourced"]), M=int(c["missing_record"]))
     sources_sum_check(k, int(c["rows"]), STAMP.get("n"))
-    return SOURCES_NOTE.format(**k)
+    return SOURCES_NOTE.format(D=rc.long_date(iso), **k)
 
 
 def sources_sum_check(k, counted_rows, entries_rows):
