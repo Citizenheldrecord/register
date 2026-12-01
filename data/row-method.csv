@@ -533,3 +533,4 @@ FSS-BUY-WOOD-HOUSING-20270331,2026-11-28,not recorded (existing row; method side
 AB-REMAIN-CLOSE-SCORED-20261128,2026-11-28,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 EU-ICSU-EUCO-20261218,2026-11-28,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 EU-ICSU-EUCO-20261127-SCORED-20261128,2026-11-28,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+QC-OATH-APPEAL-20270111,2026-11-30,entered under Barry go t4586s22658 (AS-357),desk-default,DESK-SET scoring date 8 Feb 2027 (four weeks after the court-set 11 January 2027 hearing),date_source begins DESK-SET
