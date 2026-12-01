@@ -18,6 +18,45 @@ export REGISTER_OVERDUE=warn
 # forward, now satisfy the gate the way the desk does: a record for each synthetic row, and real rows due by the
 # fixture date scored in the scratch copy. The gate itself is unchanged.
 fixture_record(){ sed -e "s/^# SOURCES RECORD: .*/# SOURCES RECORD: $1/" -e "s/^- Row ID: .*/- Row ID: $1/" sources/FIR1.md > "sources/$1.md"; }
+# Synthetic LIVE promise with no FAILED companion, added only to the scratch copy. The real register is never written.
+# FIR1 now has a staged scored companion, so it is no longer a valid unscored-promise fixture.
+unscored_promise(){
+  python3 - <<'PYUP'
+import csv
+ep = "data/entries.csv"
+with open(ep, encoding="utf-8", newline="") as fh:
+    rdr = csv.DictReader(fh)
+    cols = rdr.fieldnames
+    template = next(rdr)
+syn = {c: template.get(c, "") for c in cols}
+syn.update({
+    "section": "WATCH",
+    "sort_date": "2027-06-30",
+    "scoring_date": "30 Jun 2027",
+    "id": "PIPE-TEST-UNSCORED-PROMISE",
+    "test": "PASS: fixture only. FAILED: fixture only.",
+    "owner": "fixture",
+    "date_source": "DESK-SET: synthetic fixture for tests/test_pipeline.sh; not a register row",
+    "status": "LIVE",
+    "measure": "OPEN",
+    "money": "OPEN",
+    "funding": "OPEN",
+    "argument": "OPEN",
+    "cost_to_date": "OPEN until scoring date 30 Jun 2027",
+    "supersedes_id": "",
+    "supersedes_hash": "",
+    "hype_score": "OPEN",
+    "means_score": "OPEN",
+    "cost_score": "OPEN",
+    "follows_id": "",
+})
+with open(ep, "a", encoding="utf-8", newline="") as fh:
+    csv.DictWriter(fh, fieldnames=cols, lineterminator="\r\n").writerow(syn)
+open("data/display-groups.csv", "a", encoding="utf-8").write("PIPE-TEST-UNSCORED-PROMISE,also_watched,fixture: synthetic unscored promise for tests/test_pipeline.sh\n")
+print("added PIPE-TEST-UNSCORED-PROMISE")
+PYUP
+  fixture_record PIPE-TEST-UNSCORED-PROMISE
+}
 score_due(){ local fwd=$1 id; for id in $(python3 scripts/check_sources.py --staging . --allowlist data/sources-gate-allowlist.csv --audit-date "$fwd" 2>/dev/null | sed -n -E 's/^GATE BLOCK ([^ ]+) .*SCORING DATE PASSED.*/\1/p; s/^FORWARD EXPIRED ([^ ]+) .*/\1/p' | sort -u); do
   python3 scripts/add_entry.py score --supersedes "$id" --result PASS --scored-on "$fwd" --evidence https://example.org/fixture --cost-to-date "FAILED: fixture; no public figure" --hype OPEN --means OPEN --cost FAILED >/dev/null || echo "fixture score failed for $id"
   fixture_record "$id-SCORED-${fwd//-/}"; done; }
@@ -91,7 +130,7 @@ PY
 PATTERN="needs cost to date" expect_fail "resolved without cost caught" build $SCRATCH
 
 echo "9. redate appends a new entry citing the old fingerprint"
-fresh; python3 scripts/add_entry.py redate --supersedes FIR1 --id FIR1-R1 --scoring-date "15 Jan 2027" --date-source "DESK-SET: test redate" >/tmp/pl.out && fixture_record FIR1-R1 && build $SCRATCH >/tmp/pl2.out 2>&1 && grep -q "1 new since the latest manifest \['FIR1-R1'\]" /tmp/pl2.out && ok "redate built; old FIR1 kept" || { bad "redate"; cat /tmp/pl.out /tmp/pl2.out; }
+fresh; unscored_promise; python3 scripts/add_entry.py redate --supersedes PIPE-TEST-UNSCORED-PROMISE --id PIPE-TEST-R1 --scoring-date "15 Jan 2028" --date-source "DESK-SET: test redate" >/tmp/pl.out && fixture_record PIPE-TEST-R1 && printf 'PIPE-TEST-R1,also_watched,"fixture: redate of PIPE-TEST-UNSCORED-PROMISE"\n' >> data/display-groups.csv && build $SCRATCH >/tmp/pl2.out 2>&1 && grep -q "appended PIPE-TEST-R1" /tmp/pl.out && grep -q "PIPE-TEST-R1" /tmp/pl2.out && grep -q "PIPE-TEST-UNSCORED-PROMISE" /tmp/pl2.out && ok "redate built; old PIPE-TEST-UNSCORED-PROMISE kept" || { bad "redate"; cat /tmp/pl.out /tmp/pl2.out; }
 
 
 echo "10. page logic: a synthetic scored row marks its original CLOSED with a link (node, assets/lib.js)"
@@ -184,10 +223,11 @@ fresh; sed -i 's/- \*\*Open:\*\* \([0-9]*\)\./- **Open:** 999./' README.md
 PATTERN="README count block is not the block computed" expect_fail "hand-edited count caught" python3 scripts/build_register.py --verify
 
 echo "17. overdue guard: a promise past its date with no dated scoring-pending reason stops the build"
-fresh; python3 scripts/add_entry.py redate --supersedes FIR1 --id FIR1-OD --scoring-date "1 Oct 2026" --date-source "DESK-SET: test overdue" >/dev/null 2>&1; fixture_record FIR1-OD
-PATTERN="OVERDUE FIR1-OD" expect_fail "overdue without reason caught" build $SCRATCH
-printf 'FIR1-OD,2026-10-02,"test reason",2099-12-31\n' >> data/scoring-pending.csv
-build $SCRATCH >/tmp/pl.out 2>&1 && grep -q "FIR1-OD" README.md && ok "dated reason accepted and shown" || { bad "pending reason"; cat /tmp/pl.out; }
+fresh; unscored_promise; python3 scripts/add_entry.py redate --supersedes PIPE-TEST-UNSCORED-PROMISE --id PIPE-TEST-OD --scoring-date "1 Oct 2026" --date-source "DESK-SET: test overdue" >/dev/null 2>&1; fixture_record PIPE-TEST-OD
+printf 'PIPE-TEST-OD,also_watched,"fixture: overdue redate of PIPE-TEST-UNSCORED-PROMISE"\n' >> data/display-groups.csv
+PATTERN="OVERDUE PIPE-TEST-OD" expect_fail "overdue without reason caught" build $SCRATCH
+printf 'PIPE-TEST-OD,2026-10-02,"test reason",2099-12-31\n' >> data/scoring-pending.csv
+build $SCRATCH >/tmp/pl.out 2>&1 && grep -q "PIPE-TEST-OD" README.md && ok "dated reason accepted and shown" || { bad "pending reason"; cat /tmp/pl.out; }
 fresh; PATTERN="OVERDUE CHECK FAILED" expect_fail "check_overdue fails when a reason lapses" python3 scripts/check_overdue.py 2099-12-31
 
 echo "18. see_also notes render under Related rows with row links; overlaps section unchanged"
@@ -210,7 +250,7 @@ echo "20. DELIVERED LATE (R3.11, Barry t3408u, t3409u, go 13 Nov 2026): a late r
 late_fixture(){ python3 - "$@" <<'PY3'
 import sys; sys.path.insert(0, 'scripts'); import regcore as rc, hash_entries as he
 mode = sys.argv[1]; h, rows = rc.read_source(rc.SOURCE); byid = {r['id']: r for r in rows}
-o = byid['AI4' if mode != 'nofail' else 'FIR1']; new = dict(o)
+o = byid['AI4' if mode != 'nofail' else 'PIPE-TEST-UNSCORED-PROMISE']; new = dict(o)
 new.update({'id': 'AI4-LATE-20270509', 'status': 'SCORED 9 May 2027: DELIVERED LATE (181 days late)', 'measure': 'https://example.org/late (read 14:05 CST 9 May 2027)',
             'cost_to_date': 'FAILED: fixture; no public figure', 'sort_date': '2027-05-09', 'supersedes_id': '', 'supersedes_hash': '', rc.FOLLOWS_COL: o['id']})
 if mode == 'nofollows': new[rc.FOLLOWS_COL] = ''
@@ -232,7 +272,7 @@ REGISTER_OVERDUE=strict build $SCRATCH >/tmp/pl.out 2>&1 && ! grep -q "OVERDUE A
 grep -Eq "AI4-LATE-20270509" README.md && grep -Eq "^([A-Za-z ]+ \| )?AI4 \| .* \| CLOSED: scored in AI4-SCORED-20261109 \| " README.md && ok "README keeps AI4 closed by its FAILED score and shows the late row" || bad "README late display"
 fresh; PATTERN="needs follows_id" expect_fail "late row without follows_id refused" late_fixture nofollows
 fresh; PATTERN="never uses supersedes_id" expect_fail "late row with supersedes_id refused" late_fixture supersedes
-fresh; PATTERN="has no FAILED score" expect_fail "late row on a promise with no FAILED score refused" late_fixture nofail
+fresh; unscored_promise >/dev/null; PATTERN="has no FAILED score" expect_fail "late row on a promise with no FAILED score refused" late_fixture nofail
 fresh; PATTERN="a scoring entry must cite the scored entry" expect_fail "ordinary SCORED row without supersedes_id still refused" python3 - <<'PY4'
 import sys; sys.path.insert(0, 'scripts'); import regcore as rc
 h, rows = rc.read_source(rc.SOURCE); new = dict({r['id']: r for r in rows}['AI4'])
