@@ -173,3 +173,5 @@ Last checked: 2026-12-01, 09:55 CST. rows 548; FAILED 48 (as counted on the page
 Last checked: 2026-12-01, 10:44 CST. rows 549; FAILED 48 (as counted on the page; a recorded baseline is not FAILED)
 Last checked: 2026-12-01, 18:41 CST. rows 550; FAILED 48 (as counted on the page; a recorded baseline is not FAILED)
 Last checked: 2026-12-01, 18:55 CST. rows 550; FAILED 48 (as counted on the page; a recorded baseline is not FAILED)
+Last checked: 2026-12-01, 21:23 CST. rows 550; sourced 218; promise pending 132; scored 21; partly 92; unsourced 87; failed entries 49; passed-not-scored 0; nothing changed since CA-UA-100Y-20261231 (live 19:06 CST).
+Last checked: 2026-12-02, 00:42 CST. rows 551; FAILED 48 (as counted on the page; a recorded baseline is not FAILED)
