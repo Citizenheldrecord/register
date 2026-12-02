@@ -1,0 +1,15 @@
+{
+  "url": "https://www.canada.ca/en/global-affairs/news/2026/12/ministers-anand-and-mcguinty-and-ukraines-minister-of-foreign-affairs-sybiha-and-minister-of-defence-khmara-meet-for-the-first-canada-ukraine-22-st.html",
+  "row_id": "CA-UA-100Y-20261231",
+  "read_time_cst": "2026-12-01 18:33 CST",
+  "read_time_utc": "2026-12-02T00:33:33Z",
+  "http_status": "200",
+  "tools": {
+    "wget": "GNU Wget 1.25.0 built on linux-gnu.",
+    "chrome": "Google Chrome 156.0.8078.47",
+    "openssl": "OpenSSL 3.5.9 29 Sep 2026 (Library: OpenSSL 3.5.9 29 Sep 2026)"
+  },
+  "screenshot": "1280 px wide, top 6000 px of the page",
+  "notes": [],
+  "made_by": "tools/archive_self.py, Citizen Held Record desk (AS-347, Barry go t4571u)"
+}

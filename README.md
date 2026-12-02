@@ -4,32 +4,32 @@
 
 ## Where the register stands
 
-Counted on 1 December 2026 from data/entries.csv, which holds 549 entries.
+Counted on 1 December 2026 from data/entries.csv, which holds 550 entries.
 
 Definitions used for every count on this page. A promise is an entry that sets a test. A scoring entry records a result against an earlier promise. Open: live, not scored, scoring date on or after the count date. Due: live, not scored, scoring date before the count date.
 
-- **Entries:** 549 = 449 promises + 100 scoring entries.
+- **Entries:** 550 = 450 promises + 100 scoring entries.
 - **Scored PASS:** 36 (AB-REMAIN-CLOSE, AB1, AB1-OFFICIAL, AI1, BC-GOV-FORM, BUDGET26-TABLE, BoC, C39-CTTE, CGL-EQ2, CN-GRAPH-EXT, CPL-FREEZE, CUMMINGS-TX, DLV-C15, DLV-CTR, DLV-DEN, EA-LEAVE, EU-SANC22-20261127, FA3-MVH-ORDER-DEC, FA3c, GX2, HCAP-LVL, IR-SEMA-11-20261110, LANE-1, MRNA-NEJM-PUB, MTL-LABEL, NUCH-NOA, PH-FTA-1119, POL-1, Q10-NEXT, RBT2-REGISTRY-30D, RBT2-SCHED1-GAZ, REG-PROV1, RU-SEMA-3824-20261109, S338-SCOPE, TR-FTA-ROUND, TRADE-SHARE-SEP).
 - **Scored FAILED:** 48 (AB1-PL, AI2, AI4, ASEAN-FTA-1119, BC-PARCELS, BC1, BNT122-DEATHS, C39-366, C39-D1, C39-REPORT, CF-GAP, CFR-GAZ-30OCT, CN-XI-TEXT-20261120, CN-XI-UA-READOUT-20261120, COAL-EXPORT-2030, CROWN-LOAN-TABLE, DGR1, DLV-ONLTC, DNG-CAP, DSL1, DSRB-CAP, EM-1, EU-ICSU-EUCO-20261127, EU-WASTE-LIST-1121, FA3-MVH-DEC, FA3b, FIR1, GX-AGINT, GX1b, IRV1, LIM-ORIGIN-C20261022, MIL-QUESTURA-C20261022, MRNA-ESMO-FULL, MTL-CLOSE, MTL-DIGID, PATHWAYS-DA-20261124, PAUSE-RECIP, PL-DEVFUND-B26, RBT2-CONSOL-20NOV, RBT2-FAA-OCT, S2, S7, SPT-CLINIC, TR-CANDU, TR-DEF, TR-OFFTAKE, TR-UA-PAGE, TR1).
 - **Recorded as fact, with no pass or fail line:** 16 (AB-PROCEED-TT, CL-BASE, CN-EFSD-MOU-20261109, CN-GRAPH, CN-RU-US-DECL-20261119, HR5334, IR1, KEB-LEAVE, LEVELS-1NOV, LEVELS2729, MPF-2031, MVH-FULLFUND-B26, N4, QC-BILL21-41231-20261127, RU1, SEB-B-TABLE-20261106).
-- **Open:** 339.
+- **Open:** 340.
 - **Due:** 3 (GX-PRINT-20261127, 4 days past its date; scoring pending, noted 30 November 2026: HOLD (C5; GO-0563 recheck met; Barry decision pending): SCC 42200 docket read 2026-11-30 21:15 CST unchanged since 2026-11-28: the Attorney General of Saskatchewan factum entry still shows Incomplete with the printed version due 2026-11-27, beside a second Saskatchewan entry Completed with printed version filed 2026-11-20; no score entered; DSL2, 1 day past its date; NOV1, 1 day past its date).
 - **More than 14 days past due:** 0. New promises can be added.
 - **Replaced by a later entry (a new date or a correction):** 4 (LIM-ORIGIN, LIM-REBUILD, MIL-QUESTURA, UK-M6-RESP). The old entry stays in the record; its newer entry is counted above.
 - **Proposed, not yet live:** 2 (KAMLOOPS-EXCAV, QC-SEATMATH).
 - **Repeating, with no single scoring day:** 1 (G1/G2).
 
-Check: 449 promises = 36 PASS + 48 FAILED + 16 recorded + 339 open + 3 due + 4 replaced + 2 proposed + 1 repeating.
+Check: 450 promises = 36 PASS + 48 FAILED + 16 recorded + 340 open + 3 due + 4 replaced + 2 proposed + 1 repeating.
 
-By section of the data file (every entry counted once; the four sections add up to all 549 entries):
+By section of the data file (every entry counted once; the four sections add up to all 550 entries):
 
 | Section | Entries | Scoring entries | Promises | PASS | FAILED | Recorded | Open | Due | Replaced | Proposed | Repeating |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Canadian files | 362 | 62 | 300 | 23 | 38 | 0 | 237 | 2 | 0 | 0 | 0 |
+| Canadian files | 363 | 62 | 301 | 23 | 38 | 0 | 238 | 2 | 0 | 0 | 0 |
 | This desk's own commitments | 17 | 4 | 13 | 4 | 0 | 0 | 9 | 0 | 0 | 0 | 0 |
 | Outside files we watch | 118 | 16 | 102 | 5 | 10 | 1 | 80 | 0 | 4 | 2 | 0 |
 | Recorded facts and checkpoints | 52 | 18 | 34 | 4 | 0 | 15 | 13 | 1 | 0 | 0 | 1 |
-| Total | 549 | 100 | 449 | 36 | 48 | 16 | 339 | 3 | 4 | 2 | 1 |
+| Total | 550 | 100 | 450 | 36 | 48 | 16 | 340 | 3 | 4 | 2 | 1 |
 
 <!-- /BACKLOG -->
 
@@ -187,7 +187,7 @@ Using this page
 
 The table can be filtered by section, status and owner, and searched by any word. The same search also lists published Sovereign Realism essays whose text contains the word, each linked to its Substack page. The whole table downloads as CSV or JSON, with nothing hidden by the filters.
 
-Checksum for this update: SHA-256 of public-live-rows-2026-12-01i.csv (all 549 rows) is 8b2be2df11c945a0f8fd2c501dc4cd3ecdf341d3c79a5e585b9cefb49dcfb2ba
+Checksum for this update: SHA-256 of public-live-rows-2026-12-01j.csv (all 550 rows) is fe85fde41c2b5c1e3a1c87774607b5fe3e6fd64233109b1f59c56a2617b0019c
 
 Rule entries
 
@@ -321,7 +321,7 @@ How the record keeps itself honest
 
 The rule book is written to stop the register's own keeper from cheating. Fingerprints (SHA-256), a published manifest, Wayback snapshots and an append-only rule make silent edits noisy. A new date is a new entry citing the old fingerprint. Cost stays OPEN until the scoring date; on that day it is a public figure with a URL and date, or it is FAILED.
 
-Government promises (104)
+Government promises (105)
 
 Promises with a government owner, a primary source and a scoring date. Each row also names its file section.
 
@@ -420,6 +420,8 @@ Canadian files | CA-CN-REMISSION-2028 | PASS: a remission order extending these 
 Canadian files | CEPA-INDIA-CONCL-2026 | PASS: a GAC or PMO primary announces by 31 Dec 2026 that negotiations on the Canada-India comprehensive economic partnership agreement have concluded. FAILED: no such announcement by that date; the FAILED entry names the blocking layer. | Minister of International Trade | 31 Dec 2026 | [Date basis: set by an outside source] GOVERNMENT PROMISE: GAC readout 12 Nov 2026: 'The ministers met to advance negotiations toward a successful conclusion of the Canada-India comprehensive economic partnership agreement by end of this year.' https://www.canada.ca/en/global-affairs/news/2026/11/minister-sidhu-meets-with-indias-minister-of-commerce-and-industry-to-advance-canada-india-trade-and-investment-priorities.html (read 12 Nov 2026 21:05 CST). Same commitment, GAC 21 Sep 2026: 'reiterated Canada's commitment to conclude a mutually beneficial CEPA by the end of this year.' https://www.canada.ca/en/global-affairs/news/2026/09/canada-advances-trade-talks-on-comprehensive-economic-partnership-agreement-with-india.html (read 12 Nov 2026 21:05 CST). Score date 31 Dec 2026 is the government end of this year; read on 4 Jan 2027. | LIVE | https://www.canada.ca/en/global-affairs/news/2026/11/minister-sidhu-meets-with-indias-minister-of-commerce-and-industry-to-advance-canada-india-trade-and-investment-priorities.html | OPEN | OPEN | OPEN | OPEN until scoring date 31 Dec 2026 | OPEN | OPEN | OPEN
 
 Canadian files | CA-CN-AQUATIC-20261231 | PASS: by 31 Dec 2026 a Government of Canada primary (GAC, CFIA or AAFC) or a Chinese government primary (GACC or MOFCOM) records that a Canada-China arrangement on wild aquatic products has been signed, with its date. FAILED: no such record by 31 Dec 2026. The pet food arrangement is not this test. | Minister of International Trade / Global Affairs Canada (announced); CFIA as Canadian signatory if named in the text | 31 Dec 2026 | [Date basis: set by an outside source] GOVERNMENT PROMISE: GAC backgrounder (date modified 2026-11-16): "commit to signing an arrangement on wild aquatic products by the end of this year." | LIVE | OPEN | OPEN | OPEN | OPEN | OPEN until scoring date 31 Dec 2026 | OPEN | OPEN | OPEN
+
+Canadian files | CA-UA-100Y-20261231 | PASS: by 31 Dec 2026 a PMO or GAC primary states that negotiations on the Canada-Ukraine 100-Year Partnership Agreement have concluded, or that the agreement is signed. FAILED: no such primary by 31 Dec 2026. | Minister of Foreign Affairs / Minister of National Defence (Global Affairs Canada) | 31 Dec 2026 | [Date basis: set by an outside source] GOVERNMENT PROMISE: Global Affairs Canada news release 1 December 2026: "To that end, the ministers agreed to conclude negotiations by the end of the year." "end of the year" read as 31 Dec 2026 (Barry go t4631s23093 / GO-0892 / AS-379). https://www.canada.ca/en/global-affairs/news/2026/12/ministers-anand-and-mcguinty-and-ukraines-minister-of-foreign-affairs-sybiha-and-minister-of-defence-khmara-meet-for-the-first-canada-ukraine-22-st.html (read 2026-12-01 18:33 CST). Archive https://web.archive.org/web/20261202003336/https://www.canada.ca/en/global-affairs/news/2026/12/ministers-anand-and-mcguinty-and-ukraines-minister-of-foreign-affairs-sybiha-and-minister-of-defence-khmara-meet-for-the-first-canada-ukraine-22-st.html (opened 2026-12-01 18:34 CST). | LIVE | Global Affairs Canada news release, 1 December 2026 https://www.canada.ca/en/global-affairs/news/2026/12/ministers-anand-and-mcguinty-and-ukraines-minister-of-foreign-affairs-sybiha-and-minister-of-defence-khmara-meet-for-the-first-canada-ukraine-22-st.html (read 2026-12-01 18:33 CST). Archive https://web.archive.org/web/20261202003336/https://www.canada.ca/en/global-affairs/news/2026/12/ministers-anand-and-mcguinty-and-ukraines-minister-of-foreign-affairs-sybiha-and-minister-of-defence-khmara-meet-for-the-first-canada-ukraine-22-st.html (opened 2026-12-01 18:34 CST). | OPEN | OPEN | OPEN | OPEN until scoring date 31 Dec 2026 | OPEN | OPEN | OPEN
 
 Canadian files | FBBAN-EXT-20270101 | PASS: on or before 31 Dec 2026 an Act of Parliament that extends the Prohibition on the Purchase of Residential Property by Non-Canadians Act to January 1, 2029 (or later) receives royal assent, shown by LEGISinfo or Justice Laws by URL. FAILED: no such royal assent by 31 Dec 2026, so section 236 of the Budget Implementation Act, 2022, No. 1 repeals the Act on 1 Jan 2027. The new-homes exemption ("a regulatory process in short order") is not tested; it has no date. | Minister of Finance and National Revenue; Minister of Housing and Infrastructure (named in the 16 Nov release); Parliament for royal assent | 1 Jan 2027 | [Date basis: set by an outside source] STATUTE: Budget Implementation Act, 2022, No. 1, s. 237(2), repeal of the Act on the fourth anniversary of 1 Jan 2023 = 1 Jan 2027 (desk arithmetic). Extension target "January 1, 2029" from the Finance release of 16 Nov 2026. | LIVE | OPEN (LEGISinfo bill page once a bill number exists; Justice Laws P-25.2 and B-9.8595 s. 237) | OPEN | OPEN | OPEN | OPEN until scoring date 1 Jan 2027 | OPEN | OPEN | OPEN
 
@@ -1439,19 +1441,19 @@ Recorded facts and checkpoints | G1/G2 | Outside file. Petroline flows, and Bren
 
 <!-- AUDIT -->
 
-Note, 27 Oct 2026: This register's rule is that every row rests on a primary source, read against that row. On 27 Oct the desk began a row-by-row audit of that rule. It found that many rows were checked against wire reports such as Reuters rather than against the body that made the decision, and that in a few rows the wording went further than the source. Each row now gets its own sources record, listing the primary, the exact line it supports and the date it was read. A row shows as sourced only when that record backs its whole claim. As of this build, checked 1 December 2026: 218 rows are sourced, 0 secondary-sourced, 131 have their promise sourced with the outcome pending, 21 have their promise sourced with the outcome scored, 92 partly sourced and 87 unsourced, and 0 do not yet have a record. These counts will be updated with each build until every row is done. Corrections from the audit are entered as new dated lines, and no score has been changed.
+Note, 27 Oct 2026: This register's rule is that every row rests on a primary source, read against that row. On 27 Oct the desk began a row-by-row audit of that rule. It found that many rows were checked against wire reports such as Reuters rather than against the body that made the decision, and that in a few rows the wording went further than the source. Each row now gets its own sources record, listing the primary, the exact line it supports and the date it was read. A row shows as sourced only when that record backs its whole claim. As of this build, checked 1 December 2026: 218 rows are sourced, 0 secondary-sourced, 132 have their promise sourced with the outcome pending, 21 have their promise sourced with the outcome scored, 92 partly sourced and 87 unsourced, and 0 do not yet have a record. These counts will be updated with each build until every row is done. Corrections from the audit are entered as new dated lines, and no score has been changed.
 
 ## How to check this update
 
-Build stamp: update 2026-12-01i, counted as at 1 December 2026, from data/entries.csv, 549 rows, SHA-256 88eb254686e8431f7a768713ca462d7104ffc413020b7bdc4d70844fed9baaed. The build stops if this file, its row count or any count on this page does not match.
+Build stamp: update 2026-12-01j, counted as at 1 December 2026, from data/entries.csv, 550 rows, SHA-256 8bace4d745f9230eef78e4bdefb2ec2c781d8c7f4270bd4fc761b5910f9afb26. The build stops if this file, its row count or any count on this page does not match.
 
-Entry fingerprints for this update: [manifest/entry-hashes-v2-2026-12-01i.csv](https://github.com/citizenheldrecord/register/blob/main/manifest/entry-hashes-v2-2026-12-01i.csv). Housekeeping log: [data/housekeeping-log.csv](https://github.com/citizenheldrecord/register/blob/main/data/housekeeping-log.csv), SHA-256 172d6cee7f5cb986b66f2b79a113ca4b6b645da6a3dcd231408247d1cc20fc4b, 14 lines.
+Entry fingerprints for this update: [manifest/entry-hashes-v2-2026-12-01j.csv](https://github.com/citizenheldrecord/register/blob/main/manifest/entry-hashes-v2-2026-12-01j.csv). Housekeeping log: [data/housekeeping-log.csv](https://github.com/citizenheldrecord/register/blob/main/data/housekeeping-log.csv), SHA-256 172d6cee7f5cb986b66f2b79a113ca4b6b645da6a3dcd231408247d1cc20fc4b, 14 lines.
 
 How to check a housekeeping change. 1. Find the row in data/housekeeping-log.csv and note its layout and the two fingerprints. 2. Download the last dated CSV published before the change (for the changes of 24 October 2026, public-live-rows-2026-10-23c.csv) and run python3 scripts/hash_entries.py public-live-rows-2026-10-23c.csv --show ID to see the row's canonical text; the SHA-256 of that text is the before fingerprint. 3. Do the same on the current CSV for the after fingerprint. 4. Compare the two texts: only the logged field may differ, and only by deleted text or by OPEN.
 
 Append only, stated exactly: entries are append only for substance. Tests, owners, dates, results and sources are never edited or deleted; a new date, a correction or a result is a new dated entry. The exceptions are rule entries R-2026-10-24-A and R-2026-10-25-A: internal working notes may be removed (from a test, internal approval notes only), each removal logged with the row's fingerprint before and after, and earlier dated files stay as published.
 
-How entries get in (dated 25 October 2026). This register is a record of the tests this desk has published, not a census of government promises. An entry exists where an essay, report or desk note, or a Gazette or official-source sweep, set or found a dated, two-outcome test on a named owner; it then goes LIVE on Barry Sharp's go and is never removed. Government promises the desk has not written about are not here, and absence from the register means nothing about a promise. Entries in "Government promises" have a government owner; entries with a desk-set test or a non-government owner sit in "Also watched"; baselines sit in "Recorded". Dates: as at update 2026-12-01i, of 549 entries, 303 (about 55 per cent) carry a benchmark date set by the register, 4 an outside date with a scoring window set by the register, and 242 (about 44 per cent) a date set by an outside source (statute, court, scheduled release, government or company timetable). Every entry's date source is labelled. A desk-set date is a benchmark, not a legal deadline: a FAILED against it means the owner did not deliver by the date we chose and published in advance, nothing more. The share is recounted at each update.
+How entries get in (dated 25 October 2026). This register is a record of the tests this desk has published, not a census of government promises. An entry exists where an essay, report or desk note, or a Gazette or official-source sweep, set or found a dated, two-outcome test on a named owner; it then goes LIVE on Barry Sharp's go and is never removed. Government promises the desk has not written about are not here, and absence from the register means nothing about a promise. Entries in "Government promises" have a government owner; entries with a desk-set test or a non-government owner sit in "Also watched"; baselines sit in "Recorded". Dates: as at update 2026-12-01j, of 550 entries, 303 (about 55 per cent) carry a benchmark date set by the register, 4 an outside date with a scoring window set by the register, and 243 (about 44 per cent) a date set by an outside source (statute, court, scheduled release, government or company timetable). Every entry's date source is labelled. A desk-set date is a benchmark, not a legal deadline: a FAILED against it means the owner did not deliver by the date we chose and published in advance, nothing more. The share is recounted at each update.
 
 How the register scores treaties (dated 30 October 2026). A treaty Canada signs is not Canadian law. Canadian courts enforce treaty rights only where the treaty has been implemented by legislation (Francis v. The Queen, [1956] SCR 618), and a treaty has no domestic, internal consequences unless they arise from implementing legislation (Capital Cities Communications v. CRTC, [1978] 2 SCR 141). Where a treaty touches provincial subjects, the provinces must legislate: as the Privy Council put it in 1937, "as a treaty deals with a particular class of subjects so will the legislative power of performing it be ascertained."
 
