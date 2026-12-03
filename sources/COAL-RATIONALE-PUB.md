@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): see test cell of COAL-RATIONALE-PUB in data/entries.csv (PASS on ECCC public communication of its rationale for not proceeding, by 29 Apr 2027).
-Test definition: Barry go 30 Oct 2026 2:49 PM CST. Scoring date 29 Apr 2027 is DESK-SET (six months after tabling), CONFIRMED by Barry 30 Oct 2026 3:07 PM CST, "go on COAL watch date 29 Apr 2027"; no Management Action Framework date found (web search 30 Oct 2026).
+Test definition: set by the Register 30 Oct 2026 2:49 PM CST. Scoring date 29 Apr 2027 is DESK-SET (six months after tabling), CONFIRMED by Barry 30 Oct 2026 3:07 PM CST, "go on COAL watch date 29 Apr 2027"; no Management Action Framework date found (web search 30 Oct 2026).
 Follows: COAL-EXPORT-2030-SCORED-20261029.
 
 ## Source 1 (promise, hype exhibit)

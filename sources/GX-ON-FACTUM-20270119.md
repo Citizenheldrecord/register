@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 19 Jan 2027, hearing day 1 of the appeal in SCC file 42200, the SCC 42200 docket shows the Attorney General of Ontario has filed an intervener's factum or other filing after 20 Nov 2026. FAILED: no such filing appears on the docket by that date. The 14 Sep 2026 motion for leave to intervene, already on the docket, is not this filing. Docket rechecked 24 to 48 hours later before any FAILED entry.
-Test definition: follow-on to GX-AGINT, entered on Barry go t4017u / GO-0720 (23 Nov 2026). Scoring date 19 Jan 2027 is hearing day 1 as printed on the SCC 42200 docket. Ontario is the only Attorney General intervener with no Intervener's factum line on the 23 Nov 2026 03:14 CST docket read. Display group also_watched (desk-set scoring date). This record was missing from the staging tree after the 23h upload and is written from the live row and the official docket save so the sources gate can run.
+Test definition: follow-on to GX-AGINT, entered by the Register (23 Nov 2026). Scoring date 19 Jan 2027 is hearing day 1 as printed on the SCC 42200 docket. Ontario is the only Attorney General intervener with no Intervener's factum line on the 23 Nov 2026 03:14 CST docket read. Display group also_watched (desk-set scoring date). This record was missing from the staging tree after the 23h upload and is written from the live row and the official docket save so the sources gate can run.
 
 ## Source 1
 - Row ID: GX-ON-FACTUM-20270119

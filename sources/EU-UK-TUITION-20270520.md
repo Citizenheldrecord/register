@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 20 May 2027 a European Union (Council or Commission) or United Kingdom government primary states that the negotiations on the supplementing agreement to the Trade and Cooperation Agreement on tuition fees for EU students in the UK and for UK students in the EU are concluded. FAILED: no such primary by that date.
-Test definition: entered as tested in reports/CANDIDATES.md and reports/sweep-msg-2026-11-20.txt. This settles the open candidate UK-EU-SUMMIT-20NOV, which is not a live row (no follows_id). Date basis: DESK-SET, desk arithmetic of six months from the summit date printed (20 Nov 2026), scoring date 20 May 2027. Section WATCH (outside file; Canada not named). STOP lifted t3848u at 10:52 CST.
+Test definition: entered as tested. This settles the open candidate UK-EU-SUMMIT-20NOV, which is not a live row (no follows_id). Date basis: DESK-SET, desk arithmetic of six months from the summit date printed (20 Nov 2026), scoring date 20 May 2027. Section WATCH (outside file; Canada not named). STOP lifted at 10:52 CST.
 
 ## Source 1
 - Row ID: EU-UK-TUITION-20270520

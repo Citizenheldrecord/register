@@ -17,7 +17,7 @@ Test definition: entered exactly as drafted. Date basis: DESK-SET, scoring date 
 - Read date: 2026-11-19 05:20 CST
 - Read by the Register;, sha256 0f9c7d19910d67ae0e0a49fe7d74a9301d8fdcaf962896c110715a8a84e1fddf, box curl HTTP 200.
 - Wayback snapshot URL: https://web.archive.org/web/20261119112446/https://enlargement.ec.europa.eu/news/commission-proposes-eur45-billion-additional-financial-support-ukraine-2027-2026-11-18_en
-- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 05:26 CST (HTTP 200). Barry go t3747s18197 bound to parent t3747u, 19 Nov 2026, entering the row as drafted in drafts/PROPOSED-REGISTER-ROWS-shenzhen-eu-ukraine-debt-2026-11-19.md.
+- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 05:26 CST (HTTP 200). Entered by the Register, 19 Nov 2026.
 
 ## Source 2
 - Row ID: EU-ICSU-MFF-20261231
@@ -31,7 +31,7 @@ Test definition: entered exactly as drafted. Date basis: DESK-SET, scoring date 
 - Read date: 2026-11-19 05:20 CST
 - Read by the Register;, sha256 66633babc253cef9f67b267709bdf65cb628b1a59e4b19c777e95ce4492a8ea2, box curl HTTP 200.
 - Wayback snapshot URL: https://web.archive.org/web/20261119112539/https://research.europarl.europa.eu/EPRS_BRI(2026)782649
-- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 05:26 CST (HTTP 200). Whether the February 2026 amendment was later adopted was not verified at entry. Barry go t3747s18197 bound to parent t3747u, 19 Nov 2026, entering the row as drafted in drafts/PROPOSED-REGISTER-ROWS-shenzhen-eu-ukraine-debt-2026-11-19.md.
+- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 05:26 CST (HTTP 200). Whether the February 2026 amendment was later adopted was not verified at entry. Entered by the Register, 19 Nov 2026.
 
 ## Leads (not sources)
 - none

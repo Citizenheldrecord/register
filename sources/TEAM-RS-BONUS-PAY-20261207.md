@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 7 Dec 2026 an ESDC or Service Canada primary (release, minister statement or Canada.ca page) states that first Red Seal Completion Bonus payments have been issued. FAILED: no such dated primary by 7 Dec 2026, or the primary gives a later issue date.
-Test definition: government promise on the Employment and Social Development Canada news release of 24 Nov 2026. Entered on Barry go t4143u / GO-0773 (24 Nov 2026). Display group government_promise. Related live row TEAM-RS-100K-2031 tests the hired-count promise and does not cover this id.
+Test definition: government promise on the Employment and Social Development Canada news release of 24 Nov 2026. Entered by the Register (24 Nov 2026). Display group government_promise. Related live row TEAM-RS-100K-2031 tests the hired-count promise and does not cover this id.
 
 ## Source 1
 - Row ID: TEAM-RS-BONUS-PAY-20261207

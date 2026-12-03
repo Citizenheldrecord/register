@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 31 Dec 2031 a Transport Canada or Hamilton-Oshawa Port Authority primary states that the Port of Sault Ste. Marie's annual cargo-handling capacity is more than 3.5 million metric tonnes. FAILED: no such primary by that date. The job figures ("expected to create 2,150 direct and 2,600 indirect jobs") are not tested.
-Test definition: entered as tested in reports/CANDIDATES.md and reports/sweep-msg-2026-11-20.txt. Date basis: DESK-SET, desk arithmetic from "by 2031" in the 20 Nov 2026 Transport Canada release, scoring date 31 Dec 2031. Display group also_watched (DESK-SET date; corrected 2026-11-20 before entry from government_promise, which the prevention gate DATE check refuses for a DESK-SET date). STOP lifted t3848u at 10:52 CST.
+Test definition: entered as tested. Date basis: DESK-SET, desk arithmetic from "by 2031" in the 20 Nov 2026 Transport Canada release, scoring date 31 Dec 2031. Display group also_watched (DESK-SET date; corrected 2026-11-20 before entry from government_promise, which the prevention gate DATE check refuses for a DESK-SET date). STOP lifted at 10:52 CST.
 
 ## Source 1
 - Row ID: TC-SSM-PORT-35MT-2031

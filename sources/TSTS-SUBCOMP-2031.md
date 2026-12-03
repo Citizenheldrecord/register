@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): see test cell of local/PENDING-rows-tsts-2026-10-30.csv (PASS on a public record of substantial completion of the TSTS facility on or before 31 Dec 2031).
-Test definition: SCORING_CALENDAR.md, Barry go 30 Oct 2026 7:25 AM CST, from drafts/PROPOSED-REGISTER-ROWS-tsts-2026-10-30.md.
+Test definition: set by the Register 30 Oct 2026 7:25 AM CST.
 
 ## Source 1
 - Row ID: TSTS-SUBCOMP-2031

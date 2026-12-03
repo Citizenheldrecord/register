@@ -463,8 +463,8 @@ def audit_md(uid, iso, src_sha, n):
         "## How to check this update",
         build_stamp(uid, iso, src_sha, n),
         "Entry fingerprints for this update: [%s](%s%s). Housekeeping log: [data/housekeeping-log.csv](%sdata/housekeeping-log.csv), SHA-256 %s, %d lines." % (man, GITHUB, man, GITHUB, hk_sha, len(hk)),
-        "How to check a housekeeping change. 1. Find the row in data/housekeeping-log.csv and note its layout and the two fingerprints. 2. Download the last dated CSV published before the change (for the changes of 24 October 2026, public-live-rows-2026-10-23c.csv) and run python3 scripts/hash_entries.py public-live-rows-2026-10-23c.csv --show ID to see the row's canonical text; the SHA-256 of that text is the before fingerprint. 3. Do the same on the current CSV for the after fingerprint. 4. Compare the two texts: only the logged field may differ, and only by deleted text or by OPEN.",
-        "Append only, stated exactly: entries are append only for substance. Tests, owners, dates, results and sources are never edited or deleted; a new date, a correction or a result is a new dated entry. The exceptions are rule entries R-2026-10-24-A and R-2026-10-25-A: internal working notes may be removed (from a test, internal approval notes only), each removal logged with the row's fingerprint before and after, and earlier dated files stay as published.",
+        "How to check a housekeeping change. 1. Find the row in data/housekeeping-log.csv and note its layout and the two fingerprints. 2. Download the last dated CSV published before the change (for the changes of 24 October 2026, public-live-rows-2026-10-23c.csv) and run python3 scripts/hash_entries.py public-live-rows-2026-10-23c.csv --show ID to see the row's canonical text; the SHA-256 of that text is the before fingerprint. 3. Do the same on the current CSV for the after fingerprint. 4. Compare the two texts: only the logged field may differ, and only by deleted text or by OPEN. For a cell logged as reworded (R-2026-12-03-A), the texts may differ only where an internal reference is cut out or replaced by short neutral wording; every URL and every quotation is identical.",
+        "Append only, stated exactly: entries are append only for substance. Tests, owners, dates, results and sources are never edited or deleted; a new date, a correction or a result is a new dated entry. The exceptions are rule entries R-2026-10-24-A, R-2026-10-25-A and R-2026-12-03-A: internal working notes may be removed (from a test, internal approval notes only), internal references may be reworded neutrally (never in a test), each change logged with the row's fingerprint before and after, and earlier dated files stay as published.",
         "How entries get in (dated 25 October 2026). This register is a record of the tests this desk has published, not a census of government promises. An entry exists where an essay, report or desk note, or a Gazette or official-source sweep, set or found a dated, two-outcome test on a named owner; it then goes LIVE on Barry Sharp's go and is never removed. Government promises the desk has not written about are not here, and absence from the register means nothing about a promise. Entries in \"Government promises\" have a government owner; entries with a desk-set test or a non-government owner sit in \"Also watched\"; baselines sit in \"Recorded\". " + date_share(uid) + " (statute, court, scheduled release, government or company timetable). Every entry's date source is labelled. A desk-set date is a benchmark, not a legal deadline: a FAILED against it means the owner did not deliver by the date we chose and published in advance, nothing more. The share is recounted at each update.",
         "How the register scores treaties (dated 30 October 2026). A treaty Canada signs is not Canadian law. Canadian courts enforce treaty rights only where the treaty has been implemented by legislation (Francis v. The Queen, [1956] SCR 618), and a treaty has no domestic, internal consequences unless they arise from implementing legislation (Capital Cities Communications v. CRTC, [1978] 2 SCR 141). Where a treaty touches provincial subjects, the provinces must legislate: as the Privy Council put it in 1937, \"as a treaty deals with a particular class of subjects so will the legislative power of performing it be ascertained.\"",
         "The federal Policy on Tabling of Treaties in Parliament says a binding treaty is tabled in the House of Commons after signature and before Canada consents to be bound, with an Explanatory Memorandum, and that Canada waits at least 21 sitting days before taking legal steps to be bound. Where legislation is needed, consent to be bound comes only after the legislation is adopted. The policy is an executive practice, not a statute, and it has its own urgency exception.",
@@ -799,7 +799,7 @@ def previous_manifests(folder, uid):
 
 
 def housekeeping_ok(manifest, version, rid, before, after, rows):
-    """Rule entries R-2026-10-24-A and R-2026-10-25-A. True if the change is a logged housekeeping edit; an error string if it
+    """Rule entries R-2026-10-24-A, R-2026-10-25-A and R-2026-12-03-A. True if the change is a logged housekeeping edit; an error string if it
     is logged but breaks the rule; None if it is not logged (then it is an ordinary CHANGED error)."""
     log = [h for h in rc.read_housekeeping() if h["id"] == rid and h["layout"] == version]
     if not log:
@@ -818,11 +818,45 @@ def housekeeping_ok(manifest, version, rid, before, after, rows):
     if old is None or he.fingerprint(old, version) != before:
         return "HOUSEKEEPING %s: published row in %s does not match fingerprint %s" % (rid, os.path.basename(src), before)
     diff = [f for f in he.LAYOUTS[version] if he.norm(old.get(f, "")) != he.norm(new.get(f, ""))]
-    logged = {h["field"] for h in rc.read_housekeeping() if h["id"] == rid}
-    bad = [f for f in diff if f not in rc.HOUSEKEEPING_FIELDS or f not in logged or not rc.is_removal(old.get(f, ""), new.get(f, ""), f)]
+    acts = {}
+    for h in rc.read_housekeeping():
+        if h["id"] == rid:
+            acts.setdefault(h["field"], set()).add(h["action"])
+
+    def field_ok(f):
+        o, n = old.get(f, ""), new.get(f, "")
+        a = acts.get(f, set())
+        # R-2026-10-24-A / R-2026-10-25-A: one stretch of text deleted (or OPEN), when the log line is not a reword.
+        if f in rc.HOUSEKEEPING_FIELDS and any(x != rc.REWORD_ACTION for x in a) and rc.is_removal(o, n, f):
+            return True
+        # R-2026-12-03-A: neutral rewording of internal references, when the log line says "reworded".
+        return rc.REWORD_ACTION in a and rc.is_reword(o, n, f, earlier_removals=any(x != rc.REWORD_ACTION for x in a))
+    bad = [f for f in diff if not field_ok(f)]
     if bad:
-        return "HOUSEKEEPING %s: not a housekeeping removal in %s (only %s may lose text or become OPEN, the test field may only lose text, and each must be logged)" % (rid, ", ".join(bad), ", ".join(rc.HOUSEKEEPING_FIELDS))
+        return "HOUSEKEEPING %s: not a housekeeping removal in %s (a change is accepted only if it is logged and is either a removal in %s, or, if logged as %s, a neutral rewording of internal references in %s; nothing else)" % (
+            rid, ", ".join(bad), ", ".join(rc.HOUSEKEEPING_FIELDS), rc.REWORD_ACTION, ", ".join(rc.REWORD_FIELDS))
     return True
+
+
+def files_log_problems(uid):
+    """Rule entry R-2026-12-03-A: data/housekeeping-files-log.csv lists, per file, the SHA-256 before and after. Each line for
+    this update must name a file that exists and whose bytes are the 'after' hash; no line may name entries.csv (rows go in
+    housekeeping-log.csv with their fingerprints)."""
+    errs = []
+    try:
+        lines = rc.read_housekeeping_files()
+    except rc.Fail as e:
+        return [str(e)]
+    for h in lines:
+        if h["file"] == "data/entries.csv":
+            errs.append("housekeeping-files-log.csv: entries.csv is logged row by row in housekeeping-log.csv, not here")
+        if h["update"] == uid:
+            f = os.path.join(ROOT, h["file"])
+            if not os.path.exists(f):
+                errs.append("housekeeping-files-log.csv: %s is listed for %s but does not exist" % (h["file"], uid))
+            elif sha(open(f, "rb").read()) != h["sha256_after"]:
+                errs.append("housekeeping-files-log.csv: %s does not hash to the logged sha256_after for %s" % (h["file"], uid))
+    return errs
 
 
 HOUSEKEPT = {}   # manifest path -> ids accepted as logged housekeeping edits (printed, never silent)
@@ -964,7 +998,7 @@ def build(uid, out_dir, source, allow_overwrite=False):
     mtext = he.manifest_text(os.path.join(stage, csv_name), rows, uid, "chr-entry-v2")
     if os.path.exists(rc.HOUSEKEEPING_LOG):
         hk = rc.read_housekeeping()
-        hl = "# housekeeping_log: data/housekeeping-log.csv sha256 %s, %d logged removals in %d entries (rule entries R-2026-10-24-A and R-2026-10-25-A)\n" % (
+        hl = "# housekeeping_log: data/housekeeping-log.csv sha256 %s, %d logged edits in %d entries (rule entries R-2026-10-24-A, R-2026-10-25-A and R-2026-12-03-A)\n" % (
             sha(open(rc.HOUSEKEEPING_LOG, "rb").read()), len({(h["id"], h["field"]) for h in hk}), len({h["id"] for h in hk}))
         mtext = mtext.replace("\nmanifest_date,id,", "\n" + hl + "manifest_date,id,", 1)
     open(os.path.join(stage, mname), "w", encoding="utf-8", newline="\n").write(mtext)

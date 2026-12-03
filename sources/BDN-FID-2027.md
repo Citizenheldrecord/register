@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 31 Mar 2027 Equinor, Shell, Natural Resources Canada or the Government of Newfoundland and Labrador announces a positive Final Investment Decision on the Bay du Nord project. FAILED: no such announcement by that date.
-Test definition: entered as drafted in reports/INTAKE-2026-11-21.md item 1 and reports/CANDIDATES.md. Date basis: COMPANY TIMETABLE, 31 Mar 2027, desk arithmetic on "early 2027" read as the first quarter; the release prints no day. Pattern: FA6-FID-2026. First oil (2031) is not tested. Display group also_watched (company timetable; date set by the register).
+Test definition: entered as drafted item 1 and reports/CANDIDATES.md. Date basis: COMPANY TIMETABLE, 31 Mar 2027, desk arithmetic on "early 2027" read as the first quarter; the release prints no day. Pattern: FA6-FID-2026. First oil (2031) is not tested. Display group also_watched (company timetable; date set by the register).
 
 ## Source 1
 - Row ID: BDN-FID-2027

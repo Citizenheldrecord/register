@@ -19,4 +19,4 @@ Claim tested (row wording, verbatim): PASS: by 31 Dec 2027 a federal statute or 
 - Notes: Owner source only. The test (a statutory public register of open major files) and the score date are set by the desk, not promised by the government; no primary promises such a statute. The test is first published in update 2026-11-06b.
 
 ## Leads (not sources)
-- SCORING_CALENDAR.md (desk test definition, 19 Oct 2026); entered on Barry go t3095u/t3098u
+- SCORING_CALENDAR.md (desk test definition, 19 Oct 2026); entered by the Register

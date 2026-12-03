@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: the Parliamentary Budget Officer's fall 2027 Economic and Fiscal Outlook (or the latest PBO outlook on 31 Oct 2027) projects 2030-31 public debt charges below the October 2026 baseline of $83.0 billion. FAILED: at or above $83.0 billion
-Test definition: SCORING_CALENDAR.md, Barry go 28 Oct 2026 7:22 PM CST, from SIT-not-a-finished-register-2026-10-28.md. DESK-SET date; no government promise of the outcome, the premise is the published baseline below.
+Test definition: set by the Register 28 Oct 2026 7:22 PM CST. DESK-SET date; no government promise of the outcome, the premise is the published baseline below.
 
 ## Source 1
 - Row ID: PBO-DEBT-BASE

@@ -88,7 +88,7 @@ PY
 PATTERN="owner is empty" expect_fail "missing owner caught" build $SCRATCH
 
 echo "5. curly quote and em dash fail house grammar"
-fresh; python3 scripts/add_entry.py --dry-run commit --id GRAM1 --section DESK --scoring-date "30 Nov 2026" --test "PASS: it works. FAILED: it does not" --owner "Barry Sharp (desk)" --date-source "DESK-SET: test" >/dev/null || bad "valid dry run"
+fresh; python3 scripts/add_entry.py --dry-run commit --id GRAM1 --section DESK --scoring-date "30 Nov 2026" --test "PASS: it works. FAILED: it does not" --owner "Barry E. Sharp" --date-source "DESK-SET: test" >/dev/null || bad "valid dry run"
 PATTERN="house grammar" expect_fail "em dash caught" python3 scripts/add_entry.py commit --id GRAM1 --section DESK --scoring-date "30 Nov 2026" --test "PASS: it works — FAILED: it does not" --owner "Barry" --date-source "DESK-SET: test"
 PATTERN="house grammar" expect_fail "curly quote in page caught" bash -c "sed -i 's/The page is dull on purpose/The page’s dull on purpose/' README.md && python3 scripts/build_register.py --date 2026-10-19"
 
@@ -198,6 +198,54 @@ fresh; hk test "OPEN" log
 PATTERN="not a housekeeping removal in test" expect_fail "logged test replaced with OPEN refused" build $SCRATCH
 fresh; hk test "${TEST0:0:$(( ${#TEST0} - 10 ))}" nolog
 PATTERN="CHANGED EA-REFORM\|HOUSEKEEPING EA-REFORM: log lists it but not fingerprint" expect_fail "unlogged test deletion caught" build $SCRATCH
+
+echo "14c. neutral rewording (R-2026-12-03-A): the logged rewording builds; unlogged, wrong owner, added digit, changed URL and the test field are refused"
+hk2(){ python3 - "$@" <<'PY'
+import csv,sys,re
+sys.path.insert(0,'scripts'); import hash_entries as he
+mode=sys.argv[1]
+csv.field_size_limit(10**9)
+log=list(csv.reader(open('data/housekeeping-log.csv',encoding='utf-8',newline='')))
+mine=[r for r in log[1:] if r[1]=='2026-12-03g' and r[4]=='reworded']
+p='data/entries.csv'; rd=csv.DictReader(open(p,encoding='utf-8',newline='')); h=rd.fieldnames; rows=list(rd)
+byid={r['id']:r for r in rows}
+def pick(field,pred):
+    for x in mine:
+        if x[3]==field and pred(byid[x[2]][field]): return x[2]
+    raise SystemExit('no fixture row for '+field)
+if mode=='unlogged':
+    rid='CPL-FREEZE'; field='owner'; new=byid[rid][field]
+    log=[log[0]]+[r for r in log[1:] if r[2]!=rid]
+elif mode=='owner':
+    rid='CPL-FREEZE'; field='owner'; new='Someone else'
+elif mode=='digit':
+    field='measure'; rid=pick(field,lambda v:v!='OPEN'); new=byid[rid][field]+' 7'
+elif mode=='url':
+    field='date_source'; rid=pick(field,lambda v:'https://' in v); new=byid[rid][field].replace('https://','https://x.')
+elif mode=='test':
+    field='test'; rid='CPL-FREEZE'; new=byid[rid][field].replace('PASS','PASS (reworded)',1)
+if mode!='unlogged': byid[rid][field]=new
+# the build also compares with the 2026-12-03g manifest, so a changed row needs a line from that state as well
+for r in list(log[1:]):
+    if r[2]==rid and r[1]=='2026-12-03g' and mode!='unlogged':
+        nf=he.fingerprint(byid[rid],r[5]); log.append(r[:6]+[r[7],nf]); r[7]=nf
+if mode=='test':
+    before=next(r for r in log[1:] if r[2]==rid)[6]; log.append(['2026-12-03','2026-12-03g',rid,'test','reworded','chr-entry-v2',before,he.fingerprint(byid[rid],'chr-entry-v2')])
+csv.writer(open('data/housekeeping-log.csv','w',encoding='utf-8',newline=''),lineterminator='\n').writerows(log)
+w=csv.DictWriter(open(p,'w',encoding='utf-8',newline=''),fieldnames=h,lineterminator='\r\n'); w.writeheader(); w.writerows(rows)
+PY
+}
+fresh; build $SCRATCH >/tmp/pl.out 2>&1 && grep -q "housekeeping edits as logged" /tmp/pl.out && ok "logged rewording accepted (several cuts in one cell, owner credit)" || { bad "logged rewording"; cat /tmp/pl.out; }
+fresh; hk2 unlogged
+PATTERN="CHANGED CPL-FREEZE" expect_fail "unlogged rewording caught" build $SCRATCH
+fresh; hk2 owner
+PATTERN="not a housekeeping removal in owner" expect_fail "other owner refused" build $SCRATCH
+fresh; hk2 digit
+PATTERN="not a housekeeping removal in measure" expect_fail "added number refused" build $SCRATCH
+fresh; hk2 url
+PATTERN="not a housekeeping removal in date_source" expect_fail "changed URL refused" build $SCRATCH
+fresh; hk2 test
+PATTERN="not a housekeeping removal in test" expect_fail "reworded test refused" build $SCRATCH
 
 unset REGISTER_OVERDUE
 echo "15. one count: block, glance and section table reconcile; every section including DESK counted; ungrouped row fails"

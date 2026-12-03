@@ -30,7 +30,7 @@ Claim tested (row wording, verbatim): PASS: a GAC or PMO primary announces by 31
 - Read date: 2026-11-12 (21:05 CST)
 - Read by the Register (Chief of Staff)
 - Wayback snapshot URL: https://web.archive.org/web/20261113030452/https://www.canada.ca/en/global-affairs/news/2026/09/canada-advances-trade-talks-on-comprehensive-economic-partnership-agreement-with-india.html
-- Notes: Opened 21:05 CST 12 Nov 2026, check_archive_link.py verdict OPENED, HTTP 200, capture Fri, 13 Nov 2026 03:04:52 GMT (21:04:52 CST 12 Nov). Quick facts also print "the shared objective of concluding negotiations by the end of 2026." Sidhu is quoted on an agreement "that will double our two-way trade to $70 billion by 2030"; that figure is not this row's test and is not a separate row. t2871u.
+- Notes: Opened 21:05 CST 12 Nov 2026, check_archive_link.py verdict OPENED, HTTP 200, capture Fri, 13 Nov 2026 03:04:52 GMT (21:04:52 CST 12 Nov). Quick facts also print "the shared objective of concluding negotiations by the end of 2026." Sidhu is quoted on an agreement "that will double our two-way trade to $70 billion by 2030"; that figure is not this row's test and is not a separate row.
 
 ## Leads (not sources)
 - none

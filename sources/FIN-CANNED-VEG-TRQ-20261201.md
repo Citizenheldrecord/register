@@ -19,4 +19,4 @@ Claim tested (row wording, verbatim): PASS: by 1 Dec 2026 a Finance Canada, CBSA
 - Notes: The same release also states: "The quota will be set at 13,000,000 kg for the first year, and a tariff of 50 per cent will be imposed on above-quota imports." Both lines are in the saved page text. Outcome pending. Scoring venue is a Finance Canada, CBSA or Canada Gazette primary showing the TRQ in force.
 
 ## Leads (not sources)
-- none used as Source 1. The desk draft drafts/PROPOSED-REGISTER-ROWS-canned-vegetables-safeguard-2026-11-25.md pointed to this official release.
+- none used as Source 1. The desk draft pointed to this official release.

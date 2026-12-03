@@ -32,4 +32,4 @@ Claim tested (row wording): by 31 Oct 2026 DFO issues or refuses the SARA-compli
 - Read date: 2026-11-09 (04:13 CST)
 - Read by the Register, headless Chrome screenshot with page text saved at read time (R5.22)
 - Wayback snapshot URL: https://web.archive.org/web/20261106202543/https://orders-in-council.canada.ca/attachment.php?attach=49227&lang=en&pc-number=2026-1047
-- Notes: appended 9 Nov 2026, Barry go answering t3203s15538, upload go t3204u. Source 1 is not edited and stays the source of the October 2026 promise (port page re-read 9 Nov 2026 04:16 CST, quoted text still present). The row, its display group and RBT2-FAA-OCT-SCORED-20261101 (FAILED, 1 Nov 2026) are not changed. Same order as display note NOTE-RBT2-FAA-OCT-OIC-20261104.
+- Notes: appended 9 Nov 2026. Source 1 is not edited and stays the source of the October 2026 promise (port page re-read 9 Nov 2026 04:16 CST, quoted text still present). The row, its display group and RBT2-FAA-OCT-SCORED-20261101 (FAILED, 1 Nov 2026) are not changed. Same order as display note NOTE-RBT2-FAA-OCT-OIC-20261104.

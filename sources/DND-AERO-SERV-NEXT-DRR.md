@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: National Defence's 2026-27 Departmental Results Report shows the indicator "% of aerospace key fleets that are serviceable to meet training, readiness, and operational requirements" above 45 per cent for 2026-27. FAILED: the published 2026-27 actual is 45 per cent or below, or no such figure is published by 15 Dec 2027.
-Test definition: entered on Barry go t4134u (24 Nov 2026 16:18 CST, exact text "Go rows"), confirming card go t4133s20546 ("Go: enter both rows, row 2 tested on arrival in Canada"), GO-0770 / AS-292, as drafted in itchy/PROPOSED-rows-aircraft-must-fly-2026-11-24.md. Scoring date 15 Dec 2027 is a desk-set backstop after the usual fall tabling window. The 45 per cent bar is a desk threshold just above the mid-40 per cent actuals. Owner: Minister of National Defence / Department of National Defence. Scoring reads the 2026-27 Departmental Results Report.
+Test definition: entered by the Register (24 Nov 2026 16:18 CST, exact text "Go rows"), confirming card go t4133s20546 ("Go: enter both rows, row 2 tested on arrival in Canada"), GO-0770 / AS-292, as drafted in itchy/PROPOSED-rows-aircraft-must-fly-2026-11-24.md. Scoring date 15 Dec 2027 is a desk-set backstop after the usual fall tabling window. The 45 per cent bar is a desk threshold just above the mid-40 per cent actuals. Owner: Minister of National Defence / Department of National Defence. Scoring reads the 2026-27 Departmental Results Report.
 
 ## Source 1
 - Row ID: DND-AERO-SERV-NEXT-DRR

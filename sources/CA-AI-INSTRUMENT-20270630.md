@@ -4,7 +4,7 @@ Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 The two primaries below are HYPE exhibits (process language and an explore line), not a pass. The Status line uses the sources-gate vocabulary.
 Claim tested (row wording, verbatim): PASS: by 30 Jun 2027 the Prime Minister's Office, Global Affairs Canada or ISED publishes a text that establishes a Technology Stability Board or equivalent international AI body involving Canada, naming its members, its mandate and an exclusions page that states what dual-use, data and surveillance cooperation it does not cover. FAILED: no such text by 30 Jun 2027; a readout, a joint statement of intent or a "committed to explore" line does not count.
-Test definition: entered exactly as drafted in itchy/PROPOSED-fixes-corridor-test-power-the-race-2026-12-01.md T1 and drafts/DRAFT-ROW-CA-AI-INSTRUMENT-20270630-2026-12-02.md, exact text "Yes". No follows_id. Owner: Prime Minister (PMO) / Global Affairs Canada / ISED. Scoring date 30 Jun 2027 is DESK-SET. A readout or a "committed to explore" line does not pass.
+Test definition: entered exactly as drafted, exact text "Yes". No follows_id. Owner: Prime Minister (PMO) / Global Affairs Canada / ISED. Scoring date 30 Jun 2027 is DESK-SET. A readout or a "committed to explore" line does not pass.
 
 ## Source 1
 - Row ID: CA-AI-INSTRUMENT-20270630

@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 31 Dec 2027 a Government of Canada primary (PMO, DND or Defence Investment Agency) states that contracting for the Canadian Patrol Submarine Project has been concluded (a signed contract or contracts with the supplier). FAILED: no such statement by that date.
-Test definition: entered as proposed in reports/CANDIDATES.md L264. Date basis: GOVERNMENT PROMISE, PMO news release 6 July 2026, "Canada will conclude contracting no later than the end of 2027"; scoring date 31 Dec 2027. Display group government_promise.
+Test definition: entered as proposed L264. Date basis: GOVERNMENT PROMISE, PMO news release 6 July 2026, "Canada will conclude contracting no later than the end of 2027"; scoring date 31 Dec 2027. Display group government_promise.
 
 ## Source 1
 - Row ID: CPSP-CONTRACT-20271231

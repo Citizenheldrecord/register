@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 1 Jan 2027 the Government of Canada or Cohere publishes the first staged progress report under the federal equity investment in Cohere announced 29 Oct 2026, naming at least one compute facility in Canada under the $1.7 billion computing infrastructure commitment, with its location, operator, capacity and the governing law of its contracts. FAILED: no such report is published by that date
-Test definition: SCORING_CALENDAR.md, Barry go 29 Oct 2026 11:57 AM CST (pt2372u), from SIT-equity-not-sovereign-compute-2026-10-29.md. DESK-SET date; no government promise of a report by that date.
+Test definition: set by the Register 29 Oct 2026 11:57 AM CST. DESK-SET date; no government promise of a report by that date.
 
 ## Source 1
 - Row ID: SOV-COMPUTE-1

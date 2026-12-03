@@ -4,7 +4,7 @@ Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending (promise from the announcement as reported by Reuters, secondary under RULE A; no Government of Canada primary states the amount)
 Claim tested (row wording, verbatim): see test cell of local/PENDING-rows-can-ukl-500-2026-10-30.csv (PASS on a Government of Canada publication stating CAD amount, legal instrument and authority, disbursement date(s), and conditions or repayment terms, by 31 Mar 2027).
 Primary search: 2026-10-30 ~7:03-7:06 PM CST, desk: looked for a Government of Canada primary stating the EUR 500 million to the EU Ukraine Support Loan on pm.gc.ca (joint statement Canada-EU summit 30 Oct 2026; PMO news release 30 Oct 2026; pm.gc.ca/en/news), canada.ca news (Department of Finance Canada and Global Affairs Canada releases 28-31 Oct 2026; Finance 'Lending to national governments' page), international.gc.ca and Ukraine-related releases. None states the EUR 500 million. Closest primary: joint statement para 19, "We welcome Canada's intention to join the Ukraine Support Loan." (no amount).
-Test definition: SCORING_CALENDAR.md, Barry go 30 Oct 2026 1:15 PM CST (t2492u, "go on CAN-UKL-500").
+Test definition: set by the Register 30 Oct 2026 1:15 PM CST ("go on CAN-UKL-500").
 
 ## Source 1 (hype exhibit)
 - Row ID: CAN-UKL-500
@@ -38,7 +38,7 @@ Test definition: SCORING_CALENDAR.md, Barry go 30 Oct 2026 1:15 PM CST (t2492u, 
   - Devdiscourse (Reuters relay): https://www.devdiscourse.com/article/international/3999761-canada-to-provide-500-million-to-eus-ukraine-support-loan (Wayback https://web.archive.org/web/20261104224716/https://www.devdiscourse.com/article/international/3999761-canada-to-provide-500-million-to-eus-ukraine-support-loan): "Canada will provide EUR 500 million to the European Union's Ukraine support loan..." Figure: EUR 500 million (Canada's share).
   - Joint statement, pm.gc.ca, 30 Oct 2026: "We welcome Canada's intention to join the Ukraine Support Loan." Figure: none.
   - Backgrounder, pm.gc.ca, 30 Oct 2026: https://www.pm.gc.ca/en/news/backgrounders/2026/10/30/canada-and-european-union-announce-new-alliance-future-create-greater (Wayback https://web.archive.org/web/20261104222052/https://www.pm.gc.ca/en/news/backgrounders/2026/10/30/canada-and-european-union-announce-new-alliance-future-create-greater): "Canada intends to participate in the EU's EUR 90 billion Ukraine Support Loan..." Figure: EUR 90 billion (whole EU loan, not Canada's share).
-- Under t2642u press is a lead only. A Government of Canada intention to join is printed; an amount is not. Display group moves to also_watched. Test unchanged (still requires a Government of Canada publication stating the amount).
+- Press is a lead only. A Government of Canada intention to join is printed; an amount is not. Display group moves to also_watched. Test unchanged (still requires a Government of Canada publication stating the amount).
 
 ## Source 4 (EU-hosted recording, appended 4 Nov 2026)
 - Row ID: CAN-UKL-500

@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: a GAC or PMO primary announces that Canada and ASEAN signed the ASEAN-Canada free trade agreement on or before 31 Dec 2027. FAILED: no such signature announced by that date.
-Test definition: entered as proposed in reports/CANDIDATES.md line 159. Date basis: DESK-SET, 31 Dec 2027, desk arithmetic on the year printed in the PMO 14 Nov 2026 release as "signing the agreement in 2027". It is not a date printed as 31 Dec 2027. follows_id ASEAN-FTA-1119 (scored FAILED 20 Nov 2026 as ASEAN-FTA-1119-SCORED-20261120). Display group also_watched (desk-set date).
+Test definition: entered as proposed line 159. Date basis: DESK-SET, 31 Dec 2027, desk arithmetic on the year printed in the PMO 14 Nov 2026 release as "signing the agreement in 2027". It is not a date printed as 31 Dec 2027. follows_id ASEAN-FTA-1119 (scored FAILED 20 Nov 2026 as ASEAN-FTA-1119-SCORED-20261120). Display group also_watched (desk-set date).
 
 ## Source 1
 - Row ID: ACAFTA-SIGN-2027

@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 30 Jun 2027 HM Treasury, the FCDO or UK Export Finance publishes the audit and conditions that apply to the £10 billion Ukraine package announced at the 28 October 2026 Budget (including the £6.5 billion UKEF cover limit directed on 25 Oct 2026) before further drawdown. FAILED: drawdown continues with no published audit or conditions by that date
-Test definition: SCORING_CALENDAR.md, Barry go 28 Oct 2026 7:47 PM CST (card t2325s12032), from SIT-production-before-process-2026-10-28.md. DESK-SET date; no government promise of the outcome.
+Test definition: set by the Register 28 Oct 2026 7:47 PM CST. DESK-SET date; no government promise of the outcome.
 
 ## Source 1
 - Row ID: UK-UKR-AUDIT

@@ -17,7 +17,7 @@ Test definition: DESK-SET follow-up to FA3-MVH-DEC FAILED (scored 4 Nov 2026). N
 - Read date: 2026-11-06 (desk copy of the letter already on file; text extract for quote-on-page cache; sibling FA3-MVH-DEC-SCORED-20261104 read 4 Nov 2026 19:04 CST)
 - Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261105010617/https://new.reviewboard.ca/sites/default/files/project_document/goc-and-gnwt-to-parties-september-18-2026-continuation-of-consultation-for-expanded-mvh-project.pdf
-- Notes: Desk follow-up after FA3-MVH-DEC FAILED. Scoring venues: orders-in-council.canada.ca and Canada Gazette Part II. t2871u.
+- Notes: Desk follow-up after FA3-MVH-DEC FAILED. Scoring venues: orders-in-council.canada.ca and Canada Gazette Part II.
 
 ## Leads (not sources)
 - Major Projects Office Mackenzie page (sibling FA3-MVH-DEC-SCORED-20261104 Source 2; live fetch timed out 6 Nov 2026; not required to enter this desk follow-up): https://www.canada.ca/en/privy-council/major-projects-office/projects/national/mackenzie.html

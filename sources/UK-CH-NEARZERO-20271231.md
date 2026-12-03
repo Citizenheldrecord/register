@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 31 December 2027, all of the following hold on primary sources: (1) detected small-boat arrivals on the Home Office SB_01 or IER official series for the latest full comparable period have fallen to a published near-zero standard that the Government of the United Kingdom has itself named, or, if none has been named, to fewer than 1,000 in that calendar year; (2) returns to France or other safe third countries in that year exceed small-boat arrivals in that year; (3) the published asylum claims-awaiting-decision series is closing, not rising, against the previous year; (4) housing starts in the official UK series outpace net long-term international migration in the latest ONS year. FAILED: any of the four is not met. Each failure names the blocking layer.
-Test definition: desk test from The Channel Ledger: Returns, Capacity, and Sovereignty (Barry t4036u; go 23 Nov 2026 05:49 CST, "Go as above and also enter UK-CH-NEARZERO scored 31 Dec 2027" and "Keep the Iranian sentence with F6"). Date basis: DESK-SET. Barry named 31 Dec 2027. The residual for "near zero" is the drafted fallback (a government-named standard, or fewer than 1,000 in that calendar year if none has been named). Display group also_watched. Not a government promise. Archive and quote checks under t2909u / t2871u.
+Test definition: desk test from The Channel Ledger: Returns, Capacity, and Sovereignty (Barry t4036u; go 23 Nov 2026 05:49 CST, "Go as above and also enter UK-CH-NEARZERO scored 31 Dec 2027" and "Keep the Iranian sentence with F6"). Date basis: DESK-SET. Barry named 31 Dec 2027. The residual for "near zero" is the drafted fallback (a government-named standard, or fewer than 1,000 in that calendar year if none has been named). Display group also_watched. Not a government promise. Archive and quote checks were run.
 
 ## Source 1
 - Row ID: UK-CH-NEARZERO-20271231
@@ -17,7 +17,7 @@ Test definition: desk test from The Channel Ledger: Returns, Capacity, and Sover
 - Read date: 2026-11-23 05:59 CST (live re-fetch); archive opened 2026-11-23 05:58 CST
 - Read by the Register; saved page HTML (sha256 ec6319d70390a67158fbd0715132a87b84cca6ce00c450cacf6b0cd100bc3c00); saved Wayback page (sha256 f8e680711cd0b7592941047886a7eecc4004dbc5c1c6cb3c7f60addcef32a428).
 - Wayback snapshot URL: https://web.archive.org/web/20261123115725/https://www.gov.uk/government/publications/migrants-detected-crossing-the-english-channel-in-small-boats
-- Notes: tools/check_archive_link.py ARCHIVE LINK OPENED at 2026-11-23 05:58 CST (HTTP 200, capture 05:57:25 CST 23 Nov (Mon, 23 Nov 2026 11:57:25 GMT) [source-time] of the original). The quoted sentence is on the live page and on the Wayback page (both checked 2026-11-23). The same page hosts the SB_01 time series ODS ("Migrants detected crossing the English Channel in small boats"). t2909u.
+- Notes: tools/check_archive_link.py ARCHIVE LINK OPENED at 2026-11-23 05:58 CST (HTTP 200, capture 05:57:25 CST 23 Nov (Mon, 23 Nov 2026 11:57:25 GMT) [source-time] of the original). The quoted sentence is on the live page and on the Wayback page (both checked 2026-11-23). The same page hosts the SB_01 time series ODS ("Migrants detected crossing the English Channel in small boats").
 
 ## Source 2
 - Row ID: UK-CH-NEARZERO-20271231
@@ -31,7 +31,7 @@ Test definition: desk test from The Channel Ledger: Returns, Capacity, and Sover
 - Read date: 2026-11-23 05:59 CST (live re-fetch); archive opened 2026-11-23 05:58 CST
 - Read by the Register; saved page HTML (sha256 979a2492aa280cafdd248e7b47442aba4eb33ae4552d392bac7fba4fb4d05349); saved Wayback page (sha256 91e0986c81811fc10195e2486508f72b3ca4f9f611027debcbf45b910bde34e8).
 - Wayback snapshot URL: https://web.archive.org/web/20261123115740/https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-illegal-entry-routes
-- Notes: tools/check_archive_link.py ARCHIVE LINK OPENED at 2026-11-23 05:58 CST (HTTP 200, capture 05:57:40 CST 23 Nov (Mon, 23 Nov 2026 11:57:40 GMT) [source-time] of the original). The quoted sentence is on the live page and on the Wayback page (both checked 2026-11-23). t2909u.
+- Notes: tools/check_archive_link.py ARCHIVE LINK OPENED at 2026-11-23 05:58 CST (HTTP 200, capture 05:57:40 CST 23 Nov (Mon, 23 Nov 2026 11:57:40 GMT) [source-time] of the original). The quoted sentence is on the live page and on the Wayback page (both checked 2026-11-23).
 
 ## Source 3
 - Row ID: UK-CH-NEARZERO-20271231
@@ -45,7 +45,7 @@ Test definition: desk test from The Channel Ledger: Returns, Capacity, and Sover
 - Read date: 2026-11-23 05:59 CST (live re-fetch); archive opened 2026-11-23 05:58 CST
 - Read by the Register; saved page HTML (sha256 e1a3e2a0d60f51663958e427d73231004646b1601cb7eafda419cee89d28d6d1); saved Wayback page (sha256 cbf914311a02e52d4676e838a914fb070584a64a568cbe971d6f55db8b6d8c0e).
 - Wayback snapshot URL: https://web.archive.org/web/20261123115759/https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025
-- Notes: tools/check_archive_link.py ARCHIVE LINK OPENED at 2026-11-23 05:58 CST (HTTP 200, capture 05:57:59 CST 23 Nov (Mon, 23 Nov 2026 11:57:59 GMT) [source-time] of the original). The quoted sentence is on the live page and on the Wayback page (both checked 2026-11-23). ONS labels these figures as estimates. t2909u.
+- Notes: tools/check_archive_link.py ARCHIVE LINK OPENED at 2026-11-23 05:58 CST (HTTP 200, capture 05:57:59 CST 23 Nov (Mon, 23 Nov 2026 11:57:59 GMT) [source-time] of the original). The quoted sentence is on the live page and on the Wayback page (both checked 2026-11-23). ONS labels these figures as estimates.
 
 ## Leads (not sources)
 - Housing starts official UK series for limb (4): not opened as a quoted primary in this entry pass; the test still requires it on the scoring date.

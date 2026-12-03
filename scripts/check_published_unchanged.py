@@ -28,7 +28,7 @@ EXEMPT = {"README.md", "index.html"}
 EXPECTED = os.path.join(ROOT, "local", "expected-changes.txt")
 DATED = re.compile(r"^(public-live-rows-.+|manifest/entry-hashes.+)$")
 # Append-only sources: the published bytes must be an exact prefix of the local file (rows may only be added).
-APPEND_ONLY = {"data/entries.csv", "data/display-groups.csv", "data/housekeeping-log.csv", "data/failure-log.csv"}
+APPEND_ONLY = {"data/entries.csv", "data/display-groups.csv", "data/housekeeping-log.csv", "data/housekeeping-files-log.csv", "data/failure-log.csv"}
 
 
 def blob_sha(data):

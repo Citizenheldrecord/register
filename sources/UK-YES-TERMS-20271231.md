@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 31 Dec 2027 the UK government has published the Youth Experience Scheme labour-market access terms and restrictions. FAILED: the agreement is signed without them, or they are unpublished at that date.
-Test definition: forward test of the government promise in the YES explainer. Barry go t3905u, extending card go t3904s19062, 21 Nov 2026. Section WATCH (outside files; Canada not named). Date basis DESK-SET.
+Test definition: forward test of the government promise in the YES explainer. Approved by the Register, 21 Nov 2026. Section WATCH (outside files; Canada not named). Date basis DESK-SET.
 
 ## Source 1
 - Row ID: UK-YES-TERMS-20271231

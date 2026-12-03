@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 31 Jul 2027 the Canada.ca Red Seal Completion Bonus page shows trade qualifiers who certify in a Red Seal trade can apply. FAILED: not shown by that date.
-Test definition: government promise on the Employment and Social Development Canada news release of 24 Nov 2026. Entered on Barry go t4143u / GO-0773 (24 Nov 2026). Display group government_promise. Related live row TEAM-RS-100K-2031 tests the hired-count promise and does not cover this id.
+Test definition: government promise on the Employment and Social Development Canada news release of 24 Nov 2026. Entered by the Register (24 Nov 2026). Display group government_promise. Related live row TEAM-RS-100K-2031 tests the hired-count promise and does not cover this id.
 
 ## Source 1
 - Row ID: TEAM-RS-QUALIFIER-20270731

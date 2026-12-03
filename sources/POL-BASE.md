@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): see test cell of POL-BASE in data/entries.csv.
-Test definition: drafts/POLAND-TUSK-CARNEY-EU-BRIEF-2026-10-30.md section 5. Scoring date DESK-SET (test set by the desk).
+Test definition: as entered. Scoring date DESK-SET (test set by the desk).
 
 ## Source 1 (premise)
 - Row ID: POL-BASE

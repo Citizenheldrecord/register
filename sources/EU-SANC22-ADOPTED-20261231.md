@@ -17,7 +17,7 @@ Test definition: entered, card t4112s20416, answered 08:08 CST 24 Nov 2026, exac
 - Read date: 2026-11-24 08:11 CST
 - Read by the Register;, sha256 d051c03431bd83a3f43509ff18d4cfa036f5a37cf1b6dd0d92ca5885940b2ec0, box curl HTTP 200, 90981 bytes.
 - Wayback snapshot URL: https://web.archive.org/web/20261124141340/https://cyprus.representation.ec.europa.eu/news/statement-president-von-der-leyen-22nd-package-sanctions-against-russia-2026-11-23_en
-- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-24 08:14 CST (HTTP 200, capture 08:13 CST 24 Nov (Tue, 24 Nov 2026 14:13:40 GMT) [source-time]). The same statement continues: "The aim is to keep pressure on Russia to end their war of aggression in Ukraine." This row does not test presentation. Presentation is the test on live row EU-SANC22-20261127. See reports/DESK-READ-MUSE-2026-11-24-morning.md.
+- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-24 08:14 CST (HTTP 200, capture 08:13 CST 24 Nov (Tue, 24 Nov 2026 14:13:40 GMT) [source-time]). The same statement continues: "The aim is to keep pressure on Russia to end their war of aggression in Ukraine." This row does not test presentation. Presentation is the test on live row EU-SANC22-20261127.
 
 ## Source 2
 - Row ID: EU-SANC22-ADOPTED-20261231

@@ -17,7 +17,7 @@ Test definition: entered exactly as drafted. Date basis: DESK-SET, scoring date 
 - Read date: 2026-11-19 05:04 CST
 - Read by the Register;, sha256 a818141756806d388b6bf0103f65b3260617e70303606466d9e8adef3fb5f078, box curl HTTP 200.
 - Wayback snapshot URL: https://web.archive.org/web/20261119112502/https://commission.europa.eu/document/download/bf558d82-da91-4c8d-99ea-67fa6f999b73_en?filename=A-proposal-establishing-an-Instrument-for-Coordinated-Support-to-Ukraine.pdf
-- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 05:26 CST (HTTP 200). Barry go t3747s18197 bound to parent t3747u, 19 Nov 2026, entering the row as drafted in drafts/PROPOSED-REGISTER-ROWS-shenzhen-eu-ukraine-debt-2026-11-19.md.
+- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 05:26 CST (HTTP 200). Entered by the Register, 19 Nov 2026.
 
 ## Source 2
 - Row ID: EU-UA-INTEREST-MFF-20271231
@@ -31,7 +31,7 @@ Test definition: entered exactly as drafted. Date basis: DESK-SET, scoring date 
 - Read date: 2026-11-19 05:21 CST
 - Read by the Register;, sha256 e9620f111cadb189fa43e9e890ad1990554a6a276dba5108ceb62a9f201347aa, box curl HTTP 200.
 - Wayback snapshot URL: none (tools/archive_source.sh capture https://web.archive.org/web/20261119112513/https://audiovisual.ec.europa.eu/en/media/video/I-298135 returned ARCHIVE LINK DEAD, HTTP 404, at 2026-11-19 05:26 CST); record rests on the saved page
-- Notes: Transcript does not label speakers; attributed to the Commission press point of 18 Nov 2026. Barry go t3747s18197 bound to parent t3747u, 19 Nov 2026, entering the row as drafted in drafts/PROPOSED-REGISTER-ROWS-shenzhen-eu-ukraine-debt-2026-11-19.md.
+- Notes: Transcript does not label speakers; attributed to the Commission press point of 18 Nov 2026. Entered by the Register, 19 Nov 2026.
 
 ## Source 3
 - Row ID: EU-UA-INTEREST-MFF-20271231
@@ -45,7 +45,7 @@ Test definition: entered exactly as drafted. Date basis: DESK-SET, scoring date 
 - Read date: 2026-11-19 05:20 CST
 - Read by the Register;, sha256 66633babc253cef9f67b267709bdf65cb628b1a59e4b19c777e95ce4492a8ea2, box curl HTTP 200.
 - Wayback snapshot URL: https://web.archive.org/web/20261119112539/https://research.europarl.europa.eu/EPRS_BRI(2026)782649
-- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 05:26 CST (HTTP 200). Barry go t3747s18197 bound to parent t3747u, 19 Nov 2026, entering the row as drafted in drafts/PROPOSED-REGISTER-ROWS-shenzhen-eu-ukraine-debt-2026-11-19.md.
+- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 05:26 CST (HTTP 200). Entered by the Register, 19 Nov 2026.
 
 ## Leads (not sources)
 - none

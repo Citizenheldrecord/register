@@ -32,7 +32,7 @@ Claim tested (row wording, verbatim): PASS: Elections BC declares the final resu
 - Wayback snapshot URL: https://web.archive.org/web/20261025234703/https://conservativebc.ca/plan/first-nations-dripa/
 - Notes: The live page returned 403 to this run, so the record rests on the 24 Oct saved page text and the existing archive copy of 25 Oct 2026, which still shows the line (opened 2026-11-11 06:49 CST and 06:51 CST, OPENED). Page title: "Repeal DRIPA, Promote Economic Reconciliation".
 
-## Supporting press (labelled press; not primary, never sole support; shown per Barry ruling t3241u)
+## Supporting press (labelled press; not primary, never sole support; shown per a Register ruling)
 - CityNews, 27 Oct 2026: https://vancouver.citynews.ca/2026/10/27/bc-conservatives-committed-repealing-dripa/ ("We're committed to doing it as soon as we can,"), read 2026-11-11 06:32 CST
 - Global News via Yahoo, 25 Oct 2026: https://ca.news.yahoo.com/doerkson-still-committed-repealing-dripa-205708718.html ("doubled down on his promise to repeal"), read 2026-11-11 06:32 CST
 - CBC, 8 Nov 2026: https://www.cbc.ca/news/canada/british-columbia/indigenous-rights-lawyer-dripa-b-c-conservatives-doerkson-9.7409118 ("the B.C. Conservatives' plan to abolish the Declaration on the Rights of Indigenous Peoples Act (DRIPA)"), read 2026-11-11 06:32 CST

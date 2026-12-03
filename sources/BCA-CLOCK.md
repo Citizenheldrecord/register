@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 1 Jan 2027 at least one Building Canada Act project receives a dated yes or no (a listing order, a refusal, or a final conditions document) under a published clock, with no extension of that clock. FAILED: no dated decision under a published clock, or the clock is extended
-Test definition: SCORING_CALENDAR.md, Barry go 29 Oct 2026 5:10 AM CST (card 3), from SIT-process-is-the-product-2026-10-29.md (observable 4). DESK-SET date; the government's own clock for Pacific Link conditions is 1 Sep 2027.
+Test definition: set by the Register 29 Oct 2026 5:10 AM CST. DESK-SET date; the government's own clock for Pacific Link conditions is 1 Sep 2027.
 
 ## Source 1
 - Row ID: BCA-CLOCK

@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: a canada.ca, alberta.ca, oilsandsalliance.ca (or pathwaysalliance.ca) or named Oil Sands Alliance Party own-domain page shows signed Definitive Agreements among Canada and Alberta with the Oil Sands Alliance Parties, or a dated mutual agreement of the Participants extending the 2 July 2026 MoU past 15 Nov 2026. FAILED: neither is on such a primary.
-Test definition: entered on Barry go t4012u (22 Nov 2026) as a dated, owned, checkable confirmation of the official 15 Nov 2026 signing target. Scoring date 24 Nov 2026 is DESK-SET, not a back-dated 15 Nov score. Date basis: the 2 July 2026 MoU prints "with target signings on or before November 15, 2026."
+Test definition: entered by the Register (22 Nov 2026) as a dated, owned, checkable confirmation of the official 15 Nov 2026 signing target. Scoring date 24 Nov 2026 is DESK-SET, not a back-dated 15 Nov score. Date basis: the 2 July 2026 MoU prints "with target signings on or before November 15, 2026."
 
 ## Source 1
 - Row ID: PATHWAYS-DA-20261124

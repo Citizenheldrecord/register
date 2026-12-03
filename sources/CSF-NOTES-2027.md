@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 31 Dec 2027 a Government of Canada or Canada Strong Fund primary shows Canada Strong Notes open for purchase through at least one participating financial institution. FAILED: no such primary by that date.
-Test definition: Desk launch-year test accepted by Barry go t3241u, 9 Nov 2026. Primaries support the 2027 launch announcement only; no outcome is scored at entry. The CEO appointment and the $25 billion seed are not this test. Legislation "in the coming months" has no printed date and is not tested.
+Test definition: Desk launch-year test accepted by the Register, 9 Nov 2026. Primaries support the 2027 launch announcement only; no outcome is scored at entry. The CEO appointment and the $25 billion seed are not this test. Legislation "in the coming months" has no printed date and is not tested.
 
 ## Source 1
 - Row ID: CSF-NOTES-2027

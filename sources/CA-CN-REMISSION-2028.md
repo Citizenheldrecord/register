@@ -42,7 +42,7 @@ Claim tested (row wording, verbatim): PASS: a remission order extending these me
 - Read date: 2026-11-04 (16:08 CST)
 - Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261104221704/https://gazette.gc.ca/rp-pr/p2/2026/2026-02-11/html/sor-dors14-eng.html
-- Notes: Entered on Barry go t2903u ("remission late = FAILED"). A late order scores FAILED even if backdated; the backdate is noted in the score.
+- Notes: Entered by the Register ("remission late = FAILED"). A late order scores FAILED even if backdated; the backdate is noted in the score.
 
 ## Leads (not sources)
 - none

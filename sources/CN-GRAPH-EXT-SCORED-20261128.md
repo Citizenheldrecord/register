@@ -3,7 +3,7 @@
 Status: SOURCED
 Claim coverage: full
 Claim tested (row wording, verbatim): PASS: on or before 27 Nov 2026 China's Ministry of Commerce (MOFCOM) publishes in writing an extension or a replacement of the suspension, set by MOFCOM Announcement 72/2025 of 9 Nov 2025 and running to 27 Nov 2026, of its stricter end use review of graphite exports to the US. FAILED (prediction wrong): no such written MOFCOM announcement by 27 Nov 2026, so the suspension lapses, or the stricter review is reinstated. Prediction set by the register; CN-GRAPH records the outcome
-Test definition: score companion of CN-GRAPH-EXT, scored PASS (prediction right) as at 28 Nov 2026, staged 28 Nov 2026 under Barry typed go t4374u. US-directed suspension, not relief for Canada.
+Test definition: score companion of CN-GRAPH-EXT, scored PASS (prediction right) as at 28 Nov 2026, staged 28 Nov 2026 by the Register. US-directed suspension, not relief for Canada.
 
 ## Source 1
 - Row ID: CN-GRAPH-EXT-SCORED-20261128

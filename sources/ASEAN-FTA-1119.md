@@ -16,7 +16,7 @@ Claim tested (row wording, verbatim): PASS: official Government of Canada or ASE
 - Read date: 2026-11-04 (18:53 CST)
 - Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261104210147/https://www.pm.gc.ca/en/news/news-releases/2026/11/04/prime-minister-carney-travel-europe-and-asia-diversify-canadas
-- Notes: Owner Prime Minister (PMO) / Global Affairs Canada. Same PMO release as PH-FTA-1119. Visit window on the page: "from November 11 to 19, 2026". Score date 20 Nov 2026 is the day after the visit ends (desk arithmetic). The $3.5 billion figure is not scored. Page HTML prints "$3.5&nbsp;billion" and a curly apostrophe in "world's"; after HTML unescape the Exact supporting line matches (straight quotes in the register). Barry go t2915u (All three); candidates c4353b5 / 5b33cc7 / 16ca7da.
+- Notes: Owner Prime Minister (PMO) / Global Affairs Canada. Same PMO release as PH-FTA-1119. Visit window on the page: "from November 11 to 19, 2026". Score date 20 Nov 2026 is the day after the visit ends (desk arithmetic). The $3.5 billion figure is not scored. Page HTML prints "$3.5&nbsp;billion" and a curly apostrophe in "world's"; after HTML unescape the Exact supporting line matches (straight quotes in the register).
 
 ## Leads (not sources)
 - none

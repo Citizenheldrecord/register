@@ -7,13 +7,13 @@ Last checked: 2026-11-07, 08:10 CST. rows 402; sourced 171; promise pending 50; 
 Last checked: 2026-11-08, 08:11 CST. rows 406; sourced 171; promise pending 54; scored 4; partly 90; unsourced 87; failed entries 32; passed-not-scored 0
 Last checked: 2026-11-09, 04:16 CST. rows 406; sourced 171; promise pending 54; scored 4; partly 90; unsourced 87; failed entries 32; passed-not-scored 0
 Last checked: 2026-11-09, 08:18 CST. rows 407; sourced 171; promise pending 55; scored 4; partly 90; unsourced 87; failed entries 32; passed-not-scored 0
-Last checked: 2026-11-09, 10:52 CST. rows 408; RCIP-5500-2027 entered (Barry answering t3235s15692).
-Last checked: 2026-11-09, 19:57 CST. rows 409; CSF-NOTES-2027 entered (Barry go t3241u).
-Last checked: 2026-11-10, 06:13 CST. rows 410; AI4-SCORED-20261109 FAILED score upload (Barry go t3243u).
-Last checked: 2026-11-10, 07:33 CST. rows 411; IR-SEMA-11-20261110 entered (Barry go t3244s15746).
+Last checked: 2026-11-09, 10:52 CST. rows 408; RCIP-5500-2027 entered.
+Last checked: 2026-11-09, 19:57 CST. rows 409; CSF-NOTES-2027 entered.
+Last checked: 2026-11-10, 06:13 CST. rows 410; AI4-SCORED-20261109 FAILED score upload.
+Last checked: 2026-11-10, 07:33 CST. rows 411; IR-SEMA-11-20261110 entered.
 Last checked: 2026-11-10, 08:07 CST. rows 411; nothing changed since IR-SEMA-11-20261110.
-Last checked: 2026-11-10, 11:18 CST. rows 413; US-REMIT-HZ-2027 entered (Barry answering t3270s15876).
-Last checked: 2026-11-10, 13:26 CST. rows 415; CULTURE-4B-RECON-20270331 and AV-600-FLOW-20270331 entered (Barry answering t3283s15956).
+Last checked: 2026-11-10, 11:18 CST. rows 413; US-REMIT-HZ-2027 entered.
+Last checked: 2026-11-10, 13:26 CST. rows 415; CULTURE-4B-RECON-20270331 and AV-600-FLOW-20270331 entered.
 Last checked: 2026-11-11, 08:11 CST. rows 418; nothing changed since DSL1-SCORED-20261111 and BC-GOV-FORM-SCORED-20261111.
 Last checked: 2026-11-13, 08:21 CST. rows 424; sourced 178; promise pending 65; scored 4; partly 90; unsourced 87; failed entries 34; passed-not-scored 0
 Last checked: 2026-11-14, 08:16 CST. rows 427; sourced 179; promise pending 66; scored 5; partly 90; unsourced 87; failed entries 34; passed-not-scored 0
@@ -188,3 +188,4 @@ Last checked: 2026-12-03, 05:00 CST. rows 561; FAILED 49 (as counted on the page
 Last checked: 2026-12-03, 05:15 CST. rows 561; FAILED 49 (as counted on the page; a recorded baseline is not FAILED)
 Last checked: 2026-12-03, 05:36 CST. rows 561; FAILED 49 (as counted on the page; a recorded baseline is not FAILED)
 Last checked: 2026-12-03, 06:05 CST. rows 561; FAILED 49 (as counted on the page; a recorded baseline is not FAILED)
+Last checked: 2026-12-03, 11:18 CST. rows 561; FAILED 49 (as counted on the page; a recorded baseline is not FAILED)

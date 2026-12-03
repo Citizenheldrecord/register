@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): Federal use of digital credentials and CanadaLogin stays voluntary through legacy decommissioning. PASS: on 31 Dec 2028 no statute, regulation or published program rule conditions CRA filing, EI, OAS, CPP, passport issuance or a new major federal benefit on holding or presenting a digital credential or a CanadaLogin account, and each of those services keeps a phone, mail or in-person path. FAILED: any one of those, cited by instrument and date, or a service whose last non-CanadaLogin path is withdrawn with no non-digital alternative. Read with PRIVACY-JOIN.
-Test definition: Desk accountability test accepted by Barry t3172u, 7 Nov 2026. Primary supports the premise only; no outcome is scored at entry.
+Test definition: Desk accountability test accepted by the Register, 7 Nov 2026. Primary supports the premise only; no outcome is scored at entry.
 
 ## Source 1
 - Row ID: DIGID-FED
@@ -17,4 +17,4 @@ Test definition: Desk accountability test accepted by Barry t3172u, 7 Nov 2026. 
 - Read date: 2026-11-07 09:09:42 CST
 - Read by the Register; screenshot and saved text read against each other this pass.
 - Wayback snapshot URL: https://web.archive.org/web/20260131181703/https://ourcommons.ca/written-questions/45-1/q-537
-- Notes: Existing snapshot address from wayback-existing.txt; no new archive save or fetch. R1.8. Date source: DESK-SET: 31 Dec 2028, check through legacy decommissioning accepted by Barry t3172u. Q-537 states access is voluntary; it does not print this review deadline.
+- Notes: Existing snapshot address from wayback-existing.txt; no new archive save or fetch. R1.8. Date source: DESK-SET: 31 Dec 2028, check through legacy decommissioning accepted by the Register. Q-537 states access is voluntary; it does not print this review deadline.

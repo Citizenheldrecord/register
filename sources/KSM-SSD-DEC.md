@@ -23,7 +23,7 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23.csv (desk publication; test definition "DESK-SET: 31 Dec 2026 is a register test date, not a government date. LEGAL DEADLINE: 28 Sep 2026, close of the 90-day written-submission period under the 8 Jun 2026 order (Seabridge release on EAO letter, 22 Sep 2026). The 'renew-or-revoke' wording and the expectation of resolution 'well before the end of the year' (CEO Rudi Fronk, Streetwise, 9 Oct 2026) come from Seabridge, not government. Ruling: 2026 BCSC 1042, 8 Jun 2026, https://www.bccourts.ca/jdb-txt/sc/26/10/2026BCSC1042.htm")
 
-## Source 2 (2026 BCSC 2240, appended 24 Nov 2026, Barry go t4137u / GO-0771; dated note CORRECTIONS/2026-11-24-ksm-ssd-dec-2240.md)
+## Source 2 (2026 BCSC 2240, appended 24 Nov 2026; dated note CORRECTIONS/2026-11-24-ksm-ssd-dec-2240.md)
 - Row ID: KSM-SSD-DEC
 - Claim tested: holder's own record for the 18 Nov 2026 order settling the terms of the 8 Jun 2026 reconsideration order; not a dated renew-or-revoke decision on the designation
 - Primary URL: https://www.bccourts.ca/jdb-txt/sc/26/22/2026BCSC2240.htm

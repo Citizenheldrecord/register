@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 31 March 2027 the Department of Finance Canada or Canadian Heritage publishes one table that names every line included in the government's "$4 billion" (PMO release, 10 November 2026) / "nearly $4 billion over five years" (Canadian Heritage release, 10 November 2026) culture figure, states cash or accrual, the fiscal years, whether recreation, parks, oceans, tax expenditures, Francophonie security and the June 2026 $600 million are inside or outside the total, and what is new Budget 2026 money rather than a re-announcement or a renewal; the named lines add to the claimed total. A speech, a news release without the table, or a total that cannot be reproduced from the published lines, does not count. FAILED: no such table by that date; dated FAILED entry within 30 days; no extension.
-Test definition: Forward publication test accepted by Barry answering t3283s15956, 10 Nov 2026. Scoring date 31 March 2027 is desk-set as the end of fiscal year 2026-27 (desk arithmetic). It is not a date printed in the PMO or Heritage releases. The test asks for a reconciliation table of two government totals that are not added up in Budget 2026 Chapter 4.
+Test definition: Forward publication test accepted by the Register, 10 Nov 2026. Scoring date 31 March 2027 is desk-set as the end of fiscal year 2026-27 (desk arithmetic). It is not a date printed in the PMO or Heritage releases. The test asks for a reconciliation table of two government totals that are not added up in Budget 2026 Chapter 4.
 
 ## Source 1
 - Row ID: CULTURE-4B-RECON-20270331

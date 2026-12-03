@@ -18,7 +18,7 @@ Test definition: DESK-SET prediction. Not a government promise. Act (OIC) kept s
 - Read date: 2026-11-06 (14:21 CST)
 - Read by the Register; page text in local/quote-page-cache
 - Wayback snapshot URL: https://web.archive.org/web/20261106202543/https://orders-in-council.canada.ca/attachment.php?attach=49227&lang=en&pc-number=2026-1047
-- Notes: Desk prediction scores the Justice Laws consolidation step; the OIC is the Act-layer listing already made. t2871u.
+- Notes: Desk prediction scores the Justice Laws consolidation step; the OIC is the Act-layer listing already made.
 
 ## Source 2
 - Row ID: RBT2-CONSOL-20NOV

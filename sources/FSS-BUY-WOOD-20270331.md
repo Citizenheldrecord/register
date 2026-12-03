@@ -16,7 +16,7 @@ Claim tested (row wording, verbatim): PASS: by 31 March 2027, a Canada Gazette i
 - Read date: 2026-11-27 17:16 CST
 - Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261127230717/https://www.canada.ca/en/natural-resources-canada/news/2026/11/minister-hodgson-unveils-first-ever-federal-strategy-for-canadas-forest-sector.html
-- Notes: Wayback capture opened by tools/check_archive_link.py at 2026-11-27 17:16 CST: OPENED, HTTP 200, capture Fri, 27 Nov 2026 23:07:17 GMT (17:07 CST), reason: Wayback capture 20261127230717 of the original. Saved (39182 bytes, sha256 c6e5ea4c062c6fc8a02bab20b7e13234b2920e144c611a47e5069b803743758c). Live pages were also read the same afternoon (reports/FOREST-STRATEGY-CHECK-2026-11-27.md, desk commit 0ace7179). No existing staging row already tracked this test.
+- Notes: Wayback capture opened by tools/check_archive_link.py at 2026-11-27 17:16 CST: OPENED, HTTP 200, capture Fri, 27 Nov 2026 23:07:17 GMT (17:07 CST), reason: Wayback capture 20261127230717 of the original. Saved (39182 bytes, sha256 c6e5ea4c062c6fc8a02bab20b7e13234b2920e144c611a47e5069b803743758c). Live pages were also read the same afternoon. No existing staging row already tracked this test.
 
 ## Source 2
 - Row ID: FSS-BUY-WOOD-20270331

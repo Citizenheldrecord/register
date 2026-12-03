@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 21 Nov 2026 the Commission has adopted or published the first authorised-country list (Official Journal or the DG Environment implementation page). The implementation page prints: "A first list of authorised countries will be established by 21 November 2026, and exports to non-OECD countries not on the list will be prohibited." FAILED: no adopted or published list by that date. A draft (including the 18 Sep 2026 draft delegated regulation) is not adoption.
-Test definition: entered as drafted in reports/CANDIDATES.md (Meta t3786u check line, desk commit e3763736). Date basis: COMMISSION, scoring date 21 Nov 2026 (date printed on the implementation page). Display group also_watched.
+Test definition: entered as drafted (Meta check line, desk commit e3763736). Date basis: COMMISSION, scoring date 21 Nov 2026 (date printed on the implementation page). Display group also_watched.
 
 ## Source 1
 - Row ID: EU-WASTE-LIST-1121

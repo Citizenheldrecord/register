@@ -3,7 +3,7 @@
 Status: SOURCED
 Claim coverage: full
 Claim tested (row wording, verbatim): If Option 1 (remain) wins: no Government of Alberta step toward a further separation vote by 28 Nov. Recorded, not scored PASS or FAILED: conditional on the 19 Oct result; once known it is either scored here as PASS or FAILED or entered as not triggered.
-Test definition: score companion of AB-REMAIN-CLOSE, scored PASS as at 28 Nov 2026 on a fresh read (07:22 to 07:24 CST), staged 28 Nov 2026 under Barry typed go t4374u and shipped under t4422u. PASS here means only that no Government of Alberta step toward a further separation vote was found by 28 Nov 2026; the register takes no side.
+Test definition: score companion of AB-REMAIN-CLOSE, scored PASS as at 28 Nov 2026 on a fresh read (07:22 to 07:24 CST), staged 28 Nov 2026 by the Register. PASS here means only that no Government of Alberta step toward a further separation vote was found by 28 Nov 2026; the register takes no side.
 
 ## Source 1
 - Row ID: AB-REMAIN-CLOSE-SCORED-20261128
@@ -22,7 +22,7 @@ Test definition: score companion of AB-REMAIN-CLOSE, scored PASS as at 28 Nov 20
 
 ## Source 2
 - Row ID: AB-REMAIN-CLOSE-SCORED-20261128
-- Claim tested: the Government of Alberta's continuing appeal of 2026 ABKB 375 (the ruling that quashed the Stay Free Alberta separation petition) is an appeal of a court ruling, not a step toward another vote (Barry's ruling, go t4374u).
+- Claim tested: the Government of Alberta's continuing appeal of 2026 ABKB 375 (the ruling that quashed the Stay Free Alberta separation petition) is an appeal of a court ruling, not a step toward another vote (a Register ruling).
 - Primary URL: https://albertacourts.ca/docs/default-source/ca/2026abca0216.pdf
 - Publisher: Court of Appeal of Alberta (2026 ABCA 216, 29 Jun 2026)
 - Source type: official court decision (Court of Appeal of Alberta)

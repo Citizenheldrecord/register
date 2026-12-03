@@ -19,4 +19,4 @@ Claim tested (row wording, verbatim): PASS: by 1 Feb 2027 a CITT notice shows th
 - Notes: Scoring venue is a CITT notice of inquiry. Outcome pending.
 
 ## Leads (not sources)
-- none used as Source 1. The desk draft drafts/PROPOSED-REGISTER-ROWS-canned-vegetables-safeguard-2026-11-25.md pointed to this official release.
+- none used as Source 1. The desk draft pointed to this official release.

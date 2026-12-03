@@ -220,6 +220,79 @@ def is_removal(old, new, field=None):
                for j in range(k, len(o) + 1))
 
 
+# --- Neutral rewording (rule entry R-2026-12-03-A). An internal reference (a staff or desk step, an approval or request
+# number, a local file path, an internal tag on the owner credit) may be cut out of a row, or replaced by a short neutral
+# phrase, in several places in one cell. Never in a test, date, status or score; never touching a quote, a URL or an
+# archive link; never adding a number. Each reworded cell is listed in data/housekeeping-log.csv with the action "reworded".
+# Files other than entries.csv are listed, one line per file, in data/housekeeping-files-log.csv.
+REWORD_ACTION = "reworded"
+REWORD_FIELDS = ("date_source", "measure", "money", "funding", "argument", "owner")
+OWNER_REWORDS = {"Barry Sharp (desk)": "Barry E. Sharp"}   # the same person; no other owner edit is a reword
+REWORD_MAX_CUT_WORDS = 45        # one cut may remove at most this many words
+REWORD_MAX_ADD_WORDS = 12        # one replacement may add at most this many words, and no digit, URL or quote
+HOUSEKEEPING_FILES_LOG = os.path.join(ROOT, "data", "housekeeping-files-log.csv")
+HOUSEKEEPING_FILES_COLS = ["date", "update", "file", "rule", "changes", "sha256_before", "sha256_after"]
+INTERNAL_REF = re.compile(
+    r"\b(?:desk|Desk|DESK)\b|\bBarry\b(?! E\. Sharp)"
+    r"|\bGO-\d|\bAS-\d|\bp?t\d{3,5}[su]\d*|\bs\d{4,5}\b|/workspace|_primary|\bexecutor\b|\bcard\b|\bwidget\b|\bbox (?:browser|copy)\b"
+    r"|\b(?:local|reports|tools|drafts|scripts)/|\.(?:md|txt|html?|png|pdf|csv|json|tsv)\b|\bcommit [0-9a-f]{7,}")
+_URL = re.compile(r"https?://[^\s\"'<>]+")
+_QUOTE = re.compile(r'"[^"]*"')
+
+
+def _urls(t):
+    return [u.rstrip(".,;:)") for u in _URL.findall(t)]
+
+
+def is_reword(old, new, field=None, earlier_removals=False):
+    """True if new is old with internal references cut out or replaced by short neutral wording (rule entry R-2026-12-03-A).
+    Only REWORD_FIELDS. The URLs and the double-quoted passages must be identical, in the same order. Every changed stretch
+    (nearby changes count as one) must remove at most REWORD_MAX_CUT_WORDS words, and the removed words must contain an
+    internal reference; the words put in must be at most REWORD_MAX_ADD_WORDS, with no digit, URL or quote.
+    earlier_removals: the row was also edited under R-2026-10-24-A/R-2026-10-25-A, so a check against a manifest older than
+    that edit also sees those logged deletions; a plain deletion is then accepted without the internal-reference test."""
+    import difflib
+    if field not in REWORD_FIELDS:
+        return False
+    ws = re.compile(r"\s+")
+    o, n = ws.sub(" ", old or "").strip(), ws.sub(" ", new or "").strip()
+    if o == n:
+        return False
+    if field == "owner":
+        return OWNER_REWORDS.get(o) == n
+    if _urls(o) != _urls(n) or _QUOTE.findall(o) != _QUOTE.findall(n):
+        return False
+    tok = re.compile(r"\w+|\s+|[^\w\s]")
+    a, b = tok.findall(o), tok.findall(n)
+    ops = [op for op in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes() if op[0] != "equal"]
+    clusters = []
+    for op in ops:
+        # changes with at most one word between them count as one change
+        if clusters and len("".join(a[clusters[-1][2]:op[1]]).split()) <= 1 and len("".join(a[clusters[-1][2]:op[1]])) <= 12:
+            clusters[-1][2], clusters[-1][4] = op[2], op[4]
+        else:
+            clusters.append([op[1], op[1], op[2], op[3], op[4]])
+    for _, i1, i2, j1, j2 in clusters:
+        cut, put = "".join(a[i1:i2]).strip(), "".join(b[j1:j2]).strip()
+        if earlier_removals and cut and not put:
+            continue
+        if not cut or not INTERNAL_REF.search(cut) or len(cut.split()) > REWORD_MAX_CUT_WORDS:
+            return False
+        if "http" in cut or '"' in cut or "http" in put or '"' in put or re.search(r"\d", put) or len(put.split()) > REWORD_MAX_ADD_WORDS:
+            return False
+    return True
+
+
+def read_housekeeping_files(path=HOUSEKEEPING_FILES_LOG):
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8", newline="") as fh:
+        rdr = csv.DictReader(fh)
+        if list(rdr.fieldnames or []) != HOUSEKEEPING_FILES_COLS:
+            raise Fail("housekeeping-files-log.csv: header must be " + ",".join(HOUSEKEEPING_FILES_COLS))
+        return list(rdr)
+
+
 # --- One set of counts (correction of 25 October 2026). Every count printed on the page and in the
 # README comes from count_states(); nothing else counts. Definitions, used everywhere:
 #   promise: an entry that sets a test (every entry except one that records a result against an earlier entry)

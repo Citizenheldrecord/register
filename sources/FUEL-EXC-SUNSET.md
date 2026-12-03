@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: federal fuel excise tax rates are 5 cents per litre for gasoline and 2 cents per litre for diesel fuel from 1 Feb 2027, and back at the full 10 cents per litre and 4 cents per litre on 1 Apr 2027, as legislated in Bill C-38 (Canadian Fuel Affordability Act, Royal Assent 29 Oct 2026), with no further extension. FAILED: any further suspension or extension enacted or announced before 1 Apr 2027. Hype exhibit: Department of Finance Canada, 29 Oct 2026: "Effective April 1, 2027, federal fuel excise tax rates will return to their full levels of 10 cents per litre for gasoline and unleaded aviation gasoline, 11 cents per litre for leaded aviation gasoline, and 4 cents per litre for diesel fuel and aviation fuel." https://www.canada.ca/en/department-finance/news/2026/10/legislation-passes-to-extend-the-federal-fuel-excise-tax-relief-for-canadians.html
-Test definition: SCORING_CALENDAR.md, Barry go 29 Oct 2026 6:00 PM CST, from drafts/PROPOSED-REGISTER-ROWS-nss-fuel-2026-10-29.md.
+Test definition: set by the Register 29 Oct 2026 6:00 PM CST.
 
 ## Source 1
 - Row ID: FUEL-EXC-SUNSET

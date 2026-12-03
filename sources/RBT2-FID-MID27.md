@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): see test cell of local/PENDING-rows-rbt2-dgr-2026-10-30.csv.
-Test definition: SCORING_CALENDAR.md, Barry go 30 Oct 2026 6:05 PM CST (t2553u, "all as recommended"), from drafts/PROPOSED-REGISTER-ROWS-rbt2-dgr-2026-10-30.md.
+Test definition: set by the Register 30 Oct 2026 6:05 PM CST ("all as recommended").
 
 ## Source 1
 - Row ID: RBT2-FID-MID27

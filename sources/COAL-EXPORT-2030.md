@@ -3,7 +3,7 @@
 Status: SOURCED
 Claim coverage: full
 Claim tested (row wording, verbatim): see test cell of COAL-EXPORT-2030 in data/entries.csv (process test on the 29 Oct 2026 CESD record; not the 2030 deadline).
-Test definition: Barry go 30 Oct 2026 2:49 PM CST.
+Test definition: set by the Register 30 Oct 2026 2:49 PM CST.
 
 ## Source 1 (promise, hype exhibit)
 - Row ID: COAL-EXPORT-2030

@@ -17,7 +17,7 @@ Test definition: entered exactly as drafted. Date basis: DESK-SET, scoring date 
 - Read date: 2026-11-19 05:20 CST
 - Read by the Register;, sha256 2b049d6f2e27c73976ae48a8c84765b709fe520834e2e11b821dde88b5204d9e, box curl HTTP 200.
 - Wayback snapshot URL: https://web.archive.org/web/20261119112431/https://www.eeas.europa.eu/delegations/ukraine/press-point-president-von-der-leyen-together-commissioners-dombrovskis-and-kubilius-instrument_en?s=232
-- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 05:26 CST (HTTP 200). Source dash shown as a hyphen (straight-quote house style). Barry go t3747s18197 bound to parent t3747u, 19 Nov 2026, entering the row as drafted in drafts/PROPOSED-REGISTER-ROWS-shenzhen-eu-ukraine-debt-2026-11-19.md.
+- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 05:26 CST (HTTP 200). Source dash shown as a hyphen (straight-quote house style). Entered by the Register, 19 Nov 2026.
 
 ## Source 2
 - Row ID: EU-ICSU-EUCO-20261127
@@ -31,7 +31,7 @@ Test definition: entered exactly as drafted. Date basis: DESK-SET, scoring date 
 - Read date: 2026-11-19 05:21 CST (Wayback copy; box curl HTTP 403 at 05:20 CST; live page read by web fetch HTTP 200 at about 05:05 CST)
 - Read by the Register.
 - Wayback snapshot URL: https://web.archive.org/web/20261110195120/https://www.consilium.europa.eu/en/meetings/european-council/2026/11/26-27/
-- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 05:26 CST (HTTP 200). Barry go t3747s18197 bound to parent t3747u, 19 Nov 2026, entering the row as drafted in drafts/PROPOSED-REGISTER-ROWS-shenzhen-eu-ukraine-debt-2026-11-19.md.
+- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 05:26 CST (HTTP 200). Entered by the Register, 19 Nov 2026.
 
 ## Leads (not sources)
 - none

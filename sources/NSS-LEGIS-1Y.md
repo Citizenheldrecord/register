@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: on or before 29 Oct 2027 a government bill amending national security legislation (such as the CSIS Act, the CSE Act, the Security of Information Act or intelligence authorities) receives first reading in the House of Commons or the Senate (LEGISinfo), and the government says it implements The Plan for a Stronger Canada. FAILED: no such bill by 29 Oct 2027 (consultation papers, white papers or announcements only = FAILED). Hype exhibit: Privy Council Office, The Plan for a Stronger Canada, October 2026, Implementation: "We will bring forward proposals to modernize legislation within the first year of this Plan", https://www.canada.ca/en/privy-council/services/publications/plan-stronger-canada/national-security-canadians.html
-Test definition: SCORING_CALENDAR.md, Barry go 29 Oct 2026 6:00 PM CST, from drafts/PROPOSED-REGISTER-ROWS-nss-fuel-2026-10-29.md.
+Test definition: set by the Register 29 Oct 2026 6:00 PM CST.
 
 ## Source 1
 - Row ID: NSS-LEGIS-1Y

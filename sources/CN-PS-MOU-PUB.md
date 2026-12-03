@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 31 Dec 2026 the Government of Canada or the RCMP publishes the full text of the 16 January 2026 Memorandum of Understanding on Cooperation in Combating Crimes Between the Royal Canadian Mounted Police and the Ministry of Public Security of the People's Republic of China, and names the accountable office. FAILED: the text is still unpublished on that date. HYPE exhibit: Joint statement of the Canada-China Leaders' Meeting, 16 Jan 2026. Under the heading "During the visit, the two sides signed the following cooperation documents:" the list includes "Memorandum of Understanding on Cooperation in Combating Crimes Between the Royal Canadian Mounted Police and the Ministry of Public Security of the People's Republic of China." https://www.pm.gc.ca/en/news/statements/2026/01/16/joint-statement-canada-china-leaders-meeting
-Test definition: entered exactly as drafted in drafts/DRAFT-ROW-CN-PS-MOU-PUB-2026-12-01.md. No follows_id. Owner: Minister of Public Safety; RCMP Commissioner. Scoring date 31 Dec 2026 is desk-set (as proposed 10 Nov 2026; the joint statement prints no publication date for the full text). This row does not score any other China or Public Safety row.
+Test definition: entered exactly as drafted. No follows_id. Owner: Minister of Public Safety; RCMP Commissioner. Scoring date 31 Dec 2026 is desk-set (as proposed 10 Nov 2026; the joint statement prints no publication date for the full text). This row does not score any other China or Public Safety row.
 
 ## Source 1
 - Row ID: CN-PS-MOU-PUB

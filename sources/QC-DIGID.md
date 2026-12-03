@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): Quebec's national digital identity stays non-mandatory for public services through the 2028 wallet target. PASS: on 31 Dec 2028 s. 10.3 (no public body may impose the national digital identity) stands unamended and no regulation or program rule makes it the only way to obtain a public service. FAILED: s. 10.3 amended or repealed, or a public service with no practical non-digital substitute, cited by instrument and date. Read with QC-BIO-REG.
-Test definition: Desk accountability test accepted by Barry t3172u, 7 Nov 2026. Primary supports the premise only; no outcome is scored at entry.
+Test definition: Desk accountability test accepted by the Register, 7 Nov 2026. Primary supports the premise only; no outcome is scored at entry.
 
 ## Source 1
 - Row ID: QC-DIGID
@@ -17,4 +17,4 @@ Test definition: Desk accountability test accepted by Barry t3172u, 7 Nov 2026. 
 - Read date: 2026-11-07 09:09:42 CST
 - Read by the Register; screenshot and saved text read against each other this pass.
 - Wayback snapshot URL: https://web.archive.org/web/20260517145256/https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2025/2025C26A.PDF
-- Notes: Existing snapshot address from wayback-existing.txt; no new archive save or fetch. R1.8. Date source: DESK-SET: 31 Dec 2028, wallet-target review accepted by Barry t3172u. Statute 2025 chapter 26 section 10.3 supplies the non-mandatory rule, not this scoring date.
+- Notes: Existing snapshot address from wayback-existing.txt; no new archive save or fetch. R1.8. Date source: DESK-SET: 31 Dec 2028, wallet-target review accepted by the Register. Statute 2025 chapter 26 section 10.3 supplies the non-mandatory rule, not this scoring date.

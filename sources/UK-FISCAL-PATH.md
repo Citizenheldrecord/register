@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 31 Mar 2027 HM Treasury publishes, at the next UK fiscal event (expected Spring Statement 2027) or in another fiscal document, a dated path for productivity, housing completions and energy resilience, each with a named owner. FAILED: no such document by that date, or any of the three without a date or a named owner
-Test definition: SCORING_CALENDAR.md, Barry go 28 Oct 2026 7:47 PM CST (card t2325s12032), from SIT-production-before-process-2026-10-28.md. DESK-SET date; no government promise of the outcome.
+Test definition: set by the Register 28 Oct 2026 7:47 PM CST. DESK-SET date; no government promise of the outcome.
 
 ## Source 1
 - Row ID: UK-FISCAL-PATH

@@ -88,7 +88,7 @@ def classify_host(host: str, owner: str = "", url: str = "", company: str = "",
     own_l = (owner or "").lower()
     url_l = (url or "").lower()
     # Desk / register holder primary: owner's own github/codeberg/desk path
-    if ("desk" in own_l or "barry sharp" in own_l) and (
+    if ("desk" in own_l or "barry sharp" in own_l or "barry e. sharp" in own_l) and (
         "github.com/citizenheldrecord" in url_l
         or "codeberg.org/citizen-held-record" in url_l
         or host in ("github.com", "codeberg.org")
@@ -96,7 +96,7 @@ def classify_host(host: str, owner: str = "", url: str = "", company: str = "",
         return "company"
     if is_press_or_lead_host(host):
         # Substack is lead unless it is the row owner's own publication and owner is desk
-        if host.endswith("substack.com") and ("desk" in own_l or "barry sharp" in own_l) and "barryesharp" in host:
+        if host.endswith("substack.com") and ("desk" in own_l or "barry sharp" in own_l or "barry e. sharp" in own_l) and "barryesharp" in host:
             return "company"
         return "lead"
     if any(host.endswith(s) or (s.strip(".") and s.strip(".") in host) for s in COURT_SUFFIXES):
