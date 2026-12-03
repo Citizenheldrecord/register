@@ -80,3 +80,16 @@ Test definition: SCORING_CALENDAR.md, Barry go 30 Oct 2026 1:15 PM CST (t2492u, 
 ## Desk action 2026-11-04 (append only, Barry go pt2922u)
 - Sources 4 to 6 appended; Source 1 Wayback field filled. Press Sources 1 to 3 and the "as reported by Reuters" label kept. Display group stays also_watched (scoring date desk-set).
 
+
+## Source 7 (Government of Canada, re-read appended 3 Dec 2026; append only)
+- Row ID: CAN-UKL-500
+- Claim tested: what the Government of Canada's own 30 Oct 2026 text says about the Ukraine Support Loan
+- Primary URL: https://www.pm.gc.ca/en/news/backgrounders/2026/10/30/canada-and-european-union-announce-new-alliance-future-create-greater
+- Publisher: Prime Minister of Canada (backgrounder)
+- Source type: official government publication (primary)
+- Document date: 2026-10-30
+- Exact supporting line (verbatim, straight quotes, euro sign written as EUR): "Canada intends to participate in the EU's EUR 90 billion Ukraine Support Loan, which would allow Ukraine to purchase military equipment from Canadian defence companies using EU funds."
+- Supports: partial (intention to participate; no amount stated)
+- Read date: 2026-12-03 04:59 CST (HTTP 200)
+- Wayback snapshot URL: https://web.archive.org/web/20261104222052/https://www.pm.gc.ca/en/news/backgrounders/2026/10/30/canada-and-european-union-announce-new-alliance-future-create-greater (ARCHIVE LINK OPENED 2026-12-03 05:03 CST, HTTP 200, capture Wed, 04 Nov 2026 22:20:52 GMT)
+- Notes: Source 5 re-read 2026-12-03 04:59 CST, HTTP 200; the subtitle file still reads "Actually it is EUR 500 million will be our initial participation." (euro sign written as EUR). No Government of Canada publication read on 3 Dec 2026 states the EUR 500 million. Display note NOTE-CAN-UKL-500-AMOUNT-SOURCE-20261203.

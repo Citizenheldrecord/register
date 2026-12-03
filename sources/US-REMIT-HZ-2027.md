@@ -97,3 +97,16 @@ Check the 8716.39 lines on 1 Dec 2026. Score on 1 Feb 2027 from Schedule 7 and f
 - Read by: desk; saved official page text /workspace/sovereign-realism/_primary/gazette-sor-2026-235-20261123/sor-dors235-eng.txt; HTML /workspace/sovereign-realism/_primary/gazette-sor-2026-235-20261123/sor-dors235-eng.html.
 - Wayback snapshot URL: https://web.archive.org/web/20261123152648/https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors235-eng.html
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 09:27 CST 23 Nov 2026 (HTTP 200, capture 09:26:48 CST 23 Nov (Mon, 23 Nov 2026 15:26:48 GMT) [source-time] of the original). Snapshot taken this run (timestamp 20261123152648); not invented. Justice Laws and Schedule 7 were not re-read for this source. Nothing is scored by this addition. Barry go t4058s19997 / GO-0749.
+
+## Source 8 (live consolidation re-read, appended 3 Dec 2026; append only)
+- Row ID: US-REMIT-HZ-2027
+- Claim tested: the current Justice Laws text of paragraph (a) of the remission conditions
+- Primary URL: https://laws-lois.justice.gc.ca/eng/regulations/SOR-2025-122/FullText.html
+- Publisher: Justice Canada (Justice Laws Website), consolidated regulation
+- Source type: official consolidated regulation (primary)
+- Document date: current to 2026-11-12, last amended on 2026-11-09
+- Exact supporting line (verbatim, straight quotes, non-breaking spaces written as normal spaces): "in the case of a good in respect of which remission is granted under section 1 or 2, it is imported into Canada before July 1, 2028"
+- Supports: context (the Source 5 line "before July 1, 2027" was correct when read on 10 Nov 2026 against the consolidation current to 2026-10-19; the live page no longer prints "July 1, 2027")
+- Read date: 2026-12-03 04:59 CST (HTTP 200)
+- Wayback snapshot URL: https://web.archive.org/web/20261203110213/https://laws-lois.justice.gc.ca/eng/regulations/SOR-2025-122/FullText.html (ARCHIVE LINK OPENED 2026-12-03 05:02 CST, HTTP 200, capture Thu, 03 Dec 2026 11:02:13 GMT, id_ copy contains "July 1, 2028")
+- Notes: display note NOTE-US-REMIT-HZ-2027-JUSTICE-LAWS-2028-20261203. Test and scoring date unchanged.
