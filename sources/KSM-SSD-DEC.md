@@ -43,4 +43,4 @@ re-score on due date.
 - Read date: 2026-11-24 17:14 CST (HTTP 200; official page saved)
 - Read by: desk; saved official page /workspace/sovereign-realism/_primary/ksm-20261124/2026BCSC2240.htm (sha256 d16426693036459f306791aa3bfd7dd27d3b09ed06cabc88935050b4c375d297).
 - Wayback snapshot URL: not checked
-- Notes: Listed the same run on https://www.bccourts.ca/supreme_court/recent_Judgments.aspx as 2026 BCSC 2240, date 2026/11/18. The settled order requires 90 days' notice for written submissions and sets no date by which deep consultation or the reconsideration must be completed. Nothing is scored by this addition. Barry go t4137u / GO-0771.
+- Notes: Listed the same run on https://www.bccourts.ca/supreme_court/recent_Judgments.aspx as 2026 BCSC 2240, date 2026/11/18. The settled order requires 90 days' notice for written submissions and sets no date by which deep consultation or the reconsideration must be completed. Nothing is scored by this addition.

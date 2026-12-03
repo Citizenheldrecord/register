@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: Statistics Canada or Global Affairs merchandise trade data show that calendar-2027 Canadian merchandise exports to Indonesia exceed calendar-2026 Canadian merchandise exports to Indonesia by at least C$173 million, Ottawa's own modelled increment. FAILED: the published data show a smaller increase or a fall, or no official 2027 merchandise-export figure is published by the scoring date.
-Test definition: entered under Barry go t4622u (GO-0889 / AS-377), exact text "Add the row". No follows_id. Owner: Minister of International Trade / Global Affairs Canada. Scoring date 30 Jun 2028 is desk-set so official calendar-2027 merchandise trade data can be published. Calendar 2027 is the first full year after the agreement entered into force on 1 December 2026; calendar 2026 is almost entirely pre-entry. The C$173 million increment is the figure modelled by Global Affairs Canada's Office of the Chief Economist for Canadian exports once the CEPA is fully implemented. This row does not score any other trade or CEPA row.
+Test definition: entered, exact text "Add the row". No follows_id. Owner: Minister of International Trade / Global Affairs Canada. Scoring date 30 Jun 2028 is desk-set so official calendar-2027 merchandise trade data can be published. Calendar 2027 is the first full year after the agreement entered into force on 1 December 2026; calendar 2026 is almost entirely pre-entry. The C$173 million increment is the figure modelled by Global Affairs Canada's Office of the Chief Economist for Canadian exports once the CEPA is fully implemented. This row does not score any other trade or CEPA row.
 
 ## Source 1
 - Row ID: IDN-CEPA-EXP-2027
@@ -38,4 +38,4 @@ Test definition: entered under Barry go t4622u (GO-0889 / AS-377), exact text "A
 - https://gazette.gc.ca/rp-pr/p2/2026/2026-07-01/html/si-tr30-eng.html (Canada Gazette Part II, SI/2026-30; also prints the modelled +$173 million annual Canadian exports; not used as Source 1)
 
 ## Desk action
-Entered IDN-CEPA-EXP-2027 on 2026-12-01 under Barry go t4622u (GO-0889 / AS-377), exact text "Add the row". SCORE-IDN-CEPA-EXP-2027 (FIRE AT 2028-06-30 21:05 CST) and DRAFT-SCORE-IDN-CEPA-EXP-2027 (FIRE AT 2028-06-29 21:05 CST) booked. Staged as job REGISTER-UPLOAD-2026-12-01i-IDN-CEPA-EXP-2027. The 1 Dec 2026 miss-fix was not installed in this run.
+Entered IDN-CEPA-EXP-2027 on 2026-12-01, exact text "Add the row". SCORE-IDN-CEPA-EXP-2027 (FIRE AT 2028-06-30 21:05 CST) and DRAFT-SCORE-IDN-CEPA-EXP-2027 (FIRE AT 2028-06-29 21:05 CST) booked. Staged as job REGISTER-UPLOAD-2026-12-01i-IDN-CEPA-EXP-2027. The 1 Dec 2026 miss-fix was not installed in this run.

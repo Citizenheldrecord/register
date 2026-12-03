@@ -3,7 +3,7 @@
 Status: SOURCED
 Claim coverage: full
 Claim tested (row wording, verbatim): PASS: RBT2 project information is posted on the Building Canada Act Project Registry by 29 Nov 2026 (30 days after the 30 Oct listing), shown by URL with read date. FAILED: not posted by 29 Nov 2026.
-Test definition: score companion of RBT2-REGISTRY-30D, scored PASS as at 1 Dec 2026, entered under Barry go t4590s22722 (GO-0873 / AS-362). The page shows no printed posting date, so 'by 29 Nov' rests on the 27 Nov 2026 19:50 CST desk read.
+Test definition: score companion of RBT2-REGISTRY-30D, scored PASS as at 1 Dec 2026, entered. The page shows no printed posting date, so 'by 29 Nov' rests on the 27 Nov 2026 19:50 CST desk read.
 
 ## Source 1
 - Row ID: RBT2-REGISTRY-30D-SCORED-20261201

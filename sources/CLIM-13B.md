@@ -31,7 +31,7 @@ Claim tested (row wording, verbatim): PASS: government reporting for 2026-27 to 
 - Read date: 2026-11-15 10:43 CST
 - Read by: desk; saved official page text /workspace/sovereign-realism/_primary/intake-20261115/pmo-tropical-forests-20261115.txt
 - Wayback snapshot URL: https://web.archive.org/web/20261115065138/https://www.pm.gc.ca/en/news/news-releases/2026/11/15/prime-minister-carney-announces-canadas-landmark-contribution-protect
-- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at intake 10:44 CST and again at this note 10:59 CST (HTTP 200, capture Sun, 15 Nov 2026 06:51:38 GMT, Wayback capture 20261115065138 of the original). Same release also reads "an initial contribution of up to $560 million over four years to the Tropical Forest Forever Facility (TFFF)". The saved page text uses a non-breaking space between 560 and million and between 13 and billion, and a curly apostrophe in Canada's; those are written here as a normal space and a straight apostrophe (house style). Recorded as a dated note only, because "up to" is a ceiling. Nothing scored. Barry go t3543u.
+- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at intake 10:44 CST and again at this note 10:59 CST (HTTP 200, capture Sun, 15 Nov 2026 06:51:38 GMT, Wayback capture 20261115065138 of the original). Same release also reads "an initial contribution of up to $560 million over four years to the Tropical Forest Forever Facility (TFFF)". The saved page text uses a non-breaking space between 560 and million and between 13 and billion, and a curly apostrophe in Canada's; those are written here as a normal space and a straight apostrophe (house style). Recorded as a dated note only, because "up to" is a ceiling. Nothing scored.
 
 ## Leads (not sources)
 - none

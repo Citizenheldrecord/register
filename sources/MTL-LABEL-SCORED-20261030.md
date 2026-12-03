@@ -16,7 +16,7 @@ Claim tested (row wording, verbatim): PASS (desk thesis holds): the final Montre
 - Read date: 2026-10-30
 - Read by: desk fact check (drafts/FACTCHECK-montreal-2026-10-30.md, ~9:05 PM CST, verdict GO, PASS confirmed); re-read by the upload run 30 Oct 2026 ~9:15 PM CST (HTTP 200; full text contains no "associate" and no exclusions list)
 - Wayback snapshot URL: not checked
-- Notes: saved copy in the desk repo at _primary/pmo-ca-eu-joint-statement-2026-10-30-2115CST.html. Per the fact check, the pm.gc.ca backgrounder and news release of 30 Oct 2026 have no exclusions list either. Second fact (AS-176, Barry t2524u/t2525u): the Prime Minister's same-day X post kept the label: https://x.com/MarkJCarney/status/2116226402768867565 (created 2026-10-30T17:51:06Z = 11:51 AM CST): "qui fera du Canada le premier membre associé de l'Union européenne". PASS is recorded as fact.
+- Notes: saved copy in the desk repo at _primary/pmo-ca-eu-joint-statement-2026-10-30-2115CST.html. Per the fact check, the pm.gc.ca backgrounder and news release of 30 Oct 2026 have no exclusions list either. Second fact (AS-176): the Prime Minister's same-day X post kept the label: https://x.com/MarkJCarney/status/2116226402768867565 (created 2026-10-30T17:51:06Z = 11:51 AM CST): "qui fera du Canada le premier membre associé de l'Union européenne". PASS is recorded as fact.
 
 ## Leads (not sources)
 - none

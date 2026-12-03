@@ -17,7 +17,7 @@ Test definition: follow-up row for QC-OATH-OPEN-20261201, entered as drafted in 
 - Read date: 2026-11-30 18:14 CST
 - Read by: desk; saved PDF /workspace/sovereign-realism/_primary/qc-oath-appeal-20261130/weitzman-2026-11-30.pdf (HTTP 200, 156482 bytes, sha256 8fc2ef64431bcee305963e615c2a0468a40e29cab09c15cfb85c9e30d44a17b4) and extracted text /workspace/sovereign-realism/_primary/qc-oath-appeal-20261130/weitzman-2026-11-30.txt (pdftotext -layout, sha256 700e57b69dbd192a4ee088a3fd88d6549cafc6de18040a2cf9c9a70803c61ea4). The same PDF was also read earlier the same evening during the draft pass.
 - Wayback snapshot URL: https://web.archive.org/web/20261201001653/https://www.courthousenews.com/wp-content/uploads/2026/11/Oath-to-King-leave-of-appeal-ruling-Quebec.pdf
-- Notes: the PDF line uses a typographic apostrophe in "l'affaire", and the accents on "rôle" and "à". House style for this record uses straight quotes and transcribes the line in straight characters, as the parent QC-OATH sources record does. Paragraphs [19] and [20] grant leave to appeal the 23 November 2026 Demers judgment; paragraph [21] suspends the stay notwithstanding appeal. ARCHIVE LINK OPENED 2026-11-30 18:16 CST: https://web.archive.org/web/20261201001653/https://www.courthousenews.com/wp-content/uploads/2026/11/Oath-to-King-leave-of-appeal-ruling-Quebec.pdf (HTTP 200, application/pdf, 156482 bytes, same length as the desk copy). A SOQUIJ or CanLII copy was not located on 30 Nov 2026. Barry go t4586s22658.
+- Notes: the PDF line uses a typographic apostrophe in "l'affaire", and the accents on "rôle" and "à". House style for this record uses straight quotes and transcribes the line in straight characters, as the parent QC-OATH sources record does. Paragraphs [19] and [20] grant leave to appeal the 23 November 2026 Demers judgment; paragraph [21] suspends the stay notwithstanding appeal. ARCHIVE LINK OPENED 2026-11-30 18:16 CST: https://web.archive.org/web/20261201001653/https://www.courthousenews.com/wp-content/uploads/2026/11/Oath-to-King-leave-of-appeal-ruling-Quebec.pdf (HTTP 200, application/pdf, 156482 bytes, same length as the desk copy). A SOQUIJ or CanLII copy was not located on 30 Nov 2026.
 
 ## Source 2
 - Row ID: QC-OATH-APPEAL-20270111
@@ -37,4 +37,4 @@ Test definition: follow-up row for QC-OATH-OPEN-20261201, entered as drafted in 
 - none
 
 ## Desk action
-Entered QC-OATH-APPEAL-20270111 on 2026-11-30 under Barry go t4586s22658 (AS-357). SCORE-QC-OATH-APPEAL-20270111 (FIRE AT 2027-02-08 21:05 CST) and DRAFT-SCORE-QC-OATH-APPEAL-20270111 (FIRE AT 2027-02-07 21:05 CST) booked. Does not re-score or edit QC-OATH-OPEN-20261201.
+Entered QC-OATH-APPEAL-20270111 on 2026-11-30. SCORE-QC-OATH-APPEAL-20270111 (FIRE AT 2027-02-08 21:05 CST) and DRAFT-SCORE-QC-OATH-APPEAL-20270111 (FIRE AT 2027-02-07 21:05 CST) booked. Does not re-score or edit QC-OATH-OPEN-20261201.

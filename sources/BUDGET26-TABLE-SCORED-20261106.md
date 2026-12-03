@@ -36,4 +36,4 @@ Claim tested (row wording, verbatim): PASS: Budget 2026 is tabled in the House o
 - Full PDF: https://budget.canada.ca/2026/report-rapport/pdf/budget-2026.pdf (read 2026-11-06 05:18 CST; archived https://web.archive.org/web/20261106112105/https://budget.canada.ca/2026/report-rapport/pdf/budget-2026.pdf)
 
 ## Desk action
-None. Scored PASS on Barry go t3053u.
+None. Scored PASS.

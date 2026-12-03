@@ -36,4 +36,4 @@ Claim tested (row wording, verbatim): PASS: Budget 2026, tabled 5 Nov 2026, publ
 - Full PDF: https://budget.canada.ca/2026/report-rapport/pdf/budget-2026.pdf (read 2026-11-06 05:18 CST; archived https://web.archive.org/web/20261106112105/https://budget.canada.ca/2026/report-rapport/pdf/budget-2026.pdf)
 
 ## Desk action
-None. Scored FAILED (blocking layer: political choice) on Barry go t3053u. Fields: sources/failed/CROWN-LOAN-TABLE-SCORED-20261106.md.
+None. Scored FAILED (blocking layer: political choice). Fields: sources/failed/CROWN-LOAN-TABLE-SCORED-20261106.md.

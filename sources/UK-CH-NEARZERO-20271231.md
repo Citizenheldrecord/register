@@ -17,7 +17,7 @@ Test definition: desk test from The Channel Ledger: Returns, Capacity, and Sover
 - Read date: 2026-11-23 05:59 CST (live re-fetch); archive opened 2026-11-23 05:58 CST
 - Read by: desk; saved page HTML at /workspace/sovereign-realism/sources/uk-ch-nearzero-20261123/ho-small-boats.html (sha256 ec6319d70390a67158fbd0715132a87b84cca6ce00c450cacf6b0cd100bc3c00); saved Wayback page at /workspace/sovereign-realism/sources/uk-ch-nearzero-20261123/ho-small-boats-wb-20261123115725.html (sha256 f8e680711cd0b7592941047886a7eecc4004dbc5c1c6cb3c7f60addcef32a428).
 - Wayback snapshot URL: https://web.archive.org/web/20261123115725/https://www.gov.uk/government/publications/migrants-detected-crossing-the-english-channel-in-small-boats
-- Notes: tools/check_archive_link.py ARCHIVE LINK OPENED at 2026-11-23 05:58 CST (HTTP 200, capture 05:57:25 CST 23 Nov (Mon, 23 Nov 2026 11:57:25 GMT) [source-time] of the original). The quoted sentence is on the live page and on the Wayback page (both checked 2026-11-23). The same page hosts the SB_01 time series ODS ("Migrants detected crossing the English Channel in small boats"). Barry go 23 Nov 2026. t2909u.
+- Notes: tools/check_archive_link.py ARCHIVE LINK OPENED at 2026-11-23 05:58 CST (HTTP 200, capture 05:57:25 CST 23 Nov (Mon, 23 Nov 2026 11:57:25 GMT) [source-time] of the original). The quoted sentence is on the live page and on the Wayback page (both checked 2026-11-23). The same page hosts the SB_01 time series ODS ("Migrants detected crossing the English Channel in small boats"). t2909u.
 
 ## Source 2
 - Row ID: UK-CH-NEARZERO-20271231

@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 28 Feb 2027 the Government of BC publishes terms of reference and a named reviewer for the independent review of the province's finances, on a gov.bc.ca page or a BC Gov News release. FAILED: anything less by that date.
-Test definition: entered from drafts PROPOSED-bc-finance-review-row-2026-10-27.md, per T-061, on Barry go t3926u (GO-0686, AS-263). Date basis: DESK-SET, 28 Feb 2027, desk arithmetic on swearing-in 20 Nov 2026 plus 100 days; not a date printed by the government. The platform pledge is "immediately"; the 100-day window is the desk test. Display group also_watched (desk-set date). Linked report row BC-FIN-REVIEW-REPORT is held until a first-budget date is announced (same go).
+Test definition: entered from drafts PROPOSED-bc-finance-review-row-2026-10-27.md, per T-061,. Date basis: DESK-SET, 28 Feb 2027, desk arithmetic on swearing-in 20 Nov 2026 plus 100 days; not a date printed by the government. The platform pledge is "immediately"; the 100-day window is the desk test. Display group also_watched (desk-set date). Linked report row BC-FIN-REVIEW-REPORT is held until a first-budget date is announced (same go).
 
 ## Source 1
 - Row ID: BC-FIN-REVIEW
@@ -17,7 +17,7 @@ Test definition: entered from drafts PROPOSED-bc-finance-review-row-2026-10-27.m
 - Read date: 2026-11-21 10:51 CST
 - Read by: desk; saved page text /workspace/sovereign-realism/_primary/intake-20261121/bcc-platform.txt (from bcc-platform.pdf). The source prints a curly apostrophe in "government's"; the desk line uses a straight apostrophe (R4.6).
 - Wayback snapshot URL: https://web.archive.org/web/20261113161458/https://conservativebc.ca/wp-content/uploads/2026/10/20261016_BCC_Platform2026_8-5x11-Draft-18_compressed.pdf
-- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 2026-11-21 11:11 CST (HTTP 200, capture Fri, 13 Nov 2026 16:14:58 GMT, Wayback capture 20261113161458 of the original). The quoted sentence is on the saved platform text (whitespace collapsed across line wraps). Barry go t3926u.
+- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 2026-11-21 11:11 CST (HTTP 200, capture Fri, 13 Nov 2026 16:14:58 GMT, Wayback capture 20261113161458 of the original). The quoted sentence is on the saved platform text (whitespace collapsed across line wraps).
 
 ## Source 2
 - Row ID: BC-FIN-REVIEW
@@ -39,7 +39,7 @@ Test definition: entered from drafts PROPOSED-bc-finance-review-row-2026-10-27.m
 ## Desk action
 - Scored once on its scoring date, 28 Feb 2027, by job SCORE-BC-FIN-REVIEW (companion DRAFT-SCORE-BC-FIN-REVIEW).
 
-## Source (append, 2026-11-25 07:50 CST, Barry go t4161u)
+## Source (append, 2026-11-25 07:50 CST)
 - Row ID: BC-FIN-REVIEW
 - Claim tested: the 24 Nov 2026 mandate letter restates the independent panel; it does not name a reviewer or set terms of reference (evidence note only; test unchanged)
 - Exact supporting line (verbatim, straight quotes): "Immediately appoint an independent panel to review the Province's true fiscal position and report its findings publicly."
@@ -49,7 +49,7 @@ Test definition: entered from drafts PROPOSED-bc-finance-review-row-2026-10-27.m
 - Source type: government mandate letter (Premier to the Minister of Finance)
 - Document date: 2026-11-24
 - Read date: 2026-11-25 07:50 CST
-- Read by: desk (executor, Barry go t4161u / GO-0780), HTTP 200, 204754 bytes, sha256 d0ca6736fb034cf627ede6f63e45c9d63c02c52c2ad8d00a0efbae1353df5ff8; Last-Modified 18:32 CST 24 Nov (Wed, 25 Nov 2026 00:32:48 GMT) [source-time]
+- Read by: desk (executor), HTTP 200, 204754 bytes, sha256 d0ca6736fb034cf627ede6f63e45c9d63c02c52c2ad8d00a0efbae1353df5ff8; Last-Modified 18:32 CST 24 Nov (Wed, 25 Nov 2026 00:32:48 GMT) [source-time]
 - Saved capture: /workspace/sovereign-realism/_primary/t4161u/mandate_letter_peter_milobar.pdf
 - Saved page text: /workspace/sovereign-realism/_primary/t4161u/mandate_letter_peter_milobar.txt
 - Wayback snapshot URL: https://web.archive.org/web/20261125135144/https://www2.gov.bc.ca/assets/gov/government/ministries-organizations/premier-cabinet-mlas/minister-letter/mandate_letter_peter_milobar.pdf

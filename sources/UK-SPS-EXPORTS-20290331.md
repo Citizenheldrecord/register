@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 31 Mar 2029 the latest ONS release of series SHEP (dataset MRET), "Trade in Goods: Food & live animals (0): EU: Exports: BOP: CVM: SA", shows the annual 2028 value above the annual 2027 value. FAILED: the 2028 annual value is not above 2027, or no 2028 annual value has been published by that date. Series URL: https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/timeseries/shep/mret (desk read 21 Nov 2026; release date 12 November 2026). This is an interim test of the SPS agrifood-export recovery; the modelled 2040 figure cannot be scored by a near date. The agreement applies from 1 March 2028 subject to UK and EU procedures.
-Test definition: interim desk test of the SPS agrifood-export recovery (the modelled 2040 figure cannot be scored by a near date). Barry go t3905u (GO-0679), extending card go t3904s19062 (GO-0678), 21 Nov 2026. Section WATCH (outside files; Canada not named). Date basis DESK-SET.
+Test definition: interim desk test of the SPS agrifood-export recovery (the modelled 2040 figure cannot be scored by a near date). Barry go t3905u, extending card go t3904s19062, 21 Nov 2026. Section WATCH (outside files; Canada not named). Date basis DESK-SET.
 
 ## Source 1
 - Row ID: UK-SPS-EXPORTS-20290331

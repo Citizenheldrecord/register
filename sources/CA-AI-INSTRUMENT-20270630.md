@@ -4,7 +4,7 @@ Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 The two primaries below are HYPE exhibits (process language and an explore line), not a pass. The Status line uses the sources-gate vocabulary.
 Claim tested (row wording, verbatim): PASS: by 30 Jun 2027 the Prime Minister's Office, Global Affairs Canada or ISED publishes a text that establishes a Technology Stability Board or equivalent international AI body involving Canada, naming its members, its mandate and an exclusions page that states what dual-use, data and surveillance cooperation it does not cover. FAILED: no such text by 30 Jun 2027; a readout, a joint statement of intent or a "committed to explore" line does not count.
-Test definition: entered exactly as drafted in itchy/PROPOSED-fixes-corridor-test-power-the-race-2026-12-01.md T1 and drafts/DRAFT-ROW-CA-AI-INSTRUMENT-20270630-2026-12-02.md under Barry go t4640u (GO-0895 / AS-380), exact text "Yes". No follows_id. Owner: Prime Minister (PMO) / Global Affairs Canada / ISED. Scoring date 30 Jun 2027 is DESK-SET. A readout or a "committed to explore" line does not pass.
+Test definition: entered exactly as drafted in itchy/PROPOSED-fixes-corridor-test-power-the-race-2026-12-01.md T1 and drafts/DRAFT-ROW-CA-AI-INSTRUMENT-20270630-2026-12-02.md, exact text "Yes". No follows_id. Owner: Prime Minister (PMO) / Global Affairs Canada / ISED. Scoring date 30 Jun 2027 is DESK-SET. A readout or a "committed to explore" line does not pass.
 
 ## Source 1
 - Row ID: CA-AI-INSTRUMENT-20270630
@@ -34,4 +34,4 @@ Test definition: entered exactly as drafted in itchy/PROPOSED-fixes-corridor-tes
 - Politico, 18 November 2026, reported that Carney raised a Technology Stability Board with Xi. That report is context for the essay, not a pass primary for this row.
 
 ## Desk action
-Entered CA-AI-INSTRUMENT-20270630 on 2026-12-02 under Barry go t4640u (GO-0895 / AS-380), exact text "Yes". SCORE-CA-AI-INSTRUMENT-20270630 (FIRE AT 2027-06-30 21:05 CST) and DRAFT-SCORE-CA-AI-INSTRUMENT-20270630 (FIRE AT 2027-06-29 21:05 CST) booked. Staged for the next register upload after the corridor essay publish, with the CSIS source-pointer note (AS-381) under t4639u. Not uploaded under this go.
+Entered CA-AI-INSTRUMENT-20270630 on 2026-12-02, exact text "Yes". SCORE-CA-AI-INSTRUMENT-20270630 (FIRE AT 2027-06-30 21:05 CST) and DRAFT-SCORE-CA-AI-INSTRUMENT-20270630 (FIRE AT 2027-06-29 21:05 CST) booked. Staged for the next register upload after the corridor essay publish, with the CSIS source-pointer note under t4639u. Not uploaded under this go.

@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 31 Dec 2026 the Government of Canada or the RCMP publishes the full text of the 16 January 2026 Memorandum of Understanding on Cooperation in Combating Crimes Between the Royal Canadian Mounted Police and the Ministry of Public Security of the People's Republic of China, and names the accountable office. FAILED: the text is still unpublished on that date. HYPE exhibit: Joint statement of the Canada-China Leaders' Meeting, 16 Jan 2026. Under the heading "During the visit, the two sides signed the following cooperation documents:" the list includes "Memorandum of Understanding on Cooperation in Combating Crimes Between the Royal Canadian Mounted Police and the Ministry of Public Security of the People's Republic of China." https://www.pm.gc.ca/en/news/statements/2026/01/16/joint-statement-canada-china-leaders-meeting
-Test definition: entered exactly as drafted in drafts/DRAFT-ROW-CN-PS-MOU-PUB-2026-12-01.md under Barry go t4609s22896 (GO-0887 / AS-375). No follows_id. Owner: Minister of Public Safety; RCMP Commissioner. Scoring date 31 Dec 2026 is desk-set (as proposed 10 Nov 2026; the joint statement prints no publication date for the full text). This row does not score any other China or Public Safety row.
+Test definition: entered exactly as drafted in drafts/DRAFT-ROW-CN-PS-MOU-PUB-2026-12-01.md. No follows_id. Owner: Minister of Public Safety; RCMP Commissioner. Scoring date 31 Dec 2026 is desk-set (as proposed 10 Nov 2026; the joint statement prints no publication date for the full text). This row does not score any other China or Public Safety row.
 
 ## Source 1
 - Row ID: CN-PS-MOU-PUB
@@ -37,4 +37,4 @@ Test definition: entered exactly as drafted in drafts/DRAFT-ROW-CN-PS-MOU-PUB-20
 - https://globalnews.ca/news/11857931/rcmp-china-policing-agreement-release/ (Global News, 21 May 2026; press quote of an RCMP spokesperson; not a primary)
 
 ## Desk action
-Entered CN-PS-MOU-PUB on 2026-12-01 under Barry go t4609s22896 (GO-0887 / AS-375), exactly as drafted. SCORE-CN-PS-MOU-PUB (FIRE AT 2026-12-31 21:05 CST) and DRAFT-SCORE-CN-PS-MOU-PUB (FIRE AT 2026-12-30 21:05 CST) booked. Staged with CN-LIAISON-CA as job REGISTER-UPLOAD-2026-12-01f-CN-PS-MOU-LIAISON. Not uploaded.
+Entered CN-PS-MOU-PUB on 2026-12-01, exactly as drafted. SCORE-CN-PS-MOU-PUB (FIRE AT 2026-12-31 21:05 CST) and DRAFT-SCORE-CN-PS-MOU-PUB (FIRE AT 2026-12-30 21:05 CST) booked. Staged with CN-LIAISON-CA as job REGISTER-UPLOAD-2026-12-01f-CN-PS-MOU-LIAISON. Not uploaded.

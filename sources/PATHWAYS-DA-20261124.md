@@ -17,7 +17,7 @@ Test definition: entered on Barry go t4012u (22 Nov 2026) as a dated, owned, che
 - Read date: 2026-11-22 18:27 CST
 - Read by: desk; saved page text and HTML at _primary/t4012u-items5-8-20261122-1827/mou.txt and mou.html; Wayback copy opened at 18:32 CST.
 - Wayback snapshot URL: https://web.archive.org/web/20261123003013/https://www.canada.ca/en/privy-council/major-projects-office/projects/other/referred/pathways-plus/memorandum-understanding.html
-- Notes: tools/check_archive_link.py ARCHIVE LINK OPENED at 2026-11-22 18:32 CST (HTTP 200, capture 18:30 CST 22 Nov (Mon, 23 Nov 2026 00:30:13 GMT) [source-time]). The quoted sentence is on the Wayback page (checked 2026-11-22 18:32 CST), as are "All commitments of the Participants are conditional upon the signing of the Definitive Agreements and subject to the terms and conditions of such agreements." and "This MOU will be effective as of July 2, 2026, and will remain valid until the earlier to occur of November 15, 2026, or the mutual agreement of the Participants." Parties named on the same page: Canadian Natural, Cenovus, ConocoPhillips Canada, Imperial and Suncor, with Canada and Alberta. Live page HTTP 200, Last-Modified 10:19 CST 22 Nov (Sun, 22 Nov 2026 16:19:45 GMT) [source-time]. Barry go t4012u.
+- Notes: tools/check_archive_link.py ARCHIVE LINK OPENED at 2026-11-22 18:32 CST (HTTP 200, capture 18:30 CST 22 Nov (Mon, 23 Nov 2026 00:30:13 GMT) [source-time]). The quoted sentence is on the Wayback page (checked 2026-11-22 18:32 CST), as are "All commitments of the Participants are conditional upon the signing of the Definitive Agreements and subject to the terms and conditions of such agreements." and "This MOU will be effective as of July 2, 2026, and will remain valid until the earlier to occur of November 15, 2026, or the mutual agreement of the Participants." Parties named on the same page: Canadian Natural, Cenovus, ConocoPhillips Canada, Imperial and Suncor, with Canada and Alberta. Live page HTTP 200, Last-Modified 10:19 CST 22 Nov (Sun, 22 Nov 2026 16:19:45 GMT) [source-time].
 
 ## Source 2
 - Row ID: PATHWAYS-DA-20261124
@@ -31,7 +31,7 @@ Test definition: entered on Barry go t4012u (22 Nov 2026) as a dated, owned, che
 - Read date: 2026-11-22 18:27 CST
 - Read by: desk; saved page text and HTML at _primary/t4012u-items5-8-20261122-1827/mou-news.txt and mou-news.html; Wayback copy opened at 18:32 CST.
 - Wayback snapshot URL: https://web.archive.org/web/20261123003031/https://www.canada.ca/en/one-canadian-economy/news/2026/07/advancing-emissions-reductions-and-expanded-export-capacity-the-trilateral-memorandum-of-understanding-between-canada-alberta-and-the-oil-sands-all.html
-- Notes: ARCHIVE LINK OPENED at 2026-11-22 18:32 CST (HTTP 200, capture 18:30 CST 22 Nov (Mon, 23 Nov 2026 00:30:31 GMT) [source-time]). The quoted phrase is on the Wayback page. Barry go t4012u.
+- Notes: ARCHIVE LINK OPENED at 2026-11-22 18:32 CST (HTTP 200, capture 18:30 CST 22 Nov (Mon, 23 Nov 2026 00:30:31 GMT) [source-time]). The quoted phrase is on the Wayback page.
 
 ## Leads (not sources)
 - Press (National Observer, 16-17 Nov) saying the deadline passed and talks continue is a lead, not a primary, and is not used to score or to assert an official miss-statement.
@@ -39,4 +39,4 @@ Test definition: entered on Barry go t4012u (22 Nov 2026) as a dated, owned, che
 - Company newsrooms: Imperial Oil and Suncor news listing pages returned HTTP 403 or a script challenge on this box; CNRL and Cenovus listing pages did not yield readable article text. Those pages are unverifiable on this read and are not cited as proof of absence.
 
 ## Desk action
-- Outcome pending. Score on 24 Nov 2026 against canada.ca, alberta.ca, oilsandsalliance.ca (or pathwaysalliance.ca) and any readable named-party own-domain announcement of signed Definitive Agreements or a dated MoU extension. The 22 Nov 2026 re-read found none on the official pages that opened. Staged only; upload held for STOP lift (t4012u).
+- Outcome pending. Score on 24 Nov 2026 against canada.ca, alberta.ca, oilsandsalliance.ca (or pathwaysalliance.ca) and any readable named-party own-domain announcement of signed Definitive Agreements or a dated MoU extension. The 22 Nov 2026 re-read found none on the official pages that opened. Staged only; upload held for STOP lift.

@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: on the scoring date, Schedule 7 of the Consolidated List of Remission on U.S. Surtaxes still shows these tariff lines with these expiry dates: "December 1, 2026" for 8716.39.10, 8716.39.20, 8716.39.30 and 8716.39.90, and "February 1, 2027" for 4810.92.00, 7605.29.00 and the twelve 7604/7608 lines (7604.10.00.30, 7604.10.00.40, 7604.21.00.10, 7604.21.00.90, 7604.29.00.11, 7604.29.00.19, 7604.29.00.21, 7604.29.00.29, 7604.29.00.30, 7608.10.00.10, 7608.10.00.90, 7608.20.00.00). Those goods also have no section 3 horizontal relief on or after their printed date, and the order as gazetted (Canada Gazette Part II or Justice Laws) keeps the "before July 1, 2028" window. FAILED: a date moves, a line drops off the schedule, relief continues past its date, or the 2028 window moves.
-Test definition: Forward publication test accepted by Barry answering t3270s15876, 10 Nov 2026. Scoring date 1 Feb 2027 is printed on Schedule 7 as "February 1, 2027". A calendar check on 1 Dec 2026 covers the four 8716.39 lines. The 2028 limb rests on Finance's "until June 30, 2028" and CBSA's "before July 1, 2028" until the amending order is gazetted (next regular Canada Gazette Part II issue 18 Nov 2026). Justice Laws still reads "before July 1, 2027" (current to 2026-10-19). Both figures are shown per the desk two-source rule (t2788u).
+Test definition: Forward publication test accepted by Barry answering t3270s15876, 10 Nov 2026. Scoring date 1 Feb 2027 is printed on Schedule 7 as "February 1, 2027". A calendar check on 1 Dec 2026 covers the four 8716.39 lines. The 2028 limb rests on Finance's "until June 30, 2028" and CBSA's "before July 1, 2028" until the amending order is gazetted (next regular Canada Gazette Part II issue 18 Nov 2026). Justice Laws still reads "before July 1, 2027" (current to 2026-10-19). Both figures are shown per the desk two-source rule.
 
 ## Source 1
 - Row ID: US-REMIT-HZ-2027
@@ -96,7 +96,7 @@ Check the 8716.39 lines on 1 Dec 2026. Score on 1 Feb 2027 from Schedule 7 and f
 - Read date: 2026-11-23 09:24 CST (HTTP 200; official page text saved 09:24 CST)
 - Read by: desk; saved official page text /workspace/sovereign-realism/_primary/gazette-sor-2026-235-20261123/sor-dors235-eng.txt; HTML /workspace/sovereign-realism/_primary/gazette-sor-2026-235-20261123/sor-dors235-eng.html.
 - Wayback snapshot URL: https://web.archive.org/web/20261123152648/https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors235-eng.html
-- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 09:27 CST 23 Nov 2026 (HTTP 200, capture 09:26:48 CST 23 Nov (Mon, 23 Nov 2026 15:26:48 GMT) [source-time] of the original). Snapshot taken this run (timestamp 20261123152648); not invented. Justice Laws and Schedule 7 were not re-read for this source. Nothing is scored by this addition. Barry go t4058s19997 / GO-0749.
+- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 09:27 CST 23 Nov 2026 (HTTP 200, capture 09:26:48 CST 23 Nov (Mon, 23 Nov 2026 15:26:48 GMT) [source-time] of the original). Snapshot taken this run (timestamp 20261123152648); not invented. Justice Laws and Schedule 7 were not re-read for this source. Nothing is scored by this addition.
 
 ## Source 8 (live consolidation re-read, appended 3 Dec 2026; append only)
 - Row ID: US-REMIT-HZ-2027

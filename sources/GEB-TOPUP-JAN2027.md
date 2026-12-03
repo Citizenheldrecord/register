@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 31 Jan 2027 Bill C-42 (or a successor Act carrying the same January 2027 payment) has royal assent, shown by LEGISinfo or Justice Laws, AND a Canada Revenue Agency or Department of Finance primary states the additional Canada Groceries and Essentials Benefit payment for January 2027 was issued in January 2027. FAILED: either part missing on 31 Jan 2027. If the month is changed by amendment, the row scores on what is enacted and the change is recorded.
-Test definition: entered as drafted in reports/CANDIDATES.md (INTAKE-2026-11-19, desk commit 530a40e9) on Barry go t3775s18403 bound to parent t3775u, 19 Nov 2026 (GO-0646, AS-246). Date basis: GOVERNMENT, scoring date 31 Jan 2027. Display group government_promise.
+Test definition: entered as drafted in reports/CANDIDATES.md (INTAKE-2026-11-19, desk commit 530a40e9) on Barry go t3775s18403 bound to parent t3775u, 19 Nov 2026. Date basis: GOVERNMENT, scoring date 31 Jan 2027. Display group government_promise.
 
 ## Source 1
 - Row ID: GEB-TOPUP-JAN2027

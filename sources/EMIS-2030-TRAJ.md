@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending (the premise is the baseline: CESD 2026 report, Source 1, full primary block)
 Claim tested (row wording, verbatim): see test cell of local/PENDING-rows-emis-2026-10-30.csv (PASS if the next official ECCC projection shows a 2030 cut of at least 40 per cent below 2005).
-Test definition: SCORING_CALENDAR.md, Barry go 30 Oct 2026 8:17 AM CST (t2460u), from JOIN-tariffs-at-home-discounts-for-beijing-2026-10-30.md.
+Test definition: SCORING_CALENDAR.md, Barry go 30 Oct 2026 8:17 AM CST, from JOIN-tariffs-at-home-discounts-for-beijing-2026-10-30.md.
 
 ## Source 1
 - Row ID: EMIS-2030-TRAJ

@@ -17,7 +17,7 @@ Test definition: Desk-arithmetic signature watch accepted by Barry (go t3490s169
 - Read date: 2026-11-14 10:28 CST
 - Read by: desk; saved official page text /workspace/sovereign-realism/_primary/intake-20261114/pmo-fta-conclude-20261114.txt (also _primary/pmo-fta-2026-11-14/pmo-release-concludes-negotiations.md, earlier same-day capture).
 - Wayback snapshot URL: https://web.archive.org/web/20261114130438/https://www.pm.gc.ca/en/news/news-releases/2026/11/14/canada-concludes-negotiations-two-new-free-trade-agreements
-- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at intake 10:35 CST and again at entry 11:04 CST (HTTP 200, capture Sat, 14 Nov 2026 13:04:38 GMT, Wayback capture 20261114130438 of the original). Same sentence is in the saved intake text and in the earlier same-day capture. Display group also_watched (desk-set date). Barry go t3490s16948.
+- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at intake 10:35 CST and again at entry 11:04 CST (HTTP 200, capture Sat, 14 Nov 2026 13:04:38 GMT, Wayback capture 20261114130438 of the original). Same sentence is in the saved intake text and in the earlier same-day capture. Display group also_watched (desk-set date).
 
 ## Leads (not sources)
 - PMO readout of the same day prints the same aim ("Both countries are now working toward the agreement's signature in 2027", saved _primary/intake-20261114/pmo-marcos-readout-20261114.txt). The page uses a curly apostrophe. Not used as the scoring primary.

@@ -17,7 +17,7 @@ Test definition: follow-on to GX-AGINT, entered on Barry go t4017u / GO-0720 (23
 - Read date: 2026-11-23 03:14 CST
 - Read by: desk; saved page HTML at /workspace/sovereign-realism/_primary/gx-agint-scc42200-20261123-0311/scc-42200.html (HTTP 200, 217785 bytes, sha256 0e9487c9506af13d7fcefd5cbca9e06e9091a9379a4ef6127bd2fa17f1d3fb2e). The same bytes were re-read 2026-11-23 10:49 CST at _primary/gx-print-scc42200-20261123/scc42200.html.
 - Wayback snapshot URL: https://web.archive.org/web/20261123003109/https://www.scc-csc.ca/cases-dossiers/search-recherche/42200/
-- Notes: On the same proceedings table, Ontario's latest filing by the Attorney General of Ontario is "2026-09-14 | Motion for leave to intervene, (Book Form), Completed on: 2026-09-15, (Printed version due on 2026-09-21) | Attorney General of Ontario". No Intervener's factum line for Ontario was present. Ontario remains an active intervener on the party list. The 14 Sep 2026 motion is not this row's test filing. ARCHIVE LINK OPENED on later reads of the same capture. Barry go t4017u / GO-0720.
+- Notes: On the same proceedings table, Ontario's latest filing by the Attorney General of Ontario is "2026-09-14 | Motion for leave to intervene, (Book Form), Completed on: 2026-09-15, (Printed version due on 2026-09-21) | Attorney General of Ontario". No Intervener's factum line for Ontario was present. Ontario remains an active intervener on the party list. The 14 Sep 2026 motion is not this row's test filing. ARCHIVE LINK OPENED on later reads of the same capture.
 
 ## Leads (not sources)
 - none

@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 31 Mar 2027 the PMO, the Privy Council Office, the Ethics Commissioner or Brookfield publishes a comprehensive list of the Brookfield-related entities against which the Prime Minister's ethics screen is administered, beyond the public Annex A (about 103 entities, against more than 2,000 businesses per Brookfield's chief operating officer at the Commons ethics committee, 24 Nov 2025). FAILED: no such list by that date
-Test definition: SCORING_CALENDAR.md, Barry go 28 Oct 2026 7:22 PM CST (t2323u), from SIT-not-a-finished-register-2026-10-28.md. DESK-SET date; no government promise of the outcome, the premise is the published baseline below.
+Test definition: SCORING_CALENDAR.md, Barry go 28 Oct 2026 7:22 PM CST, from SIT-not-a-finished-register-2026-10-28.md. DESK-SET date; no government promise of the outcome, the premise is the published baseline below.
 
 ## Source 1
 - Row ID: ETH-LIST

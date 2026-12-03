@@ -3,7 +3,7 @@
 Status: SOURCED
 Claim coverage: full
 Claim tested (row wording, verbatim): If Option 1 (remain) wins: no Government of Alberta step toward a further separation vote by 28 Nov. Recorded, not scored PASS or FAILED: conditional on the 19 Oct result; once known it is either scored here as PASS or FAILED or entered as not triggered.
-Test definition: score companion of AB-REMAIN-CLOSE, scored PASS as at 28 Nov 2026 on a fresh read (07:22 to 07:24 CST), staged 28 Nov 2026 under Barry typed go t4374u (GO-0821 / AS-327) and shipped under t4422u. PASS here means only that no Government of Alberta step toward a further separation vote was found by 28 Nov 2026; the register takes no side.
+Test definition: score companion of AB-REMAIN-CLOSE, scored PASS as at 28 Nov 2026 on a fresh read (07:22 to 07:24 CST), staged 28 Nov 2026 under Barry typed go t4374u and shipped under t4422u. PASS here means only that no Government of Alberta step toward a further separation vote was found by 28 Nov 2026; the register takes no side.
 
 ## Source 1
 - Row ID: AB-REMAIN-CLOSE-SCORED-20261128

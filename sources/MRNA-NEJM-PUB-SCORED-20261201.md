@@ -3,7 +3,7 @@
 Status: SOURCED
 Claim coverage: full
 Claim tested (row wording, verbatim): PASS: The New England Journal of Medicine publishes online the peer-reviewed paper reporting the INTerpath-001 trial of intismeran autogene plus pembrolizumab (or the paper named as the ESMO 2026 LBA1 companion) by 30 Nov 2026. FAILED: no such NEJM paper online by that date
-Test definition: score companion of MRNA-NEJM-PUB, scored PASS as at 1 Dec 2026, entered under Barry go t4589s22712 (GO-0872 / AS-361). The original LIVE row stays; its scoring date remains 30 Nov 2026.
+Test definition: score companion of MRNA-NEJM-PUB, scored PASS as at 1 Dec 2026, entered. The original LIVE row stays; its scoring date remains 30 Nov 2026.
 
 ## Source 1
 - Row ID: MRNA-NEJM-PUB-SCORED-20261201

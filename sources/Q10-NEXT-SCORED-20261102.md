@@ -16,7 +16,7 @@ Claim tested (row wording, verbatim): PASS: by Mon 2 Nov 2026, the Government of
 - Read date: 2026-11-02
 - Read by: desk, 2 Nov 2026 21:20 CST
 - Wayback snapshot URL: not checked
-- Notes: FLAG (Barry go t2778u): closure is a political statement tied to the Premier's tenure, not a filed instrument; no separately dated next step.
+- Notes: FLAG: closure is a political statement tied to the Premier's tenure, not a filed instrument; no separately dated next step.
 
 ## Leads (not sources)
 - Official Q10 result: Elections Alberta, https://www.elections.ab.ca/resources/media/news-releases/2026-10-29-2/ (returns 200 on 2 Nov 2026; page text not machine-readable at read time)

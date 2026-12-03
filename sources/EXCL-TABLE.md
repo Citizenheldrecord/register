@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): see test cell of EXCL-TABLE in data/entries.csv.
-Test definition: SCORING_CALENDAR.md EXCL-TABLE (desk); essay "The Exclusions Page Test" (live 31 Oct 2026 2:40 PM CST); Barry go 31 Oct 2026 2:41 PM CST (t2654u). Scoring date DESK-SET (test set by the desk).
+Test definition: SCORING_CALENDAR.md EXCL-TABLE (desk); essay "The Exclusions Page Test" (live 31 Oct 2026 2:40 PM CST). Scoring date DESK-SET (test set by the desk).
 
 ## Source 1 (premise)
 - Row ID: EXCL-TABLE

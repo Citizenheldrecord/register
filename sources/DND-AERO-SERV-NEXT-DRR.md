@@ -17,7 +17,7 @@ Test definition: entered on Barry go t4134u (24 Nov 2026 16:18 CST, exact text "
 - Read date: 2026-11-24 16:21 CST
 - Read by: desk; saved page text /workspace/sovereign-realism/_primary/itchy-20261124-aircraft-must-fly/drr-2025-26-webfetch-2026-11-24-1621CST.txt, sha256 2f1815efaf896db5990e0bdc3e3742f1a20e6cd997eb656404129550d487f348 (WebFetch of the official page, HTTP 200). The same Table 2.2 line was also live-read earlier the same day at 16:07 CST.
 - Wayback snapshot URL: https://web.archive.org/web/20261124222530/https://www.canada.ca/en/department-national-defence/corporate/reports-publications/departmental-results-report/drr-2025-26.html
-- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-24 16:26 CST (HTTP 200, capture 16:25 CST 24 Nov (Tue, 24 Nov 2026 22:25:30 GMT) [source-time]). Footnote 3 on the same table: "Current performance remains below the long-term target which was increased in FY 2026-27 to 85% to be achieved by 2036 to align with the Defence Industrial Strategy." The March 2032 / 2036 target dates are not this row's scoring date. Barry go t4134u / t4133s20546, GO-0770, AS-292.
+- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-24 16:26 CST (HTTP 200, capture 16:25 CST 24 Nov (Tue, 24 Nov 2026 22:25:30 GMT) [source-time]). Footnote 3 on the same table: "Current performance remains below the long-term target which was increased in FY 2026-27 to 85% to be achieved by 2036 to align with the Defence Industrial Strategy." The March 2032 / 2036 target dates are not this row's scoring date.
 
 ## Source 2
 - Row ID: DND-AERO-SERV-NEXT-DRR

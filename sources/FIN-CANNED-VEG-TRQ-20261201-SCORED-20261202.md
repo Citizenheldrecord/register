@@ -3,7 +3,7 @@
 Status: SOURCED
 Claim coverage: full
 Claim tested (row wording, verbatim): PASS: by 1 Dec 2026 a Finance Canada, CBSA or Canada Gazette primary shows the canned vegetable TRQ (13,000,000 kg, 50 per cent above-quota tariff) in force. FAILED: not in force by 1 Dec 2026 or the primary gives a later date.
-Test definition: score companion of FIN-CANNED-VEG-TRQ-20261201, scored PASS as at 2 Dec 2026, entered under Barry go, card answer t4654s23201, 2026-12-02 08:03 CST, exact text "Yes, score FIN-CANNED-VEG-TRQ PASS on SOR/2026-238."
+Test definition: score companion of FIN-CANNED-VEG-TRQ-20261201, scored PASS as at 2 Dec 2026, entered, exact text "Yes, score FIN-CANNED-VEG-TRQ PASS on SOR/2026-238."
 
 ## Source 1
 - Row ID: FIN-CANNED-VEG-TRQ-20261201-SCORED-20261202

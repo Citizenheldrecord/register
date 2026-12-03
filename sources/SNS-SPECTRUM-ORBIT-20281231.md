@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 31 December 2028 a primary from Isar Aerospace, Maritime Launch Services, the Department of National Defence or another official government source records the first successful orbital launch of Spectrum from Spaceport Nova Scotia, with published Canadian content or industrial participation metrics scored against that primary, and a named owner by office who answers if the residual fails. FAILED: no such launch by that date, or the 21 November 2026 announcement wording is edited after the fact without a dated correction, or no metrics and no named owner are published.
-Test definition: entered as worded in itchy/JOIN-pad-transferred-2026-11-21.md on Barry go t3971s19466 / t3971u (GO-0702). Date basis: COMPANY TIMETABLE, 31 Dec 2028, desk arithmetic on the 21 November 2026 joint release line "First orbital launches are targeted for 2028" read as the end of that year, as set in the JOIN (Date: 31 December 2028). The release prints no day. Display group also_watched (company timetable; date set by the register). Companion observables named in the JOIN (full orbital launch readiness in the first quarter of 2028; Launch the North initial light lift operational capability by 2028) were not entered.
+Test definition: entered as worded in itchy/JOIN-pad-transferred-2026-11-21.md. Date basis: COMPANY TIMETABLE, 31 Dec 2028, desk arithmetic on the 21 November 2026 joint release line "First orbital launches are targeted for 2028" read as the end of that year, as set in the JOIN (Date: 31 December 2028). The release prints no day. Display group also_watched (company timetable; date set by the register). Companion observables named in the JOIN (full orbital launch readiness in the first quarter of 2028; Launch the North initial light lift operational capability by 2028) were not entered.
 
 ## Source 1
 - Row ID: SNS-SPECTRUM-ORBIT-20281231
@@ -28,4 +28,4 @@ Test definition: entered as worded in itchy/JOIN-pad-transferred-2026-11-21.md o
 
 ## Desk action
 - Scored once on its scoring date, 31 Dec 2028, by job SCORE-SNS-SPECTRUM-ORBIT-20281231 (companion DRAFT-SCORE-SNS-SPECTRUM-ORBIT-20281231).
-- Essay link (Barry go t3971s19466): https://barryesharp.substack.com/p/pad-transferred-capability-unproven
+- Essay link: https://barryesharp.substack.com/p/pad-transferred-capability-unproven

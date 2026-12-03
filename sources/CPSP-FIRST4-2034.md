@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 31 Dec 2034 a Government of Canada, TKMS or allied ministry primary states that the first four Canadian Patrol Submarine Project submarines have been delivered. FAILED: not delivered by that date.
-Test definition: entered as proposed in reports/CANDIDATES.md L265 on Barry go t3895u (GO-0677, AS-258). Date basis: DESK-SET, desk arithmetic from "in 2034" in the PMO news release of 6 July 2026; scoring date 31 Dec 2034, the end of calendar 2034 (the release prints no day). Display group also_watched (DESK-SET date). Follows CPSP-CONTRACT-20271231.
+Test definition: entered as proposed in reports/CANDIDATES.md L265. Date basis: DESK-SET, desk arithmetic from "in 2034" in the PMO news release of 6 July 2026; scoring date 31 Dec 2034, the end of calendar 2034 (the release prints no day). Display group also_watched (DESK-SET date). Follows CPSP-CONTRACT-20271231.
 
 ## Source 1
 - Row ID: CPSP-FIRST4-2034

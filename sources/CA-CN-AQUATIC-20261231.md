@@ -17,7 +17,7 @@ Test definition: Government-printed scoring date accepted by Barry (go t3640u, 1
 - Read date: 2026-11-17 06:50 CST
 - Read by: desk; saved official page text /workspace/sovereign-realism/_primary/wire-20261117am/gac-bg.txt (html /workspace/sovereign-realism/_primary/wire-20261117am/gac-bg.html).
 - Wayback snapshot URL: https://web.archive.org/web/20261117125415/https://www.international.gc.ca/country_news-pays_nouvelles/2026-11-16-china-chine.aspx?lang=eng
-- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at intake 2026-11-17 06:54 CST and again at entry 2026-11-17 07:06 CST (HTTP 200, capture Tue, 17 Nov 2026 12:54:15 GMT, Wayback capture 20261117125415 of the original). The same sentence is in the saved intake text. The pet food arrangement in the same sentence is not this test. Display group government_promise. Barry go t3640u, 17 Nov 2026 07:03 CST.
+- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at intake 2026-11-17 06:54 CST and again at entry 2026-11-17 07:06 CST (HTTP 200, capture Tue, 17 Nov 2026 12:54:15 GMT, Wayback capture 20261117125415 of the original). The same sentence is in the saved intake text. The pet food arrangement in the same sentence is not this test. Display group government_promise.
 
 ## Leads (not sources)
 - none

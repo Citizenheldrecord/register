@@ -29,7 +29,7 @@ Claim tested (row wording, verbatim): PASS: Bill C-41 (or another Act keeping th
 - Read date: 2026-11-04 (15:59 CST)
 - Read by: desk (executor)
 - Wayback snapshot URL: https://web.archive.org/web/20261104220157/https://www.justice.gc.ca/eng/csj-sjc/pl/c41/index.html
-- Notes: LEGISinfo https://www.parl.ca/legisinfo/en/bill/45-1/c-41 read 4 Nov 2026 15:52 CST: at second reading in the House; first reading 27 Oct 2026. Entered on Barry go t2893u.
+- Notes: LEGISinfo https://www.parl.ca/legisinfo/en/bill/45-1/c-41 read 4 Nov 2026 15:52 CST: at second reading in the House; first reading 27 Oct 2026.
 
 ## Leads (not sources)
 - none

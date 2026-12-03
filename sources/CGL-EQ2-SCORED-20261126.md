@@ -17,7 +17,7 @@ Test definition: same test as CGL-EQ2. Result dated 26 Nov 2026, the date of the
 - Read date: 2026-11-27 08:04 CST (live fetch, HTTP 200, 108815 bytes, sha256 e8ab0e99094612864a56e2005f0e1eb215e319f2458e8f790e8a2389cca12e0a)
 - Read by: desk; saved page HTML at /workspace/sovereign-realism/_primary/cgl-eq2-md1-20261127/tcenergy.html (sha256 e8ab0e99094612864a56e2005f0e1eb215e319f2458e8f790e8a2389cca12e0a); saved page text at /workspace/sovereign-realism/_primary/cgl-eq2-md1-20261127/tcenergy.txt.
 - Wayback snapshot URL: https://web.archive.org/web/20261127140515/https://www.tcenergy.com/announcements/2026/2026-11-26-tc-energy-announces-second-indigenous-investment-in-coastal-gaslink/
-- Notes: tools/check_archive_link.py ARCHIVE LINK OPENED at 2026-11-27 08:08 CST (HTTP 200, capture Fri, 27 Nov 2026 14:05:15 GMT = 08:05:15 CST 27 Nov, Wayback capture 20261127140515 of the original). Saved Wayback page at /workspace/sovereign-realism/_primary/cgl-eq2-md1-20261127/tcenergy-wb-20261127140515.html. PASS, dated 26 Nov 2026, scored early on 27 Nov 2026 before the 31 Dec 2026 scoring date. Process stamp only, never a C1 PASS. Barry go t4262u / GO-0806 / AS-316.
+- Notes: tools/check_archive_link.py ARCHIVE LINK OPENED at 2026-11-27 08:08 CST (HTTP 200, capture Fri, 27 Nov 2026 14:05:15 GMT = 08:05:15 CST 27 Nov, Wayback capture 20261127140515 of the original). Saved Wayback page at /workspace/sovereign-realism/_primary/cgl-eq2-md1-20261127/tcenergy-wb-20261127140515.html. PASS, dated 26 Nov 2026, scored early on 27 Nov 2026 before the 31 Dec 2026 scoring date. Process stamp only, never a C1 PASS.
 
 ## Source 2
 - Row ID: CGL-EQ2-SCORED-20261126

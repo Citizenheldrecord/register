@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): see test cell of EU-COLLEGE-MAR27 in data/entries.csv.
-Test definition: /workspace/sovereign-realism/drafts/PROPOSED-REGISTER-ROWS-eu-assoc-2026-11-02.md; Barry go 2 Nov 2026 7:21 AM CST (t2766u).
+Test definition: /workspace/sovereign-realism/drafts/PROPOSED-REGISTER-ROWS-eu-assoc-2026-11-02.md.
 
 ## Source 1 (promise)
 - Row ID: EU-COLLEGE-MAR27

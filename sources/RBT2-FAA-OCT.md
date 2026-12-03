@@ -21,11 +21,11 @@ Claim tested (row wording): by 31 Oct 2026 DFO issues or refuses the SARA-compli
 - iPolitics, 1 Sep 2026 "Ottawa clears the road": Oct. 28 named as Ottawa's target date for the last outstanding RBT2 permit (secondary; does not count).
 
 ## Desk action
-- 28 Oct 2026: row approved by Barry go 28 Oct 2026 1:21 PM CST (t2285s11805). Scored once on Sun 1 Nov 2026 from a dated DFO decision or port authority statement; a FAILED score needs its five-field entry in sources/failed/.
+- 28 Oct 2026: row approved by Barry go 28 Oct 2026 1:21 PM CST. Scored once on Sun 1 Nov 2026 from a dated DFO decision or port authority statement; a FAILED score needs its five-field entry in sources/failed/.
 
 ## Source 2
 - Row ID: RBT2-FAA-OCT
-- Claim tested: second source for the outcome only: no Fisheries and Oceans Canada decision on the authorization as of 30 Oct 2026, the day before the 31 Oct 2026 test date. It does not state the "no later than October 2026" decision date; that promise rests on Source 1 (Vancouver Fraser Port Authority, applicant). Both are shown (t2788u).
+- Claim tested: second source for the outcome only: no Fisheries and Oceans Canada decision on the authorization as of 30 Oct 2026, the day before the 31 Oct 2026 test date. It does not state the "no later than October 2026" decision date; that promise rests on Source 1 (Vancouver Fraser Port Authority, applicant). Both are shown.
 - Primary URL: https://orders-in-council.canada.ca/attachment.php?attach=49227&lang=en&pc-number=2026-1047
 - Publisher: Privy Council Office (Order in Council P.C. 2026-1047, explanatory note)
 - Source type: Order in Council explanatory note (federal primary)

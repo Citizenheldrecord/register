@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): see test cell of CORRIDOR-FIN-2027 in data/entries.csv.
-Test definition: drafts/POLAND-TUSK-CARNEY-EU-BRIEF-2026-10-30.md section 5; Barry go 30 Oct 2026 7:48 PM CST (t2585u). Scoring date DESK-SET (test set by the desk).
+Test definition: drafts/POLAND-TUSK-CARNEY-EU-BRIEF-2026-10-30.md section 5. Scoring date DESK-SET (test set by the desk).
 
 ## Source 1 (premise)
 - Row ID: CORRIDOR-FIN-2027
@@ -28,7 +28,7 @@ Test definition: drafts/POLAND-TUSK-CARNEY-EU-BRIEF-2026-10-30.md section 5; Bar
 - Exact supporting line (verbatim, straight quotes): "Canada and the EU have signed a treaty framework to allow the EIB to operate in Canada and potentially finance eligible projects across the critical minerals value chain, including exploration, mining, processing, and recycling."
 - Also: news release of the same day, https://www.pm.gc.ca/en/news/news-releases/2026/10/30/canada-and-european-union-announce-new-alliance-future-create-greater : "Canada signed a new treaty framework with the European Investment Bank (EIB) to allow the EIB to invest in Canadian critical minerals projects"
 - Effect: none on the test. The framework names no project and no second financier on a corridor, so CORRIDOR-FIN-2027 stays OPEN until its scoring date.
-- Read date: 2026-10-31 (~1:50 AM CST, HTTP 200). Barry go t2596u.
+- Read date: 2026-10-31 (~1:50 AM CST, HTTP 200).
 
 ## Correction 2026-11-04 (audit, Barry go pt2909u; append only)
 - Wayback copies added (read 4 Nov 2026 16:46 CST): backgrounder https://web.archive.org/web/20261104222052/https://www.pm.gc.ca/en/news/backgrounders/2026/10/30/canada-and-european-union-announce-new-alliance-future-create-greater ; news release https://web.archive.org/web/20261104222003/https://www.pm.gc.ca/en/news/news-releases/2026/10/30/canada-and-european-union-announce-new-alliance-future-create-greater ; joint statement https://web.archive.org/web/20261104222109/https://www.pm.gc.ca/en/news/statements/2026/10/30/joint-statement-canada-and-european-union-building-together-alliance .

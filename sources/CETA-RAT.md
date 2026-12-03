@@ -25,7 +25,7 @@ Claim tested (row wording, verbatim): PASS: all 27 EU member states have complet
 - Supports: corroborates count (secondary)
 - Read date: 30 Oct 2026 ~8:44 PM CST (HTTP 200, fetched live)
 - Quoted: "All member states need to approve CETA for it to take full effect and, as of now, nine EU member states have not ratified the treaty in their respective legislatures: Belgium, Bulgaria, Cyprus, France, Greece, Hungary, Ireland, Italy and Poland."
-- Notes: The 30 Oct 2026 joint statement (pm.gc.ca) says the parties remain committed to CETA's implementation "while fully respecting the ratification processes underway in Member States". Desk-fixed date 31 Dec 2027 (Barry go 29 Oct 2026); no holder date.
+- Notes: The 30 Oct 2026 joint statement (pm.gc.ca) says the parties remain committed to CETA's implementation "while fully respecting the ratification processes underway in Member States". Desk-fixed date 31 Dec 2027; no holder date.
 
 ## Leads (not sources)
 - none

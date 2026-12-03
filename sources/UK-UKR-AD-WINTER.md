@@ -21,4 +21,4 @@ Claim tested (row wording): by 31 Mar 2027 the UK government (MOD or HM Treasury
 - none
 
 ## Desk action
-- 28 Oct 2026: row approved by Barry go 28 Oct 2026 1:08 PM CST (t2284u). Outcome filled once at 31 Mar 2027.
+- 28 Oct 2026: row approved by Barry go 28 Oct 2026 1:08 PM CST. Outcome filled once at 31 Mar 2027.

@@ -17,5 +17,5 @@ Test definition: Government-printed deadline; introduction, not royal assent.
 - Read date: 2026-11-06 (21:42 CST)
 - Read by: desk; saved page text /workspace/sovereign-realism/_primary/SEB-B-2026-11-06/tbs-backgrounder.txt; screenshots /workspace/sovereign-realism/_primary/SEB-B-2026-11-06/tbs-backgrounder.png and /workspace/sovereign-realism/_primary/SEB-B-2026-11-06/tbs-backgrounder-2.png
 - Wayback snapshot URL: https://web.archive.org/web/20261107034727/https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/supplementary-estimates-b-2026-27.html
-- Notes: Saved-page exact-words check only (t3062u). Estimates are up-to authorities, not actual expenditure. Barry go t3142s15180.
+- Notes: Saved-page exact-words check only. Estimates are up-to authorities, not actual expenditure.
 

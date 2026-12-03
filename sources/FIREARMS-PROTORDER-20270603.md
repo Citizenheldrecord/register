@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: on 3 Jun 2027 the named provisions are in force, shown by this Order remaining unamended and by the Justice Laws consolidation of the Firearms Act carrying the licence-ineligibility and revocation rules for protection orders. FAILED: a later Order changes or repeals the 3 Jun 2027 date, or the consolidation does not carry those rules on that date.
-Test definition: entered exactly as drafted in drafts/PROPOSED-REGISTER-ROWS-firearms-protection-order-20270603-2026-12-02.md under Barry go, card answer t4656s23217 (GO-0900 / AS-386), exact text "Yes, enter FIREARMS-PROTORDER-20270603". No follows_id. Owner: Minister of Public Safety and Emergency Preparedness / Governor in Council. Scoring date 3 Jun 2027 is the date fixed by SI/2026-76. This row does not score any other firearms row.
+Test definition: entered exactly as drafted in drafts/PROPOSED-REGISTER-ROWS-firearms-protection-order-20270603-2026-12-02.md, exact text "Yes, enter FIREARMS-PROTORDER-20270603". No follows_id. Owner: Minister of Public Safety and Emergency Preparedness / Governor in Council. Scoring date 3 Jun 2027 is the date fixed by SI/2026-76. This row does not score any other firearms row.
 
 ## Source 1
 - Row ID: FIREARMS-PROTORDER-20270603
@@ -23,4 +23,4 @@ Test definition: entered exactly as drafted in drafts/PROPOSED-REGISTER-ROWS-fir
 - none
 
 ## Desk action
-Entered FIREARMS-PROTORDER-20270603 on 2026-12-02 under Barry go, card answer t4656s23217 (GO-0900 / AS-386), exact text "Yes, enter FIREARMS-PROTORDER-20270603". LIVE row, scoring date 3 Jun 2027. Ships in REGISTER-UPLOAD-2026-12-02c-US338-FIREARMS with AS-385.
+Entered FIREARMS-PROTORDER-20270603 on 2026-12-02, exact text "Yes, enter FIREARMS-PROTORDER-20270603". LIVE row, scoring date 3 Jun 2027. Ships in REGISTER-UPLOAD-2026-12-02c-US338-FIREARMS with AS-385.

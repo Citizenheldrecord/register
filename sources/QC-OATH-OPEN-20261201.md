@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 1 December 2026 the Quebec National Assembly has opened its session and the members who sit have taken and subscribed the oath of allegiance required by section 128 of the Constitution Act, 1867, as shown on a National Assembly, Quebec government, or court primary. FAILED: the session is postponed past 1 December 2026 while the 23 November 2026 stay remains in force, or the Assembly opens with members sitting who have not taken that oath.
-Test definition: drafted in itchy/JOIN-quebec-oath-2026-11-24.md and entered on Barry go, card answer 24 Nov 2026 07:09 CST, GO-0764, exact text "Go: apply fixes 1 to 3, leave 4, enter QC-OATH-OPEN-20261201, publish web only, link the row, bring the X draft". Scoring date 1 December 2026 is the official session opening date on the National Assembly library guide and the date décret 1437-2026 summoned the Assembly, as cited in Demers J., 23 November 2026, footnote 71. Owner: Government of Quebec / President of the National Assembly.
+Test definition: drafted in itchy/JOIN-quebec-oath-2026-11-24.md and entered, exact text "Go: apply fixes 1 to 3, leave 4, enter QC-OATH-OPEN-20261201, publish web only, link the row, bring the X draft". Scoring date 1 December 2026 is the official session opening date on the National Assembly library guide and the date décret 1437-2026 summoned the Assembly, as cited in Demers J., 23 November 2026, footnote 71. Owner: Government of Quebec / President of the National Assembly.
 
 ## Source 1
 - Row ID: QC-OATH-OPEN-20261201

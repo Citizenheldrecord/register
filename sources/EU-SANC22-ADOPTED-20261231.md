@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: the Council of the EU adopts the EU's 22nd sanctions package against Russia, shown by its publication in the Official Journal, by 31 December 2026. FAILED: the package is not adopted, or is not published in the Official Journal, by 31 December 2026.
-Test definition: entered on Barry go, card t4112s20416, answered 08:08 CST 24 Nov 2026, exact text "Go: score PATHWAYS-DA-20261124 FAILED at 21:05 after a fresh primary re-read, and enter EU-SANC22-ADOPTED with a 31 Dec 2026 backstop" (GO-0765, AS-289). The id uses the date suffix EU-SANC22-ADOPTED-20261231 because live register ids carry the scoring date (same convention as EU-SANC22-20261127). Scoring date 31 December 2026 is a desk backstop for Council adoption, distinct from EU-SANC22-20261127, which tests presentation. Owner: Council of the EU / High Representative. Scoring reads publication in the Official Journal.
+Test definition: entered, card t4112s20416, answered 08:08 CST 24 Nov 2026, exact text "Go: score PATHWAYS-DA-20261124 FAILED at 21:05 after a fresh primary re-read, and enter EU-SANC22-ADOPTED with a 31 Dec 2026 backstop". The id uses the date suffix EU-SANC22-ADOPTED-20261231 because live register ids carry the scoring date (same convention as EU-SANC22-20261127). Scoring date 31 December 2026 is a desk backstop for Council adoption, distinct from EU-SANC22-20261127, which tests presentation. Owner: Council of the EU / High Representative. Scoring reads publication in the Official Journal.
 
 ## Source 1
 - Row ID: EU-SANC22-ADOPTED-20261231
@@ -17,7 +17,7 @@ Test definition: entered on Barry go, card t4112s20416, answered 08:08 CST 24 No
 - Read date: 2026-11-24 08:11 CST
 - Read by: desk; saved official page /workspace/sovereign-realism/_primary/enter-20261124-eu-sanc22-adopted/vdl-22nd-package.html (text /workspace/sovereign-realism/_primary/enter-20261124-eu-sanc22-adopted/vdl-22nd-package.txt), sha256 d051c03431bd83a3f43509ff18d4cfa036f5a37cf1b6dd0d92ca5885940b2ec0, box curl HTTP 200, 90981 bytes.
 - Wayback snapshot URL: https://web.archive.org/web/20261124141340/https://cyprus.representation.ec.europa.eu/news/statement-president-von-der-leyen-22nd-package-sanctions-against-russia-2026-11-23_en
-- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-24 08:14 CST (HTTP 200, capture 08:13 CST 24 Nov (Tue, 24 Nov 2026 14:13:40 GMT) [source-time]). The same statement continues: "The aim is to keep pressure on Russia to end their war of aggression in Ukraine." This row does not test presentation. Presentation is the test on live row EU-SANC22-20261127. Barry go t4112s20416, 24 Nov 2026 08:08 CST, GO-0765, AS-289. See reports/DESK-READ-MUSE-2026-11-24-morning.md.
+- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-24 08:14 CST (HTTP 200, capture 08:13 CST 24 Nov (Tue, 24 Nov 2026 14:13:40 GMT) [source-time]). The same statement continues: "The aim is to keep pressure on Russia to end their war of aggression in Ukraine." This row does not test presentation. Presentation is the test on live row EU-SANC22-20261127. See reports/DESK-READ-MUSE-2026-11-24-morning.md.
 
 ## Source 2
 - Row ID: EU-SANC22-ADOPTED-20261231

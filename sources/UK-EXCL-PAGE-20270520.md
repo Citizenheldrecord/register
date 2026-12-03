@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 20 May 2027 the UK government has published one page stating, for each of the SPS, ETS and YES agreements, the areas of dynamic alignment, any role of the CJEU, any financial contribution (amount or formula) and, for YES, the cap, duration and return conditions. FAILED: no such page by that date.
-Test definition: desk test (a single UK exclusions page for SPS, ETS and YES), companion of PROPOSED UK-REDLINES-20NOV which is not duplicated; no government promise of such a page exists, so the premise blocks above are the two official texts that fix the YES publication promise and the six-month clock. Barry go t3905u (GO-0679), extending card go t3904s19062 (GO-0678), 21 Nov 2026. Section WATCH (outside files; Canada not named). Date basis DESK-SET.
+Test definition: desk test (a single UK exclusions page for SPS, ETS and YES), companion of PROPOSED UK-REDLINES-20NOV which is not duplicated; no government promise of such a page exists, so the premise blocks above are the two official texts that fix the YES publication promise and the six-month clock. Barry go t3905u, extending card go t3904s19062, 21 Nov 2026. Section WATCH (outside files; Canada not named). Date basis DESK-SET.
 
 ## Source 1
 - Row ID: UK-EXCL-PAGE-20270520

@@ -12,7 +12,7 @@ Claim tested (row wording, verbatim): PASS: by 31 Dec 2026 a primary (a Stellant
 - Source type: company release
 - Document date: 2026-11-09
 - Read date: 2026-11-25 08:37 CST
-- Read by: desk (executor, Barry go t4164u / GO-0781), HTTP 200, 330612 bytes, sha256 cf7d8f6c732adb79db5178116127a3641d3e18bfe89b294c2515b649439154b8
+- Read by: desk (executor), HTTP 200, 330612 bytes, sha256 cf7d8f6c732adb79db5178116127a3641d3e18bfe89b294c2515b649439154b8
 - Saved capture: /workspace/sovereign-realism/_primary/t4164u/stellantis-roshel-28190.html
 - Saved page text: /workspace/sovereign-realism/_primary/t4164u/stellantis-roshel-28190.txt
 - Wayback snapshot URL: https://web.archive.org/web/20261112172326/https://media.stellantisnorthamerica.com/newsrelease.do?id=28190&mid=1

@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: on or before 31 Dec 2026 a Mackenzie Valley Highway Schedule 1 listing Order (P.C. number and date) or a dated public refusal appears on orders-in-council.canada.ca or in the Canada Gazette Part II. FAILED: neither an Order nor a dated refusal is on those primaries by 31 Dec 2026.
-Test definition: DESK-SET follow-up to FA3-MVH-DEC FAILED (scored 4 Nov 2026) (Barry go t3134u, 6 Nov 2026). Not a government promise. Does not replace FA3 (31 Dec 2026, MVH and RBT2) or the 2 Dec 2026 priced-cost entry.
+Test definition: DESK-SET follow-up to FA3-MVH-DEC FAILED (scored 4 Nov 2026). Not a government promise. Does not replace FA3 (31 Dec 2026, MVH and RBT2) or the 2 Dec 2026 priced-cost entry.
 
 ## Source 1
 - Row ID: FA3-MVH-ORDER-DEC

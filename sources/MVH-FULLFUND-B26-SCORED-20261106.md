@@ -22,4 +22,4 @@ Claim tested (row wording, verbatim): Recorded, not scored PASS or FAILED: Budge
 - none
 
 ## Desk action
-None. Recorded on Barry go t3095u/t3098u.
+None.

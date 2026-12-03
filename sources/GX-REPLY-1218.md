@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 18 Dec 2026 SCC docket 42200 shows the appellants' single factum in reply to all interventions and each respondent group's single factum in reply to all interventions filed, the step set by the Chief Justice order of 14 Oct 2026 ("on or before December 18, 2026"). FAILED: any of those reply factums is missing by that date. Docket rechecked 24 to 48 hours later before any FAILED entry.
-Test definition: entered as drafted in reports/CANDIDATES.md (Meta t3786u check line, desk commit e3763736) on Barry go t3788s18478, 19 Nov 2026 (GO-0650, AS-247). Date basis: DOCKET, scoring date 18 Dec 2026 (date printed in the 14 Oct 2026 order). Display group government_promise.
+Test definition: entered as drafted in reports/CANDIDATES.md (Meta t3786u check line, desk commit e3763736). Date basis: DOCKET, scoring date 18 Dec 2026 (date printed in the 14 Oct 2026 order). Display group government_promise.
 
 ## Source 1
 - Row ID: GX-REPLY-1218

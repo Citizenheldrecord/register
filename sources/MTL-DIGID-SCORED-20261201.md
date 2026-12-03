@@ -3,7 +3,7 @@
 Status: SOURCED
 Claim coverage: full
 Claim tested (row wording, verbatim): After Montreal, the exact digital identity and trust services obligations Canada accepts are published with the domestic authority and a review or exit clause. PASS: by 30 Nov 2026 a published text (summit statement, Digital Trade Agreement text or annex, or an MoU) names, for digital identity or trust services, the obligations Canada accepts, the Canadian authority that implements them and a review or exit clause; or a published text states that no binding digital identity obligation was accepted. FAILED: a digital identity, wallet or mutual recognition commitment is announced without those three.
-Test definition: score companion of MTL-DIGID, scored FAILED as at 1 Dec 2026, entered under Barry go t4591s22732 (GO-0874 / AS-363), blocking layer: layer not shown by a primary source.
+Test definition: score companion of MTL-DIGID, scored FAILED as at 1 Dec 2026, entered, blocking layer: layer not shown by a primary source.
 
 ## Source 1
 - Row ID: MTL-DIGID-SCORED-20261201

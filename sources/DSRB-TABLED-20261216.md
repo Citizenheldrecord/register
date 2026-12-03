@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by Wed 16 Dec 2026 the Minister of Foreign Affairs tables the signed DSRB Articles of Agreement in the House of Commons with its explanatory memorandum, shown in the House Journals or the treaty tabling record. FAILED: the House Journals and the treaty tabling record show no DSRB tabling by 16 Dec 2026, or Canada did not sign on 30 Nov 2026. Follows DSRB-SIGN-2026
-Test definition: Dated prediction set by the register, entered as proposed in FORWARD-2026-11-20.md (desk commit 0d33f098) on Barry go t3861u (GO-0669, AS-253). The 17 Dec 2026 scoring date is DESK-SET: the day after the 16 Dec 2026 adjournment tabling day on the House of Commons sitting calendar. The GAC Policy on Tabling of Treaties in Parliament sets no deadline; this is not a government-promised date. Display group also_watched (desk-set date).
+Test definition: Dated prediction set by the register, entered as proposed in FORWARD-2026-11-20.md (desk commit 0d33f098). The 17 Dec 2026 scoring date is DESK-SET: the day after the 16 Dec 2026 adjournment tabling day on the House of Commons sitting calendar. The GAC Policy on Tabling of Treaties in Parliament sets no deadline; this is not a government-promised date. Display group also_watched (desk-set date).
 
 ## Source 1
 - Row ID: DSRB-TABLED-20261216

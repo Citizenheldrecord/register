@@ -3,7 +3,7 @@
 Status: SOURCED
 Claim coverage: full
 Claim tested (row wording, verbatim): Outside file. Xi Jinping, Vladimir Putin and Donald J. Trump "met in Shenzhen on November 19, 2026" and released the China-Russia-U.S. Heads of State Declaration toward Peace, four numbered points: UN reform; a plan to increase the production and supply of refined petroleum products; state consent, immunities of State officials and the International Criminal Court; and a dialogue on reducing nuclear risks and preventing proliferation. The text names no date, figure, body or mechanism for any point, and does not mention Ukraine, Iran, a ceasefire, or any limit on nuclear arsenals. Recorded, not scored PASS or FAILED: the release and its contents are recorded as fact from the gov.cn and White House texts of 19 November 2026.
-Test definition: entered exactly as drafted (Barry go t3755s18248 bound to parent t3755u, 19 Nov 2026 (GO-0633, AS-233), entering the row as drafted in drafts/PROPOSED-REGISTER-ROWS-shenzhen-declaration-2026-11-19.md). Date basis: GOVERNMENT RECORD, scoring date 19 Nov 2026. Display group recorded. Not a PASS/FAILED test.
+Test definition: entered exactly as drafted (Barry go t3755s18248 bound to parent t3755u, 19 Nov 2026, entering the row as drafted in drafts/PROPOSED-REGISTER-ROWS-shenzhen-declaration-2026-11-19.md). Date basis: GOVERNMENT RECORD, scoring date 19 Nov 2026. Display group recorded. Not a PASS/FAILED test.
 
 ## Source 1
 - Row ID: CN-RU-US-DECL-20261119
@@ -17,7 +17,7 @@ Test definition: entered exactly as drafted (Barry go t3755s18248 bound to paren
 - Read date: 2026-11-19 08:37:33 CST
 - Read by: desk; saved official page /workspace/sovereign-realism/_primary/shenzhen-decl-20261119/govcn.html (text /workspace/sovereign-realism/_primary/shenzhen-decl-20261119/govcn.txt), sha256 09b512bd2e21577c422e614f9a3c4ac4caf3f70b2f277672d88050e659b2c0a1, 15514 bytes, box curl HTTP 200.
 - Wayback snapshot URL: https://web.archive.org/web/20261119134648/https://english.www.gov.cn/news/202611/19/content_WS6afeda1ac6d00ca5f9a0e790.html
-- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 08:54 CST (HTTP 200; capture Thu, 19 Nov 2026 13:46:48 GMT). The silence on Ukraine, Iran, a ceasefire and any limit on nuclear arsenals is a read of this full text (search for those words returns nothing). Barry go t3755s18248 bound to parent t3755u, 19 Nov 2026 (GO-0633, AS-233), entering the row as drafted in drafts/PROPOSED-REGISTER-ROWS-shenzhen-declaration-2026-11-19.md.
+- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 08:54 CST (HTTP 200; capture Thu, 19 Nov 2026 13:46:48 GMT). The silence on Ukraine, Iran, a ceasefire and any limit on nuclear arsenals is a read of this full text (search for those words returns nothing). Barry go t3755s18248 bound to parent t3755u, 19 Nov 2026, entering the row as drafted in drafts/PROPOSED-REGISTER-ROWS-shenzhen-declaration-2026-11-19.md.
 
 ## Source 2
 - Row ID: CN-RU-US-DECL-20261119

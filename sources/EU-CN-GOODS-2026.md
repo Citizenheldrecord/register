@@ -17,7 +17,7 @@ Test definition: itchy/JOIN-production-before-process-canada-eu-2026-11-18.md se
 - Read date: 2026-11-18 07:12 CST
 - Read by: desk; saved official PDF /workspace/sovereign-realism/_primary/enter-20261118-eu-rows/sefcovic.pdf (sha256 888a1c361201e10d5d74337bc030bffd93db615089ff76cdbf7f7aa5474041d4) and extracted text /workspace/sovereign-realism/_primary/enter-20261118-eu-rows/sefcovic.txt. HTTP 200, Content-Type application/pdf.
 - Wayback snapshot URL: https://web.archive.org/web/20261030202310/https://ec.europa.eu/commission/presscorner/api/files/document/print/en/statement_26_2124/STATEMENT_26_2124_EN.pdf
-- Notes: HYPE exhibit as written in the JOIN: Commissioner Šefčovič, 9 Oct 2026: "to start rebalancing the EU-China trade relationship". That phrase is in the sentence above, in the saved PDF text at lines 19-21. Title line of the same PDF: "Press remarks by Commissioner Šefčovič at the second meeting of the EU-China Trade and Investment Consultations" and "Beijing, 9 October 2026". Barry go t3719u.
+- Notes: HYPE exhibit as written in the JOIN: Commissioner Šefčovič, 9 Oct 2026: "to start rebalancing the EU-China trade relationship". That phrase is in the sentence above, in the saved PDF text at lines 19-21. Title line of the same PDF: "Press remarks by Commissioner Šefčovič at the second meeting of the EU-China Trade and Investment Consultations" and "Beijing, 9 October 2026".
 
 ## Desk action
 - Scored once on its scoring date, 30 Apr 2027, against Eurostat's first full-year 2026 figure for EU goods trade with China. Outcome evidence cannot exist before then.

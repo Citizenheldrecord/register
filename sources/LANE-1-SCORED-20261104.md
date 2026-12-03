@@ -17,7 +17,7 @@ Claim tested (row wording, verbatim): PASS: the desk's contrary lane runs weekly
 - Read by: desk (executor)
 - Wayback snapshot URL: https://web.archive.org/web/20261105002502/https://github.com/citizenheldrecord/register/blob/main/sources/LANE-1-SCORED-20261104.md
 - WAS: none possible at entry (the desk file is not on the public web); save this record's public URL to web.archive.org after the next register upload
-- Notes: the test counts "proposed" as a disposition, and the file does too. Scored on Barry go t2877u.
+- Notes: the test counts "proposed" as a disposition, and the file does too.
 
 ## Leads (not sources)
 - none

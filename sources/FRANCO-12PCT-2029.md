@@ -16,7 +16,7 @@ Claim tested (row wording, verbatim): PASS: an IRCC levels plan or annual report
 - Read date: 2026-11-06 (11:12 CST; screenshots /workspace/reads-1106/ircc-levels-backgrounder-2026-11.png full page and /workspace/reads-1106/ircc-levels-backgrounder-2026-11-b.png Francophone 12% sentence, captured ~11:19 CST)
 - Read by: desk (executor)
 - Wayback snapshot URL: https://web.archive.org/web/20261106163949/https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/building-a-stronger-canada-through-a-well-managed-predictable-immigration-system.html
-- Notes: Also on the page: 9.5% in 2027, 10.5% in 2028, 12% in 2029. Not covered by LEVELS2729 or HCAP-LVL. Entered on Barry go t3109u.
+- Notes: Also on the page: 9.5% in 2027, 10.5% in 2028, 12% in 2029. Not covered by LEVELS2729 or HCAP-LVL.
 
 ## Source 2
 - Row ID: FRANCO-12PCT-2029

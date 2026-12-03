@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 20 Nov 2026 the Justice Laws consolidation of the Building Canada Act (B-9.89) Schedule 1 names Roberts Bank Terminal 2. FAILED: Schedule 1 on that consolidation does not name Roberts Bank Terminal 2 by 20 Nov 2026.
-Test definition: DESK-SET prediction (Barry go t3134u, 6 Nov 2026). Not a government promise. Act (OIC) kept separate from Gazette printing and Justice Laws consolidation.
+Test definition: DESK-SET prediction. Not a government promise. Act (OIC) kept separate from Gazette printing and Justice Laws consolidation.
 
 ## Source 1
 - Row ID: RBT2-CONSOL-20NOV

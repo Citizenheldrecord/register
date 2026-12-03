@@ -3,7 +3,7 @@
 Status: SOURCED
 Claim coverage: full
 Claim tested (row wording, verbatim): If Option 2 wins: a Government of Alberta document with dated consultation steps and a draft question by 28 Nov. Recorded, not scored PASS or FAILED: conditional on the 19 Oct result; once known it is either scored here as PASS or FAILED or entered as not triggered.
-Test definition: score companion of AB-PROCEED-TT, recorded NOT TRIGGERED (not scored PASS or FAILED) as at 28 Nov 2026, staged 28 Nov 2026 under Barry typed go t4374u (GO-0821 / AS-326). Precedent HCAP-LVL-SCORED-20261106.
+Test definition: score companion of AB-PROCEED-TT, recorded NOT TRIGGERED (not scored PASS or FAILED) as at 28 Nov 2026, staged 28 Nov 2026 under Barry typed go t4374u. Precedent HCAP-LVL-SCORED-20261106.
 
 ## Source 1
 - Row ID: AB-PROCEED-TT-SCORED-20261128
