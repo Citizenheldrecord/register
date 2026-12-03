@@ -4,32 +4,32 @@
 
 ## Where the register stands
 
-Counted on 3 December 2026 from data/entries.csv, which holds 561 entries.
+Counted on 3 December 2026 from data/entries.csv, which holds 562 entries.
 
 Definitions used for every count on this page. A promise is an entry that sets a test. A scoring entry records a result against an earlier promise. Open: live, not scored, scoring date on or after the count date. Due: live, not scored, scoring date before the count date.
 
-- **Entries:** 561 = 455 promises + 106 scoring entries.
+- **Entries:** 562 = 456 promises + 106 scoring entries.
 - **Scored PASS:** 38 (AB-REMAIN-CLOSE, AB1, AB1-OFFICIAL, AI1, BC-GOV-FORM, BUDGET26-TABLE, BoC, C39-CTTE, CGL-EQ2, CN-GRAPH-EXT, CPL-FREEZE, CUMMINGS-TX, DLV-C15, DLV-CTR, DLV-DEN, EA-LEAVE, EU-SANC22-20261127, FA3-MVH-ORDER-DEC, FA3c, FIN-CANNED-VEG-TRQ-20261201, GX2, HCAP-LVL, IR-SEMA-11-20261110, LANE-1, MRNA-NEJM-PUB, MTL-LABEL, NUCH-NOA, OE-Q1561, PH-FTA-1119, POL-1, Q10-NEXT, RBT2-REGISTRY-30D, RBT2-SCHED1-GAZ, REG-PROV1, RU-SEMA-3824-20261109, S338-SCOPE, TR-FTA-ROUND, TRADE-SHARE-SEP).
 - **Scored FAILED:** 49 (AB1-PL, AI2, AI4, ASEAN-FTA-1119, BC-PARCELS, BC1, BNT122-DEATHS, C39-366, C39-D1, C39-REPORT, CF-GAP, CFR-GAZ-30OCT, CN-XI-TEXT-20261120, CN-XI-UA-READOUT-20261120, COAL-EXPORT-2030, CROWN-LOAN-TABLE, DGR1, DLV-ONLTC, DNG-CAP, DSL1, DSRB-CAP, EM-1, EU-ICSU-EUCO-20261127, EU-WASTE-LIST-1121, FA3-MVH-DEC, FA3b, FIR1, GX-AGINT, GX1b, IRV1, LIM-ORIGIN-C20261022, MIL-QUESTURA-C20261022, MRNA-ESMO-FULL, MTL-CLOSE, MTL-DIGID, PATHWAYS-DA-20261124, PAUSE-RECIP, PL-DEVFUND-B26, QC-OATH-OPEN-20261201, RBT2-CONSOL-20NOV, RBT2-FAA-OCT, S2, S7, SPT-CLINIC, TR-CANDU, TR-DEF, TR-OFFTAKE, TR-UA-PAGE, TR1).
 - **Recorded as fact, with no pass or fail line:** 19 (AB-PROCEED-TT, CL-BASE, CN-EFSD-MOU-20261109, CN-GRAPH, CN-RU-US-DECL-20261119, HR5334, IR1, KEB-LEAVE, LEVELS-1NOV, LEVELS2729, MPF-2031, MVH-FULLFUND-B26, N4, NOV1, QC-BILL21-41231-20261127, QC-OATH-JOURNAL-20261201, RU1, SEB-B-TABLE-20261106, US-338-BAN-20260929).
-- **Open:** 340.
+- **Open:** 341.
 - **Due:** 2 (GX-PRINT-20261127, 6 days past its date; scoring pending, noted 30 November 2026: HOLD (C5; recheck met): SCC 42200 docket read 2026-11-30 21:15 CST unchanged since 2026-11-28: the Attorney General of Saskatchewan factum entry still shows Incomplete with the printed version due 2026-11-27, beside a second Saskatchewan entry Completed with printed version filed 2026-11-20; no score entered; DSL2, 3 days past its date; scoring pending, noted 2 December 2026: HOLD (NOTE-DSL2-OPEN-20261201): as at 30 Nov 2026 no PMO, NRCan or CER method or source for "well over a million barrels of diesel per day" was found. Checked on the PMO 11 Oct readout (https://www.pm.gc.ca/en/news/readouts/2026/10/11/prime-minister-carney-speaks-president-united-states-donald-j-trump) and by search, not a full crawl of the NRCan and CER sites. The row stays OPEN and is not scored. The printed test has no FAILED branch).
 - **More than 14 days past due:** 0. New promises can be added.
 - **Replaced by a later entry (a new date or a correction):** 4 (LIM-ORIGIN, LIM-REBUILD, MIL-QUESTURA, UK-M6-RESP). The old entry stays in the record; its newer entry is counted above.
 - **Proposed, not yet live:** 2 (KAMLOOPS-EXCAV, QC-SEATMATH).
 - **Repeating, with no single scoring day:** 1 (G1/G2).
 
-Check: 455 promises = 38 PASS + 49 FAILED + 19 recorded + 340 open + 2 due + 4 replaced + 2 proposed + 1 repeating.
+Check: 456 promises = 38 PASS + 49 FAILED + 19 recorded + 341 open + 2 due + 4 replaced + 2 proposed + 1 repeating.
 
-By section of the data file (every entry counted once; the four sections add up to all 561 entries):
+By section of the data file (every entry counted once; the four sections add up to all 562 entries):
 
 | Section | Entries | Scoring entries | Promises | PASS | FAILED | Recorded | Open | Due | Replaced | Proposed | Repeating |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Canadian files | 369 | 65 | 304 | 25 | 39 | 0 | 238 | 2 | 0 | 0 | 0 |
 | This desk's own commitments | 17 | 4 | 13 | 4 | 0 | 0 | 9 | 0 | 0 | 0 | 0 |
-| Outside files we watch | 118 | 16 | 102 | 5 | 10 | 1 | 80 | 0 | 4 | 2 | 0 |
+| Outside files we watch | 119 | 16 | 103 | 5 | 10 | 1 | 81 | 0 | 4 | 2 | 0 |
 | Recorded facts and checkpoints | 57 | 21 | 36 | 4 | 0 | 18 | 13 | 0 | 0 | 0 | 1 |
-| Total | 561 | 106 | 455 | 38 | 49 | 19 | 340 | 2 | 4 | 2 | 1 |
+| Total | 562 | 106 | 456 | 38 | 49 | 19 | 341 | 2 | 4 | 2 | 1 |
 
 <!-- /BACKLOG -->
 
@@ -201,7 +201,7 @@ Using this page
 
 The table can be filtered by section, status and owner, and searched by any word. The same search also lists published Sovereign Realism essays whose text contains the word, each linked to its Substack page. The whole table downloads as CSV or JSON, with nothing hidden by the filters.
 
-Checksum for this update: SHA-256 of public-live-rows-2026-12-03k.csv (all 561 rows) is 6848343feb4cdf0cb331e42c312d500fb5a7a8ce5c9332dd01c8fe3b2c954061
+Checksum for this update: SHA-256 of public-live-rows-2026-12-03l.csv (all 562 rows) is 86971382107cc6317f8e4b35a96dc9df133d1c474c8ac2a26ab2833849f16e06
 
 Rule entries
 
@@ -571,7 +571,7 @@ Outside files we watch | UK-DEF3-PATH | PASS: by 31 Dec 2027 HM Treasury publish
 
 Outside files we watch | TSTS-SUBCOMP-2031 | PASS: Public Services and Procurement Canada or the operating department (National Research Council of Canada or Transportation Safety Board of Canada) publicly records substantial completion of the Transportation Safety and Technology Science (TSTS) facility on the NRC Montreal Road campus in Ottawa on or before 31 Dec 2031. FAILED: no such public record by 31 Dec 2031, or a published revised completion date after 2031. A contract option exercised is a stage, not delivery. Hype exhibit: Public Services and Procurement Canada, 30 Oct 2026, construction management services option with Bird Construction Group Ltd. "valued at approximately $404.9 million"; quick fact: "Substantial completion is expected in 2031." https://www.canada.ca/en/public-services-procurement/news/2026/10/government-of-canada-advances-major-infrastructure-project-to-strengthen-transportation-safety-science-and-security.html | Public Services and Procurement Canada (Minister of Government Transformation, Public Works and Procurement) | 31 Dec 2031 | [Date basis: set by an outside source] HOLDER DATE: "Substantial completion is expected in 2031." (PSPC news release, 30 Oct 2026). Primary: https://www.canada.ca/en/public-services-procurement/news/2026/10/government-of-canada-advances-major-infrastructure-project-to-strengthen-transportation-safety-science-and-security.html , read 30 Oct 2026 | LIVE | https://www.canada.ca/en/public-services-procurement/news/2026/10/government-of-canada-advances-major-infrastructure-project-to-strengthen-transportation-safety-science-and-security.html | OPEN | OPEN | OPEN | OPEN until scoring date 31 Dec 2031 | OPEN | OPEN | OPEN
 
-Also watched (364)
+Also watched (365)
 
 Rows the register watches that are not government promises: the owner is not a government, or the row lacks a primary source link. Same rules apply.
 
@@ -1305,6 +1305,8 @@ Outside files we watch | US-TOMAHAWK-2029 | PASS: Tomahawk deliveries at or abov
 
 Outside files we watch | EU-SIMPL-375 | PASS: by 31 Dec 2029 a Commission annual overview report records adopted (not merely proposed) net recurring administrative cost savings of at least EUR 37.5 billion a year. FAILED: less, or counts proposals only. | European Commission (Commissioner for implementation and simplification, by office) | 31 Dec 2029 | [Date basis: benchmark set by the register] DESK-SET: 31 Dec 2029 is the register's scoring date for the Commission's 2024-2029 administrative-cost-cut target; test set by the desk 18 Nov 2026 | LIVE | "The Commission aims to cut recurring administrative costs by €37.5 billion by the end of the 2024-2029 Commission mandate." https://commission.europa.eu/law/law-making-process/better-regulation/simplification-implementation-and-enforcement/simplification_en | OPEN | OPEN | OPEN | OPEN until scoring date 31 Dec 2029 | OPEN | OPEN | OPEN
 
+Outside files we watch | MLO-ANNMEAN-20310131 | PASS: NOAA's Global Monitoring Laboratory Mauna Loa annual mean file (https://gml.noaa.gov/webdata/ccgg/trends/co2/[internal desk reference hidden in display, 22 Oct 2026]), read on or after 31 Jan 2031, shows the 2029 annual mean below the 2028 annual mean and the 2030 annual mean below the 2029 annual mean. FAILED: otherwise | Barry E. Sharp | 31 Jan 2031 | [Date basis: benchmark set by the register] DESK-SET: 31 Jan 2031 is the Register's date, set from the essay's own horizon of continued year-on-year increases through 2030; not a holder date. NOAA is the data custodian, not the party responsible for emissions | LIVE | https://gml.noaa.gov/webdata/ccgg/trends/co2/[internal desk reference hidden in display, 22 Oct 2026] | OPEN | OPEN | [publishes 3 Dec 2026] | OPEN until scoring date 31 Jan 2031 | OPEN | OPEN | OPEN
+
 Recorded (90)
 
 Facts, results and checkpoints, recorded and kept. They are not counted as open promises.
@@ -1493,19 +1495,19 @@ Recorded facts and checkpoints | G1/G2 | Outside file. Petroline flows, and Bren
 
 <!-- AUDIT -->
 
-Note, 27 Oct 2026: This register's rule is that every row rests on a primary source, read against that row. On 27 Oct the desk began a row-by-row audit of that rule. It found that many rows were checked against wire reports such as Reuters rather than against the body that made the decision, and that in a few rows the wording went further than the source. Each row now gets its own sources record, listing the primary, the exact line it supports and the date it was read. A row shows as sourced only when that record backs its whole claim. As of this build, checked 3 December 2026: 225 rows are sourced, 0 secondary-sourced, 132 have their promise sourced with the outcome pending, 24 have their promise sourced with the outcome scored, 93 partly sourced and 87 unsourced, and 0 do not yet have a record. These counts will be updated with each build until every row is done. Corrections from the audit are entered as new dated lines, and no score has been changed.
+Note, 27 Oct 2026: This register's rule is that every row rests on a primary source, read against that row. On 27 Oct the desk began a row-by-row audit of that rule. It found that many rows were checked against wire reports such as Reuters rather than against the body that made the decision, and that in a few rows the wording went further than the source. Each row now gets its own sources record, listing the primary, the exact line it supports and the date it was read. A row shows as sourced only when that record backs its whole claim. As of this build, checked 3 December 2026: 225 rows are sourced, 0 secondary-sourced, 133 have their promise sourced with the outcome pending, 24 have their promise sourced with the outcome scored, 93 partly sourced and 87 unsourced, and 0 do not yet have a record. These counts will be updated with each build until every row is done. Corrections from the audit are entered as new dated lines, and no score has been changed.
 
 ## How to check this update
 
-Build stamp: update 2026-12-03k, counted as at 3 December 2026, from data/entries.csv, 561 rows, SHA-256 221061cceb9082ecd37169ffe5ba16ab022a40d97c56472a395b7c20e8ef4f9c. The build stops if this file, its row count or any count on this page does not match.
+Build stamp: update 2026-12-03l, counted as at 3 December 2026, from data/entries.csv, 562 rows, SHA-256 7a0fdc65ade014f6752b1f0dc4004888ea89a1b94742ba772448f33eea799a55. The build stops if this file, its row count or any count on this page does not match.
 
-Entry fingerprints for this update: [manifest/entry-hashes-v2-2026-12-03k.csv](https://github.com/citizenheldrecord/register/blob/main/manifest/entry-hashes-v2-2026-12-03k.csv). Housekeeping log: [data/housekeeping-log.csv](https://github.com/citizenheldrecord/register/blob/main/data/housekeeping-log.csv), SHA-256 d4c917ff398dedb8ce9b0a1c2f06b04838c26df795b9c832da892649afa14498, 287 lines.
+Entry fingerprints for this update: [manifest/entry-hashes-v2-2026-12-03l.csv](https://github.com/citizenheldrecord/register/blob/main/manifest/entry-hashes-v2-2026-12-03l.csv). Housekeeping log: [data/housekeeping-log.csv](https://github.com/citizenheldrecord/register/blob/main/data/housekeeping-log.csv), SHA-256 d4c917ff398dedb8ce9b0a1c2f06b04838c26df795b9c832da892649afa14498, 287 lines.
 
 How to check a housekeeping change. 1. Find the row in data/housekeeping-log.csv and note its layout and the two fingerprints. 2. Download the last dated CSV published before the change (for the changes of 24 October 2026, public-live-rows-2026-10-23c.csv) and run python3 scripts/hash_entries.py public-live-rows-2026-10-23c.csv --show ID to see the row's canonical text; the SHA-256 of that text is the before fingerprint. 3. Do the same on the current CSV for the after fingerprint. 4. Compare the two texts: only the logged field may differ, and only by deleted text or by OPEN. For a cell logged as reworded (R-2026-12-03-A), the texts may differ only where an internal reference is cut out or replaced by short neutral wording; every URL and every quotation is identical.
 
 Append only, stated exactly: entries are append only for substance. Tests, owners, dates, results and sources are never edited or deleted; a new date, a correction or a result is a new dated entry. The exceptions are rule entries R-2026-10-24-A, R-2026-10-25-A and R-2026-12-03-A: internal working notes may be removed (from a test, internal approval notes only), internal references may be reworded neutrally (never in a test), each change logged with the row's fingerprint before and after, and earlier dated files stay as published.
 
-How entries get in (dated 25 October 2026). This register is a record of the tests this desk has published, not a census of government promises. An entry exists where an essay, report or desk note, or a Gazette or official-source sweep, set or found a dated, two-outcome test on a named owner; it then goes LIVE on Barry Sharp's go and is never removed. Government promises the desk has not written about are not here, and absence from the register means nothing about a promise. Entries in "Government promises" have a government owner; entries with a desk-set test or a non-government owner sit in "Also watched"; baselines sit in "Recorded". Dates: as at update 2026-12-03k, of 561 entries, 305 (about 54 per cent) carry a benchmark date set by the register, 4 an outside date with a scoring window set by the register, and 252 (about 45 per cent) a date set by an outside source (statute, court, scheduled release, government or company timetable). Every entry's date source is labelled. A desk-set date is a benchmark, not a legal deadline: a FAILED against it means the owner did not deliver by the date we chose and published in advance, nothing more. The share is recounted at each update.
+How entries get in (dated 25 October 2026). This register is a record of the tests this desk has published, not a census of government promises. An entry exists where an essay, report or desk note, or a Gazette or official-source sweep, set or found a dated, two-outcome test on a named owner; it then goes LIVE on Barry Sharp's go and is never removed. Government promises the desk has not written about are not here, and absence from the register means nothing about a promise. Entries in "Government promises" have a government owner; entries with a desk-set test or a non-government owner sit in "Also watched"; baselines sit in "Recorded". Dates: as at update 2026-12-03l, of 562 entries, 306 (about 54 per cent) carry a benchmark date set by the register, 4 an outside date with a scoring window set by the register, and 252 (about 45 per cent) a date set by an outside source (statute, court, scheduled release, government or company timetable). Every entry's date source is labelled. A desk-set date is a benchmark, not a legal deadline: a FAILED against it means the owner did not deliver by the date we chose and published in advance, nothing more. The share is recounted at each update.
 
 How the register scores treaties (dated 30 October 2026). A treaty Canada signs is not Canadian law. Canadian courts enforce treaty rights only where the treaty has been implemented by legislation (Francis v. The Queen, [1956] SCR 618), and a treaty has no domestic, internal consequences unless they arise from implementing legislation (Capital Cities Communications v. CRTC, [1978] 2 SCR 141). Where a treaty touches provincial subjects, the provinces must legislate: as the Privy Council put it in 1937, "as a treaty deals with a particular class of subjects so will the legislative power of performing it be ascertained."
 

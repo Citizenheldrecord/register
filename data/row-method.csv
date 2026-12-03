@@ -560,3 +560,4 @@ NOV1-SCORED-20261203,2026-12-03,not recorded (existing row; method side-file boo
 QC-OATH-JOURNAL-20261201,2026-12-03,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
 QC-OATH-JOURNAL-20261201-SCORED-20261203,2026-12-03,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
 OE-Q1561-SCORED-20261203,2026-12-03,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
+MLO-ANNMEAN-20310131,2026-12-03,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
