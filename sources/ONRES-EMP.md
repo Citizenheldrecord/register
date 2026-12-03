@@ -21,7 +21,7 @@ Claim tested (row wording, verbatim): PASS: the first published 2026 Census on-r
 - Exact supporting line (verbatim, straight quotes): "Employment rates among Indigenous Peoples in 2021 were highest for Métis (69.1%) and lowest for Registered Indians on reserve (47.1%)."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (batch 5b, rule A)
+- Read by the Register (batch 5b, rule A)
 - Wayback snapshot URL: http://web.archive.org/web/20260410095824/https://isc.gc.ca/eng/1690909773300/1690909797208
 - Notes: Live page returned 504; read from Wayback. Definition on the page: working-age population aged 25 to 64, source ISC custom tabulations of the Census. StatCan 41-20-0002 also shows 47.1 but on a 15 and older base, a different definition. Not scored.
 
@@ -29,6 +29,3 @@ Reason class (batch 4, 2026-10-27): not found Batch 5b (2026-10-27): partial pri
 
 ## Leads (not sources)
 - Press and wire reports named in the row cells. Leads only, not sources.
-
-## Desk action
-Find and read a primary.

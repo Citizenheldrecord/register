@@ -15,7 +15,7 @@ Test definition: Government-printed deadline; introduction, not royal assent.
 - Exact supporting line (verbatim, straight quotes): "The government will introduce a supply bill no later than December 10 to seek Parliament’s approval of the voted spending requirements presented in the Supplementary Estimates (B), 2026–27."
 - Supports: full
 - Read date: 2026-11-06 (21:42 CST)
-- Read by: desk; saved page text /workspace/sovereign-realism/_primary/SEB-B-2026-11-06/tbs-backgrounder.txt; screenshots /workspace/sovereign-realism/_primary/SEB-B-2026-11-06/tbs-backgrounder.png and /workspace/sovereign-realism/_primary/SEB-B-2026-11-06/tbs-backgrounder-2.png
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261107034727/https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/supplementary-estimates-b-2026-27.html
 - Notes: Saved-page exact-words check only. Estimates are up-to authorities, not actual expenditure.
 

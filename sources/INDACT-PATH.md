@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: by 30 Jun 2027, a Government of Cana
 - Exact supporting line (verbatim, straight quotes): "is directing ministers to work in partnership with First Nations to develop that path."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Baseline only. Full URL as in the row. The 30 Jun 2027 test date is the desk own. Outcome pending, scored on 30 Jun 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

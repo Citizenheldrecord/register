@@ -14,7 +14,7 @@ Claim tested (row wording, verbatim): PASS: all 27 EU member states have complet
 - Exact supporting line (verbatim, straight quotes): "Nine EU Member States still need to ratify CETA at national level: Belgium, Bulgaria, Cyprus, France, Greece, Hungary, Ireland, Italy, and Poland."
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk, ~8:44 PM CST (HTTP 200, fetched live)
+- Read by the Register, ~8:44 PM CST (HTTP 200, fetched live)
 - Wayback snapshot URL: not checked
 - Also quoted: "Currently, 18 EU Member States have completed their national ratification processes for CETA." "Nine EU Member States still need to ratify CETA at national level: Belgium, Bulgaria, Cyprus, France, Greece, Hungary, Ireland, Italy, and Poland."
 
@@ -29,6 +29,3 @@ Claim tested (row wording, verbatim): PASS: all 27 EU member states have complet
 
 ## Leads (not sources)
 - none
-
-## Desk action
-- Scored once on its scoring date. Outcome evidence cannot exist before then.

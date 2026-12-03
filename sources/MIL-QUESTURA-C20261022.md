@@ -13,6 +13,3 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-22c.csv (desk publication; test definition "DESK-SET: two weeks after 17 Oct, as Barry approved 18 Oct 2026. CORRECTION 22 Oct 2026: owner wording corrected from the earlier internal label to (owner named by the register, unverified); this entry replaces MIL-QUESTURA, which is kept unchanged in the record")
-
-## Desk action
-Find the holder primary; re-score on due date.

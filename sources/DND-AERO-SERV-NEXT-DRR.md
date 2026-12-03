@@ -15,7 +15,7 @@ Test definition: entered on Barry go t4134u (24 Nov 2026 16:18 CST, exact text "
 - Exact supporting line (verbatim, straight quotes): "% of aerospace key fleets that are serviceable to meet training, readiness, and operational requirements | At least 70% Footnote 3 | March 2032 | 2023-24: 48.9% 2024-25: 42.3% 2025-26: 41.9% Footnote 3"
 - Supports: full (baseline and indicator wording)
 - Read date: 2026-11-24 16:21 CST
-- Read by: desk; saved page text /workspace/sovereign-realism/_primary/itchy-20261124-aircraft-must-fly/drr-2025-26-webfetch-2026-11-24-1621CST.txt, sha256 2f1815efaf896db5990e0bdc3e3742f1a20e6cd997eb656404129550d487f348 (WebFetch of the official page, HTTP 200). The same Table 2.2 line was also live-read earlier the same day at 16:07 CST.
+- Read by the Register; saved page text, sha256 2f1815efaf896db5990e0bdc3e3742f1a20e6cd997eb656404129550d487f348 (WebFetch of the official page, HTTP 200). The same Table 2.2 line was also live-read earlier the same day at 16:07 CST.
 - Wayback snapshot URL: https://web.archive.org/web/20261124222530/https://www.canada.ca/en/department-national-defence/corporate/reports-publications/departmental-results-report/drr-2025-26.html
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-24 16:26 CST (HTTP 200, capture 16:25 CST 24 Nov (Tue, 24 Nov 2026 22:25:30 GMT) [source-time]). Footnote 3 on the same table: "Current performance remains below the long-term target which was increased in FY 2026-27 to 85% to be achieved by 2036 to align with the Defence Industrial Strategy." The March 2032 / 2036 target dates are not this row's scoring date.
 
@@ -29,12 +29,9 @@ Test definition: entered on Barry go t4134u (24 Nov 2026 16:18 CST, exact text "
 - Exact supporting line (verbatim, straight quotes): "Mr. Speaker, it is an honour to table, in both official languages, on behalf of 92 departments and agencies, the departmental results reports for 2025-26."
 - Supports: supporting (tabling date)
 - Read date: 2026-11-24 16:07 CST
-- Read by: desk; OpenParliament extract live-read 16:07 CST. Official Hansard and the 6 Nov 2026 Treasury Board Secretariat news release were found by search the same day but were not live-fetched (one www.canada.ca read was used on the DRR).
+- Read by the Register; OpenParliament extract live-read 16:07 CST. Official Hansard and the 6 Nov 2026 Treasury Board Secretariat news release were found by search the same day but were not live-fetched (one www.canada.ca read was used on the DRR).
 - Wayback snapshot URL: not opened this pass
 - Notes: Search also returned a Treasury Board Secretariat news release of 6 Nov 2026 stating that the 2026 Public Accounts and the 2025-26 Departmental Results Reports "were also tabled in Parliament on November 6," and that those reports "are tabled in the fall." Statistics Canada catalogue 11-628-X lists the 2025-2026 Departmental Results Report release date as 6 Nov 2026, and the 2024-2025 report as 7 Nov 2025.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-- Scored once on its scoring date, 15 Dec 2027, by job SCORE-DND-AERO-SERV-NEXT-DRR (companion DRAFT-SCORE-DND-AERO-SERV-NEXT-DRR). 15 Dec 2027 is a desk-set backstop after the usual fall tabling window.

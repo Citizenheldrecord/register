@@ -14,9 +14,9 @@ Claim tested (row wording, verbatim): PASS: Elections BC declares the final resu
 - Exact supporting line (verbatim, straight quotes): "At the conclusion of final count, Chief Electoral Officer Shipra Verma has now declared the election results as follows"
 - Supports: full
 - Read date: 2026-11-11 (06:46 CST)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261111125025/https://elections.bc.ca/news/final-results-for-the-2026-provincial-general-election-now-available/
-- Notes: The table that follows reads "BC Green Party 2 BC NDP 27 Conservative Party 64". The page also says "The results in the Kelowna Centre and Ladysmith-Oceanside electoral districts are subject to automatic judicial recounts." A recount cannot remove the majority (47 of 93 needed, desk arithmetic). Both figures: Vancouver Sun (press) reported a preliminary "63-28 victory"; the Elections BC final is 64 / 27 / 2. Screenshot and saved page text: /workspace/sovereign-realism/_primary/score-20261111/ (ebc.png, ebc.txt). Archive opened 2026-11-11 06:51 CST (OPENED).
+- Notes: The table that follows reads "BC Green Party 2 BC NDP 27 Conservative Party 64". The page also says "The results in the Kelowna Centre and Ladysmith-Oceanside electoral districts are subject to automatic judicial recounts." A recount cannot remove the majority (47 of 93 needed, desk arithmetic). Both figures: Vancouver Sun (press) reported a preliminary "63-28 victory"; the Elections BC final is 64 / 27 / 2. Screenshot and saved page text: (ebc.png, ebc.txt). Archive opened 2026-11-11 06:51 CST (OPENED).
 
 ## Source 2
 - Row ID: BC-GOV-FORM-SCORED-20261111
@@ -27,8 +27,8 @@ Claim tested (row wording, verbatim): PASS: Elections BC declares the final resu
 - Document date: 2026-10-07
 - Exact supporting line (verbatim, straight quotes): "So the reality is it (DRIPA) has to be repealed"
 - Supports: full
-- Read date: 2026-10-24 (saved page text, /workspace/sovereign-realism/_primary/2026-10-24-conservativebc-dripa.txt line 74); re-read tried 2026-11-11 06:46 CST, HTTP 403
-- Read by: desk
+- Read date: 2026-10-24 (saved page text, line 74); re-read tried 2026-11-11 06:46 CST, HTTP 403
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261025234703/https://conservativebc.ca/plan/first-nations-dripa/
 - Notes: The live page returned 403 to this run, so the record rests on the 24 Oct saved page text and the existing archive copy of 25 Oct 2026, which still shows the line (opened 2026-11-11 06:49 CST and 06:51 CST, OPENED). Page title: "Repeal DRIPA, Promote Economic Reconciliation".
 
@@ -39,6 +39,3 @@ Claim tested (row wording, verbatim): PASS: Elections BC declares the final resu
 
 ## Leads (not sources)
 - none
-
-## Desk action
-None. Scored PASS on Barry go t3310s16097 (DRIPA half per t3241u, with the party primary as support).

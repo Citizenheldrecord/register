@@ -16,12 +16,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "Unofficial Results Monday, October 19, 2026 Official Results Thursday, October 29, 2026"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Dates only; the count or legislative side is not read.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-17.csv (desk publication; test definition "DESK-SET: first business day after the Question 10 count, allowing 48 hours for the unofficial count (row)")
-
-## Desk action
-re-score on due date.

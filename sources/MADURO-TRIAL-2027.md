@@ -16,12 +16,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "have been charged in a Superseding Indictment unsealed today"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: No trial date on this page.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-25m.csv (desk publication; test definition "DESK-SET: scoring date set by the register (entered 25 Oct 2026), end of the month of the court-set trial date of 14 Jun 2027")
-
-## Desk action
-re-score on due date.

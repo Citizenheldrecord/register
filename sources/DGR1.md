@@ -21,7 +21,7 @@ Claim tested (row wording, verbatim): PASS: after the DGR notice comment period 
 - Exact supporting line (verbatim, straight quotes): "notice is hereby given that the Governor in Council may amend Schedule 1 of the Act to list the Nuclear Waste Management Organization's Deep Geological Repository for Canada's Used Nuclear Fuel Project as a project of national interest." Contact section: "may submit them to DGRComment-CommentaireDSCGP@mpo-bgp.gc.ca by October 26, 2026."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (batch 5b, rule A)
+- Read by the Register (batch 5b, rule A)
 - Wayback snapshot URL: none checked
 - Notes: Notice located and read (curl). Comment period closed 26 Oct 2026. No dated list or refuse decision found on record as of the read date; outcome not scored.
 
@@ -29,6 +29,3 @@ Reason class (batch 4, 2026-10-27): not found Batch 5b (2026-10-27): partial pri
 
 ## Leads (not sources)
 - Press and wire reports named in the row cells. Leads only, not sources.
-
-## Desk action
-Find and read a primary.

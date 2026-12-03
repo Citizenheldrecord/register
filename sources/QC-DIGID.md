@@ -15,6 +15,6 @@ Test definition: Desk accountability test accepted by Barry t3172u, 7 Nov 2026. 
 - Exact supporting line (verbatim, straight quotes): "No public body may impose the use of the national digital identity on a person in order to provide the person with government delivery of services."
 - Supports: full
 - Read date: 2026-11-07 09:09:42 CST
-- Read by: desk; saved official page text /workspace/sovereign-realism/_primary/digid-for1-20261107/qc-2025c26.txt; screenshot /workspace/sovereign-realism/_primary/digid-for1-20261107/qc-2025c26.png; screenshot and saved text read against each other this pass.
+- Read by the Register; screenshot and saved text read against each other this pass.
 - Wayback snapshot URL: https://web.archive.org/web/20260517145256/https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2025/2025C26A.PDF
-- Notes: Existing snapshot address from wayback-existing.txt; no new archive save or fetch. R1.8; t2871u; t2909u. Date source: DESK-SET: 31 Dec 2028, wallet-target review accepted by Barry t3172u. Statute 2025 chapter 26 section 10.3 supplies the non-mandatory rule, not this scoring date.
+- Notes: Existing snapshot address from wayback-existing.txt; no new archive save or fetch. R1.8. Date source: DESK-SET: 31 Dec 2028, wallet-target review accepted by Barry t3172u. Statute 2025 chapter 26 section 10.3 supplies the non-mandatory rule, not this scoring date.

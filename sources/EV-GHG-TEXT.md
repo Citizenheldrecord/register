@@ -16,12 +16,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "Introduce stronger greenhouse gas emission standards for model years 2027-32."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: The release says model years 2027-32; the row says MY 2030 onward. The desk should reconcile. No Gazette text read.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-22b.csv (desk publication; test definition "DESK-SET: no date in the source")
-
-## Desk action
-Batch 4 (2026-10-27): premise read against the holder primary; outcome pending. Re-score on due date.

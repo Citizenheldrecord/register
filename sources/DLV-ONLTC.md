@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: Ontario long-term care homes reach a
 - Exact supporting line (verbatim, straight quotes): "By March 31, 2025, nurses and PSWs must provide 4 hours of direct care per resident each day."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Same page: the target is "as outlined in the Fixing Long-Term Care Act, 2021"; the Act itself was not read. The page names "global health human resource shortages" among the challenges.  Outcome pending, scored on 31 Mar 2025.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

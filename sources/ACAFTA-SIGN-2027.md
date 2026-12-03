@@ -15,12 +15,9 @@ Test definition: entered as proposed in reports/CANDIDATES.md line 159. Date bas
 - Exact supporting line (verbatim, straight quotes): "The remaining steps will be completed as quickly as possible, with the ambition of signing the agreement in 2027."
 - Supports: full
 - Read date: 2026-11-14 10:28 CST
-- Read by: desk; saved official page text /workspace/sovereign-realism/_primary/intake-20261114/pmo-fta-conclude-20261114.txt (also _primary/pmo-fta-2026-11-14/pmo-release-concludes-negotiations.md).
+- Read by the Register.
 - Wayback snapshot URL: https://web.archive.org/web/20261114130438/https://www.pm.gc.ca/en/news/news-releases/2026/11/14/canada-concludes-negotiations-two-new-free-trade-agreements
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at intake 10:35 CST 14 Nov 2026 and re-opened 2026-11-21 11:11 CST (HTTP 200, capture Sat, 14 Nov 2026 13:04:38 GMT, Wayback capture 20261114130438 of the original). The quoted sentence is on the saved intake text. Wording is "ambition", softer than the live Philippines signature line.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-- Scored once on its scoring date, 31 Dec 2027, by job SCORE-ACAFTA-SIGN-2027 (companion DRAFT-SCORE-ACAFTA-SIGN-2027).

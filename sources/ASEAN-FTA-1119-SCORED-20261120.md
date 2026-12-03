@@ -16,9 +16,6 @@ Claim tested (row wording, verbatim): PASS: official Government of Canada or ASE
 - Third line, GAC joint statement: "To date, textual negotiations have been substantially concluded. Negotiators will finalise technicalities and work toward signing."
 - Supports: full
 - Read date: 2026-11-21 (02:02:51 CST)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261114130438/https://www.pm.gc.ca/en/news/news-releases/2026/11/14/canada-concludes-negotiations-two-new-free-trade-agreements
-- Notes: Saved pages: _primary/four-20nov-20261121-score/pmo-1114-fta.body (HTTP 200, 52670 bytes, sha256 d898e531a61493534a8d20a7fe96ae9414903b94f6c0b6ec851ef85727a943b5, read 2026-11-21 02:02:51 CST); gac-1114-acafta.body and gac-asean-neg.body, both HTTP 200, visible text unchanged from the 20 Nov 22:17 CST captures (byte-identical for the two GAC pages). The PMO page's visible text is unchanged from that capture (HTML chrome differed by 9 bytes). Contrast: the same PMO release says the Philippines FTA negotiations were "concluded". Archive opened this run (tools/check_archive_link.py, HTTP 200, capture 20261114130438, read 2026-11-21 02:07 CST). Entered 2026-11-21 02:08 CST, the day after the scoring date. Follow-on ACAFTA-SIGN-2027 remains proposed in reports/CANDIDATES.md and is not entered in this upload.
-
-## Desk action
-None. Score row only. Five-field FAILED entry is in sources/failed/ASEAN-FTA-1119-SCORED-20261120.md. Write-up due 2026-12-20.
+- Notes: Saved pages (HTTP 200, 52670 bytes, sha256 d898e531a61493534a8d20a7fe96ae9414903b94f6c0b6ec851ef85727a943b5, read 2026-11-21 02:02:51 CST); gac-1114-acafta.body and gac-asean-neg.body, both HTTP 200, visible text unchanged from the 20 Nov 22:17 CST captures (byte-identical for the two GAC pages). The PMO page's visible text is unchanged from that capture (HTML chrome differed by 9 bytes). Contrast: the same PMO release says the Philippines FTA negotiations were "concluded". Archive opened this run (tools/check_archive_link.py, HTTP 200, capture 20261114130438, read 2026-11-21 02:07 CST). Entered 2026-11-21 02:08 CST, the day after the scoring date. Follow-on ACAFTA-SIGN-2027 remains proposed in reports/CANDIDATES.md and is not entered in this upload.

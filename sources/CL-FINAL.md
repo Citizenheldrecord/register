@@ -13,13 +13,10 @@ Claim tested (row wording): about 400 parcels
 - Exact supporting line: "The current commitments of provincial Crown land for all Final Agreement and Incremental Treaty Agreement tables are as follows:" then 20 itemised entries, for example "Kitsumkalum, 45,789 hectares"; desk sum 135,425.3 ha (the PDF prints no total)
 - Supports: partial (hectares, not parcel count)
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Sum is ours. Re-opened 2026-10-27 (HTTP 200), Note 28 read against the row; the desk sum recomputed as 135,425.3 ha. No parcel count in the note.
 
 ## Leads (not sources)
 - BC briefing note dated 10 Sep 2026 via Rob Shaw, Daily Hive, Particle (leaked, press only)
 - news.gov.bc.ca 2026IRR0022-000678 read: 13 Treaty 8 parcels, no 400
-
-## Desk action
-Correct to 'about 400 parcels, per leaked BC briefing notes reported by Rob Shaw'.

@@ -15,15 +15,10 @@ Test definition: R3.11 DELIVERED LATE companion of FA3-MVH-DEC (the original pro
 - Exact supporting line (verbatim, straight quotes): "Therefore, Her Excellency the Governor General in Council, being of the opinion that the Mackenzie Valley Highway project is in the national interest, on the recommendation of the President of the King's Privy Council for Canada, makes the annexed Order Amending Schedule 1 to the Building Canada Act under subsection 5(1) of the Building Canada Act"
 - Supports: full
 - Read date: 2026-11-27 14:01 CST (live fetch, HTTP 200, 212949 bytes, sha256 372d8bfbc036aee89f877fc783930ccd3074c73b2e042448308b6ff5f6ff54c8; Date Fri, 27 Nov 2026 20:01:58 GMT)
-- Read by: desk (executor)
-- Saved capture: /workspace/sovereign-realism/_primary/pc-2026-1162-20261127/oic.html
-- Saved page text: /workspace/sovereign-realism/_primary/pc-2026-1162-20261127/oic.txt
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261127200259/https://orders-in-council.canada.ca/attachment.php?attach=49322&lang=en&pc-number=2026-1162
-- Notes: Live page opened 2026-11-27 14:01 CST, HTTP 200, 212949 bytes, sha256 372d8bfbc036aee89f877fc783930ccd3074c73b2e042448308b6ff5f6ff54c8; saved page text sha256 ea138712978ee2a2b2925912be1c6f9a37bf220f012c84cb41021478bb83521b. Same capture as FA3-MVH-ORDER-DEC-SCORED-20261127 Source 1. ARCHIVE LINK OPENED: https://web.archive.org/web/20261127200259/https://orders-in-council.canada.ca/attachment.php?attach=49322&lang=en&pc-number=2026-1162 (read 2026-11-27 14:05 CST, HTTP 200, 216699 bytes, sha256 b1a4f2e853bbe406c3495f86c228aeef667645666ad917b73178e24d849a0d67; capture 20261127200259 = 14:02 CST). Saved /workspace/sovereign-realism/_primary/pc-2026-1162-20261127/oic-wayback.html. The FAILED score FA3-MVH-DEC-SCORED-20261104 is unchanged. Does not move FA3.
+- Notes: Live page opened 2026-11-27 14:01 CST, HTTP 200, 212949 bytes, sha256 372d8bfbc036aee89f877fc783930ccd3074c73b2e042448308b6ff5f6ff54c8; saved page text sha256 ea138712978ee2a2b2925912be1c6f9a37bf220f012c84cb41021478bb83521b. Same capture as FA3-MVH-ORDER-DEC-SCORED-20261127 Source 1. ARCHIVE LINK OPENED: https://web.archive.org/web/20261127200259/https://orders-in-council.canada.ca/attachment.php?attach=49322&lang=en&pc-number=2026-1162 (read 2026-11-27 14:05 CST, HTTP 200, 216699 bytes, sha256 b1a4f2e853bbe406c3495f86c228aeef667645666ad917b73178e24d849a0d67; capture 20261127200259 = 14:02 CST). The FAILED score FA3-MVH-DEC-SCORED-20261104 is unchanged. Does not move FA3.
 
 ## Leads (not sources)
 - Government of Canada and GNWT letter of 18 Sep 2026 (the 2 Nov 2026 deadline): https://new.reviewboard.ca/sites/default/files/project_document/goc-and-gnwt-to-parties-september-18-2026-continuation-of-consultation-for-expanded-mvh-project.pdf
 - Sibling FA3-MVH-DEC-SCORED-20261104 (FAILED 4 Nov 2026); sibling FA3-MVH-ORDER-DEC-SCORED-20261127 (PASS on the year-end Order test); sibling FA3 (31 Dec 2026, still waiting for Gazette publication)
-
-## Desk action
-Entered FA3-MVH-DEC-LATE-20261125 on 2026-11-27 under Barry typed go t4309u, via tools/add_entry_checked.py late (R3.11). Staged for tonight's 9:05 PM CST batched upload; not live until that upload (ship.py needs Barry's typed go). Does not rewrite the FAILED score and does not set supersedes_id. Does not move FA3.

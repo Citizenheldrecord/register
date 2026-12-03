@@ -16,7 +16,7 @@ Test definition: date source "DESK-SET: first check after the House of Lords Con
 - Exact supporting line (verbatim, straight quotes): "Our main problems are what we do to ourselves." (Q51) and "You had a nuclear sub nearly sink. You have a complete and utter shitshow throughout the entire infrastructure for the nuclear enterprise. Is there one serious attempt in Parliament to ask about that? No, there is not." (Q55)
 - Supports: full
 - Read date: 2026-11-01
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Re-opened 1 Nov 2026: page still headed "Uncorrected oral evidence"; no corrected version has replaced it. This is the official transcript the test compares against.
 

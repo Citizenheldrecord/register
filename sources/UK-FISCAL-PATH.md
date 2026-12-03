@@ -14,11 +14,9 @@ Test definition: SCORING_CALENDAR.md, Barry go 28 Oct 2026 7:47 PM CST (card t23
 - Exact supporting line (verbatim, straight quotes): "UK productivity growth strengthened over the past two years, rising for six"
 - Supports: full
 - Read date: 2026-10-28
-- Read by: desk (executor), re-read ~8:50 PM CST
+- Read by the Register, re-read ~8:50 PM CST
 - Wayback snapshot URL: not taken 2026-10-28; take at scoring
 - Notes: premise (baseline) only; the outcome is pending to the scoring date
 
-## Desk action
-- Scored once on 31 Mar 2027 (SCORE-UK-FISCAL-PATH).
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225830/https://assets.publishing.service.gov.uk/media/6ae20b9039d29f3f9b9b3f55/E03668986_HMT_Budget_2026_TEXT_PRINT__1_.pdf (saved 16:58 CST for https://assets.publishing.service.gov.uk/media/6ae20b9039d29f3f9b9b3f55/E03668986_HMT_Budget_2026_TEXT_PRINT__1_.pdf)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225830/https://assets.publishing.service.gov.uk/media/6ae20b9039d29f3f9b9b3f55/E03668986_HMT_Budget_2026_TEXT_PRINT__1_.pdf (saved 16:58 CST for https://assets.publishing.service.gov.uk/media/6ae20b9039d29f3f9b9b3f55/E03668986_HMT_Budget_2026_TEXT_PRINT__1_.pdf)

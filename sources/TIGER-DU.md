@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: the KSE CHP tracker for Q4 2026 (or 
 - Exact supporting line (verbatim, straight quotes): "In the third edition of KSE Institute's Russian CHP Imports Tracker, we analyze how export restrictions have affected the volumes of critical components"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Q3 edition. A Q4 2026 edition is a desk expectation; no release date found. KSE is a research institute, not the deciding body.  Outcome pending, scored on 31 Jan 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

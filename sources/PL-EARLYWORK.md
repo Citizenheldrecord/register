@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: by 31 Oct 2027 a proponent or Govern
 - Exact supporting line (verbatim, straight quotes): "october 2027 Early construction begins on the pipeline ahead of a final investment decision."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Proponent timetable, not a government commitment.  Outcome pending, scored on 31 Oct 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

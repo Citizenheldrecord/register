@@ -16,12 +16,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "the first round of negotiations toward a comprehensive free trade agreement (FTA) will take place from November 30 to December 4, 2026, in Ankara."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Outcome pending.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23b.csv (desk publication; test definition "DESK-SET: PMO release 23 Oct 2026 dates the first round 30 Nov to 4 Dec 2026 in Ankara")
-
-## Desk action
-re-score on due date.

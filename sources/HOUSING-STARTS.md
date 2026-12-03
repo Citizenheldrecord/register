@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: CMHC 2027 annual national housing st
 - Exact supporting line (verbatim, straight quotes): "The trend measure is a six-month moving average of the seasonally adjusted annual rate (SAAR) of total housing starts for all areas in Canada."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Monthly release only. The 417,000 to 469,000 range and the annual 2027 release are not in this text.  Outcome pending, scored on 28 Feb 2028.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

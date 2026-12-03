@@ -16,12 +16,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "Current status At consideration in committee in the House of Commons"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Read 27 Oct: Legislative Committee on Bill C-39 met Monday, October 19, 2026 (Meeting 2) and Tuesday, October 20, 2026 (Meeting 3); third reading not reached; no royal assent shown.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23.csv (desk publication; test definition "DESK-SET: end of the week iPolitics reported for the committee's witness meetings (week of 19 Oct; jobs-print JOIN, E4)")
-
-## Desk action
-re-score on due date.

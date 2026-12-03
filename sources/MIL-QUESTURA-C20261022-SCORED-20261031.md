@@ -14,15 +14,12 @@ Claim tested (row wording, verbatim): Questura di Milano breakdown of the about 
 - Exact supporting line (verbatim): none: no breakdown of the 17 Oct detainees appears on the page
 - Supports: full (absence on the holder page)
 - Read date: 2026-10-31
-- Read by: desk, 31 Oct 2026 CST
+- Read by the Register, 31 Oct 2026 CST
 - Wayback snapshot URL: not checked
 
 ## Leads (not sources)
 - https://www.ansa.it/sito/notizie/cronaca/2026/10/19/scontri-a-milano-14-feriti-tra-forze-di-polizia-32-arrestati_9047823f-1018-40a7-a3f2-6aff5215722e.html (weekend figures)
 - https://www.gazzettadimilano.it/top-news/scontri-a-milano-il-bilancio-della-questura-17-arresti-e-22-denunce/
-
-## Desk action
-None.
 
 ## Note added 2026-10-31 (correction)
 - No primary added: no Questura di Milano or Ministero dell'Interno communique on 17 Oct was found on 31 Oct 2026 (questure.poliziadistato.it, poliziadistato.it searched).

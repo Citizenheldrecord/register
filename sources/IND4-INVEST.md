@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: the Fraser (or StatCan and BEA cross
 - Exact supporting line (verbatim, straight quotes): "Comparing Business Investment per Worker In Canada and the United States, 2007-2024"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Supports that the current edition covers 2007 to 2024. A next edition is a desk expectation; the 54.0 per cent ratio was not checked.  Outcome pending, scored on 31 Jul 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

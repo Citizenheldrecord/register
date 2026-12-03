@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: GAC or the PMO announces that Canada
 - Exact supporting line (verbatim, straight quotes): "During his visit, the Prime Minister will also aim to conclude negotiations on a new Canada-Philippines free trade agreement that is expected to triple bilateral trade between our two countries by 2035."
 - Supports: full
 - Read date: 2026-11-04 (18:53 CST)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261104210147/https://www.pm.gc.ca/en/news/news-releases/2026/11/04/prime-minister-carney-travel-europe-and-asia-diversify-canadas
-- Notes: Owner Prime Minister (PMO) / Global Affairs Canada. Visit window on the page: "from November 11 to 19, 2026". Score date 20 Nov 2026 is the day after the visit ends (desk arithmetic). The "triple by 2035" figure is a government estimate and is not scored. Barry go t2915u (All three); candidates c4353b5 / 5b33cc7 / 16ca7da; t2871u.
+- Notes: Owner Prime Minister (PMO) / Global Affairs Canada. Visit window on the page: "from November 11 to 19, 2026". Score date 20 Nov 2026 is the day after the visit ends (desk arithmetic). The "triple by 2035" figure is a government estimate and is not scored. Barry go t2915u (All three); candidates c4353b5 / 5b33cc7 / 16ca7da.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-None.

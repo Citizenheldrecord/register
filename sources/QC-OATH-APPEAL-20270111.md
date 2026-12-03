@@ -15,7 +15,7 @@ Test definition: follow-up row for QC-OATH-OPEN-20261201, entered as drafted in 
 - Exact supporting line (verbatim, straight quotes): "PORTE l'affaire au rôle du 11 janvier 2027 en salle Antonio-Lamer, à 9 h 30;"
 - Supports: full for the hearing date; the 8 February 2027 scoring date is desk-set
 - Read date: 2026-11-30 18:14 CST
-- Read by: desk; saved PDF /workspace/sovereign-realism/_primary/qc-oath-appeal-20261130/weitzman-2026-11-30.pdf (HTTP 200, 156482 bytes, sha256 8fc2ef64431bcee305963e615c2a0468a40e29cab09c15cfb85c9e30d44a17b4) and extracted text /workspace/sovereign-realism/_primary/qc-oath-appeal-20261130/weitzman-2026-11-30.txt (pdftotext -layout, sha256 700e57b69dbd192a4ee088a3fd88d6549cafc6de18040a2cf9c9a70803c61ea4). The same PDF was also read earlier the same evening during the draft pass.
+- Read by the Register; saved PDF (HTTP 200, 156482 bytes, sha256 8fc2ef64431bcee305963e615c2a0468a40e29cab09c15cfb85c9e30d44a17b4) and extracted (pdftotext -layout, sha256 700e57b69dbd192a4ee088a3fd88d6549cafc6de18040a2cf9c9a70803c61ea4). The same PDF was also read earlier the same evening during the draft pass.
 - Wayback snapshot URL: https://web.archive.org/web/20261201001653/https://www.courthousenews.com/wp-content/uploads/2026/11/Oath-to-King-leave-of-appeal-ruling-Quebec.pdf
 - Notes: the PDF line uses a typographic apostrophe in "l'affaire", and the accents on "rôle" and "à". House style for this record uses straight quotes and transcribes the line in straight characters, as the parent QC-OATH sources record does. Paragraphs [19] and [20] grant leave to appeal the 23 November 2026 Demers judgment; paragraph [21] suspends the stay notwithstanding appeal. ARCHIVE LINK OPENED 2026-11-30 18:16 CST: https://web.archive.org/web/20261201001653/https://www.courthousenews.com/wp-content/uploads/2026/11/Oath-to-King-leave-of-appeal-ruling-Quebec.pdf (HTTP 200, application/pdf, 156482 bytes, same length as the desk copy). A SOQUIJ or CanLII copy was not located on 30 Nov 2026.
 
@@ -29,12 +29,9 @@ Test definition: follow-up row for QC-OATH-OPEN-20261201, entered as drafted in 
 - Exact supporting line (verbatim, straight quotes): "Procureure générale du Québec c. David et al."
 - Supports: supporting (official listing of the 30 November 2026 judgment; the hearing date itself is in Source 1)
 - Read date: 2026-11-30 18:14 CST
-- Read by: desk, through the web reader (curl and urllib received HTTP 403). Capture: /workspace/sovereign-realism/_primary/qc-oath-appeal-20261130/courdappel-jugements-webfetch-2026-11-30-1814CST.txt. The fetched page listed the case under "30 novembre 2026" with the heading "Procureure générale du Québec c. David et al." and the summary "Serment au Roi - Demande de permission d'appeler - Demande de suspension de l'execution provisoire".
+- Read by the Register, through the web reader (curl and urllib received HTTP 403). The fetched page listed the case under "30 novembre 2026" with the heading "Procureure générale du Québec c. David et al." and the summary "Serment au Roi - Demande de permission d'appeler - Demande de suspension de l'execution provisoire".
 - Wayback snapshot URL: not used. web.archive.org redirected to a 16 January 2026 capture, which predates this judgment and is not a snapshot of the 30 Nov 2026 listing.
 - Notes: supporting only. The paragraph [22] hearing date is not on this listing page.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Entered QC-OATH-APPEAL-20270111 on 2026-11-30. SCORE-QC-OATH-APPEAL-20270111 (FIRE AT 2027-02-08 21:05 CST) and DRAFT-SCORE-QC-OATH-APPEAL-20270111 (FIRE AT 2027-02-07 21:05 CST) booked. Does not re-score or edit QC-OATH-OPEN-20261201.

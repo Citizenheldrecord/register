@@ -13,6 +13,3 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-17.csv (desk publication; test definition "DESK-SET: the same date as CPL-OWNER by design: if CPL-OWNER is met late, CPL-CODE fails on its own terms (row)")
-
-## Desk action
-Find the holder primary; re-score on due date.

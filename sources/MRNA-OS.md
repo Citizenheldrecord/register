@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: by Merck's fourth-quarter 2026 earni
 - Exact supporting line (verbatim, straight quotes): "February 02, 2027 Earnings Q4 2026 Earnings Call"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Same company, release of 22 Oct 2026: "Overall survival (OS) data are not yet mature, but a favorable trend in OS with intismeran plus KEYTRUDA has been observed."  Outcome pending, scored on 2 Feb 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

@@ -15,12 +15,9 @@ Test definition: score companion of MTL-DIGID, scored FAILED as at 1 Dec 2026, e
 - Exact supporting line (verbatim, straight quotes): "have signed memoranda of understanding on Artificial Intelligence and on Digital Credentials, Digital Identity Wallets and Trust Services"; "Canada and the EU will work towards mutual recognition in three high-priority digital spheres: (i) digital identity, digital credentials and trust services"; "We have concluded substantive negotiations on a Digital Trade Agreement (DTA)"
 - Supports: full
 - Read date: 2026-12-01 02:10 CST (WebFetch)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not opened at entry
 - Notes: The statement does not name the obligations Canada accepts, a Canadian implementing authority, or a review or exit clause, and does not say that no binding digital identity obligation was accepted. No DTA or MoU text was found published. Recorded cell: no text found requiring Canadian relying parties to accept an EUDI Wallet at the user's request.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Entered under the Barry go cited above. Append only.

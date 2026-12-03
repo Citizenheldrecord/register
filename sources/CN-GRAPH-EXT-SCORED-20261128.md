@@ -15,8 +15,7 @@ Test definition: score companion of CN-GRAPH-EXT, scored PASS (prediction right)
 - Exact supporting line (verbatim, straight quotes): "经批准，自2026年11月28日起至2027年1月27日，商务部公告2024年第46号（《关于加强相关两用物项对美国出口管制的公告》）第二款暂停实施。"
 - Supports: full
 - Read date: 2026-11-28 00:41 CST
-- Read by: desk (executor)
-- Saved capture: /workspace/sovereign-realism/_primary/batch-20261128/mofcom-2026-notice.html
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261127154826/https://www.mofcom.gov.cn/zcfb/blgg/art/2026/art_c0c0eed8c30c447a8b24337254ca7746.html
 - Notes: HTTP 200, 11824 bytes, sha256 d3f8e61a1776f65db7025c00e7c92d053f33386f99aa43b42631b9fe10f3fdb7; Last-Modified Sat, 28 Nov 2026 05:20:19 GMT. Signed "商务部 2026年11月23日".
 
@@ -29,6 +28,5 @@ Test definition: score companion of CN-GRAPH-EXT, scored PASS (prediction right)
 - Exact supporting line (verbatim, straight quotes): "对石墨两用物项对美国出口，实施更严格的最终用户和最终用途审查"
 - Supports: full
 - Read date: 2026-11-28 00:42 CST
-- Saved capture: /workspace/sovereign-realism/_primary/batch-20261128/mofcom-46-2024.html
 - Wayback snapshot URL: https://web.archive.org/web/20261112114614/https://www.mofcom.gov.cn/zwgk/zcfb/art/2024/art_3d5e990b43424e60828030f58a547b60.html
 - Notes: HTTP 200, 14501 bytes, sha256 c039c25262bd9b48df854b95d7b89b72b3621d702d896da1bb8f3e20bc2964dd.

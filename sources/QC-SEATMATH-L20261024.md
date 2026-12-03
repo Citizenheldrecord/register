@@ -16,14 +16,12 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "each general election must be held on the third Monday of October in the fourth calendar year following polling day for the last general election"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Outcome pending.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23c.csv (desk publication; test definition "DESK-SET: fixed-date general election Mon 15 Oct 2029 under Canada Elections Act s. 56.1(2) (third Monday of October in the fourth calendar year after the 28 Apr 2025 polling day) https://laws-lois.justice.gc.ca/eng/acts/e-2.01/page-6.html ; scored 14 Dec 2029, or 30 days after validated results if Parliament is dissolved sooner. Replaces the PROPOSED entry QC-SEATMATH, which stays as filed")
 
-## Desk action
-re-score on due date.
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225621/https://laws-lois.justice.gc.ca/eng/acts/e-2.01/page-6.html (saved 16:56 CST for https://laws-lois.justice.gc.ca/eng/acts/e-2.01/page-6.html)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225621/https://laws-lois.justice.gc.ca/eng/acts/e-2.01/page-6.html (saved 16:56 CST for https://laws-lois.justice.gc.ca/eng/acts/e-2.01/page-6.html)

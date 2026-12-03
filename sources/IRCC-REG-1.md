@@ -15,7 +15,7 @@ Promise tested: IRCC's own promise of an exit-confirmation system by the end of 
 - Exact supporting line (verbatim, straight quotes): "The rest-22%-were presumed to have left the country, but may have overstayed their permits. To avoid this issue from repeating, we're working on a process to identify and confirm when students with expired permits- and no other applications in progress-have left Canada. This will also help the CBSA with potential enforcement action. Again, we expect to implement this system by the end of the year."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Read with WebFetch 27 Oct 2026. The page uses em dashes around "22%" and "permits"; shown here as hyphens to keep straight text. Outcome pending, scored 15 Jan 2027.
 
@@ -28,12 +28,9 @@ Promise tested: IRCC's own promise of an exit-confirmation system by the end of 
 - Exact supporting line (verbatim, straight quotes): "Our teams will review all cases in the program flagged by the report by the end of 2026."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: same page, same read.
 
 ## Leads (not sources)
 - OAG 2026 report on the International Student Program reforms (named in the calendar row): https://www.canada.ca/en/auditor-general/our-work/audit-reports/auditor-general-report-2026-international-student-program-reforms.html . Not read this run.
-
-## Desk action
-Record written before the row (record-before-entry). When the row enters data/entries.csv, the gate derives PROMISE SOURCED, OUTCOME PENDING until 15 Jan 2027; score on that date.

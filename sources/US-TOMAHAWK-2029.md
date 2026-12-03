@@ -16,12 +16,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "supports the annual production ramp to more than 1,000 Tomahawk missiles and associated support"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Contract value "$22.9 billion". Outcome pending.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-25m.csv (desk publication; test definition "DESK-SET: scoring date set by the register (entered 25 Oct 2026), within the seven-year contract of 17 Aug 2026")
-
-## Desk action
-re-score on due date.

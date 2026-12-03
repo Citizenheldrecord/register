@@ -14,7 +14,7 @@ Claim tested (row wording, verbatim): PASS: the BC Court of Appeal issues a date
 - Exact supporting line (verbatim, straight quotes): "[3638] I suspend this declaration for 18 months. During this 18-month period, the Cowichan, Canada, and Richmond will have the opportunity to make the necessary arrangements." Also cover: "Date: 20250807 Docket: 14-1027 Registry: Victoria"
 - Supports: full
 - Read date: 2026-11-01
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Judgment gives no calendar expiry; 18 months from 7 Aug 2025 is 7 Feb 2027 (scoring date). bccourts.ca and CanLII copies did not load from the desk box this run. Outcome (a BCCA stay decision) cannot exist before it issues.
 

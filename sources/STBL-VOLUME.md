@@ -13,12 +13,9 @@ Claim tested (row wording): Tier 2 threshold $500 million
 - Exact supporting line: "Tier 2 would apply to issuers with an outstanding value equal to or greater than $500 million"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: In-force window not checked.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-None.

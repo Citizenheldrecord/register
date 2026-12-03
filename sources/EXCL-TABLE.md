@@ -15,7 +15,7 @@ Test definition: SCORING_CALENDAR.md EXCL-TABLE (desk); essay "The Exclusions Pa
 - Exact supporting line (verbatim, straight quotes): "We will build on these exchanges through regular Summits, joint ministerial and cooperation committees, and work to define by the 2027 EU-Canada Summit the concept of an ever-closer association of Canada to the EU, short of full membership itself"
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 
 ## Source 2 (test standard)
@@ -29,8 +29,5 @@ Test definition: SCORING_CALENDAR.md EXCL-TABLE (desk); essay "The Exclusions Pa
 - Second line (verbatim): "The Government will not seek the legal authority to be bound by the instrument before this twenty-one day period has been observed."
 - Supports: full
 - Read date: 2026-10-31
-- Read by: desk (executor), ~2:50 PM CST
+- Read by the Register, ~2:50 PM CST
 - Wayback snapshot URL: not checked
-
-## Desk action
-- Scored once on its scoring date (31 Dec 2027) against the House of Commons Journals and treaty-accord.gc.ca. Outcome evidence cannot exist before an instrument exists.

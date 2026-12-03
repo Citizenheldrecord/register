@@ -15,8 +15,6 @@ Test definition: drafts/POLAND-TUSK-CARNEY-EU-BRIEF-2026-10-30.md section 5. Sco
 - Exact supporting line (verbatim, straight quotes): "Canada's agreement with the EU to participate under the SAFE Instrument (the Agreement) provides Canadian firms with preferential access and treatment to defence procurements financed by the SAFE Instrument."
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk (executor), ~7:55 PM CST
+- Read by the Register, ~7:55 PM CST
 - Wayback snapshot URL: not checked
 - Note: source uses a typographic apostrophe in "Canada's"; straight quote substituted for the ASCII record.
-## Desk action
-- Scored once on its scoring date (SCORE-CA-SAFE-AWARD, to book with the upload). Outcome evidence cannot exist before then.

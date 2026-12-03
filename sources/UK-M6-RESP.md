@@ -14,7 +14,7 @@ Claim tested (row wording, verbatim): PASS: by 20 Apr 2027 the UK government pub
 - Exact supporting line (verbatim, straight quotes): "The Inquiry requires a response to the Module 6 report and recommendations within six months of publication."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes:   Outcome pending, scored on 20 Apr 2027.
 
@@ -28,12 +28,9 @@ Claim tested (row wording, verbatim): PASS: by 20 Apr 2027 the UK government pub
 - Exact supporting line (verbatim, straight quotes): "From: Cabinet Office Published: 20 October"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Gives the report's publication date only.  Outcome pending, scored on 20 Apr 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

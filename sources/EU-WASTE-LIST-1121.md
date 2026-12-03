@@ -15,12 +15,9 @@ Test definition: entered as drafted in reports/CANDIDATES.md (Meta t3786u check 
 - Exact supporting line (verbatim, straight quotes): "A first list of authorised countries will be established by 21 November 2026, and exports to non-OECD countries not on the list will be prohibited."
 - Supports: full for the 21 Nov 2026 establishment date; a draft (including the 18 Sep 2026 draft delegated regulation) is not adoption
 - Read date: 2026-11-19 11:56 CST
-- Read by: desk; box curl HTTP 200; saved official page /workspace/sovereign-realism/_primary/intake-20261119/eu-waste.html (text /workspace/sovereign-realism/_primary/intake-20261119/eu-waste.txt), sha256 e20022e7d53cf69f95e19634d4954a4309a5b6b42da4219f4e626f11d5ba91d4.
+- Read by the Register; box curl HTTP 200;, sha256 e20022e7d53cf69f95e19634d4954a4309a5b6b42da4219f4e626f11d5ba91d4.
 - Wayback snapshot URL: https://web.archive.org/web/20261119175633/https://environment.ec.europa.eu/topics/waste-and-recycling/waste-shipments/implementation-waste-shipment-regulation_en
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 2026-11-19 11:58 CST (HTTP 200, capture Thu, 19 Nov 2026 17:56:33 GMT [source-time] of the original, equal to 11:56 CST). The quoted sentence is present on the live page and on the opened archive (the live HTML uses a non-breaking space before the date, which the quote check normalises). No adopted list was found on the page at the read.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-- Scored once on its scoring date, 21 Nov 2026, by job SCORE-EU-WASTE-LIST-1121 (companion DRAFT-SCORE-EU-WASTE-LIST-1121).

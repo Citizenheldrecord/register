@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: Elections BC records, on its initiat
 - Exact supporting line (verbatim, straight quotes): "The petition will be issued on Monday, October 26, 2026"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: The same document gives January 25, 2027 for the close of the petition period. The news release URL in the row now returns 404; this document is used instead. Proponent not named here by desk rule.  Outcome pending, scored on 26 Jan 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

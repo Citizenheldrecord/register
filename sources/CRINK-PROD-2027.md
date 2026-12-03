@@ -14,9 +14,6 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-25m.csv (desk publication; test definition "DESK-SET: the essay's 'by the end of 2027' test, date set by the register (entered 25 Oct 2026)")
 
-## Desk action
-Find the holder primary; re-score on due date.
-
 ## Primary added 2026-10-31 (leg 2 only)
 - Added on: 31 Oct 2026 (append only; the lines above, the row's test and its date are unchanged)
 - Primary URL: https://defence-industry-space.ec.europa.eu/around-eu2-billion-strengthen-eus-defence-industry-readiness-including-ramp-ammunition-production-2-2024-03-15_en

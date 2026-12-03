@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: a named independent outside research
 - Exact supporting line (verbatim, straight quotes): "DESK-SET: five months after the design freeze slotted for 1 Nov 2026 (Coupling Test)"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: The desk's own dated publication is the primary for a desk-set commitment. Outcome pending, scored on 31 Mar 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

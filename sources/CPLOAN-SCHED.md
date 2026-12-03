@@ -16,7 +16,7 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "As well, according to the MOU, there is a deadline of December 2026 for when that will be revisited by the Minister of Finance."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Speaker: Rindala El-Hage (Canada Post). This is a revisit date, not a repayment date, as the row says.
 ## Source 2
@@ -29,7 +29,7 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "such additional amounts as may be required to enable it to meet all its operating and income charges during the period beginning on April 1, 2025 and ending on March 31, 2026, to a maximum of $1.008 billion."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: The recital confirms P.C. 2025-56 "to a maximum of $1.034 billion". The QP note page was fetched but not read against the row.
 
@@ -43,12 +43,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "has made up to $2.042 billion in additional repayable funding available to Canada Post in 2025 to 2026 and 2026 to 2027" and "the memorandum of understanding between the Department of Finance, Public Services and Procurement Canada and Canada Post outlining the terms of the cash injections has been shared with the standing Committee on Government Operations and Estimates"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (batch 5b, rule A)
+- Read by the Register (batch 5b, rule A)
 - Wayback snapshot URL: none checked
 - Notes: Also: "the Government of Canada expects Canada Post to fully repay the loans, as required by the Canada Post Corporation Act". The note says the $673 million in Supplementary Estimates (A) is unused funds, not additional. No dated schedule or dated MOU terms published.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23.csv (desk publication; test definition "DESK-SET: chosen to match the MOU's December 2026 revisit by the Minister of Finance (MOU date per Canada Post CFO, OGGO 11 Dec 2025 https://www.ourcommons.ca/DocumentViewer/en/45-1/OGGO/meeting-22/evidence); a revisit date, not a government repayment date")
-
-## Desk action
-Batch 4 (2026-10-27): premise read against the holder primary; outcome pending. Re-score on due date.

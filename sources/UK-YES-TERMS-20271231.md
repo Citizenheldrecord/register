@@ -14,13 +14,10 @@ Test definition: forward test of the government promise in the YES explainer. Ba
 - Document date: 20 Nov 2026
 - Exact supporting line (verbatim, straight quotes): "The exact terms of this access, alongside any restrictions, will be published before the agreement is signed."
 - Supports: full
-- Read date: 2026-11-21 07:14 CST (archive opened by tools/check_archive_link.py); page saved 2026-11-21 under /workspace/sovereign-realism/_primary/enter-20261121-uk-rows/
-- Read by: desk
+- Read date: 2026-11-21 07:14 CST (archive opened by tools/check_archive_link.py); page saved 2026-11-21
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261121131321/https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-explainer-youth-experience-scheme-html
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 2026-11-21 07:14 CST (HTTP 200, capture Sat, 21 Nov 2026 13:13:21 GMT [source-time]). Date 31 Dec 2027 is DESK-SET: the explainer gives no calendar date, only "before the agreement is signed". Same page, same sentence as UK-EXCL-PAGE-20270520.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-- Scored once on its scoring date, 31 Dec 2027, by job SCORE-UK-YES-TERMS-20271231 (companion DRAFT-SCORE-UK-YES-TERMS-20271231).

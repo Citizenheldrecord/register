@@ -16,14 +16,12 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "Prime Minister Carney speaks with President of the United States Donald J. Trump"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Call confirmed; the US-side claim is not in this readout.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-17.csv (desk publication; test definition "DESK-SET: 30 days from the 11 Oct 2026 announcement (row)")
 
-## Desk action
-re-score on due date.
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225656/https://www.pm.gc.ca/en/news/readouts/2026/10/11/prime-minister-carney-speaks-president-united-states-donald-j-trump (saved 16:57 CST for https://www.pm.gc.ca/en/news/readouts/2026/10/11/prime-minister-carney-speaks-president-united-states-donald-j-trump)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225656/https://www.pm.gc.ca/en/news/readouts/2026/10/11/prime-minister-carney-speaks-president-united-states-donald-j-trump (saved 16:57 CST for https://www.pm.gc.ca/en/news/readouts/2026/10/11/prime-minister-carney-speaks-president-united-states-donald-j-trump)

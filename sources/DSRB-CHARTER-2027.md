@@ -9,6 +9,3 @@ None found. No primary has been read against this row.
 
 ## Leads (not sources)
 - PMO 7 Jul 2026 says Articles of Agreement were agreed in Montréal in April 2026 (context, not the test)
-
-## Desk action
-Keep OPEN to 30 Jun 2027. Forward-looking test: no primary can exist yet.

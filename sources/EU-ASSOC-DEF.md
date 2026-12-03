@@ -15,8 +15,5 @@ Test definition: drafts/POLAND-TUSK-CARNEY-EU-BRIEF-2026-10-30.md section 5. Sco
 - Exact supporting line (verbatim, straight quotes): "We will build on these exchanges through regular Summits, joint ministerial and cooperation committees, and work to define by the 2027 EU-Canada Summit the concept of an ever-closer association of Canada to the EU, short of full membership itself"
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk (executor), ~7:55 PM CST
+- Read by the Register, ~7:55 PM CST
 - Wayback snapshot URL: not checked
-
-## Desk action
-- Scored once on its scoring date (SCORE-EU-ASSOC-DEF, to book with the upload). Outcome evidence cannot exist before then.

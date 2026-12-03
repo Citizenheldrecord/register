@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: net debt per person aged 15 to 64 at
 - Exact supporting line (verbatim, straight quotes): "shall be laid before the House of Commons by the President of the Treasury Board on or before December 31 next following the end of that fiscal year or, if the House of Commons is not then sitting, on any of the first fifteen days next thereafter that the House of Commons is sitting."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403). Supports the Public Accounts timing only. The Fiscal Monitor schedule and the $54,007 baseline were not read. Outcome pending, scored on 30 Jun 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

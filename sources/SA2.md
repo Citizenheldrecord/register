@@ -16,6 +16,3 @@ Reason class (batch 4, 2026-10-27): not found
 ## Leads (not sources)
 - Press and wire reports named in the row cells. Leads only, not sources.
 - Batch 5b lead (2026-10-27): WSJ, 22 Oct 2026, "Saudi Aramco is working to increase the capacity of its East-West oil pipeline network to 10 million barrels a day" (search excerpt, Nasser interview on Al Arabiya Business). A plan, not a reported capacity of about 10 million; does not back the whole claim. Aramco Q1 2026 results put capacity at 7 million bpd (via secondary). Lead only.
-
-## Desk action
-Find and read a primary.

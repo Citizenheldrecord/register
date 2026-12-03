@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: a Canada-EU signed instrument (agree
 - Exact supporting line (verbatim, straight quotes): "Canada and the EU will deepen their collaboration in the Arctic, including through engagement with Indigenous Peoples, and identify mutually beneficial areas of cooperation."
 - Supports: full
 - Read date: 2026-11-03
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Same statement also says "We are launching new dedicated dialogues on the Arctic, foreign information manipulation and interference, climate security, and transport." No joint Arctic project, funding amount or date is named. Barry ruled this joint statement counts as the declaration (3 Nov 2026). Outcome pending to 31 Dec 2027.
 
 ## Leads (not sources)
 - von der Leyen, Montreal, 29 Oct 2026 (video, x.com/Tablesalt13/status/2115818704256577845); JOIN(2026) 100 https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026JC0100
-
-## Desk action
-Score on the scoring date.

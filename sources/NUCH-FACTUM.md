@@ -14,14 +14,12 @@ Claim tested (row wording, verbatim): PASS: the SCC 42379 docket shows the Attor
 - Exact supporting line (verbatim, straight quotes): "factum, record and book of authorities, if any, on or before January 18, 2027."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403).  Outcome pending, scored on 18 Jan 2027.
 
 ## Leads (not sources)
 - none
 
-## Desk action
-Re-score on due date.
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225406/https://www.scc-csc.ca/cases-dossiers/search-recherche/42379/ (saved 16:54 CST for https://www.scc-csc.ca/case-dossier/info/dock-regi-eng.aspx?cas=42379)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225406/https://www.scc-csc.ca/cases-dossiers/search-recherche/42379/ (saved 16:54 CST for https://www.scc-csc.ca/case-dossier/info/dock-regi-eng.aspx?cas=42379)

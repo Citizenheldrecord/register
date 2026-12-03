@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: the second annual reading of five in
 - Exact supporting line (verbatim, straight quotes): "DESK-SET: read on 2 Jan with the state of the files (row)"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: The desk's own dated publication is the primary for a desk-set commitment. Outcome pending, scored on 2 Jan 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

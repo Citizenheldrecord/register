@@ -13,14 +13,12 @@ Claim tested (row wording): on 6 Oct 2026 the Commissioner said enforcement work
 - Exact supporting line (verbatim, straight quotes): "We are now moving into the next phase, where we will be looking at any compliance and enforcement activities following the deadline on October 3."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor), re-read 2026-10-27
+- Read by the Register, re-read 2026-10-27
 - Wayback snapshot URL: not checked
 - Notes: 
 
 ## Leads (not sources)
 - none
 
-## Desk action
-None. Carried from reports/PRIMARY-FILL-2026-10-27.md; every URL re-opened and the line found on 2026-10-27.
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225713/https://www.noscommunes.ca/Content/Committee/451/PROC/Evidence/EV14257205/PROCEV40-E.PDF (saved 16:57 CST for https://www.noscommunes.ca/Content/Committee/451/PROC/Evidence/EV14257205/PROCEV40-E.PDF)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225713/https://www.noscommunes.ca/Content/Committee/451/PROC/Evidence/EV14257205/PROCEV40-E.PDF (saved 16:57 CST for https://www.noscommunes.ca/Content/Committee/451/PROC/Evidence/EV14257205/PROCEV40-E.PDF)

@@ -14,7 +14,7 @@ Claim tested (row wording, verbatim): PASS: Budget 2026 (tabled 5 Nov 2026) or a
 - Exact supporting line (verbatim, straight quotes): "in our upcoming federal Budget on November 5"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Full URL as in the row.  Outcome pending, scored on 5 Nov 2026.
 
@@ -28,14 +28,12 @@ Claim tested (row wording, verbatim): PASS: Budget 2026 (tabled 5 Nov 2026) or a
 - Exact supporting line (verbatim, straight quotes): "Today, the Honourable François-Philippe Champagne, Minister of Finance and National Revenue, announced that he will table Budget 2026 on November 5, 2026."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403).  Outcome pending, scored on 5 Nov 2026.
 
 ## Leads (not sources)
 - none
 
-## Desk action
-Re-score on due date.
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225532/https://www.pm.gc.ca/en/news/speeches/2026/10/26/prime-minister-carney-delivers-opening-remarks-joint-first-ministers (saved 16:55 CST for https://www.pm.gc.ca/en/news/speeches/2026/10/26/prime-minister-carney-delivers-opening-remarks-joint-first-ministers)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225532/https://www.pm.gc.ca/en/news/speeches/2026/10/26/prime-minister-carney-delivers-opening-remarks-joint-first-ministers (saved 16:55 CST for https://www.pm.gc.ca/en/news/speeches/2026/10/26/prime-minister-carney-delivers-opening-remarks-joint-first-ministers)

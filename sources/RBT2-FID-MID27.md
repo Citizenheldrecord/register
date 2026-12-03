@@ -14,8 +14,5 @@ Test definition: SCORING_CALENDAR.md, Barry go 30 Oct 2026 6:05 PM CST (t2553u, 
 - Exact supporting line (verbatim, straight quotes): "RBT2, a $5.9 billion investment in Canada's trade infrastructure, is on a viable path to Final Investment Decision (FID) by mid-2027."
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk (executor), quote as recorded in the proposal draft
+- Read by the Register, quote as recorded in the proposal draft
 - Wayback snapshot URL: not checked
-
-## Desk action
-- Scored once on 30 Jun 2027 (SCORE-RBT2-FID-MID27).

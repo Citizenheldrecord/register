@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: a signed document (not the 3 Mar 202
 - Exact supporting line (verbatim, straight quotes): "the Prime Minister, Mark Carney, today announced that he will travel to Ankara and Istanbul, Türkiye, from October 21 to 24, 2026."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Supports the visit dates only, which is all the date_source cell claims. It does not bear on the substance of any test. The row wording beyond the visit dates (what had to be published) is tested at scoring; this record covers the date claim. Outcome pending, scored on 24 Oct 2026.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

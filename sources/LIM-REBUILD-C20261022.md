@@ -16,12 +16,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "Les études permettront d'en préciser le coût d'ici à la fin du premier trimestre 2027."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: 
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-22c.csv (desk publication; test definition "DESK-SET: six months, as recorded in the test (by 17 Apr 2027 (six months)). CORRECTION 22 Oct 2026: owner wording corrected from the earlier internal label to (owner named by the register, unverified); this entry replaces LIM-REBUILD, which is kept unchanged in the record")
-
-## Desk action
-re-score on due date.

@@ -15,12 +15,9 @@ Test definition: entered as drafted in reports/CANDIDATES.md (INTAKE-2026-11-19,
 - Exact supporting line (verbatim, straight quotes): "Part 1 amends the Income Tax Act in order to increase the maximum annual Canada Groceries and Essentials Benefit amounts" and "is January 2027 and the taxation year is the 2025 taxation year."
 - Supports: full for the January 2027 payment month; the 31 Jan 2027 scoring day is desk arithmetic (last day of the month printed); royal assent and the issued payment are the outcome
 - Read date: 2026-11-19 10:47 CST
-- Read by: desk; saved official page /workspace/sovereign-realism/_primary/intake-20261119/c42.html (text /workspace/sovereign-realism/_primary/intake-20261119/c42.txt), sha256 59f8199e9b82784e26f971138b335671b51be3ad9e6442831c0f2819bad48d94.
+- Read by the Register;, sha256 59f8199e9b82784e26f971138b335671b51be3ad9e6442831c0f2819bad48d94.
 - Wayback snapshot URL: https://web.archive.org/web/20261119164844/https://www.parl.ca/documentviewer/en/45-1/bill/C-42/first-reading
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 10:49 CST and again 2026-11-19 10:59 CST (HTTP 200, capture of the original). LEGISinfo https://www.parl.ca/legisinfo/en/bill/45-1/c-42/json read 2026-11-19 10:47 CST: at second reading in the House of Commons. The bill prints no total cost.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-- Scored once on its scoring date, 31 Jan 2027, by job SCORE-GEB-TOPUP-JAN2027 (companion DRAFT-SCORE-GEB-TOPUP-JAN2027).

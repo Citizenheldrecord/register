@@ -16,7 +16,7 @@ Test definition: date source "PROPOSED: scored on the HCAP-LVL clock; Levels Pla
 - Exact supporting line (verbatim, straight quotes): "The Minister must, on or before November 1 of each year or, if a House of Parliament is not then sitting, within the next 30 days on which that House is sitting after that date, table in each House of Parliament a report on the operation of this Act in the preceding calendar year."
 - Supports: full
 - Read date: 2026-11-01
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Re-opened 1 Nov 2026, loads. s.94(2)(b) also requires "the number projected to become permanent residents in the following year". Supports the tabling clock the row is scored on.
 

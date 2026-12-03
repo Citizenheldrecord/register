@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: Bill C-39, the Building Canada Stron
 - Exact supporting line (verbatim, straight quotes): "Friday, December 11"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: The calendar text lists sittings in December 2026 up to Friday, December 11 and a December 16 adjournment tabling entry. Standing Order 28(2)(b) was not read.  Outcome pending, scored on 11 Dec 2026.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

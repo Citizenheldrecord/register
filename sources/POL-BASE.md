@@ -15,8 +15,6 @@ Test definition: drafts/POLAND-TUSK-CARNEY-EU-BRIEF-2026-10-30.md section 5. Sco
 - Exact supporting line (verbatim, straight quotes): "16 czerwca br. Rada Ministrów przyjęła uchwałę w sprawie podjęcia działań w celu utworzenia stałej bazy Sił Zbrojnych Stanów Zjednoczonych Ameryki na terytorium Rzeczypospolitej Polskiej."
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk (executor), ~7:55 PM CST
+- Read by the Register, ~7:55 PM CST
 - Wayback snapshot URL: not checked
 - Desk translation: on 16 June the Council of Ministers adopted a resolution to take steps to create a permanent base of the US Armed Forces in Poland. No US agreement naming a location exists as of 30 Oct 2026 (Stars and Stripes, 29 Oct 2026, lead only: https://www.stripes.com/theaters/europe/2026-10-29/poland-new-american-military-base-23296978.html).
-## Desk action
-- Scored once on its scoring date (SCORE-POL-BASE, to book with the upload). Outcome evidence cannot exist before then.

@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): Bank of Canada rate decision issued, as a 
 - Exact supporting line (verbatim, straight quotes): "eight times a year."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: The 28 Oct 2026 date is on the Bank's schedule page, which was not read.  Outcome pending, scored on 28 Oct 2026.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

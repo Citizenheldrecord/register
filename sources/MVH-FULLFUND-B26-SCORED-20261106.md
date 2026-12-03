@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): Recorded, not scored PASS or FAILED: Budge
 - Exact supporting line (verbatim, straight quotes): "Budget 2026 proposes to fully fund the construction and certain maintenance costs of the Mackenzie Valley Highway."
 - Supports: full
 - Read date: 2026-11-06 (08:18 CST, desk copy of the PDF, sha256 26e60cd8...; line-wrapped in the text extract)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261106112105/https://budget.canada.ca/2026/report-rapport/pdf/budget-2026.pdf
 - Notes: RECORDED, not PASS.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-None.

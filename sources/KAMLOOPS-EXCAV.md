@@ -16,13 +16,10 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "we must seek consensus on any future outcome."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: The release names "preserve the orchard as a Sacred Site" or "excavate" as possible outcomes. It sets no 2027 excavation plan; that date is from the Globe and Mail (secondary).
 
 ## Leads (not sources)
 - Batch 5 read (2026-10-27): The Globe and Mail, Patrick White and Willow Fiddler, 22 May 2026, https://www.theglobeandmail.com/canada/article-tkemlups-unmarked-graves-residential-school-kamloops/ . Line: "Perhaps the biggest reveal is that a site excavation is scheduled to proceed by 2027, pending consent from Tk'emlúps and the roughly 120 communities throughout western Canada that sent children to the school." Backs the date basis only; the row is a forward test. Not a secondary block under rule A.
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-21c.csv (desk publication; test definition "DESK-SET (Barry GO 21 Oct 2026): year end of the 2027 excavation plan reported by the Globe and Mail (2026) from a band presentation, SECONDARY https://www.theglobeandmail.com/canada/article-tkemlups-unmarked-graves-residential-school-kamloops/ . PROPOSED until a TteS primary document on the plan is on file")
-
-## Desk action
-Batch 4 (2026-10-27): premise read against the holder primary; outcome pending. Re-score on due date.

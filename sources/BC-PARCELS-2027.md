@@ -13,6 +13,3 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-26.csv (desk publication; test definition "DESK-SET: no government date exists (BC Gov News, Legislative Assembly and Elections BC checked 26 Oct 2026); 30 Jun 2027 allows the first sitting and first budget of the new Parliament")
-
-## Desk action
-Find the holder primary; re-score on due date.

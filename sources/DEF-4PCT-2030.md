@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: NATO's published 2030 defence expend
 - Exact supporting line (verbatim, straight quotes): "We are on track to reach 4% of GDP within this decade."
 - Supports: full
 - Read date: 2026-11-06 (08:18 CST, desk copy of the PDF, sha256 26e60cd8...; line-wrapped in the text extract)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261106112105/https://budget.canada.ca/2026/report-rapport/pdf/budget-2026.pdf
 - Notes: Score date 31 Dec 2030 is a desk reading of "within this decade". Sits under NSS-DEF-5PCT-2035 (follows_id).
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Score on 31 Dec 2030 (NATO 2030 figure or DND FY 2030-31).

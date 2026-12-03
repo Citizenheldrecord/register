@@ -13,7 +13,7 @@ Claim tested (row wording): Russian producer diesel export ban runs to 31 Oct; G
 - Exact supporting line (verbatim, straight quotes): "до 31 октября 2026 года включительно" (decree No. 1252 of 29 Sep 2026, ban on export of diesel and marine fuel and gasoils by direct producers)
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor), re-read 2026-10-27
+- Read by the Register, re-read 2026-10-27
 - Wayback snapshot URL: not checked
 - Notes: Read through fetch on 2026-10-27; direct curl returned 500.
 
@@ -26,12 +26,9 @@ Claim tested (row wording): Russian producer diesel export ban runs to 31 Oct; G
 - Exact supporting line (verbatim, straight quotes): "authorized through 12:01 a.m. eastern daylight time, April 7, 2027"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor), re-read 2026-10-27
+- Read by the Register, re-read 2026-10-27
 - Wayback snapshot URL: not checked
 - Notes: GL 135; covers "diesel fuel of Russian Federation origin". The first-cargo leg needs its own record when it happens.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-None. Carried from reports/PRIMARY-FILL-2026-10-27.md; every URL re-opened and the line found on 2026-10-27.

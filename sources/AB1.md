@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): Alberta referendum Question 10: remain, or
 - Exact supporting line (verbatim, straight quotes): "Unofficial Results Monday, October 19, 2026 Official Results Thursday, October 29, 2026"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes:   Outcome pending, scored on 19 Oct 2026.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

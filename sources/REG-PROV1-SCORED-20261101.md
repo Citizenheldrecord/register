@@ -14,18 +14,16 @@ Claim tested (row wording, verbatim): PASS: by 1 Nov 2026 the register README an
 - Exact supporting line (verbatim, straight quotes): "Provenance (rule R-2026-10-26-A, 26 October 2026). Posts and press reports are leads only. No row is scored on them alone"
 - Supports: full
 - Read date: 2026-11-01
-- Read by: desk, 1 Nov 2026 21:16 CST (dispatcher 21:05 run)
-- Wayback snapshot URL: https://web.archive.org/web/20261104225450/https://github.com/citizenheldrecord/register/blob/main/README.md (WAS: not checked; saved 4 Nov 2026 16:55 CST; filled in place 4 Nov 2026 CST, Barry go t2909u; desk audit)
+- Read by the Register, 1 Nov 2026 21:16 CST (dispatcher 21:05 run)
+- Wayback snapshot URL: https://web.archive.org/web/20261104225450/https://github.com/citizenheldrecord/register/blob/main/README.md (WAS: not checked; saved 4 Nov 2026 16:55 CST; filled in place 4 Nov 2026 CST; desk audit)
 - Notes: Same rule in RULES-2026-10-26c.md line 3 ("R-2026-10-26-A. Provenance: posts and press are leads only"). Leg 2 (six rows re-based or flagged) per the live CORRECTIONS file read 1 Nov 2026 21:12 CST, as cited in the row's measure cell.
 
 ## Leads (not sources)
 - none
 
-## Desk action
-None.
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225450/https://github.com/citizenheldrecord/register/blob/main/README.md (saved 16:55 CST for https://github.com/citizenheldrecord/register/blob/main/README.md)
 
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225450/https://github.com/citizenheldrecord/register/blob/main/README.md (saved 16:55 CST for https://github.com/citizenheldrecord/register/blob/main/README.md)
-
-## Correction 2026-11-04 (audit, Barry go pt2909u; append only)
+## Correction 2026-11-04 (audit; append only)
 - Confirmation: this is a desk self-test whose holder is the desk, so the desk README is the holder's own primary, not a secondary. Read again 4 Nov 2026 16:48 CST, HTTP 200: "Provenance (rule R-2026-10-26-A, 26 October 2026). Posts and press reports are leads only. No row is scored on them alone". MATCH.
 - Wayback snapshot URL already appended under pt2906u: https://web.archive.org/web/20261104225450/https://github.com/citizenheldrecord/register/blob/main/README.md

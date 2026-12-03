@@ -15,7 +15,7 @@ Test definition: Forward publication test accepted by Barry answering t3270s1587
 - Exact supporting line (verbatim, straight quotes): "incorporated by reference into the United States Surtax Remission Order (2025)."
 - Supports: full
 - Read date: 2026-11-10 10:58 CST (page text saved 10:59 CST; screenshots 11:07 CST)
-- Read by: desk; saved official page text /workspace/sovereign-realism/sources/us-remit-hz-20261110/remission-list-version-1.txt and Schedule 7 extract remission-list-version-1-schedule-7.txt; screenshots 01 through 04 in sources/us-remit-hz-20261110/screenshots/. Screenshot plus saved page text satisfies t3058u / R5.22.
+- Read by the Register; Schedule 7 extract remission-list-version-1-schedule-7.txt; screenshots 01 through 04 in sources/us-remit-hz-20261110/screenshots/. Screenshot plus saved page text satisfies t3058u / R5.22.
 - Wayback snapshot URL: https://web.archive.org/web/20261110171506/https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-tariff-responses/tariff-relief-canadian-importing-goods-us/consolidated-list-remission-on-us-surtaxes/version-1.html
 - Notes: Snapshot taken this run (timestamp 20261110171506, HTTP 200 at 11:16 CST); not invented. R1.8. The same page prints "Schedule 7: Exclusions from Section 3 (horizontal) relief", expiry "December 1, 2026" on items 15 to 18 (8716.39.10, 8716.39.20, 8716.39.30, 8716.39.90), and expiry "February 1, 2027" on items 1 to 14 (4810.92.00, 7605.29.00, and the twelve 7604/7608 lines). Version date printed: November 3, 2026.
 
@@ -29,7 +29,7 @@ Test definition: Forward publication test accepted by Barry answering t3270s1587
 - Exact supporting line (verbatim, straight quotes): "are not eligible for remission under this horizontal relief on or after the expiry date listed in column 3 of Schedule 7."
 - Supports: full
 - Read date: 2026-11-10 10:52 CST (page text saved 10:59 CST; screenshots 11:08 CST)
-- Read by: desk; saved official page text /workspace/sovereign-realism/sources/us-remit-hz-20261110/tariff-relief-us-importers.txt; screenshots 05 and 06 in sources/us-remit-hz-20261110/screenshots/.
+- Read by the Register; screenshots 05 and 06 in sources/us-remit-hz-20261110/screenshots/.
 - Wayback snapshot URL: https://web.archive.org/web/20261110171524/https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-tariff-responses/tariff-relief-canadian-importing-goods-us.html
 - Notes: Snapshot taken this run (timestamp 20261110171524, HTTP 200 at 11:16 CST); not invented. The same page also prints that horizontal remission runs until June 30, 2028, but that date sits inside markdown emphasis in the saved text, so the 2028 wording is sourced from the Finance release and CBSA notice (Sources 3 and 4).
 
@@ -43,7 +43,7 @@ Test definition: Forward publication test accepted by Barry answering t3270s1587
 - Exact supporting line (verbatim, straight quotes): "This change will take effect on December 1, 2026, for certain trailers, and on February 1, 2027, for certain aluminum wire and extrusions and paperboard products."
 - Supports: full
 - Read date: 2026-11-10 10:35 CST (first live read; page text saved 10:59 CST; screenshot 11:08 CST)
-- Read by: desk; saved official page text /workspace/sovereign-realism/sources/us-remit-hz-20261110/finance-release-2026-11-09.txt; screenshot 07 in sources/us-remit-hz-20261110/screenshots/. The same page also prints: "The government is extending the horizontal remission for U.S. tariffs by one year, to June 30, 2028."
+- Read by the Register; screenshot 07 in sources/us-remit-hz-20261110/screenshots/. The same page also prints: "The government is extending the horizontal remission for U.S. tariffs by one year, to June 30, 2028."
 - Wayback snapshot URL: https://web.archive.org/web/20261110163645/https://www.canada.ca/en/department-finance/news/2026/11/canada-modifies-tariff-relief-measures-to-better-support-workers-and-businesses.html
 - Notes: Snapshot taken earlier this morning (timestamp 20261110163645, HTTP 200); not invented. R1.8. The release's "wire and extrusions" wording is narrower than Schedule 7, which also lists bars, rods, tubes and pipes; the test uses the Schedule 7 lines.
 
@@ -57,7 +57,7 @@ Test definition: Forward publication test accepted by Barry answering t3270s1587
 - Exact supporting line (verbatim, straight quotes): "it is imported into Canada before July 1, 2028"
 - Supports: full
 - Read date: 2026-11-10 10:55 CST (page text saved 10:59 CST; screenshots 11:08 CST)
-- Read by: desk; saved official page text /workspace/sovereign-realism/sources/us-remit-hz-20261110/cbsa-customs-notice-25-19.txt; screenshots 08 and 09 in sources/us-remit-hz-20261110/screenshots/.
+- Read by the Register; screenshots 08 and 09 in sources/us-remit-hz-20261110/screenshots/.
 - Wayback snapshot URL: https://web.archive.org/web/20261110171543/https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn25-19-eng.html
 - Notes: Snapshot taken this run (timestamp 20261110171543, HTTP 200 at 11:16 CST); not invented. This is an administrative notice, not the gazetted order text.
 
@@ -71,7 +71,7 @@ Test definition: Forward publication test accepted by Barry answering t3270s1587
 - Exact supporting line (verbatim, straight quotes): "it is imported into Canada before July 1, 2027"
 - Supports: full
 - Read date: 2026-11-10 10:52 CST (page text saved 10:59 CST; screenshots 11:08 and 11:09 CST)
-- Read by: desk; saved official page text /workspace/sovereign-realism/sources/us-remit-hz-20261110/justice-laws-SOR-2025-122-fulltext.txt; screenshots 10 and 11 in sources/us-remit-hz-20261110/screenshots/. The same page prints: "Regulations are current to 2026-10-19 and last amended on 2026-09-08."
+- Read by the Register; screenshots 10 and 11 in sources/us-remit-hz-20261110/screenshots/. The same page prints: "Regulations are current to 2026-10-19 and last amended on 2026-09-08."
 - Wayback snapshot URL: https://web.archive.org/web/20261110171606/https://www.laws-lois.justice.gc.ca/eng/regulations/SOR-2025-122/FullText.html?wbdisable=true
 - Notes: Snapshot taken this run (timestamp 20261110171606, HTTP 200 at 11:16 CST); not invented. No amending order appears in Canada Gazette Part II as of the 4 Nov 2026 issue. Both the 2028 (Finance/CBSA) and 2027 (Justice Laws) figures are shown per t2788u. The gazetted order text replaces the Finance and CBSA lines once it is published.
 
@@ -79,9 +79,6 @@ Test definition: Forward publication test accepted by Barry answering t3270s1587
 - Canada Gazette Part II volume 160 index: https://gazette.gc.ca/rp-pr/p2/2026/index-eng.html (read 10:53 CST; no amending order listed)
 - Canada Gazette Part II, 4 Nov 2026 issue: https://gazette.gc.ca/rp-pr/p2/2026/2026-11-04/html/index-eng.html
 - Gazette Part II publication dates: next regular issue 18 Nov 2026
-
-## Desk action
-Check the 8716.39 lines on 1 Dec 2026. Score on 1 Feb 2027 from Schedule 7 and from the order as gazetted (Canada Gazette Part II or Justice Laws). Watch the 18 Nov 2026 Gazette Part II issue for the amending order.
 
 ## Source 6 (Canada Gazette Part II, appended 23 Nov 2026, Barry go t4058s19997 / GO-0749; dated note CORRECTIONS/2026-11-23-us-remit-hz-gazette-sor-2026-235.md)
 - Row ID: US-REMIT-HZ-2027
@@ -94,7 +91,7 @@ Check the 8716.39 lines on 1 Dec 2026. Score on 1 Feb 2027 from Schedule 7 and f
 - Exact supporting line (verbatim, straight quotes, non-breaking spaces written as normal spaces): "in the case of a good in respect of which remission is granted under section 1 or 2, it is imported into Canada before July 1, 2028"
 - Supports: full (for those two gazetted facts only). Schedule 7 expiry dates are not taken from this source.
 - Read date: 2026-11-23 09:24 CST (HTTP 200; official page text saved 09:24 CST)
-- Read by: desk; saved official page text /workspace/sovereign-realism/_primary/gazette-sor-2026-235-20261123/sor-dors235-eng.txt; HTML /workspace/sovereign-realism/_primary/gazette-sor-2026-235-20261123/sor-dors235-eng.html.
+- Read by the Register.
 - Wayback snapshot URL: https://web.archive.org/web/20261123152648/https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors235-eng.html
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 09:27 CST 23 Nov 2026 (HTTP 200, capture 09:26:48 CST 23 Nov (Mon, 23 Nov 2026 15:26:48 GMT) [source-time] of the original). Snapshot taken this run (timestamp 20261123152648); not invented. Justice Laws and Schedule 7 were not re-read for this source. Nothing is scored by this addition.
 

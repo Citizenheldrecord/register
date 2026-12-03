@@ -13,12 +13,9 @@ Claim tested (row wording): CIS 2024 median after-tax income $75,500, released 2
 - Exact supporting line (verbatim, straight quotes): "Median after-tax income | Economic families and persons not in an economic family | ... | 75,500 A" (2024, 2024 constant dollars); "Release date: 2026-04-29"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor), re-read 2026-10-27
+- Read by the Register, re-read 2026-10-27
 - Wayback snapshot URL: not checked
 - Notes: Read through fetch; direct curl timed out.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-None. Carried from reports/PRIMARY-FILL-2026-10-27.md; every URL re-opened and the line found on 2026-10-27.

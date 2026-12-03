@@ -14,11 +14,8 @@ Claim tested (row wording, verbatim): PASS: every Dominic Cummings quote in http
 - Exact supporting line (verbatim, straight quotes): "Our main problems are what we do to ourselves." (Q51) and "You had a nuclear sub nearly sink. You have a complete and utter shitshow throughout the entire infrastructure for the nuclear enterprise. Is there one serious attempt in Parliament to ask about that? No, there is not." (Q55)
 - Supports: full
 - Read date: 2026-11-02
-- Read by: desk, 2 Nov 2026 07:56 CST
+- Read by the Register, 2 Nov 2026 07:56 CST
 - Wayback snapshot URL: not checked
 
 ## Leads (not sources)
 - Essay checked: https://barryesharp.substack.com/p/the-main-problems-are-what-we-do (read 2 Nov 2026 07:51 CST)
-
-## Desk action
-The transcript is the uncorrected version. If a corrected version posts and changes any of the 12 lines, re-check and post a dated correction.

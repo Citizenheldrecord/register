@@ -16,7 +16,7 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "Begin clause-by-clause consideration of the bill during the week of November 16, 2026"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Also: "Set a deadline of 5:00 p.m. on Wednesday, November 4, 2026, for amendments to be submitted to the Clerk". The record names a Legislative Committee.
 ## Source 2
@@ -29,12 +29,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "Current status At consideration in committee in the House of Commons"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Read 27 Oct: Legislative Committee on Bill C-39 met Monday, October 19, 2026 (Meeting 2) and Tuesday, October 20, 2026 (Meeting 3); third reading not reached; no royal assent shown.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23c.csv (desk publication; test definition "DESK-SET: fixed date 30 Jun 2027 (Royal Assent + 180 days cannot be set; the bill has no Royal Assent yet, LEGISinfo read 24 Oct 2026). Follows C39-CTTE")
-
-## Desk action
-re-score on due date.

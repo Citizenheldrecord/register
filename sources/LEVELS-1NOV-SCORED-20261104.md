@@ -15,9 +15,9 @@ Claim tested (row wording, verbatim): RECORDED, not PASS/FAILED: TABLED (date an
 - Notes: The papers that follow are a Charter Statement on Bill C-40, two Service Fees Reports and a Centennial Flame Research Award Act report; no Immigration Levels Plan or IRPA s.94 report.
 - Supports: full
 - Read date: 2026-11-04 (15:22 CST)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261104212502/https://www.ourcommons.ca/documentviewer/en/45-1/house/sitting-161/journals
-- Wayback note (2026-11-07 06:41 CST): that Wayback URL returns 404; no snapshot existed on or before the 4 November 2026 entry date. Official page recaptured: screenshot and saved page text at _primary/LEVELS-1NOV-SCORED-20261104/journals-sitting-161-2026-11-07.png, journals-sitting-161-papers-2026-11-07.png and journals-sitting-161-2026-11-07.txt (read 2026-11-07 06:41 CST). The 4 November score is not changed.
+- Wayback note (2026-11-07 06:41 CST): that Wayback URL returns 404; no snapshot existed on or before the 4 November 2026 entry date. Official page recaptured:, journals-sitting-161-papers-2026-11-07.png and journals-sitting-161-2026-11-07.txt (read 2026-11-07 06:41 CST). The 4 November score is not changed.
 
 ## Source 2
 - Row ID: LEVELS-1NOV-SCORED-20261104
@@ -29,12 +29,9 @@ Claim tested (row wording, verbatim): RECORDED, not PASS/FAILED: TABLED (date an
 - Exact supporting line (verbatim, straight quotes): "This calendar is determined pursuant to Standing Order 28(2)(b)."
 - Supports: full
 - Read date: 2026-11-04 (15:22 CST)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261104212522/https://www.ourcommons.ca/en/sitting-calendar
 - Notes: 25 sitting days listed from Mon 2 Nov to Fri 11 Dec 2026 (plus "Wednesday, December 16", unclear); no 2027 calendar published (the year=2027 request returned the 2026 page). The 30th sitting day cannot be counted: OPEN, per the test.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Count the 30th sitting day when the 2027 House calendar is published (with LEVELS2729).

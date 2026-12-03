@@ -21,12 +21,9 @@ Claim tested (row wording, verbatim): PASS: by 11:59 p.m. EST on 12 Jan 2027, th
 - Exact supporting line (verbatim, straight quotes): "January 12, 2027, at 11:59 p.m. EST: Deadline for submitting written comments and requests"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: 91 FR 63379, docket USTR-2026-0596. Supports the deadline only; no Canadian position is on record yet.
 
 ## Leads (not sources)
 - Press and wire reports named in the row cells. Leads only, not sources.
-
-## Desk action
-Find and read a primary.

@@ -13,12 +13,9 @@ Claim tested (row wording): proponent timeline, September 2028 full construction
 - Exact supporting line (verbatim, straight quotes): "September 2028" ... "Authorization is granted and full construction begins."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor), re-read 2026-10-27
+- Read by the Register, re-read 2026-10-27
 - Wayback snapshot URL: not checked
 - Notes: 
 
 ## Leads (not sources)
 - none
-
-## Desk action
-None. Carried from reports/PRIMARY-FILL-2026-10-27.md; every URL re-opened and the line found on 2026-10-27.

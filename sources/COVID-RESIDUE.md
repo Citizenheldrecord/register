@@ -14,14 +14,12 @@ Claim tested (row wording, verbatim): PASS: on 26 Feb 2027 a dated table covers 
 - Exact supporting line (verbatim, straight quotes): "DESK-SET: Barry set 26 Feb 2027 (23 Oct 2026), about four months for the trace; not a government date"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: The desk's own dated publication is the primary for a desk-set commitment. Outcome pending, scored on 26 Feb 2027.
 
 ## Leads (not sources)
 - none
 
-## Desk action
-Re-score on due date.
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225232/https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23.csv (saved 16:52 CST for https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23.csv)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225232/https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23.csv (saved 16:52 CST for https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23.csv)

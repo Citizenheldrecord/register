@@ -14,13 +14,9 @@ Claim tested (row wording, verbatim): PASS: by 4 Dec 2026, a government primary 
 - Exact supporting line (verbatim, straight quotes): "Canada and international partners will gather in Luxembourg on November 30, 2026, to sign the Articles of Agreement establishing the DSRB."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403).  Outcome pending, scored on 4 Dec 2026.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.
-- 27 Oct 2026: relabelled to promise sourced, outcome pending on Barry approval 27 Oct 2026, 3:59 PM CST; outcome filled once on the scoring date.

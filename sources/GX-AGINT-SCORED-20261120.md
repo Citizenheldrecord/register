@@ -15,7 +15,7 @@ Test definition: score companion of GX-AGINT, scored FAILED as at 20 Nov 2026, s
 - Exact supporting line (verbatim, straight quotes): "Intervener's factum, (Book Form), Incomplete, (Printed version due on 2026-11-27)"
 - Supports: full
 - Read date: 2026-11-23 03:14 CST
-- Read by: desk; saved page HTML at /workspace/sovereign-realism/_primary/gx-agint-scc42200-20261123-0311/scc-42200.html (HTTP 200, Last-Modified 01:34 CST 23 Nov (Mon, 23 Nov 2026 07:34:06 GMT) [source-time], page footer Date modified: 2026-11-21). Verbatim lines: _primary/gx-agint-scc42200-20261123-0311/VERBATIM-LINES.txt.
+- Read by the Register; saved page HTML (HTTP 200, Last-Modified 01:34 CST 23 Nov (Mon, 23 Nov 2026 07:34:06 GMT) [source-time], page footer Date modified: 2026-11-21).
 - Wayback snapshot URL: https://web.archive.org/web/20261123003109/https://www.scc-csc.ca/cases-dossiers/search-recherche/42200/
 - Notes: Five Filed By lines on that proceeding text: Attorney General of Canada; Attorney General of Quebec; Attorney General of Saskatchewan; Attorney General of Alberta; Attorney General of the Northwest Territories. No Intervener's factum line for the Attorney General of Ontario. Ontario remains an active intervener. The 14 Oct 2026 order set intervener factums on or before November 20, 2026.
 

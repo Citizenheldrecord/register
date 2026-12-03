@@ -21,7 +21,7 @@ Claim tested (row wording, verbatim): PASS: TC Energy or a partner announces the
 - Exact supporting line (verbatim, straight quotes): "This announcement is the first of two planned Indigenous investment transactions related to CGL. A second transaction involving additional First Nations is expected to close in Q4 2026."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (batch 5b, rule A)
+- Read by the Register (batch 5b, rule A)
 - Wayback snapshot URL: none checked
 - Notes: Read via curl. First transaction (FN CGL Pipeline LP, five Nations) closed 13 Oct 2026. No release of the second close found as of the read date.
 
@@ -29,10 +29,6 @@ Reason class (batch 4, 2026-10-27): not found Batch 5b (2026-10-27): partial pri
 
 ## Leads (not sources)
 - Press and wire reports named in the row cells. Leads only, not sources.
-
-## Desk action
-Find and read a primary.
-
 
 ## Dated note 27 Nov 2026
 The close was announced on 26 Nov 2026 in the TC Energy release (https://www.tcenergy.com/announcements/2026/2026-11-26-tc-energy-announces-second-indigenous-investment-in-coastal-gaslink/, read 2026-11-27 08:04 CST, HTTP 200, sha256 e8ab0e99094612864a56e2005f0e1eb215e319f2458e8f790e8a2389cca12e0a). Scored as companion CGL-EQ2-SCORED-20261126 (PASS). This record is unchanged (fill-once). See sources/CGL-EQ2-SCORED-20261126.md.

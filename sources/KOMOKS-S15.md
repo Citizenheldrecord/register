@@ -16,12 +16,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "Sections 13 to 21 | By regulation of the Lieutenant Governor in Council"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Also "Assented to May 28, 2026" and "13-21 [Not in force.]" as read 27 Oct.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23c.csv (desk publication; test definition "DESK-SET: aligned with FOREST-ACT-COMP (31 May 2027); ss.13 to 21 come into force "By regulation of the Lieutenant Governor in Council" (bclaws https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/26018 , Royal Assent 28 May 2026)")
-
-## Desk action
-re-score on due date.

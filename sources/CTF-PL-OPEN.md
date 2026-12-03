@@ -11,6 +11,3 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 
 ## Leads (not sources)
 - CTV Question Period interview c. 4 Oct 2026 (broadcast transcript, lead only); no Hansard, committee or NRCan release found
-
-## Desk action
-Correct wording to 'said on CTV Question Period'. Test itself scores on a CER or proponent notice by 30 Jun 2027.

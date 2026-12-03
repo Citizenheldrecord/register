@@ -16,14 +16,12 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "Schedule 1"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Read 27 Oct: the Schedule 1 table on the consolidation lists no projects, so Pacific Link is not shown as added. Fact as of the read only.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-25l.csv (desk publication; test definition "DESK-SET: end of November, about 60 days after the 1 Oct order (P.C. 2026-925); follows the FA3b failure entry (failure protocol rule 3)")
 
-## Desk action
-re-score on due date.
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104213006/https://laws-lois.justice.gc.ca/eng/acts/B-9.89/FullText.html (saved 16:57 CST for https://laws-lois.justice.gc.ca/eng/acts/B-9.89/FullText.html)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104213006/https://laws-lois.justice.gc.ca/eng/acts/B-9.89/FullText.html (saved 16:57 CST for https://laws-lois.justice.gc.ca/eng/acts/B-9.89/FullText.html)

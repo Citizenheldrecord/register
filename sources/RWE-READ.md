@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: a federal minister, parliamentary co
 - Exact supporting line (verbatim, straight quotes): "DESK-SET: one year after the test was set on 17 Oct 2026 (row)"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: The desk's own dated publication is the primary for a desk-set commitment. Outcome pending, scored on 17 Oct 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

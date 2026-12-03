@@ -14,7 +14,7 @@ Claim tested (row wording, verbatim): see test cell of COAL-EXPORT-2030 (copied 
 - Exact supporting line (verbatim, straight quotes): para 25: "The department did not produce evidence of an official direction to discontinue work on the ban in 2024."
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk (executor), ~3:00 PM CST
+- Read by the Register, ~3:00 PM CST
 - Wayback snapshot URL: not checked
 
 ## Source 2
@@ -27,7 +27,7 @@ Claim tested (row wording, verbatim): see test cell of COAL-EXPORT-2030 (copied 
 - Exact supporting line (verbatim, straight quotes): para 28: "While the commitment had been announced internationally and noted in multiple federal strategies, the work on the ban was stopped with no public announcement." Para 26: "However, we also found no clear records to show that the department had provided the minister with an assessment of the implications of stopping all work on the export ban."
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 
 ## Source 3 (holder's own response)
@@ -40,5 +40,5 @@ Claim tested (row wording, verbatim): see test cell of COAL-EXPORT-2030 (copied 
 - Exact supporting line (verbatim, straight quotes): "Agreed. The Department agrees to publicly communicate the rationale for not proceeding with the work on implementing the commitment to ban thermal coal exports. More information will be set out in the Management Action Framework."
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked

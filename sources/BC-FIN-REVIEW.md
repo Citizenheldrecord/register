@@ -15,7 +15,7 @@ Test definition: entered from drafts PROPOSED-bc-finance-review-row-2026-10-27.m
 - Exact supporting line (verbatim, straight quotes): "We will immediately appoint an independent panel of experts to quickly review and report on the government's true fiscal position"
 - Supports: full
 - Read date: 2026-11-21 10:51 CST
-- Read by: desk; saved page text /workspace/sovereign-realism/_primary/intake-20261121/bcc-platform.txt (from bcc-platform.pdf). The source prints a curly apostrophe in "government's"; the desk line uses a straight apostrophe (R4.6).
+- Read by the Register; (from bcc-platform.pdf). The source prints a curly apostrophe in "government's"; the desk line uses a straight apostrophe (R4.6).
 - Wayback snapshot URL: https://web.archive.org/web/20261113161458/https://conservativebc.ca/wp-content/uploads/2026/10/20261016_BCC_Platform2026_8-5x11-Draft-18_compressed.pdf
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 2026-11-21 11:11 CST (HTTP 200, capture Fri, 13 Nov 2026 16:14:58 GMT, Wayback capture 20261113161458 of the original). The quoted sentence is on the saved platform text (whitespace collapsed across line wraps).
 
@@ -29,15 +29,12 @@ Test definition: entered from drafts PROPOSED-bc-finance-review-row-2026-10-27.m
 - Exact supporting line (verbatim, straight quotes): "New cabinet sworn in with focus on restoring confidence, building a stronger B.C."
 - Supports: partial
 - Read date: 2026-11-21 10:43 CST
-- Read by: desk; saved page /workspace/sovereign-realism/_primary/intake-20261121/bc-cab.html (box curl 10:43 CST).
+- Read by the Register; (box curl 10:43 CST).
 - Wayback snapshot URL: https://web.archive.org/web/20261121164850/https://news.gov.bc.ca/releases/2026PREM0069-001142
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at intake and re-opened 2026-11-21 11:11 CST (HTTP 200, capture Sat, 21 Nov 2026 16:48:50 GMT, Wayback capture 20261121164850 of the original). This release names the Premier and the Minister of Finance; it does not reprint the platform's panel promise, so it supports the trigger and owner only.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-- Scored once on its scoring date, 28 Feb 2027, by job SCORE-BC-FIN-REVIEW (companion DRAFT-SCORE-BC-FIN-REVIEW).
 
 ## Source (append, 2026-11-25 07:50 CST)
 - Row ID: BC-FIN-REVIEW
@@ -49,8 +46,6 @@ Test definition: entered from drafts PROPOSED-bc-finance-review-row-2026-10-27.m
 - Source type: government mandate letter (Premier to the Minister of Finance)
 - Document date: 2026-11-24
 - Read date: 2026-11-25 07:50 CST
-- Read by: desk (executor), HTTP 200, 204754 bytes, sha256 d0ca6736fb034cf627ede6f63e45c9d63c02c52c2ad8d00a0efbae1353df5ff8; Last-Modified 18:32 CST 24 Nov (Wed, 25 Nov 2026 00:32:48 GMT) [source-time]
-- Saved capture: /workspace/sovereign-realism/_primary/t4161u/mandate_letter_peter_milobar.pdf
-- Saved page text: /workspace/sovereign-realism/_primary/t4161u/mandate_letter_peter_milobar.txt
+- Read by the Register, HTTP 200, 204754 bytes, sha256 d0ca6736fb034cf627ede6f63e45c9d63c02c52c2ad8d00a0efbae1353df5ff8; Last-Modified 18:32 CST 24 Nov (Wed, 25 Nov 2026 00:32:48 GMT) [source-time]
 - Wayback snapshot URL: https://web.archive.org/web/20261125135144/https://www2.gov.bc.ca/assets/gov/government/ministries-organizations/premier-cabinet-mlas/minister-letter/mandate_letter_peter_milobar.pdf
 - Notes: The letter restates the independent panel. No reviewer is named and no terms of reference appear in the letter. BC-FIN-REVIEW test and scoring date 28 Feb 2027 are unchanged. No score. Dated display note NOTE-BC-FIN-REVIEW-MANDATE-20261125.

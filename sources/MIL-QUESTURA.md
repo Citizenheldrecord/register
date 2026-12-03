@@ -9,6 +9,3 @@ None found. No primary has been read against this row.
 
 ## Leads (not sources)
 - ANSA 17 Oct (about 50 held, nearly half minors); Corriere 19 Oct (271 taken to Questura, 220 minors, 60 foreigners, weekend total); LA7; DIRE. No Questura release found
-
-## Desk action
-Keep OPEN; re-score on 31 Oct. If no official breakdown, score FAIL as written.

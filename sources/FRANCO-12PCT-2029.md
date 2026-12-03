@@ -13,8 +13,8 @@ Claim tested (row wording, verbatim): PASS: an IRCC levels plan or annual report
 - Document date: Nov 2026
 - Exact supporting line (verbatim, straight quotes): "We are working to increase the Francophone immigration target to 12% of permanent resident admissions outside Quebec by 2029."
 - Supports: full
-- Read date: 2026-11-06 (11:12 CST; screenshots /workspace/reads-1106/ircc-levels-backgrounder-2026-11.png full page and /workspace/reads-1106/ircc-levels-backgrounder-2026-11-b.png Francophone 12% sentence, captured ~11:19 CST)
-- Read by: desk (executor)
+- Read date: 2026-11-06 (11:12 CST; full Francophone 12% sentence, captured ~11:19 CST)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261106163949/https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/building-a-stronger-canada-through-a-well-managed-predictable-immigration-system.html
 - Notes: Also on the page: 9.5% in 2027, 10.5% in 2028, 12% in 2029. Not covered by LEVELS2729 or HCAP-LVL.
 
@@ -27,13 +27,10 @@ Claim tested (row wording, verbatim): PASS: an IRCC levels plan or annual report
 - Document date: Nov 2026
 - Exact supporting line (verbatim, straight quotes): "setting targets for French-speaking permanent resident admissions outside Quebec at 9.5% in 2027, 10.5% in 2028, and 12% in 2029"
 - Supports: full
-- Read date: 2026-11-06 (saved supplementary text /workspace/reads-1106/ircc-supplementary-immigration-levels-2027-2029.txt; earlier desk read also 2026-11-05 05:20 CST)
-- Read by: desk (executor)
+- Read date: 2026-11-06 (saved supplementary; earlier desk read also 2026-11-05 05:20 CST)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261106001222/https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html
 - Notes: Supplementary table also prints 9.5% (31,825) / 10.5% (35,175) / 12% (40,200). Headcounts from the supplementary table, not desk arithmetic.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Score on 31 Dec 2029 from the IRCC levels plan or annual report for 2029.

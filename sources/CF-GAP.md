@@ -14,7 +14,7 @@ Claim tested (row wording, verbatim): PASS: the 2027 to 2029 Immigration Levels 
 - Exact supporting line (verbatim, straight quotes): "Canada still faces a long-term housing supply gap of 187,000 to 238,000 homes per year over the next decade."
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk (executor), HTTP 200 and line found 30 Oct 2026 ~12:00 PM CST
+- Read by the Register, HTTP 200 and line found 30 Oct 2026 ~12:00 PM CST
 - Wayback snapshot URL: not checked
 - Notes:   Outcome pending.
 
@@ -28,13 +28,9 @@ Claim tested (row wording, verbatim): PASS: the 2027 to 2029 Immigration Levels 
 - Exact supporting line (verbatim, straight quotes): "on or before November 1 of each year or, if a House of Parliament is not then sitting, within the next 30 days on which that House is sitting"
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk (executor), HTTP 200 and line found 30 Oct 2026 ~12:00 PM CST
+- Read by the Register, HTTP 200 and line found 30 Oct 2026 ~12:00 PM CST
 - Wayback snapshot URL: not checked
 - Notes:   Outcome pending.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Score on due date (6 Nov 2026).
-- 30 Oct 2026 ~12:10 PM CST, desk: premise blocks re-read on the primary pages this turn and set to full for the premise each states; outcome not yet possible (forward test), so level is PROMISE SOURCED, OUTCOME PENDING, not SOURCED. Wayback not checked (not required by check_sources.py).

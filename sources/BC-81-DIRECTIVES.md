@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: by 20 May 2027 BOTH (a) a bill repea
 - Exact supporting line (verbatim, straight quotes): "(2) (a) Unless otherwise ordered, the House shall meet: (i) the second Tuesday in February to the last Thursday in May"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Derived date: the last Thursday in May 2027 is 27 May, in the week of Victoria Day (24 May), which the same order excludes; so the last sitting Thursday is 20 May. The derivation is the desk's.  Outcome pending, scored on 20 May 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

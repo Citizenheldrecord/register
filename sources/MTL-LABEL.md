@@ -17,10 +17,7 @@ Reason class (batch 4, 2026-10-27): not found
 - Press and wire reports named in the row cells. Leads only, not sources.
 - Batch 5b lead (2026-10-27): Rapporteur, 27 Oct 2026 (read): "The latest version, dated 26 October and seen by Rapporteur, referred to work in order to define the concept of "Associate Member put forward by the European Commission,"" and Germany, Italy, France and Greece objected so "The statement will now need to be redrafted." Politico Europe, 22 Oct 2026 (read): Germany, France and at least six others push against the label. Final statement not published (summit 29 to 30 Oct); does not back the whole claim. Leads only.
 
-## Desk action
-Find and read a primary.
-
-## Source correction (audit 4 Nov 2026, Barry go pt2909u; append only)
+## Source correction (audit 4 Nov 2026; append only)
 - Status was UNSOURCED. Already scored PASS as MTL-LABEL-SCORED-20261030 on the joint statement (calendar). Primary appended here.
 - Primary URL: https://www.pm.gc.ca/en/news/statements/2026/10/30/joint-statement-canada-and-european-union-building-together-alliance
 - Publisher: Prime Minister of Canada (Joint Statement, Canada-EU Summit, 30 Oct 2026)

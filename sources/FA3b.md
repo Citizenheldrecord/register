@@ -14,14 +14,12 @@ Claim tested (row wording, verbatim): PASS: the consolidated Schedule 1 text on 
 - Exact supporting line (verbatim, straight quotes): "An order made under subsection (1), (3) or (4), and the reasons for it, must be published in the Canada Gazette as soon as feasible after it is made."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403). Supports that a listing order appears in the Gazette; it does not name Part II No. 21 or 21 Oct. The choice of Part II No. 21 as the next read is the desk own. The issue itself was not read. Outcome pending, scored on 21 Oct 2026.
 
 ## Leads (not sources)
 - none
 
-## Desk action
-Re-score on due date.
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225631/https://laws-lois.justice.gc.ca/eng/acts/B-9.89/page-1.html (saved 16:56 CST for https://laws-lois.justice.gc.ca/eng/acts/B-9.89/page-1.html)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225631/https://laws-lois.justice.gc.ca/eng/acts/B-9.89/page-1.html (saved 16:56 CST for https://laws-lois.justice.gc.ca/eng/acts/B-9.89/page-1.html)

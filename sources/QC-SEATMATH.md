@@ -15,6 +15,3 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 
 ## Leads (not sources)
 - Press and wire reports named in the row cells. Leads only, not sources.
-
-## Desk action
-Find and read a primary.

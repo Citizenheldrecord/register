@@ -16,12 +16,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "The intention is for the proposed Regulations to come into force in fall 2027."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Also "The proposed Regulations would come into force alongside the SCA on a day or days fixed by order of the Governor in Council."
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23c.csv (desk publication; test definition "DESK-SET: end of the fall 2027 in-force intention stated in Canada Gazette Part I, 24 Oct 2026")
-
-## Desk action
-re-score on due date.

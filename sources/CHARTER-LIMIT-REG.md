@@ -14,6 +14,3 @@ Reason class (batch 4, 2026-10-27): not found
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-25i.csv (desk publication; test definition "DESK-SET: scoring date set by the register, Mon 25 Oct 2027, one year after the essay went live (25 Oct 2026; Wayback https://web.archive.org/web/20261025191426/https://barryesharp.substack.com/p/where-the-test-began-covid-consent). Checked at scoring on Justice Laws https://laws-lois.justice.gc.ca/ , LEGISinfo https://www.parl.ca/legisinfo/ and the Canada Gazette https://gazette.gc.ca/")
 - Batch 5b (2026-10-27): no enacted rule, order or policy located. No primary.
-
-## Desk action
-Find the holder primary; re-score on due date.

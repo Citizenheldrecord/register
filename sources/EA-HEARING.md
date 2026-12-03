@@ -16,14 +16,12 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "The schedule for serving and filing the appeal documents will be set by the Registrar."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Confirms leave granted 22 Oct; no hearing date set yet. The row's timing arithmetic is the desk's.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-26g.csv (desk publication; test definition "DESK-SET from primaries: by the Rules (SOR/2002-156 r. 35(1), 36(2), 35(2), 5.1, 69(1); notice of appeal within 30 days per SCA s. 58(1)(b)) the factums are complete about 8 Apr 2027; the SCC's average from leave to hearing was 9.1 months in 2025 (about late July 2027). Date set about 12 weeks after the factums are due, before that average. The Registrar sets the schedule. https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-156/FullText.html https://www.scc-csc.ca/about-apropos/work-travail/review-retro/stat-2025/")
 
-## Desk action
-re-score on due date.
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225245/https://www.scc-csc.ca/cases-dossiers/search-recherche/42261/ (saved 16:53 CST for https://www.scc-csc.ca/case-dossier/info/dock-regi-eng.aspx?cas=42261)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225245/https://www.scc-csc.ca/cases-dossiers/search-recherche/42261/ (saved 16:53 CST for https://www.scc-csc.ca/case-dossier/info/dock-regi-eng.aspx?cas=42261)

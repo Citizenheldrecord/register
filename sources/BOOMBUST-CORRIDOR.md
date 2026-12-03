@@ -13,6 +13,3 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-17.csv (desk publication; test definition "DESK-SET: end of calendar year 2027, the year the boom and bust test covers (split from BOOMBUST, economic base essay)")
-
-## Desk action
-Find the holder primary; re-score on due date.

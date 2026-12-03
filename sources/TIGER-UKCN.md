@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: the DBT or ONS figure for the year t
 - Exact supporting line (verbatim, straight quotes): "Date of release: 24 September 2026; Date of next planned release: 30 October 2026"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Supports that DBT publishes this figure on a schedule. The year to March 2027 figure is due later.  Outcome pending, scored on 30 Jun 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

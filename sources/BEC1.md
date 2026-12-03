@@ -13,6 +13,3 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-17.csv (desk publication; test definition "DESK-SET: date set in the handshake essay of 8 Oct 2026: "By 31 December, the canola holiday is extended in writing or it is not. Bécancour is FID or a written miss." Re-dated 17 Oct 2026 from 31 Oct to match the published essay; Barry go. A correction to match the published record, not an extension")
-
-## Desk action
-Find the holder primary; re-score on due date.

@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: by 31 Mar 2027 MOFCOM and MOST publi
 - Exact supporting line (verbatim, straight quotes): "人工智能领域包括大模型、智能体、算力集群、信息处理相关23项技术" (the AI field includes 23 technologies related to large models, agents, computing clusters and information processing; desk translation)
 - Supports: full
 - Read date: 2026-11-03
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Proposal (comment draft, comments 16 Oct to 15 Nov 2026). Outcome pending: a final revised catalogue in force by 31 Mar 2027. Replaces the chinadocs.org secondary used in the desk draft with the MOFCOM primary.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Score on the scoring date.

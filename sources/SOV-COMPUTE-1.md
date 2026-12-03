@@ -14,12 +14,9 @@ Test definition: SCORING_CALENDAR.md, Barry go 29 Oct 2026 11:57 AM CST (pt2372u
 - Exact supporting line (verbatim, straight quotes): "Commit at least $1.7 billion to additional computing infrastructure in Canada by 2030."
 - Supports: full
 - Read date: 2026-10-29
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: same release: "It will be made in stages, with regular reporting on progress against the company's commitments, including jobs and investment in Canada." HYPE exhibit is the $1.7 billion line. Outcome pending to scoring date.
 
 ## Leads (not sources)
 - Cohere release 29 Oct 2026 (PR Newswire), Globe and Mail 29 Oct 2026.
-
-## Desk action
-- Scored once on 2 Jan 2027 with C1 (SCORE-SOV-COMPUTE-1).

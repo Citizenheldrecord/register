@@ -14,14 +14,12 @@ Claim tested (row wording, verbatim): PASS: the SCC 42200 docket shows factums f
 - Exact supporting line (verbatim, straight quotes): "on or before November 20, 2026"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403). The order sets intervener factums for that date.  Outcome pending, scored on 20 Nov 2026.
 
 ## Leads (not sources)
 - none
 
-## Desk action
-Re-score on due date.
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225508/https://www.scc-csc.ca/cases-dossiers/search-recherche/42200/ (saved 16:55 CST for https://www.scc-csc.ca/case-dossier/info/dock-regi-eng.aspx?cas=42200)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225508/https://www.scc-csc.ca/cases-dossiers/search-recherche/42200/ (saved 16:55 CST for https://www.scc-csc.ca/case-dossier/info/dock-regi-eng.aspx?cas=42200)

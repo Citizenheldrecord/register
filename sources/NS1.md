@@ -16,12 +16,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "Auch für die Monate Januar und Februar 2027 sind jeweils zwei Verhandlungstage pro Woche vorgesehen."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: From PRIMARY-FILL report.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-17.csv (desk publication; test definition "DESK-SET: after the scheduled trial dates, 14 Oct to 17 Dec 2026 plus January and February 2027 (OLG press release, row)")
-
-## Desk action
-re-score on due date.

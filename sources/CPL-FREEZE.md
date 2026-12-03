@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: the Coupling Test design is frozen i
 - Exact supporting line (verbatim, straight quotes): "DESK-SET: the piece is slotted for Sun 1 Nov 2026; 30 Nov is the latest acceptable date if the slot slips (row)"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: The desk's own dated publication is the primary for a desk-set commitment. Outcome pending, scored on 30 Nov 2026.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

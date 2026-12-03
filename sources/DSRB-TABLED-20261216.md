@@ -15,7 +15,7 @@ Test definition: Dated prediction set by the register, entered as proposed in FO
 - Exact supporting line (verbatim, straight quotes): "The Minister of Foreign Affairs will initiate the tabling of all instruments, accompanied by a brief Explanatory Memorandum in the House of Commons following their adoption by signature or otherwise"
 - Supports: full
 - Read date: 2026-11-20 13:39 CST
-- Read by: desk (batch 2026-11-20e); saved page /workspace/sovereign-realism/_primary/batch-20261120e/treaty-procedures.html (HTTP 200, sha256 3e40bcbba4dc46e8621b8e27cc6070bbc634503dfe963319f403fda3d21f8c7d) and text treaty-procedures.txt
+- Read by the Register (batch 2026-11-20e); saved page (HTTP 200, sha256 3e40bcbba4dc46e8621b8e27cc6070bbc634503dfe963319f403fda3d21f8c7d) and text treaty-procedures.txt
 - Wayback snapshot URL: https://web.archive.org/web/20261120194441/https://www.treaty-accord.gc.ca/procedures.aspx?lang=eng
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 2026-11-20 13:45 CST (HTTP 200, capture Fri, 20 Nov 2026 19:44:41 GMT [source-time] of the original). The signing premise (Finance Canada 26 Oct 2026: partners "will gather in Luxembourg on November 30, 2026, to sign the Articles of Agreement establishing the DSRB") is carried on DSRB-SIGN-2026, which this row follows.
 
@@ -29,12 +29,9 @@ Test definition: Dated prediction set by the register, entered as proposed in FO
 - Exact supporting line (verbatim, straight quotes): "Wednesday, December 16"
 - Supports: full
 - Read date: 2026-11-20 13:39 CST
-- Read by: desk (batch 2026-11-20e); saved page /workspace/sovereign-realism/_primary/batch-20261120e/sitting-calendar.html (HTTP 200, sha256 401a9802ea88c700790c4c14a20e600f09010321ec8cb21de6890e1e8b355e87)
+- Read by the Register (batch 2026-11-20e); saved page (HTTP 200, sha256 401a9802ea88c700790c4c14a20e600f09010321ec8cb21de6890e1e8b355e87)
 - Wayback snapshot URL: https://web.archive.org/web/20261120194459/https://www.ourcommons.ca/en/sitting-calendar
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 2026-11-20 13:45 CST (HTTP 200, capture Fri, 20 Nov 2026 19:44:59 GMT [source-time]). The page lists "Wednesday, December 16" under December 2026 and carries the legend "Adjournment tabling"; December sitting days are 1 to 4 and 7 to 11.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-- Scored once on 17 Dec 2026 by job SCORE-DSRB-TABLED-20261216 (companion DRAFT-SCORE-DSRB-TABLED-20261216) against the House Journals and the treaty tabling record.

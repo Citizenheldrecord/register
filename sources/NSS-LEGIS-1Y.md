@@ -14,12 +14,9 @@ Test definition: SCORING_CALENDAR.md, Barry go 29 Oct 2026 6:00 PM CST, from dra
 - Exact supporting line (verbatim, straight quotes): "We will bring forward proposals to modernize legislation within the first year of this Plan and will initiate a review of our entire national security enterprise, including relevant legislation, structures and capabilities, and review and oversight bodies, in order to inform the first update to this strategy, in no more than four years."
 - Supports: full
 - Read date: 2026-10-29
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: the row quotes the first clause only, with no closing full stop, since the sentence continues. Same page, Intelligence: "Modernize intelligence authorities to reflect current threats and technologies while protecting Canadians' rights". The test (a bill at first reading) is stricter than "proposals"; Barry approved the test as drafted.
 
 ## Leads (not sources)
 - PMO release 29 Oct 2026 quick fact (not re-read by desk): https://www.pm.gc.ca/en/news/news-releases/2026/10/29/prime-minister-carney-launches-plan-stronger-canada-strengthen
-
-## Desk action
-- Scored once on 2 Nov 2027 (SCORE-NSS-LEGIS-1Y).

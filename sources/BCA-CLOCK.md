@@ -14,11 +14,9 @@ Test definition: SCORING_CALENDAR.md, Barry go 29 Oct 2026 5:10 AM CST (card 3),
 - Exact supporting line (verbatim, straight quotes): "The MPO will work to finalise those conditions by September 1, 2027, clearing the way to get shovels in the ground."
 - Supports: full (premise)
 - Read date: 2026-10-29
-- Read by: desk (executor), ~5:40 AM CST
+- Read by the Register, ~5:40 AM CST
 - Wayback snapshot URL: not taken 2026-10-29; take at scoring
 - Notes: premise only; the outcome is pending to the scoring date
 
-## Desk action
-- Scored once on 1 Jan 2027 (SCORE-BCA-CLOCK).
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225543/https://www.pm.gc.ca/en/news/news-releases/2026/10/01/prime-minister-carney-lists-west-coast-oil-pipeline-now-known-pacific (saved 16:55 CST for https://www.pm.gc.ca/en/news/news-releases/2026/10/01/prime-minister-carney-lists-west-coast-oil-pipeline-now-known-pacific)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225543/https://www.pm.gc.ca/en/news/news-releases/2026/10/01/prime-minister-carney-lists-west-coast-oil-pipeline-now-known-pacific (saved 16:55 CST for https://www.pm.gc.ca/en/news/news-releases/2026/10/01/prime-minister-carney-lists-west-coast-oil-pipeline-now-known-pacific)

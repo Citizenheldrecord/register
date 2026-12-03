@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: the Fraser Tax Freedom Day 2027 shar
 - Exact supporting line (verbatim, straight quotes): "Tax Freedom Day is the day in the year when the average Canadian family has earned enough money to pay the taxes imposed on it by the three levels of Canadian government: federal, provincial, and local."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: The 2026 edition exists (June 2026 file). The 8 Jun publication day and the 43.5 per cent share were not found in the text read; the 2027 edition is a desk expectation.  Outcome pending, scored on 30 Jun 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

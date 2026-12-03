@@ -14,9 +14,6 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-17.csv (desk publication; test definition "DESK-SET: end of calendar year 2026; the Gazette notice of 29 Aug 2026 closed for comment on 1 Oct and gave no decision date (Wait Report FA3)")
 
-## Desk action
-Find the holder primary; re-score on due date.
-
 ## Primary added 2026-10-31
 - Added on: 31 Oct 2026 (append only; the lines above, the row's test and its date are unchanged)
 - Primary URL: https://gazette.gc.ca/rp-pr/p1/2026/2026-08-29/html/notice-avis-eng.html
@@ -25,4 +22,4 @@ Find the holder primary; re-score on due date.
 - Covers the row's premise only: notice given (same wording for Roberts Bank Terminal 2), views due by October 1, 2026. No listing decision yet. Effect: none on the test.
 - Read date: 2026-10-31 (HTTP 200 from the box). From SOURCE-TRACE-2026-10-31.
 
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225824/https://gazette.gc.ca/rp-pr/p2/2026/index-eng.html (saved 16:58 CST for https://gazette.gc.ca/rp-pr/p2/2026/index-eng.html)
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225824/https://gazette.gc.ca/rp-pr/p2/2026/index-eng.html (saved 16:58 CST for https://gazette.gc.ca/rp-pr/p2/2026/index-eng.html)

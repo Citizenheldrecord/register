@@ -14,14 +14,12 @@ Claim tested (row wording, verbatim): PASS: the SCC 42200 docket (Gitxaala) show
 - Exact supporting line (verbatim, straight quotes): "Respondent's factum, (Book Form), Incomplete, (Printed version due on 2026-10-20)"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403).  Outcome pending, scored on 20 Oct 2026.
 
 ## Leads (not sources)
 - none
 
-## Desk action
-Re-score on due date.
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225508/https://www.scc-csc.ca/cases-dossiers/search-recherche/42200/ (saved 16:55 CST for https://www.scc-csc.ca/case-dossier/info/dock-regi-eng.aspx?cas=42200)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225508/https://www.scc-csc.ca/cases-dossiers/search-recherche/42200/ (saved 16:55 CST for https://www.scc-csc.ca/case-dossier/info/dock-regi-eng.aspx?cas=42200)

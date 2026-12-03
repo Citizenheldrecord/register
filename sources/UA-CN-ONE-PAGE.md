@@ -13,6 +13,3 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-26b.csv (desk publication; test definition "DESK-SET: no government date exists; test and date set by the register (entered 26 Oct 2026); 31 Dec 2026 is the end of the calendar year")
-
-## Desk action
-Find the holder primary; re-score on due date.

@@ -14,8 +14,8 @@ Test definition: interim desk test of the SPS agrifood-export recovery (the mode
 - Document date: 20 Nov 2026
 - Exact supporting line (verbatim, straight quotes): "The agreement will apply from 1 March 2028 subject to UK and EU procedures, with targeted transition arrangements in limited areas."
 - Supports: full
-- Read date: 2026-11-21 07:14 CST (archive opened by tools/check_archive_link.py); page saved 2026-11-21 under /workspace/sovereign-realism/_primary/enter-20261121-uk-rows/
-- Read by: desk
+- Read date: 2026-11-21 07:14 CST (archive opened by tools/check_archive_link.py); page saved 2026-11-21
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261121131319/https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-explainer-sps-html
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 2026-11-21 07:14 CST (HTTP 200, capture Sat, 21 Nov 2026 13:13:19 GMT [source-time]). The same page prints "UK agrifood exports to the EU have fallen by 32.5% since 2019". The 2028 against 2027 threshold is DESK-SET; the government states no 2028 export target.
 
@@ -28,13 +28,10 @@ Test definition: interim desk test of the SPS agrifood-export recovery (the mode
 - Document date: Release date 12 November 2026; next release 11 December 2026
 - Exact supporting line (verbatim, straight quotes): "Trade in Goods: Food & live animals (0): EU: Exports: BOP: CVM: SA"
 - Supports: full
-- Read date: 2026-11-21 07:14 CST (archive opened by tools/check_archive_link.py); page saved 2026-11-21 under /workspace/sovereign-realism/_primary/enter-20261121-uk-rows/
-- Read by: desk
+- Read date: 2026-11-21 07:14 CST (archive opened by tools/check_archive_link.py); page saved 2026-11-21
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261121131335/https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/timeseries/shep/mret
-- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 2026-11-21 07:14 CST (HTTP 200, capture Sat, 21 Nov 2026 13:13:35 GMT [source-time]). The page prints "Series ID: SHEP" and "Source dataset: UK trade time series (MRET)"; its annual table runs 2024 11310, 2025 11388 (GBP million, chained volume, seasonally adjusted). Saved page _primary/enter-20261121-uk-rows/ons-shep.html (sha256 dbd1ea4f6300d325a215ed0d09016adb2dca7d3a63045c912e91085e31852364).
+- Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 2026-11-21 07:14 CST (HTTP 200, capture Sat, 21 Nov 2026 13:13:35 GMT [source-time]). The page prints "Series ID: SHEP" and "Source dataset: UK trade time series (MRET)"; its annual table runs 2024 11310, 2025 11388 (GBP million, chained volume, seasonally adjusted). Saved page (sha256 dbd1ea4f6300d325a215ed0d09016adb2dca7d3a63045c912e91085e31852364).
 
 ## Leads (not sources)
 - none
-
-## Desk action
-- Scored once on its scoring date, 31 Mar 2029, by job SCORE-UK-SPS-EXPORTS-20290331 (companion DRAFT-SCORE-UK-SPS-EXPORTS-20290331).

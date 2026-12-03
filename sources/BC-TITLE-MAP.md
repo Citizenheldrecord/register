@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): The Government of BC publishes the claims 
 - Exact supporting line (verbatim, straight quotes): "on or before the later of (a) April 30 in that immediately following fiscal year, and (b) the date that is 150 days after the designated date following the general election."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes:   Outcome pending, scored on 30 Apr 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

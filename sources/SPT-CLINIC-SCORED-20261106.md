@@ -14,7 +14,7 @@ Claim tested (row wording, verbatim): FAILED: no such figure in the plan documen
 - Exact supporting line (verbatim, straight quotes): "Canada has already taken action to reduce immigration volumes and decrease pressures on our infrastructure, housing and services."
 - Supports: full
 - Read date: 2026-11-06 (05:49 CST)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261106115027/https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/annual-report-parliament-immigration-2026.html
 - Notes: No housing starts or completions figure, clinic or primary-care figure, transit figure, net jobs figure, owner or date appears in the annex or the supplementary information.
 
@@ -28,11 +28,8 @@ Claim tested (row wording, verbatim): FAILED: no such figure in the plan documen
 - Exact supporting line (verbatim, straight quotes): "Overall permanent resident admissions will remain at 380,000 for all three years of the 2027-2029 Levels Plan."
 - Supports: full
 - Read date: 2026-11-06 (05:20 CST)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261106001222/https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html
 
 ## Leads (not sources)
 - Full PDF: https://budget.canada.ca/2026/report-rapport/pdf/budget-2026.pdf (read 2026-11-06 05:18 CST; archived https://web.archive.org/web/20261106112105/https://budget.canada.ca/2026/report-rapport/pdf/budget-2026.pdf)
-
-## Desk action
-None. Scored FAILED (political choice). Fields: sources/failed/SPT-CLINIC-SCORED-20261106.md.

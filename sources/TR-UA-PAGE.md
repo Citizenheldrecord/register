@@ -13,7 +13,7 @@ Claim tested (row wording): PMO release 6 Oct 2026 gives the visit as 21 to 24 O
 - Exact supporting line (verbatim, straight quotes): "from October 21 to 24, 2026"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor), re-read 2026-10-27
+- Read by the Register, re-read 2026-10-27
 - Wayback snapshot URL: not checked
 - Notes: 
 
@@ -26,12 +26,9 @@ Claim tested (row wording): PMO release 6 Oct 2026 gives the visit as 21 to 24 O
 - Exact supporting line (verbatim, straight quotes): "peace and security in the Euro-Atlantic region and beyond including Ukraine"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor), re-read 2026-10-27
+- Read by the Register, re-read 2026-10-27
 - Wayback snapshot URL: not checked
 - Notes: General clause only; no exchange, corridor or dated step.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-None. Carried from reports/PRIMARY-FILL-2026-10-27.md; every URL re-opened and the line found on 2026-10-27.

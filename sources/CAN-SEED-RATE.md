@@ -16,12 +16,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "所有加拿大公司 5.9％"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Also "实施期限自2026年3月1日起5年". The MFN rate side of the row was not read.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23.csv (desk publication; test definition "DESK-SET: chosen to match the end of EV quota year one (LEGAL DEADLINE 28 Feb 2027, SOR/2026-32). Duty term LEGAL: five years from 1 Mar 2026")
-
-## Desk action
-re-score on due date.

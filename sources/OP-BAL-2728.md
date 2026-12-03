@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: a Finance Canada primary shows day-t
 - Exact supporting line (verbatim, straight quotes): "day-to-day operating spending is projected to be balanced by revenues from 2027-28 onward"
 - Supports: full
 - Read date: 2026-11-06 (08:18 CST, desk copy of the PDF, sha256 26e60cd8...; line-wrapped in the text extract)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261106112105/https://budget.canada.ca/2026/report-rapport/pdf/budget-2026.pdf
 - Notes: Table A1.6 text. Score date 30 Nov 2028 is a desk reading.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Score on 30 Nov 2028.

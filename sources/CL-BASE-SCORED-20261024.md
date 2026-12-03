@@ -13,12 +13,9 @@ Claim tested (row wording): party platform commitments on four closers (scored) 
 - Exact supporting line (verbatim, straight quotes): p. 46: "Repeal DRIPA"; "upholding the validity of the Land Title Act on all fee-simple properties in BC"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor), re-read 2026-10-27
+- Read by the Register, re-read 2026-10-27
 - Wayback snapshot URL: not checked
 - Notes: 
 
 ## Leads (not sources)
 - none
-
-## Desk action
-None. Carried from reports/PRIMARY-FILL-2026-10-27.md; every URL re-opened and the line found on 2026-10-27.

@@ -16,12 +16,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "2026 | 345,282 | 270,477 | 74,805"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Baseline only: federal public service population at 31 March 2026 is 345,282. The scored year is not published yet.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-19a.csv (desk publication; test definition "DESK-SET: three readings after the parent, the same three year horizon the tax ration test uses")
-
-## Desk action
-Batch 4 (2026-10-27): premise read against the holder primary; outcome pending. Re-score on due date.

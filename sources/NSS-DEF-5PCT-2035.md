@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: NATO's published defence expenditure
 - Exact supporting line (verbatim, straight quotes): "That share will keep growing, putting Canada on a path to meet the NATO Defence Investment Pledge of 5% of GDP by 2035."
 - Supports: full
 - Read date: 2026-11-03
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Read live 3 Nov 2026, 06:16 CST. The preceding sentence reads "In 2025–2026, Canada invested 2% of its Gross Domestic Product (GDP) in defence." with an en dash in the year range. Outcome pending to 31 Dec 2035.
 
 ## Leads (not sources)
 - PDF edition https://www.canada.ca/content/dam/pco-bcp/images/pco2/pm/nss/The_Plan_for_a_Stronger_Canada_2026.pdf ; Barry X post https://x.com/barryesharp/status/2117586590054969665
-
-## Desk action
-Score on the scoring date.

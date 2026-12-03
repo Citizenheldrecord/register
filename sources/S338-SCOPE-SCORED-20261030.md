@@ -14,7 +14,7 @@ Claim tested (row wording, verbatim): PASS (recorded as fact): the 23 Oct 2026 S
 - Exact supporting line (verbatim): "As of October 30, 2026, products of Canada classifiable in the following HTSUS classifications corresponding to HTSUS 9903.03.14 are no longer subject to the 50% ad valorem duties imposed under Section 338"; "Also as of October 30, 2026, 100 additional HTSUS classifications will be subject to HTSUS 9903.03.14."; 9903.03.14 "50% additional ad valorem rate of duty"
 - Supports: full
 - Read date: 2026-10-31
-- Read by: desk, 31 Oct 2026 ~9:30 AM CST (HTTP 200)
+- Read by the Register, 31 Oct 2026 ~9:30 AM CST (HTTP 200)
 - Wayback snapshot URL: not checked
 
 ## Source 2
@@ -27,13 +27,11 @@ Claim tested (row wording, verbatim): PASS (recorded as fact): the 23 Oct 2026 S
 - Exact supporting line (verbatim): "These changes shall be effective with respect to goods entered for consumption, or withdrawn from warehouse for consumption, on or after 12:01 a.m. eastern time on October 30, 2026."
 - Supports: full
 - Read date: 2026-10-31
-- Read by: desk, 31 Oct 2026 ~9:30 AM CST (HTTP 200)
+- Read by the Register, 31 Oct 2026 ~9:30 AM CST (HTTP 200)
 - Wayback snapshot URL: not checked
 
 ## Leads (not sources)
 - none. CIT docket 26-cv-04636 not rechecked; no injunction shown in either primary.
 
-## Desk action
-None.
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104230605/https://content.govdelivery.com/accounts/USDHSCBP/bulletins/430e931 (saved 17:06 CST for https://content.govdelivery.com/accounts/USDHSCBP/bulletins/430e931)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104230605/https://content.govdelivery.com/accounts/USDHSCBP/bulletins/430e931 (saved 17:06 CST for https://content.govdelivery.com/accounts/USDHSCBP/bulletins/430e931)

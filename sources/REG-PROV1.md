@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: by 1 Nov 2026 the register README an
 - Exact supporting line (verbatim, straight quotes): "DESK-SET: before the 2 Nov scoring cluster, so the six press-only rows are fixed or flagged first (row)"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: The desk's own dated publication is the primary for a desk-set commitment. Outcome pending, scored on 1 Nov 2026.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

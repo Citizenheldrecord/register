@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: Elections Alberta publishes the offi
 - Exact supporting line (verbatim, straight quotes; rendered text of the province-wide totals row, columns Voting Place / Voting Area, Number of Electors, Option 1, Option 2, Voter Turnout (%)): "5,536 3,148,204 1,556,316 74.9% 520,233 25.1% 70.4"
 - Supports: full
 - Read date: 2026-10-29
-- Read by: desk (executor), read 29 Oct 2026 9:09 PM CST (also 11:35 AM CST); sources record written by the morning desk run 30 Oct 2026 from the saved copy
+- Read by the Register, read 29 Oct 2026 9:09 PM CST (also 11:35 AM CST); sources record written by the morning desk run 30 Oct 2026 from the saved copy
 - Wayback snapshot URL: not checked
-- Notes: saved copy in the desk repo at _primary/elections-ab-q10-official-2026-10-29-2109CST.html. Page heading "2026 Referendum Results Question 10". PASS is recorded as fact; the register takes no side. Record added 30 Oct 2026 because check_sources reported MISSING RECORD for this scored row.
+- Notes: saved copy in the desk repo. Page heading "2026 Referendum Results Question 10". PASS is recorded as fact; the register takes no side. Record added 30 Oct 2026 because check_sources reported MISSING RECORD for this scored row.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-None.

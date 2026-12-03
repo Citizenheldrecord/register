@@ -14,8 +14,5 @@ Test definition: SCORING_CALENDAR.md, Barry go 30 Oct 2026 6:05 PM CST (t2553u, 
 - Exact supporting line (verbatim, straight quotes): "today, the Government of Canada is officially listing Roberts Bank Terminal 2 as a project of national interest."
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk (executor), quote as recorded in the proposal draft
+- Read by the Register, quote as recorded in the proposal draft
 - Wayback snapshot URL: not checked
-
-## Desk action
-- Scored once on 30 Nov 2026 (SCORE-RBT2-SCHED1-GAZ).

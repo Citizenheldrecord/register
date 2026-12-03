@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: by 1 Sep 2027 a Government of Canada
 - Exact supporting line (verbatim, straight quotes): "Funding commitments from Canada and Alberta to support early works are advancing"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes:   Outcome pending, scored on 1 Sep 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

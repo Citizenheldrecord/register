@@ -16,7 +16,7 @@ Test definition: date source "DESK-SET: one year after the stated in-force windo
 - Exact supporting line (verbatim, straight quotes): "The intention is for the proposed Regulations to come into force in fall 2027."
 - Supports: full
 - Read date: 2026-11-01
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Re-read 1 Nov 2026. Fall 2027 in-force window; the desk-set scoring date (31 Dec 2028) is one year after it.
 

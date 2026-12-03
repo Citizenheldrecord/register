@@ -17,7 +17,7 @@ Test definition: entered as worded in itchy/JOIN-pad-transferred-2026-11-21.md. 
 - Exact supporting line (verbatim, straight quotes): "First orbital launches are targeted for 2028."
 - Supports: full (the 2028 launch target that sets the scoring date; the Canadian-content metrics, named owner, and "wording not edited after the fact" clauses are the register's PASS definition, not a company promise)
 - Read date: 2026-11-21 19:55 CST
-- Read by: desk; saved page text at bank time, _primary/itchy-20261121-pad-transferred/isar-build-out-2026-11-21.html; Wayback copy saved and opened at 19:55 CST, isar-build-out-2026-11-21-wayback-20261122015446.html (R1.8, R5.22).
+- Read by the Register; saved page text at bank time; Wayback copy saved and opened at 19:55 CST, isar-build-out-2026-11-21-wayback-20261122015446.html (R1.8, R5.22).
 - Wayback snapshot URL: https://web.archive.org/web/20261122015446/https://isaraerospace.com/press/isar-aerospace-starts-build-out-of-its-launch-site-at-spaceport-nova-scotia-advancing-canadas-sovereign-access-to-space
 - Notes: tools/check_archive_link.py OPENED at 2026-11-21 19:55 CST (HTTP 200, capture Sun, 22 Nov 2026 01:54:46 GMT, Wayback capture 20261122015446 of the original). The quoted sentence is on the saved Wayback page. Supporting official-account primary (not used as the date_source): German Ambassador to Canada, 21 November 2026, "as early as 2028", https://x.com/GerAmbCanada/status/2124246219148886137. The page is a joint Isar Aerospace and Maritime Launch Services announcement, published on Isar's own domain. The 2028 launch-target sentence is that joint announcement. Maritime Launch Services is a co-announcer, not the domain holder. Barry go t3971s19466 / t3971u, GO-0702; gate change t3972s19484, GO-0703.
 
@@ -26,6 +26,5 @@ Test definition: entered as worded in itchy/JOIN-pad-transferred-2026-11-21.md. 
 - Maritime Launch Services, 7 July 2026, https://www.maritimelaunch.com/news/sovereign-space-access-for-Germany-and-Canada-july-2026 : "first orbital launches targeted for 2028."
 - Maritime Launch Services MD&A current to 10 November 2026: "full orbital launch readiness in the first quarter of 2028" (companion observable, not entered).
 
-## Desk action
-- Scored once on its scoring date, 31 Dec 2028, by job SCORE-SNS-SPECTRUM-ORBIT-20281231 (companion DRAFT-SCORE-SNS-SPECTRUM-ORBIT-20281231).
+## Archive snapshot
 - Essay link: https://barryesharp.substack.com/p/pad-transferred-capability-unproven

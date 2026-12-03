@@ -13,12 +13,9 @@ Claim tested (row wording): by 31 Mar 2027 the UK government (MOD or HM Treasury
 - Exact supporting line (verbatim, straight quotes): "This package also includes £0.5 billion in additional military support for Ukraine's air defences this winter"
 - Supports: full
 - Read date: 2026-10-28
-- Read by: desk (executor), fetched 2026-10-28 ~1:35 PM CST
+- Read by the Register, fetched 2026-10-28 ~1:35 PM CST
 - Wayback snapshot URL: not checked
 - Notes: Outcome (what was bought or delivered) cannot exist before the scoring date.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-- 28 Oct 2026: row approved by Barry go 28 Oct 2026 1:08 PM CST. Outcome filled once at 31 Mar 2027.

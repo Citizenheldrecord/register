@@ -14,7 +14,7 @@ Claim tested (row wording, verbatim): PASS: a remission order extending these me
 - Exact supporting line (verbatim, straight quotes): "Canada will extend to the end of 2028 previous remission measures covered by the original Preliminary Joint Arrangement for certain Chinese steel and aluminum products not made in Canada."
 - Supports: full
 - Read date: 2026-11-04 (15:53 CST)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261104213018/https://www.canada.ca/en/global-affairs/news/2026/11/minister-sidhu-announces-extension-of-favourable-market-access-for-canadian-canola-meal-peas-lobsters-and-crab-through-2028.html
 
 ## Source 2
@@ -27,7 +27,7 @@ Claim tested (row wording, verbatim): PASS: a remission order extending these me
 - Exact supporting line (verbatim, straight quotes): "it is imported into Canada during the period beginning on October 22, 2024 and ending on December 31, 2026"
 - Supports: full
 - Read date: 2026-11-04 (16:08 CST)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261104221602/https://laws-lois.justice.gc.ca/eng/regulations/SOR-2025-12/FullText.html
 
 ## Source 3
@@ -40,12 +40,9 @@ Claim tested (row wording, verbatim): PASS: a remission order extending these me
 - Exact supporting line (verbatim, straight quotes): "extend the duration of remission for products listed in Schedule 1 and for eligible importers under Schedule 2 from December 31, 2025, to December 31, 2026"
 - Supports: full
 - Read date: 2026-11-04 (16:08 CST)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261104221704/https://gazette.gc.ca/rp-pr/p2/2026/2026-02-11/html/sor-dors14-eng.html
 - Notes: Entered on Barry go t2903u ("remission late = FAILED"). A late order scores FAILED even if backdated; the backdate is noted in the score.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Score on 31 Dec 2026 from Canada Gazette Part II.

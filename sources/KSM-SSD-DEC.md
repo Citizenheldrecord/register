@@ -16,16 +16,12 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "On July 25, 2024, the Minister of Environment and Climate Change Strategy (the "Minister of Environment") through its delegate the Chief Executive Assessment Officer (the "Officer") determined that the KSM Project was "substantially started""
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Remedy paragraphs not read this turn; row's redecision premise not verified.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23.csv (desk publication; test definition "DESK-SET: 31 Dec 2026 is a register test date, not a government date. LEGAL DEADLINE: 28 Sep 2026, close of the 90-day written-submission period under the 8 Jun 2026 order (Seabridge release on EAO letter, 22 Sep 2026). The 'renew-or-revoke' wording and the expectation of resolution 'well before the end of the year' (CEO Rudi Fronk, Streetwise, 9 Oct 2026) come from Seabridge, not government. Ruling: 2026 BCSC 1042, 8 Jun 2026, https://www.bccourts.ca/jdb-txt/sc/26/10/2026BCSC1042.htm")
-
-## Desk action
-re-score on due date.
-
 
 ## Source 2 (2026 BCSC 2240, appended 24 Nov 2026, Barry go t4137u / GO-0771; dated note CORRECTIONS/2026-11-24-ksm-ssd-dec-2240.md)
 - Row ID: KSM-SSD-DEC
@@ -41,6 +37,6 @@ re-score on due date.
 - Exact supporting line (verbatim, straight quotes): "The petition is dismissed without determination of the merits."
 - Supports: partial (settled order and reasonableness holding only). The row's 31 Dec 2026 renew-or-revoke test is unchanged and is not scored by this source.
 - Read date: 2026-11-24 17:14 CST (HTTP 200; official page saved)
-- Read by: desk; saved official page /workspace/sovereign-realism/_primary/ksm-20261124/2026BCSC2240.htm (sha256 d16426693036459f306791aa3bfd7dd27d3b09ed06cabc88935050b4c375d297).
+- Read by the Register; saved official page (sha256 d16426693036459f306791aa3bfd7dd27d3b09ed06cabc88935050b4c375d297).
 - Wayback snapshot URL: not checked
 - Notes: Listed the same run on https://www.bccourts.ca/supreme_court/recent_Judgments.aspx as 2026 BCSC 2240, date 2026/11/18. The settled order requires 90 days' notice for written submissions and sets no date by which deep consultation or the reconsideration must be completed. Nothing is scored by this addition.

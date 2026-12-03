@@ -16,12 +16,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "Begin clause-by-clause consideration of the bill during the week of November 16, 2026"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Also: "Set a deadline of 5:00 p.m. on Wednesday, November 4, 2026, for amendments to be submitted to the Clerk". The record names a Legislative Committee.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23c.csv (desk publication; test definition "DESK-SET: Fri 20 Nov 2026, end of the week of 16 Nov in which CC39 agreed on 9 Oct 2026 to begin clause-by-clause (meeting 1 minutes https://www.ourcommons.ca/DocumentViewer/en/45-1/CC39/meeting-1/minutes); no CC39 motion, schedule or House order sets a report-back date (order of reference 8 Oct 2026, Journals No. 148). Follows C39-CTTE")
-
-## Desk action
-re-score on due date.

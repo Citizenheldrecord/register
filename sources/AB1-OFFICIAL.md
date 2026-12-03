@@ -14,7 +14,7 @@ Claim tested (row wording, verbatim): PASS: Elections Alberta publishes the offi
 - Exact supporting line (verbatim, straight quotes): "Results reported over the count period are subject to robust verification processes and are not final until official results are published on October 29, 2026."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes:   Outcome pending, scored on 29 Oct 2026.
 
@@ -28,12 +28,9 @@ Claim tested (row wording, verbatim): PASS: Elections Alberta publishes the offi
 - Exact supporting line (verbatim, straight quotes): "Unofficial Results Monday, October 19, 2026 Official Results Thursday, October 29, 2026"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes:   Outcome pending, scored on 29 Oct 2026.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

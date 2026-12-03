@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): The 2027 to 2029 Immigration Levels Plan i
 - Exact supporting line (verbatim, straight quotes): "The Minister must, on or before November 1 of each year or, if a House of Parliament is not then sitting, within the next 30 days on which that House is sitting after that date, table in each House of Parliament a report on the operation of this Act in the preceding calendar year."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403).  Outcome pending, scored on 2 Nov 2026 (first check).
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

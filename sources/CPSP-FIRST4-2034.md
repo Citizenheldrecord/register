@@ -15,12 +15,9 @@ Test definition: entered as proposed in reports/CANDIDATES.md L265. Date basis: 
 - Exact supporting line (verbatim, straight quotes): "The Government of Canada and TKMS will now enter into negotiations to finalise the contracts and all arrangements required to deliver the requirements of the CPSP. Canada will conclude contracting no later than the end of 2027, with the first four submarines to be delivered ahead of schedule, in 2034."
 - Supports: full
 - Read date: 2026-11-21 03:38 CST (page); archive re-opened 2026-11-21 03:49 CST
-- Read by: desk; saved page /workspace/sovereign-realism/_primary/ndmc-mou-20261121/pmo-20260706.html (HTTP 200, 51730 bytes, 2026-11-21 03:39 CST).
+- Read by the Register; saved page (HTTP 200, 51730 bytes, 2026-11-21 03:39 CST).
 - Wayback snapshot URL: https://web.archive.org/web/20261121094118/https://www.pm.gc.ca/en/news/news-releases/2026/07/06/prime-minister-carney-announces-preferred-supplier-canadian-patrol
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 2026-11-21 03:49 CST (HTTP 200, capture Sat, 21 Nov 2026 09:41:18 GMT [source-time] of the original). The quoted sentence is on the saved PMO page. Same primary as CPSP-CONTRACT-20271231; this test is delivery of the first four boats, not the contracting close.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-- Scored once on its scoring date, 31 Dec 2034, by job SCORE-CPSP-FIRST4-2034 (companion DRAFT-SCORE-CPSP-FIRST4-2034).

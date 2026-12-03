@@ -21,7 +21,7 @@ Claim tested (row wording, verbatim): PASS line: the StatCan estimate for 1 Jan 
 - Exact supporting line (verbatim, straight quotes): "The number of non-permanent residents in Canada dropped by 154,614 people on an annual (July to July) basis in 2025/2026, to reach 2,779,774 on July 1, 2026, or 6.7% of the total population."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (batch 5b, rule A)
+- Read by the Register (batch 5b, rule A)
 - Wayback snapshot URL: none checked
 - Notes: Baseline 6.7 per cent at 1 Jul 2026 against the under 5 per cent PASS line. Not scored.
 
@@ -29,6 +29,3 @@ Reason class (batch 4, 2026-10-27): not found Batch 5b (2026-10-27): partial pri
 
 ## Leads (not sources)
 - Press and wire reports named in the row cells. Leads only, not sources.
-
-## Desk action
-Find and read a primary.

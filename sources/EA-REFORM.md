@@ -16,14 +16,12 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "is granted with costs in the cause."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Confirms the appeal is live; says nothing on any federal reform.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-22b.csv (desk publication; test definition "DESK-SET (Barry GO 22 Oct 2026): scoring date set by the register; first check 23 Oct 2026, Supreme Court leave decision")
 
-## Desk action
-re-score on due date.
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225245/https://www.scc-csc.ca/cases-dossiers/search-recherche/42261/ (saved 16:53 CST for https://www.scc-csc.ca/case-dossier/info/dock-regi-eng.aspx?cas=42261)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225245/https://www.scc-csc.ca/cases-dossiers/search-recherche/42261/ (saved 16:53 CST for https://www.scc-csc.ca/case-dossier/info/dock-regi-eng.aspx?cas=42261)

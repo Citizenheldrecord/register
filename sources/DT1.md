@@ -17,10 +17,7 @@ Reason class (batch 4, 2026-10-27): not found
 - Press and wire reports named in the row cells. Leads only, not sources.
 - Batch 5b (2026-10-27): no official page stating outcome, date, owner and falsifier for Ukraine assistance and Op UNIFIER located. No primary.
 
-## Desk action
-Find and read a primary.
-
-## Source correction (audit 4 Nov 2026, Barry go pt2909u; append only)
+## Source correction (audit 4 Nov 2026; append only)
 - Status was UNSOURCED. Premise primary found for the Op UNIFIER end date.
 - Primary URL: https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/operation-unifier.html
 - Exact supporting line (verbatim, straight quotes): "Op UNIFIER has been extended by the Government of Canada through 2029."

@@ -14,10 +14,7 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-22b.csv (desk publication; test definition "DESK-SET: first IRCC full-year publication, no later than 30 Nov 2027")
 
-## Desk action
-Find the holder primary; re-score on due date.
-
-## Source correction (audit 4 Nov 2026, Barry go pt2909u; append only)
+## Source correction (audit 4 Nov 2026; append only)
 - Status was UNSOURCED. Primary found on the same IRCC Levels Plan supplementary page as PR380-2026.
 - Primary URL: https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2026-2028.html
 - Exact supporting line (verbatim, straight quotes): "Targets for new temporary resident arrivals are set at 385,000 in 2026". Table prints "385,000 (375,000 - 395,000)".

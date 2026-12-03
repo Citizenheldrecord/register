@@ -16,7 +16,7 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "The indemnity arrangements between HM Treasury and the Bank would continue unchanged."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Supports the indemnity baseline. The FY2026-27 cash transfer figure (ONS) is not published yet. The BoE Market Notice of 17 Sep 2026 was not read this batch.
 
@@ -30,12 +30,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "Irrespective of the final decision, the Bank will be announcing by April 2027 the operational details through which it will be implementing the MPC's multi-year plan. Bank APF auctions will pause in the meantime."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (batch 5b, rule A)
+- Read by the Register (batch 5b, rule A)
 - Wayback snapshot URL: none checked
 - Notes: Read via curl. Backs the dated basis of the test only. ONS series MF7A for FY2026-27 not yet published; indemnity text not read.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23c.csv (desk publication; test definition "DESK-SET: scored 30 Apr 2027 on the ONS PSF March 2027 release (April 2027); BoE operational notice due by April 2027 (Market Notice 17 Sep 2026)")
-
-## Desk action
-Batch 4 (2026-10-27): premise read against the holder primary; outcome pending. Re-score on due date.

@@ -14,9 +14,6 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-25n.csv (desk publication; test definition "DESK-SET: before polls close in the BC general election, 8 PM PT 24 Oct 2026 (row)")
 
-## Desk action
-Find the holder primary; re-score on due date.
-
 ## Holder primary read, appended 3 Dec 2026 (append only; the lines above are unchanged)
 - Row ID: BC-PARCELS-SCORED-20261025
 - Claim tested: the Government of BC news site was in its election-period state, with no parcel list, before polls closed on 24 Oct 2026

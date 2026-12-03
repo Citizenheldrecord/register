@@ -14,11 +14,9 @@ Test definition: SCORING_CALENDAR.md, Barry go 28 Oct 2026 7:47 PM CST (card t23
 - Exact supporting line (verbatim, straight quotes): "The UK government has instructed UK Export Finance to increase the market limit for Ukraine from £3.5 billion to £6.5 billion."
 - Supports: full
 - Read date: 2026-10-28
-- Read by: desk (executor), re-read ~8:50 PM CST
+- Read by the Register, re-read ~8:50 PM CST
 - Wayback snapshot URL: not taken 2026-10-28; take at scoring
 - Notes: premise (baseline) only; the outcome is pending to the scoring date
 
-## Desk action
-- Scored once on 30 Jun 2027 (SCORE-UK-UKR-AUDIT).
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225949/https://www.gov.uk/government/publications/increase-of-uk-export-finance-cover-limit-for-ukraine (saved 17:07 CST for https://www.gov.uk/government/publications/increase-of-uk-export-finance-cover-limit-for-ukraine)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225949/https://www.gov.uk/government/publications/increase-of-uk-export-finance-cover-limit-for-ukraine (saved 17:07 CST for https://www.gov.uk/government/publications/increase-of-uk-export-finance-cover-limit-for-ukraine)

@@ -13,10 +13,6 @@ Test definition: SCORING_CALENDAR.md, Barry go 30 Oct 2026 8:17 AM CST, from JOI
 - Document date: 2026-10-29
 - Supports: full (baseline premise; desk SOFTS rows 3 and 5, SOFTS-tariffs-at-home-discounts-for-beijing-2026-10-30.md)
 - Read date: 2026-10-30
-- Read by: desk
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Exact supporting line (verbatim, straight quotes; re-read 30 Oct 2026 ~7:00 PM CST before upload): Key facts: "Current projections indicate an expected reduction in emissions of only 28% by 2030, a smaller reduction than the 36% that was projected in the 2023 Progress Report on the 2030 Emissions Reduction Plan." At a glance: "However, the department did not report on how the federal government would meet its 2030 target."
-
-## Desk action
-- Scored once at the next ECCC progress report or 1 Jan 2027, whichever first (SCORING_CALENDAR.md).
-- 30 Oct 2026 ~7:10 PM CST, desk: status label set to the gate level PROMISE SOURCED, OUTCOME PENDING (ADDENDUM 27 Oct 2026: promise or premise backed by a full read primary block; scoring date 1 Jan 2027 is in the future; test states PASS and FAILED; not scored). Was "BASELINE SOURCED, OUTCOME PENDING", not a gate level. Source 1 Supports set to "full (baseline premise ...)": the verbatim lines carry every leg of the baseline (28 per cent now, 36 per cent in 2023, no reported pathway); URL, quote and read date unchanged; the row claim is unchanged.

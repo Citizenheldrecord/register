@@ -16,12 +16,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "to reduce the total number of members of the Armed Forces permanently stationed in or deployed to the area of responsibility of the United States European Command below 76,000 for longer than a 45-day period"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Sec. 1249(a)(1). Supports the statutory floor. The posture review outcome is not on record yet. The Hegseth quote still has no primary.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-25m.csv (desk publication; test definition "DESK-SET: scoring date set by the register (entered 25 Oct 2026); statute FY2026 NDAA sec. 1249 https://www.congress.gov/119/plaws/publ60/PLAW-119publ60.htm")
-
-## Desk action
-Batch 4 (2026-10-27): premise read against the holder primary; outcome pending. Re-score on due date.

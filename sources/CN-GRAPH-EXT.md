@@ -14,7 +14,7 @@ Claim tested (row wording, verbatim): PASS: on or before 27 Nov 2026 China's Min
 - Exact supporting line (verbatim, straight quotes): "自即日起至2026年11月27日，商务部公告2024年第46号（《关于加强相关两用物项对美国出口管制的公告》）第二款暂停实施。"
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk (executor), HTTP 200 and line found 30 Oct 2026 ~12:00 PM CST
+- Read by the Register, HTTP 200 and line found 30 Oct 2026 ~12:00 PM CST
 - Wayback snapshot URL: not checked
 - Notes:   Outcome pending.
 
@@ -28,13 +28,9 @@ Claim tested (row wording, verbatim): PASS: on or before 27 Nov 2026 China's Min
 - Exact supporting line (verbatim, straight quotes): "对石墨两用物项对美国出口，实施更严格的最终用户和最终用途审查"
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk (executor), HTTP 200 and line found 30 Oct 2026 ~12:08 PM CST
+- Read by the Register, HTTP 200 and line found 30 Oct 2026 ~12:08 PM CST
 - Wayback snapshot URL: not checked
 - Notes: Announcement 72/2025 (Source 1) suspends "商务部公告2024年第46号...第二款"; this is that second paragraph.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Score on due date (28 Nov 2026).
-- 30 Oct 2026 ~12:10 PM CST, desk: premise blocks re-read on the primary pages this turn and set to full for the premise each states; outcome not yet possible (forward test), so level is PROMISE SOURCED, OUTCOME PENDING, not SOURCED. Wayback not checked (not required by check_sources.py).

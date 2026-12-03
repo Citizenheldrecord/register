@@ -14,8 +14,5 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-17.csv (desk publication; test definition "DESK-SET: end of October 2026, two weeks after the 16 Oct essay that set the test (row)")
 
-## Desk action
-Find the holder primary; re-score on due date.
-
 ## Result line 2026-10-31
 Scored FAILED in PAUSE-RECIP-SCORED-20261031 (blocking layer: political choice). Primary: https://www.dtek-dnem.com.ua/ua/news/masovani-ataki-na-energoob-yekti-dnipropetrovshchini-v-oblasti-diyut-ekstreni-vidklyuchennya (DTEK, 30 Oct 2026; continued Russian strikes on the Dnipro grid). No reciprocal pause confirmed. Press reports are leads only.

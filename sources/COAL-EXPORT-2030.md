@@ -15,7 +15,7 @@ Test definition: Barry go 30 Oct 2026 2:49 PM CST.
 - Exact supporting line (verbatim, straight quotes): "Work with the Minister of International Trade, Export Promotion, Small Business and Economic Development to continue Canada's leadership on the global effort to phase out coal-powered electricity and the mining of thermal coal and ban thermal coal exports from and through Canada as swiftly as possible, and no later than 2030."
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk (executor), read 30 Oct 2026 ~3:10 PM CST (HTTP 200)
+- Read by the Register, read 30 Oct 2026 ~3:10 PM CST (HTTP 200)
 - Wayback snapshot URL: not checked
 
 ## Source 2 (record on the scoring date)
@@ -28,6 +28,6 @@ Test definition: Barry go 30 Oct 2026 2:49 PM CST.
 - Exact supporting line (verbatim, straight quotes): para 25: "We found that in November 2024, Environment and Climate Change Canada discontinued its work on the thermal coal export ban. The department did not produce evidence of an official direction to discontinue work on the ban in 2024."
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk (executor), PDF read 30 Oct 2026 ~3:00 PM CST. The other PDF link on the report page (18-cesd-202610-...PDF, without "-pdf-") returns 404.
+- Read by the Register, PDF read 30 Oct 2026 ~3:00 PM CST. The other PDF link on the report page (18-cesd-202610-...PDF, without "-pdf-") returns 404.
 - Wayback snapshot URL: not checked
 - Notes: para 26 (formalized August 2025; "no clear records to show that the department had provided the minister with an assessment of the implications of stopping all work on the export ban"); para 28 ("the work on the ban was stopped with no public announcement"); Exhibit 3 ("March 2026: end of the audit period. No public communication that the work was stopped, but the commitment remained."). Report page: https://www.canada.ca/en/auditor-general/our-work/audit-reports/18-commissioner-environment-sustainable-development-202610-canada-thermal-coal-commitments.html

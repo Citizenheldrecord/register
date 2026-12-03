@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: a public progress report under the s
 - Exact supporting line (verbatim, straight quotes): "Create at least 1,000 new high-paying Canadian technical jobs by 2030."
 - Supports: full
 - Read date: 2026-11-03
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Read live 3 Nov 2026, 05:27 CST. The same release, in the list headed "As part of this investment, Cohere will:", also says "Commit at least $1.7 billion to additional computing infrastructure in Canada by 2030." Outcome pending to 31 Dec 2030; interim read 2 Jan 2027.
 
 ## Leads (not sources)
 - PM speech 29 Oct 2026 https://www.pm.gc.ca/en/news/speeches/2026/10/29/prime-minister-carney-announces-landmark-investment-cohere-scale-secure
-
-## Desk action
-Interim read 2 Jan 2027. Score on the scoring date.

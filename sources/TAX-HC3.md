@@ -21,12 +21,9 @@ Claim tested (row wording, verbatim): PASS: TBS federal public service populatio
 - Exact supporting line (verbatim, straight quotes): "2026 | 345,282 | 270,477 | 74,805"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Baseline only: federal public service population at 31 March 2026 is 345,282. The scored year is not published yet.
 
 ## Leads (not sources)
 - Press and wire reports named in the row cells. Leads only, not sources.
-
-## Desk action
-Find and read a primary.

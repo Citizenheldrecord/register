@@ -13,12 +13,9 @@ Claim tested (row wording): Sherritt 2026 annual meeting, 15 Dec 2026 (date sour
 - Exact supporting line (verbatim, straight quotes): "has fixed December 15, 2026 as the date of the Corporation's 2026 annual general meeting of shareholders"
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor), re-read 2026-10-27
+- Read by the Register, re-read 2026-10-27
 - Wayback snapshot URL: not checked
 - Notes: 
 
 ## Leads (not sources)
 - none
-
-## Desk action
-None. Carried from reports/PRIMARY-FILL-2026-10-27.md; every URL re-opened and the line found on 2026-10-27.

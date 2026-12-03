@@ -14,9 +14,6 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-17.csv (desk publication; test definition "DESK-SET: about eight weeks after Anthropic's 9 Sep 2026 post announcing the review (Wait Report AI4)")
 
-## Desk action
-Find the holder primary; re-score on due date.
-
 ## Primary added 2026-10-31
 - Added on: 31 Oct 2026 (append only; the lines above, the row's test and its date are unchanged)
 - Primary URL: https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents

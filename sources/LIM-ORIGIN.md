@@ -13,6 +13,3 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-18b.csv (desk publication; test definition "DESK-SET: about six weeks after 17 Oct, matching the 2023 precedent (riots 27 Jun to 7 Jul, report Aug 2023)")
-
-## Desk action
-Find the holder primary; re-score on due date.

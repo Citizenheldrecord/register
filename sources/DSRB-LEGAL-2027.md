@@ -16,14 +16,12 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "Canada now invites partner countries to undertake their respective domestic treaty processes with the shared objective of making the DSRB operational in 2027."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Outcome pending.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-25m.csv (desk publication; test definition "DESK-SET: scoring date set by the register (entered 25 Oct 2026), end of the PMO's 'operational in 2027' aim")
 
-## Desk action
-re-score on due date.
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225253/https://www.pm.gc.ca/en/news/news-releases/2026/07/07/eight-countries-commit-supporting-canada-led-defence-security-and (saved 16:53 CST for https://www.pm.gc.ca/en/news/news-releases/2026/07/07/eight-countries-commit-supporting-canada-led-defence-security-and)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225253/https://www.pm.gc.ca/en/news/news-releases/2026/07/07/eight-countries-commit-supporting-canada-led-defence-security-and (saved 16:53 CST for https://www.pm.gc.ca/en/news/news-releases/2026/07/07/eight-countries-commit-supporting-canada-led-defence-security-and)

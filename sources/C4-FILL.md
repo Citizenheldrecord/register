@@ -14,15 +14,12 @@ Claim tested (row wording, verbatim): PASS: GAC or CBSA publishes, or confirms o
 - Exact supporting line (verbatim, straight quotes): "Effective March 1, 2026, China has: suspended anti-discrimination tariffs on canola meal, peas, lobster, and crab until the end of 2026"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403). This is Canada's account. China's Tariff Commission Announcement 2026 No. 2 itself was not read. Same release: "initial country-specific annual quota of 49,000 Chinese electric vehicles". SOR/2026-32 (quota year) was not read; the scoring date is DESK-SET. Outcome pending, scored on 28 Feb 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.
 
 ## Source 2 (current official print, not a score)
 - Row ID: C4-FILL
@@ -34,6 +31,6 @@ Re-score on due date.
 - Exact supporting line (verbatim, straight quotes): "Report updated on 2026-11-20 15:00:00 ET"
 - Supports: partial (current official print only; the 28 Feb 2027 / 31 Mar 2027 outcome is still pending)
 - Read date: 2026-11-22 18:27 CST
-- Read by: desk; saved with the EV-W2-DEC15 Source 2 read; Wayback copy opened at 18:32 CST.
+- Read by the Register; saved with the EV-W2-DEC15 Source 2 read; Wayback copy opened at 18:32 CST.
 - Wayback snapshot URL: https://web.archive.org/web/20261123003051/https://www.eics-scei.gc.ca/report-rapport/Imports_of_electric_vehicles_from_China.htm
 - Notes: Same print as EV-W2-DEC15 Source 2: Utilized Quota 16,291, Remaining Quota 32,709, of a Maximum Quota 49,000. ARCHIVE LINK OPENED at 2026-11-22 18:32 CST (HTTP 200). Entry cells are unchanged.

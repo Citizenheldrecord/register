@@ -16,9 +16,9 @@ Test definition: DESK-SET prediction. Not a government promise. Act (OIC) kept s
 - Second line, same Order: "2 Roberts Bank Terminal 2"
 - Supports: full
 - Read date: 2026-11-06 (14:21 CST)
-- Read by: desk (executor); HTML saved at /workspace/reads-1106-rbt2-consol/OIC-PC-2026-1047.html; screenshot /workspace/reads-1106-rbt2-consol/shots/OIC-PC-2026-1047.png; page text in local/quote-page-cache
+- Read by the Register; page text in local/quote-page-cache
 - Wayback snapshot URL: https://web.archive.org/web/20261106202543/https://orders-in-council.canada.ca/attachment.php?attach=49227&lang=en&pc-number=2026-1047
-- Notes: Barry go t3134u. Desk prediction scores the Justice Laws consolidation step; the OIC is the Act-layer listing already made. t2871u; t2909u.
+- Notes: Desk prediction scores the Justice Laws consolidation step; the OIC is the Act-layer listing already made. t2871u.
 
 ## Source 2
 - Row ID: RBT2-CONSOL-20NOV
@@ -31,13 +31,10 @@ Test definition: DESK-SET prediction. Not a government promise. Act (OIC) kept s
 - Second line, same page: "1 West Coast Oil Pipeline"
 - Supports: partial
 - Read date: 2026-11-06 (14:21 CST)
-- Read by: desk (executor); HTML 76530 bytes saved; screenshot /workspace/reads-1106-rbt2-consol/shots/lawslois-B-9.89.png; page text in local/quote-page-cache
+- Read by the Register; HTML 76530 bytes saved; page text in local/quote-page-cache
 - Wayback snapshot URL: https://web.archive.org/web/20261104213006/https://laws-lois.justice.gc.ca/eng/acts/B-9.89/FullText.html
 - Notes: Scoring venue for the 20 Nov 2026 read. Roberts Bank is absent on this read. FA3c PASS (4 Nov) already recorded West Coast Oil Pipeline on the same consolidation.
 
 ## Leads (not sources)
 - Transport Canada release 30 Oct 2026 (listing announcement): https://www.canada.ca/en/transport-canada/news/2026/10/roberts-bank-terminal-2-listed-as-a-project-of-national-interest-to-strengthen-canadas-trade-sovereignty.html
 - Sibling desk Gazette watch RBT2-SCHED1-GAZ (30 Nov 2026)
-
-## Desk action
-Score once on 20 Nov 2026 against the Justice Laws consolidation. Does not move FA3, RBT2-SCHED1-GAZ, or FA3c.

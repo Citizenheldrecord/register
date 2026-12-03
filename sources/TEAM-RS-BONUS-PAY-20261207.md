@@ -15,12 +15,9 @@ Test definition: government promise on the Employment and Social Development Can
 - Exact supporting line (verbatim, straight quotes): "first payments to be issued to eligible journeypersons starting the first week of December"
 - Supports: full
 - Read date: 2026-11-24 18:53 CST
-- Read by: desk; saved page HTML at /workspace/sovereign-realism/sources/esdc-redseal-bonus-20261124/esdc-redseal-bonus-20261124.html (HTTP 200, 41511 bytes, sha256 9bd87e4068944f0748f5cc6186c6ee789248f0c69f6389a8a7e0d9857ae2fef8).
+- Read by the Register; saved page HTML (HTTP 200, 41511 bytes, sha256 9bd87e4068944f0748f5cc6186c6ee789248f0c69f6389a8a7e0d9857ae2fef8).
 - Wayback snapshot URL: https://web.archive.org/web/20261125005344/https://www.canada.ca/en/employment-social-development/news/2026/11/5000-team-canada-strong-red-seal-completion-bonus-payments-to-start-landing-in-bank-accounts-of-approved-applicants-in-early-december.html
 - Notes: tools/check_archive_link.py ARCHIVE LINK OPENED at 2026-11-24 18:54 CST (HTTP 200, capture 18:53:44 CST 24 Nov (Wed, 25 Nov 2026 00:53:44 GMT) [source-time] of the original). The quoted sentence is on the live page and on the Wayback page.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Score on 7 Dec 2026 against an ESDC or Service Canada primary stating that first Red Seal Completion Bonus payments have been issued. Job SCORE-TEAM-RS-BONUS-PAY-20261207 booked.

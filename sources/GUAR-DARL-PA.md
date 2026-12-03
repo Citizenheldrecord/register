@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: the Public Accounts of Canada 2026-2
 - Exact supporting line (verbatim, straight quotes): "shall be laid before the House of Commons by the President of the Treasury Board on or before December 31 next following the end of that fiscal year or, if the House of Commons is not then sitting, on any of the first fifteen days next thereafter that the House of Commons is sitting."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403). The guarantee itself: Finance release 23 Jun 2026 says the programs support "approximately $715 million in financing" (read 27 Oct with WebFetch). Outcome pending, scored on 31 Dec 2027.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

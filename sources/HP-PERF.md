@@ -13,6 +13,3 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23c.csv (desk publication; test definition "DESK-SET: one full heating season after the early-2027 launch (PMO and ECCC, 8 Oct 2026)")
-
-## Desk action
-Find the holder primary; re-score on due date.

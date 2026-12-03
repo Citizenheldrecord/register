@@ -14,9 +14,6 @@ Test definition: SCORING_CALENDAR.md, Barry go 28 Oct 2026 7:22 PM CST, from SIT
 - Exact supporting line (verbatim, straight quotes): "more than double from $24.5 billion in 2021-22 to $59.3 billion in 2026-27 and are projected to reach $83.0 billion by 2030-31"
 - Supports: full
 - Read date: 2026-10-28
-- Read by: desk (executor), ~7:15 to 7:25 PM CST
+- Read by the Register, ~7:15 to 7:25 PM CST
 - Wayback snapshot URL: not taken 2026-10-28; take at scoring
 - Notes: premise (baseline) only; the outcome is pending to the scoring date
-
-## Desk action
-- Scored once on 31 Oct 2027 (SCORE-PBO-DEBT-BASE) against the PBO fall 2027 outlook or the latest PBO outlook.

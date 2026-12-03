@@ -16,8 +16,5 @@ Follows: COAL-EXPORT-2030-SCORED-20261029.
 - Exact supporting line (verbatim, straight quotes): "Agreed. The Department agrees to publicly communicate the rationale for not proceeding with the work on implementing the commitment to ban thermal coal exports. More information will be set out in the Management Action Framework."
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk (executor), ~3:00 PM CST
+- Read by the Register, ~3:00 PM CST
 - Wayback snapshot URL: not checked
-
-## Desk action
-- Scored once on 29 Apr 2027 (SCORE-COAL-RATIONALE-PUB, to book with the upload).

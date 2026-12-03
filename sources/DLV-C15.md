@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: Bill C-15 (Budget 2025 Implementatio
 - Exact supporting line (verbatim, straight quotes): "Today, Bill C-15, the Budget Implementation Act, 2025, No. 1, received Royal Assent."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403). Release dated March 26, 2026.  Outcome pending, scored on 26 Mar 2026.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

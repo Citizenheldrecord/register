@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: by 31 Mar 2027 a final rule implemen
 - Exact supporting line (verbatim, straight quotes): "Accordingly, the Proposed Rule lists the development of SI systems within the definition of prohibited technology, and not within notifiable technology."
 - Supports: full
 - Read date: 2026-11-03
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: 91 FR 67396, docket TREAS-DO-2026-0595, "Written comments must be received by December 7, 2026." Outcome pending: final rule by 31 Mar 2027. Replaces the WilmerHale secondary used in the desk draft with the Federal Register primary (full text read via federalregister.gov full_text).
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Score on the scoring date.

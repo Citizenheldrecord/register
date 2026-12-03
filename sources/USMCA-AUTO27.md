@@ -21,7 +21,7 @@ Claim tested (row wording, verbatim): The CUSMA heavy truck regional value conte
 - Exact supporting line (verbatim, straight quotes): "(1) A change to a heavy truck of subheading 8704.22 through 8704.23 from any other heading, provided there is an RVC under the net cost method of not less than (a) 60%, beginning on July 1, 2020 and ending on June 30, 2024; (b) 64%, beginning on July 1, 2024 and ending on June 30, 2027; and (c) 70%, beginning on July 1, 2027."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (batch 5b, rule A)
+- Read by the Register (batch 5b, rule A)
 - Wayback snapshot URL: http://web.archive.org/web/20260120064543/https://laws-lois.justice.gc.ca/eng/regulations/SOR-2020-155/FullText.html
 - Notes: Schedule, heavy truck rule for 8704.22 to 8704.23; the same 60, 64 and 70 staging recurs for 8704.32 to 8704.90 and for heavy truck parts. Live page read via fetcher (current to 2026-09-30, last amended 2020-07-01, so no amendment or deferral on record); text grepped from the Wayback copy. The row is recorded, not scored; the line backs the scheduled step it states. No outcome cell written.
 
@@ -29,6 +29,3 @@ Reason class (batch 4, 2026-10-27): not found Batch 5b (2026-10-27): full primar
 
 ## Leads (not sources)
 - Press and wire reports named in the row cells. Leads only, not sources.
-
-## Desk action
-Find and read a primary.

@@ -15,9 +15,6 @@ Test definition: SCORING_CALENDAR.md, Barry go 30 Oct 2026 7:25 AM CST, from dra
 - Second line (verbatim): "The option is valued at approximately $404.9 million."
 - Supports: full
 - Read date: 2026-10-30
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: the release names the project "Transportation Safety and Technology Science (TSTS)". The draft proposal said "Transportation Safety, Science and Security"; the row uses the release's name. Facility is on the NRC Montreal Road campus, Ottawa (about 260 NRC and TSB employees).
-
-## Desk action
-- Scored once on 2 Jan 2032 (SCORE-TSTS-SUBCOMP-2031).

@@ -21,12 +21,9 @@ Claim tested (row wording, verbatim): PASS: Statistics Canada's 'Canadian intern
 - Exact supporting line (verbatim, straight quotes): "Data on Canadian international merchandise trade for September are scheduled to be released on November 4."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Supports the release date. August baseline in the same release: "The share of Canadian exports destined to countries other than the United States stood at 30.2% in August".
 
 ## Leads (not sources)
 - Press and wire reports named in the row cells. Leads only, not sources.
-
-## Desk action
-Find and read a primary.

@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: Elections BC declares the final resu
 - Exact supporting line (verbatim, straight quotes): "Mail-in ballots and absentee ballots will be counted at final count, scheduled for November 6 to 10, 2026."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes:   Outcome pending, scored on 10 Nov 2026.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

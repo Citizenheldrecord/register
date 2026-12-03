@@ -15,7 +15,6 @@ Test definition: score companion of AB-PROCEED-TT, recorded NOT TRIGGERED (not s
 - Exact supporting line (verbatim, straight quotes): "Option 1: 1,556,316 Option 2: 520,233 74.95% 25.05%"
 - Supports: full
 - Read date: 2026-11-28 00:51 CST
-- Read by: desk (executor)
-- Saved capture: /workspace/sovereign-realism/_primary/batch-20261128/elections-ab-official-2026-10-29.html
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261111003412/https://www.elections.ab.ca/resources/media/news-releases/2026-10-29-2/
 - Notes: HTTP 200, 86179 bytes, sha256 41f07cd29ea92b1e59cc2da484e41cf85762c52a8f9591d8e291106d59145f5f.

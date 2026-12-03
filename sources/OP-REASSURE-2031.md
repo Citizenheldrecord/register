@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: by 31 Dec 2031 a Department of Natio
 - Exact supporting line (verbatim, straight quotes): "We have extended Operation REASSURANCE until 2031 and plan to increase Canada's persistently deployed personnel to up to 2,600."
 - Supports: full
 - Read date: 2026-11-06 (08:18 CST, desk copy of the PDF, sha256 26e60cd8...; line-wrapped in the text extract)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261106112105/https://budget.canada.ca/2026/report-rapport/pdf/budget-2026.pdf
 - Notes: Source prints a curly apostrophe in Canada's; straightened for the ASCII record.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Score on 31 Dec 2031.

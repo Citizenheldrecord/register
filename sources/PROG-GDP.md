@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: program expenses for 2026-27 are at 
 - Exact supporting line (verbatim, straight quotes): "Total program expenses, excluding net"
 - Supports: full
 - Read date: 2026-11-06 (08:18 CST, desk copy of the PDF; line-wrapped in the text extract)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261106112105/https://budget.canada.ca/2026/report-rapport/pdf/budget-2026.pdf
 - Notes: Measure source only. The benchmark (13.0 per cent, 1996-97 to 2015-16 average; 2024-25 at 16.1 per cent) and the score date are set by the desk, not promised by the government: desk arithmetic from Fiscal Reference Tables 2025, Table 8, https://www.canada.ca/content/dam/fin/publications/frt-trf/2025/frt-trf-25-eng.pdf (recorded in SCORING_CALENDAR.md 19 Oct 2026; not re-read this run). The test is first published in update 2026-11-06b.
 
 ## Leads (not sources)
 - SCORING_CALENDAR.md (desk test definition, 19 Oct 2026); entered on Barry go t3095u/t3098u
-
-## Desk action
-Score on the scoring date.

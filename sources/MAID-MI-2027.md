@@ -14,7 +14,7 @@ Claim tested (row wording, verbatim): PASS: Bill C-41 (or another Act keeping th
 - Exact supporting line (verbatim, straight quotes): "Canada will not move ahead with expanding MAID to people on the basis of a mental illness."
 - Supports: full
 - Read date: 2026-11-04 (15:59 CST)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261104220035/https://www.canada.ca/en/department-justice/news/2026/10/canada-moves-to-allow-advance-requests-for-maid-with-rigorous-safeguards.html
 
 ## Source 2
@@ -27,12 +27,9 @@ Claim tested (row wording, verbatim): PASS: Bill C-41 (or another Act keeping th
 - Exact supporting line (verbatim, straight quotes): "In February 2024, the federal government delayed expansion of MAID for mental illness until March 17, 2027."
 - Supports: full
 - Read date: 2026-11-04 (15:59 CST)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261104220157/https://www.justice.gc.ca/eng/csj-sjc/pl/c41/index.html
 - Notes: LEGISinfo https://www.parl.ca/legisinfo/en/bill/45-1/c-41 read 4 Nov 2026 15:52 CST: at second reading in the House; first reading 27 Oct 2026.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-None.

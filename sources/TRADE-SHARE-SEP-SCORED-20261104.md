@@ -14,7 +14,7 @@ Claim tested (row wording, verbatim): PASS: Statistics Canada's 'Canadian intern
 - Exact supporting line (verbatim, straight quotes): "decreased from 30.1% in August to 29.8% in September."
 - Supports: full
 - Read date: 2026-11-04 (14:41 CST)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261104213031/https://www150.statcan.gc.ca/n1/daily-quotidien/261104/dq261104a-eng.htm
 
 ## Source 2
@@ -27,12 +27,9 @@ Claim tested (row wording, verbatim): PASS: Statistics Canada's 'Canadian intern
 - Exact supporting line (verbatim, straight quotes): "stood at 30.2% in August"
 - Supports: full
 - Read date: 2026-11-04 (14:45 CST)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261104213046/https://www150.statcan.gc.ca/n1/daily-quotidien/261006/dq261006a-eng.htm
 - Notes: re-read live 4 Nov 2026 15:31 CST, both quotes confirmed. US share 70.2 per cent is desk arithmetic (100 minus 29.8); StatCan does not print the US share. August revised 30.2 to 30.1. Wayback saved 15:30 CST.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-None.

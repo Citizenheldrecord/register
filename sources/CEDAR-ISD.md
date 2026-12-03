@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: by 31 Dec 2028 Cedar LNG, Pembina or
 - Exact supporting line (verbatim, straight quotes): "The Project is anticipated to be in service in late 2028."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Company timetable. Pembina's 6-K release of 5 Nov 2025 on sec.gov repeats it: "with an expected in-service date in late 2028".  Outcome pending, scored on 31 Dec 2028.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

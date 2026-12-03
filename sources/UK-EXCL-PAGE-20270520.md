@@ -14,8 +14,8 @@ Test definition: desk test (a single UK exclusions page for SPS, ETS and YES), c
 - Document date: 20 Nov 2026
 - Exact supporting line (verbatim, straight quotes): "The exact terms of this access, alongside any restrictions, will be published before the agreement is signed."
 - Supports: full
-- Read date: 2026-11-21 07:14 CST (archive opened by tools/check_archive_link.py); page saved 2026-11-21 under /workspace/sovereign-realism/_primary/enter-20261121-uk-rows/
-- Read by: desk
+- Read date: 2026-11-21 07:14 CST (archive opened by tools/check_archive_link.py); page saved 2026-11-21
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261121131321/https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-explainer-youth-experience-scheme-html
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 2026-11-21 07:14 CST (HTTP 200, capture Sat, 21 Nov 2026 13:13:21 GMT [source-time]). The desk date 20 May 2027 is DESK-SET, not a holder date for an exclusions page.
 
@@ -28,13 +28,10 @@ Test definition: desk test (a single UK exclusions page for SPS, ETS and YES), c
 - Document date: 20 Nov 2026
 - Exact supporting line (verbatim, straight quotes): "We will conclude the negotiations within six months from the date of the summit."
 - Supports: full
-- Read date: 2026-11-21 07:14 CST (archive opened by tools/check_archive_link.py); page saved 2026-11-21 under /workspace/sovereign-realism/_primary/enter-20261121-uk-rows/
-- Read by: desk
+- Read date: 2026-11-21 07:14 CST (archive opened by tools/check_archive_link.py); page saved 2026-11-21
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261121131354/https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-joint-statement-html
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 2026-11-21 07:14 CST (HTTP 200, capture Sat, 21 Nov 2026 13:13:54 GMT [source-time]). Same text as the sources record of EU-UK-TUITION-20270520.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-- Scored once on its scoring date, 20 May 2027, by job SCORE-UK-EXCL-PAGE-20270520 (companion DRAFT-SCORE-UK-EXCL-PAGE-20270520).

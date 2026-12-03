@@ -15,14 +15,11 @@ Test definition: DESK-SET follow-up to FA3-MVH-DEC FAILED (scored 4 Nov 2026). N
 - Exact supporting line (verbatim, straight quotes): "Following the conclusion of these processes, the Government of Canada will render a decision by November 2, 2026, on whether or not to list the Project under the BCA."
 - Supports: full
 - Read date: 2026-11-06 (desk copy of the letter already on file; text extract for quote-on-page cache; sibling FA3-MVH-DEC-SCORED-20261104 read 4 Nov 2026 19:04 CST)
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261105010617/https://new.reviewboard.ca/sites/default/files/project_document/goc-and-gnwt-to-parties-september-18-2026-continuation-of-consultation-for-expanded-mvh-project.pdf
-- Notes: Barry go t3134u. Desk follow-up after FA3-MVH-DEC FAILED. Scoring venues: orders-in-council.canada.ca and Canada Gazette Part II. t2871u; t2909u.
+- Notes: Desk follow-up after FA3-MVH-DEC FAILED. Scoring venues: orders-in-council.canada.ca and Canada Gazette Part II. t2871u.
 
 ## Leads (not sources)
 - Major Projects Office Mackenzie page (sibling FA3-MVH-DEC-SCORED-20261104 Source 2; live fetch timed out 6 Nov 2026; not required to enter this desk follow-up): https://www.canada.ca/en/privy-council/major-projects-office/projects/national/mackenzie.html
 - Canada Gazette Part II index: https://gazette.gc.ca/rp-pr/p2/2026/index-eng.html
 - Sibling FA3 (31 Dec 2026, MVH and RBT2)
-
-## Desk action
-Score once on 31 Dec 2026. Does not move FA3. Recheck of FA3-MVH-DEC on 18 Nov and priced-cost entry by 2 Dec stay on their own clocks.

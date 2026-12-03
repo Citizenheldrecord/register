@@ -15,7 +15,7 @@ Test definition: entered, card t4112s20416, answered 08:08 CST 24 Nov 2026, exac
 - Exact supporting line (verbatim, straight quotes): "Today, we present our 22nd package of sanctions."
 - Supports: full (establishes that the 22nd package has been presented and is therefore before the Council; adoption remains to be shown by Official Journal publication)
 - Read date: 2026-11-24 08:11 CST
-- Read by: desk; saved official page /workspace/sovereign-realism/_primary/enter-20261124-eu-sanc22-adopted/vdl-22nd-package.html (text /workspace/sovereign-realism/_primary/enter-20261124-eu-sanc22-adopted/vdl-22nd-package.txt), sha256 d051c03431bd83a3f43509ff18d4cfa036f5a37cf1b6dd0d92ca5885940b2ec0, box curl HTTP 200, 90981 bytes.
+- Read by the Register;, sha256 d051c03431bd83a3f43509ff18d4cfa036f5a37cf1b6dd0d92ca5885940b2ec0, box curl HTTP 200, 90981 bytes.
 - Wayback snapshot URL: https://web.archive.org/web/20261124141340/https://cyprus.representation.ec.europa.eu/news/statement-president-von-der-leyen-22nd-package-sanctions-against-russia-2026-11-23_en
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-24 08:14 CST (HTTP 200, capture 08:13 CST 24 Nov (Tue, 24 Nov 2026 14:13:40 GMT) [source-time]). The same statement continues: "The aim is to keep pressure on Russia to end their war of aggression in Ukraine." This row does not test presentation. Presentation is the test on live row EU-SANC22-20261127. See reports/DESK-READ-MUSE-2026-11-24-morning.md.
 
@@ -29,12 +29,9 @@ Test definition: entered, card t4112s20416, answered 08:08 CST 24 Nov 2026, exac
 - Exact supporting line (verbatim, straight quotes): not extracted as plain text this pass (the press-corner page is a scripted app shell; the file was saved). Supporting context only.
 - Supports: supporting
 - Read date: 2026-11-24 08:11 CST
-- Read by: desk; saved /workspace/sovereign-realism/_primary/enter-20261124-eu-sanc22-adopted/ip-26-2521.html, sha256 fcd3851ddce9cd9e1a0a463360517be7ad3a317a45e4da9abcfd970ada8cd657, box curl HTTP 200, 53266 bytes.
+- Read by the Register; saved, sha256 fcd3851ddce9cd9e1a0a463360517be7ad3a317a45e4da9abcfd970ada8cd657, box curl HTTP 200, 53266 bytes.
 - Wayback snapshot URL: not opened this pass
 - Notes: Source 1 is the scoring-context primary. Score the row against Official Journal publication of the adopted 22nd package, or the absence of that publication, on 31 December 2026.
 
 ## Leads (not sources)
 - Politico (secondary) reported an aim of member-state agreement by the end of the year. That is a lead only and is not the date basis.
-
-## Desk action
-- Scored once on its scoring date, 31 December 2026, by job SCORE-EU-SANC22-ADOPTED-20261231 (companion DRAFT-SCORE-EU-SANC22-ADOPTED-20261231). 31 December 2026 is already a desk scoring day (21:05 CST dispatcher slot).

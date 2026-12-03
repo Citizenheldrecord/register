@@ -16,12 +16,9 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Exact supporting line (verbatim, straight quotes): "on or before November 1 of each year"
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes: Deadline only.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-22b.csv (desk publication; test definition "DESK-SET: read on the same day as HCAP-LVL (legal window per LEVELS2729)")
-
-## Desk action
-re-score on due date.

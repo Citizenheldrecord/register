@@ -21,7 +21,7 @@ Claim tested (row wording, verbatim): PASS: the 2025-26 Report to Parliament or 
 - Exact supporting line (verbatim, straight quotes): "(2) The Minister shall issue a statistical report on the disbursement of official development assistance within one year after the end of each fiscal year."
 - Supports: partial
 - Read date: 2026-10-27
-- Read by: desk (batch 5b, rule A)
+- Read by the Register (batch 5b, rule A)
 - Wayback snapshot URL: none checked
 - Notes: Section 5(2); s. 5(1) sets the Report to Parliament on the same one-year clock. The 2025-26 reports are not yet due; per-file Ukraine close or open entries not found. GAC 2024-25 statistical report page not re-read this batch.
 
@@ -30,7 +30,5 @@ Reason class (batch 4, 2026-10-27): not found Batch 5b (2026-10-27): partial pri
 ## Leads (not sources)
 - Press and wire reports named in the row cells. Leads only, not sources.
 
-## Desk action
-Find and read a primary.
-
-- Wayback snapshot (audit 4 Nov 2026, pt2906u; append only): https://web.archive.org/web/20261104225920/https://laws-lois.justice.gc.ca/eng/acts/O-2.8/FullText.html (saved 16:59 CST for https://laws-lois.justice.gc.ca/eng/acts/O-2.8/FullText.html)
+## Archive snapshot
+- Wayback snapshot (audit 4 Nov 2026; append only): https://web.archive.org/web/20261104225920/https://laws-lois.justice.gc.ca/eng/acts/O-2.8/FullText.html (saved 16:59 CST for https://laws-lois.justice.gc.ca/eng/acts/O-2.8/FullText.html)

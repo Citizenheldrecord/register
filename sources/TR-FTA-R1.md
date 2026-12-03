@@ -14,12 +14,9 @@ Claim tested (row wording, verbatim): PASS: GAC, PMO or Türkiye's trade ministr
 - Exact supporting line (verbatim, straight quotes): "the first round of negotiations toward a comprehensive free trade agreement (FTA) will take place from November 30 to December 4, 2026, in Ankara."
 - Supports: full
 - Read date: 2026-10-27
-- Read by: desk (executor)
+- Read by the Register
 - Wayback snapshot URL: not checked
 - Notes:   Outcome pending, scored on 4 Dec 2026.
 
 ## Leads (not sources)
 - none
-
-## Desk action
-Re-score on due date.

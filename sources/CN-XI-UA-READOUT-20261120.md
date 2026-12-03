@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: by 20 Nov 2026 a PMO or GAC readout or release from the Shenzhen visit records that the Prime Minister raised Russia's war in Ukraine or China's support for Russia's defence industrial base with Xi Jinping. FAILED: no PMO or GAC record of the Shenzhen visit mentions either.
-Test definition: Desk-set readout watch accepted by Barry (go t3513s17071, 14 Nov 2026 14:52 CST, entering the row as proposed in /workspace/sovereign-realism/JOIN-seating-chart-2026-11-14.md section B). The 20 November 2026 scoring date is DESK-SET: the day after the 11 to 19 November 2026 travel window ends, the same window as CN-XI-TEXT-20261120. It is not a date printed as a government promise to raise Ukraine with Xi.
+Test definition: Desk-set readout watch accepted by Barry. The 20 November 2026 scoring date is DESK-SET: the day after the 11 to 19 November 2026 travel window ends, the same window as CN-XI-TEXT-20261120. It is not a date printed as a government promise to raise Ukraine with Xi.
 
 ## Source 1
 - Row ID: CN-XI-UA-READOUT-20261120
@@ -15,7 +15,7 @@ Test definition: Desk-set readout watch accepted by Barry (go t3513s17071, 14 No
 - Exact supporting line (verbatim, straight quotes): "from November 11 to 19, 2026"
 - Supports: full
 - Read date: 2026-11-12 12:10 CST
-- Read by: desk; saved official page text /workspace/sovereign-realism/_primary/cn-xi-text-20261120/pmo.txt (same capture as CN-XI-TEXT-20261120 Source 1).
+- Read by the Register; (same capture as CN-XI-TEXT-20261120 Source 1).
 - Wayback snapshot URL: https://web.archive.org/web/20261104210147/https://www.pm.gc.ca/en/news/news-releases/2026/11/04/prime-minister-carney-travel-europe-and-asia-diversify-canadas
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at entry 2026-11-14 14:58 CST (HTTP 200, capture Wed, 04 Nov 2026 21:01:47 GMT).
 
@@ -29,7 +29,7 @@ Test definition: Desk-set readout watch accepted by Barry (go t3513s17071, 14 No
 - Exact supporting line (verbatim, straight quotes): "Finally, the Prime Minister will travel to Shenzhen, China, for the Asia-Pacific Economic Cooperation (APEC) Economic Leaders' Meeting."
 - Supports: full
 - Read date: 2026-11-12 12:10 CST
-- Read by: desk; same saved official page text as Source 1.
+- Read by the Register; same saved official page text as Source 1.
 - Wayback snapshot URL: https://web.archive.org/web/20261104210147/https://www.pm.gc.ca/en/news/news-releases/2026/11/04/prime-minister-carney-travel-europe-and-asia-diversify-canadas
 - Notes: Same capture as Source 1, opened at entry 2026-11-14 14:58 CST.
 
@@ -43,9 +43,6 @@ Test definition: Desk-set readout watch accepted by Barry (go t3513s17071, 14 No
 - Exact supporting line (verbatim, straight quotes): "He said Canada's repudiation of Russia is demonstrated through its broader sanctions policy, not from boycotting the photo."
 - Supports: context
 - Read date: 2026-11-14 14:42 CST
-- Read by: desk; saved page text /workspace/sovereign-realism/_primary/itchy-20261114-seating/cbc-carney-photo.txt
+- Read by the Register
 - Wayback snapshot URL: none (Wayback availability API 2026-11-14 14:58 CST returned no snapshot; no archive link invented)
 - Notes: Press-conference transcript (search extract of a video mirror, lead only) carries Carney's words: "The repudiation of Putin and Russia is seen in our sanctions policy." Not used as the scoring primary.
-
-## Desk action
-None.
