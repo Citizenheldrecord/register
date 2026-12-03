@@ -22,3 +22,6 @@ Claim tested (row wording): Protect an additional 3 per cent of marine and ocean
 
 ## Desk action
 - 27 Oct 2026: row approved by Barry go 27 Oct 2026, 6:21 PM CST (msg pt2200u). Queued for the build after 26g with DSRB-SIGN-2026, OE-Q1561 and FIR4.
+
+- 2 Dec 2026: 17.65 confirmed on the DFO release (Minister of Fisheries): "Canada has conserved 17.65 per cent of its marine area." Opened this run via the live page (WebFetch) and Wayback https://web.archive.org/web/20261106182613/https://www.canada.ca/en/fisheries-oceans/news/2026/10/madame-fox-carney-concludes-first-visit-to-canadas-arctic-as-ocean-envoy-and-government-of-canada-announces-intent-to-explore-blue-financing-models.html (ARCHIVE LINK OPENED 2026-12-02 18:58 CST, HTTP 200). Housekeeping display note NOTE-MPA-3PCT-2027-FIGURES-20261202 added under Barry go t4667u / GO-0903 / AS-389. No change to the claim, quotes, URLs, test, score, status or date.
+- Also self-held 2026-12-02 18:58 CST (folder _primary/self-archive/2026-12-02/www-canada-ca-en-fisheries-oceans-news-2026-10-madame-fox-carney-concludes-first-1858) and confirmed Wayback https://web.archive.org/web/20261203005846/https://www.canada.ca/en/fisheries-oceans/news/2026/10/madame-fox-carney-concludes-first-visit-to-canadas-arctic-as-ocean-envoy-and-government-of-canada-announces-intent-to-explore-blue-financing-models.html.
