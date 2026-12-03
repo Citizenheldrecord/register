@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: the Council of the EU adopts the EU's 22nd sanctions package against Russia, shown by its publication in the Official Journal, by 31 December 2026. FAILED: the package is not adopted, or is not published in the Official Journal, by 31 December 2026.
-Test definition: entered, card t4112s20416, answered 08:08 CST 24 Nov 2026, exact text "Go: score PATHWAYS-DA-20261124 FAILED at 21:05 after a fresh primary re-read, and enter EU-SANC22-ADOPTED with a 31 Dec 2026 backstop". The id uses the date suffix EU-SANC22-ADOPTED-20261231 because live register ids carry the scoring date (same convention as EU-SANC22-20261127). Scoring date 31 December 2026 is a desk backstop for Council adoption, distinct from EU-SANC22-20261127, which tests presentation. Owner: Council of the EU / High Representative. Scoring reads publication in the Official Journal.
+Test definition: entered, card answered 08:08 CST 24 Nov 2026, exact text "Go: score PATHWAYS-DA-20261124 FAILED at 21:05 after a fresh primary re-read, and enter EU-SANC22-ADOPTED with a 31 Dec 2026 backstop". The id uses the date suffix EU-SANC22-ADOPTED-20261231 because live register ids carry the scoring date (same convention as EU-SANC22-20261127). Scoring date 31 December 2026 is a desk backstop for Council adoption, distinct from EU-SANC22-20261127, which tests presentation. Owner: Council of the EU / High Representative. Scoring reads publication in the Official Journal.
 
 ## Source 1
 - Row ID: EU-SANC22-ADOPTED-20261231

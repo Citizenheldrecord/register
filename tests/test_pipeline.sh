@@ -201,12 +201,12 @@ PATTERN="CHANGED EA-REFORM\|HOUSEKEEPING EA-REFORM: log lists it but not fingerp
 
 echo "14c. neutral rewording (R-2026-12-03-A): the logged rewording builds; unlogged, wrong owner, added digit, changed URL and the test field are refused"
 hk2(){ python3 - "$@" <<'PY'
-import csv,sys,re
+import csv,sys,glob
 sys.path.insert(0,'scripts'); import hash_entries as he
 mode=sys.argv[1]
 csv.field_size_limit(10**9)
 log=list(csv.reader(open('data/housekeeping-log.csv',encoding='utf-8',newline='')))
-mine=[r for r in log[1:] if r[1]=='2026-12-03g' and r[4]=='reworded']
+mine=[r for r in log[1:] if r[4]=='reworded']
 p='data/entries.csv'; rd=csv.DictReader(open(p,encoding='utf-8',newline='')); h=rd.fieldnames; rows=list(rd)
 byid={r['id']:r for r in rows}
 def pick(field,pred):
@@ -224,13 +224,20 @@ elif mode=='url':
     field='date_source'; rid=pick(field,lambda v:'https://' in v); new=byid[rid][field].replace('https://','https://x.')
 elif mode=='test':
     field='test'; rid='CPL-FREEZE'; new=byid[rid][field].replace('PASS','PASS (reworded)',1)
-if mode!='unlogged': byid[rid][field]=new
-# the build also compares with the 2026-12-03g manifest, so a changed row needs a line from that state as well
-for r in list(log[1:]):
-    if r[2]==rid and r[1]=='2026-12-03g' and mode!='unlogged':
-        nf=he.fingerprint(byid[rid],r[5]); log.append(r[:6]+[r[7],nf]); r[7]=nf
-if mode=='test':
-    before=next(r for r in log[1:] if r[2]==rid)[6]; log.append(['2026-12-03','2026-12-03g',rid,'test','reworded','chr-entry-v2',before,he.fingerprint(byid[rid],'chr-entry-v2')])
+if mode!='unlogged':
+    byid[rid][field]=new
+    # the build compares with every earlier manifest, so the changed row needs one log line per earlier fingerprint
+    seen=set()
+    for mf in sorted(glob.glob('manifest/entry-hashes*.csv')):
+        lay=None; fp=None
+        for ln in open(mf,encoding='utf-8'):
+            if ln.startswith('# canonical_version:'): lay=ln.split(':',1)[1].strip()
+        for r in csv.DictReader(l for l in open(mf,encoding='utf-8') if not l.startswith('#')):
+            if r['id']==rid: fp=r['entry_sha256']
+        if fp and lay: seen.add((lay,fp))
+    for lay,fp in sorted(seen):
+        nf=he.fingerprint(byid[rid],lay)
+        if fp!=nf: log.append(['2099-12-31','2099-12-31',rid,field,'reworded',lay,fp,nf])
 csv.writer(open('data/housekeeping-log.csv','w',encoding='utf-8',newline=''),lineterminator='\n').writerows(log)
 w=csv.DictWriter(open(p,'w',encoding='utf-8',newline=''),fieldnames=h,lineterminator='\r\n'); w.writeheader(); w.writerows(rows)
 PY
