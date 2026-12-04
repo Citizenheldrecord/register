@@ -624,3 +624,5 @@ QC-OATH-JOURNAL-20261201,recorded,"recorded as fact, no pass line; cites the Jou
 QC-OATH-JOURNAL-20261201-SCORED-20261203,recorded,"result entry for QC-OATH-JOURNAL-20261201 (RECORDED 3 Dec 2026, Journal des débats of the 1 December 2026 sitting); not a promise."
 OE-Q1561-SCORED-20261203,recorded,"result entry for OE-Q1561 (PASS 3 Dec 2026, response tabled 2 Dec 2026); not a promise."
 MLO-ANNMEAN-20310131,also_watched,"test and date set by the register, not printed in a government document; 31 Jan 2031 is the Register's clock; NOAA is the data custodian, not the party responsible for emissions. File section WATCH."
+CBSA-RABC-CLOSE-20261130,government_promise,the CBSA program page and the 10 Aug 2026 news release print 1 Dec 2026 as the close date of the Remote Area Border Crossing Program; file section CANADA.
+CBSA-RABC-CLOSE-20261130-SCORED-20261204,recorded,"result entry for CBSA-RABC-CLOSE-20261130 (PASS 4 Dec 2026, program closed on 1 Dec 2026); not a promise."

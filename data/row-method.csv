@@ -561,3 +561,5 @@ QC-OATH-JOURNAL-20261201,2026-12-03,not recorded (existing row; method side-file
 QC-OATH-JOURNAL-20261201-SCORED-20261203,2026-12-03,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
 OE-Q1561-SCORED-20261203,2026-12-03,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
 MLO-ANNMEAN-20310131,2026-12-03,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+CBSA-RABC-CLOSE-20261130,2026-12-04,entered under Barry go t4706s23646 / GO-0910 / AS-397,government,Scoring date 1 Dec 2026 is the close date printed by CBSA on the program page and in the 10 Aug 2026 news release.,desk entry 2026-12-04
+CBSA-RABC-CLOSE-20261130-SCORED-20261204,2026-12-04,same-run PASS companion entered under Barry go t4706s23646 / GO-0910 / AS-397,government,Scoring date 1 Dec 2026 is the close date printed by CBSA on the program page and in the 10 Aug 2026 news release.,desk entry 2026-12-04
