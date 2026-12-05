@@ -23,7 +23,7 @@ Claim tested (row wording, verbatim): PASS: after the DGR notice comment period 
 - Read date: 2026-10-27
 - Read by the Register (batch 5b, rule A)
 - Wayback snapshot URL: none checked
-- Notes: Notice located and read (curl). Comment period closed 26 Oct 2026. No dated list or refuse decision found on record as of the read date; outcome not scored.
+- Notes: Notice located and read. Comment period closed 26 Oct 2026. No dated list or refuse decision found on record as of the read date; outcome not scored.
 
 Reason class (batch 4, 2026-10-27): not found Batch 5b (2026-10-27): partial primary found.
 

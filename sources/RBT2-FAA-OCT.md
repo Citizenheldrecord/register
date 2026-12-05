@@ -14,7 +14,7 @@ Claim tested (row wording): by 31 Oct 2026 DFO issues or refuses the SARA-compli
 - Supports: full
 - Read date: 2026-10-28
 - Read by the Register, re-fetched 2026-10-28 ~1:25 PM CST; quote matches the midday story lock read
-- Wayback snapshot URL: save failed 2026-10-28 (Save Page Now "Job failed", HTTP 520, four tries ~1:20 to 1:26 PM CST; the site returns 403 to the box). Nearest existing capture https://web.archive.org/web/20261010150203/https://www.portvancouver.com/project/roberts-bank-terminal-2 does not show the quoted text. Retry at scoring.
+- Wayback snapshot URL: save failed 2026-10-28 (Save Page Now "Job failed", HTTP 520, four tries ~1:20 to 1:26 PM CST; the site returns 403). Nearest existing capture https://web.archive.org/web/20261010150203/https://www.portvancouver.com/project/roberts-bank-terminal-2 does not show the quoted text. Retry at scoring.
 - Notes: the row's owner is DFO (the decision maker); the port authority is the applicant that published the date.
 
 ## Leads (not sources)

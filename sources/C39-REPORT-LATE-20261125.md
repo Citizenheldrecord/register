@@ -37,4 +37,4 @@ Test definition: R3.11 DELIVERED LATE companion of C39-REPORT (the original prom
 - none
 
 ## Entry note
-Entered 2026-12-04 under Barry go, card answer t4710s23683, 4 Dec 2026 07:44 CST (GO-0911 / AS-398), through tools/add_entry_checked.py late. The FAILED score C39-REPORT-SCORED-20261120 is unchanged.
+Entered 2026-12-04, . The FAILED score C39-REPORT-SCORED-20261120 is unchanged.

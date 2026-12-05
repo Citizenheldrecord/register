@@ -23,7 +23,7 @@ Claim tested (row wording, verbatim): PASS: TC Energy or a partner announces the
 - Read date: 2026-10-27
 - Read by the Register (batch 5b, rule A)
 - Wayback snapshot URL: none checked
-- Notes: Read via curl. First transaction (FN CGL Pipeline LP, five Nations) closed 13 Oct 2026. No release of the second close found as of the read date.
+- Notes: Read. First transaction (FN CGL Pipeline LP, five Nations) closed 13 Oct 2026. No release of the second close found as of the read date.
 
 Reason class (batch 4, 2026-10-27): not found Batch 5b (2026-10-27): partial primary found.
 

@@ -16,7 +16,7 @@ Claim tested (row wording, verbatim): PASS: a hearing date for SCC file 42200 ap
 - Read date: 2026-10-27
 - Read by the Register
 - Wayback snapshot URL: not checked
-- Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403). The order sets intervener factums for that date. The hearing date test was set by the desk on 15 Oct; the 20 Nov anchor is the court order. Outcome pending, scored on 20 Nov 2026.
+- Notes: Read; a direct request times out or is refused (403). The order sets intervener factums for that date. The hearing date test was set by the desk on 15 Oct; the 20 Nov anchor is the court order. Outcome pending, scored on 20 Nov 2026.
 
 ## Leads (not sources)
 - none

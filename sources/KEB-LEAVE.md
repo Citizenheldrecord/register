@@ -15,7 +15,7 @@ Claim tested (row wording): Supreme Court Act s.58, 60 days from 2026 FCA 174 (1
 - Read date: 2026-10-27
 - Read by the Register, re-read 2026-10-27
 - Wayback snapshot URL: not checked
-- Notes: s. 58(2) excludes only July. Read through fetch; direct curl timed out.
+- Notes: s. 58(2) excludes only July. Read; a direct request timed out.
 
 ## Leads (not sources)
 - none

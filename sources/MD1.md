@@ -20,7 +20,7 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 - Publisher: Department of Finance Canada (Sep 2026)
 - Exact supporting line (verbatim): "the Government of Canada proposes to implement the Productivity Mega Deduction, which will provide immediate expensing for a broad-based range of depreciable property on a permanent basis"
 - Covers the row's premise only: proposed for property acquired on or after September 15, 2026. Not enacted. Effect: none on the test.
-- Read date: 2026-10-31 (HTTP 200 from the box). From SOURCE-TRACE-2026-10-31.
+- Read date: 2026-10-31 (HTTP 200). From SOURCE-TRACE-2026-10-31.
 
 
 ## Dated addition 27 Nov 2026 (note only; not a score)

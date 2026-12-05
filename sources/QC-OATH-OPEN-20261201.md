@@ -27,8 +27,8 @@ Test definition: drafted in itchy/JOIN-quebec-oath-2026-11-24.md and entered, ex
 - Source type: official court judgment (Quebec Superior Court, file 500-17-139512-266, Demers J.C.S., 23 novembre 2026)
 - Document date: 2026-11-23
 - Exact supporting line (verbatim, straight quotes): "Les 127 députés de l'actuelle législature, qui n'ont prêté serment qu'à l'Assemblée nationale, devront également prêter serment au roi avant d'occuper leur fonction."
-- Supports: supporting (official court text saved on the desk; a Wayback snapshot of the court PDF was not available on 24 Nov 2026: origin returned Cloudflare 403 to curl, and archive.org save returned HTTP 520)
+- Supports: supporting (official court text saved on the desk; a Wayback snapshot of the court PDF was not available on 24 Nov 2026: origin returned Cloudflare 403, and archive.org save returned HTTP 520)
 - Read date: 2026-11-24 07:00 CST
-- Read by the Register. Official PDF URL was opened through WebFetch after curl was blocked; the full French text was saved. No CanLII copy was located in the 24 Nov 2026 bank pass.
+- Read by the Register. Official PDF URL was opened after a direct request was blocked; the full French text was saved. No CanLII copy was located in the 24 Nov 2026 bank pass.
 - Wayback snapshot URL: not available as of 2026-11-24 07:10 CST (archive.org save of the court PDF returned HTTP 520)
 - Notes: footnote 71 of the same judgment: "le décret 1437-2026 convoquant les deputes de l'actuelle legislature a debuter ses travaux le 1 er decembre 2026." A standalone Gazette copy of the decret was not opened this pass. Dispositif [106] to [107] suspends L.Q. 2022, c. 30 and orders execution despite appeal.

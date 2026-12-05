@@ -16,7 +16,7 @@ Claim tested (row wording, verbatim): PASS: on 27 Jun 2030 the consolidated Buil
 - Read date: 2026-10-27
 - Read by the Register
 - Wayback snapshot URL: not checked
-- Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403). This is s.5(2); s.8(4) carries the same fifth anniversary limit. Sections 21(3), 22(2) and 23(2) are on later pages and were not read.  Outcome pending, scored on 27 Jun 2030.
+- Notes: Read; a direct request times out or is refused (403). This is s.5(2); s.8(4) carries the same fifth anniversary limit. Sections 21(3), 22(2) and 23(2) are on later pages and were not read.  Outcome pending, scored on 27 Jun 2030.
 
 ## Leads (not sources)
 - none

@@ -30,7 +30,7 @@ Claim tested (row wording, verbatim): PASS: by Merck's third-quarter 2026 earnin
 - Read date: 2026-10-29
 - Read by the Register, read 29 Oct 2026 ~9:55 AM CST; (Crossref NEJM 2026 query "intismeran autogene melanoma": no INTerpath-001 article)
 - Wayback snapshot URL: not checked
-- Notes: nejm.org search returned HTTP 403 to the box and was not read.
+- Notes: nejm.org search returned HTTP 403 and was not read.
 
 ## Source 3 (hype exhibit and acceptance)
 - Row ID: MRNA-ESMO-FULL-SCORED-20261029

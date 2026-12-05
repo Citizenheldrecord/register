@@ -16,7 +16,7 @@ Claim tested (row wording, verbatim): PASS: BioNTech's third-quarter 2026 report
 - Read date: 2026-10-27
 - Read by the Register
 - Wayback snapshot URL: not checked
-- Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403). The matching SEC 6-K was not read.  Outcome pending, scored on 3 Nov 2026.
+- Notes: Read; a direct request times out or is refused (403). The matching SEC 6-K was not read.  Outcome pending, scored on 3 Nov 2026.
 
 ## Leads (not sources)
 - none

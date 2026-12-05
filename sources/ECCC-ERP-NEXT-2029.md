@@ -23,4 +23,4 @@ Test definition: Owner: Minister of the Environment, Climate Change and Nature /
 - none
 
 ## Entry note
-Entered 2026-12-04 under Barry go, card answer t4710s23683, 4 Dec 2026 07:44 CST (GO-0911 / AS-398). Promise sourced, outcome pending; scored on 31 Dec 2029 on the primary opened at that time.
+Entered 2026-12-04. Promise sourced, outcome pending; scored on 31 Dec 2029 on the primary opened at that time.

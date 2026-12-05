@@ -16,7 +16,7 @@ Claim tested (row wording, verbatim): PASS: reply factums from the appellants an
 - Read date: 2026-10-27
 - Read by the Register
 - Wayback snapshot URL: not checked
-- Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403). The order sets a single reply factum from the appellants for that date; it does not name a respondents' reply. Row says replies from appellants and respondents; the order read names the appellants only. Outcome pending, scored on 18 Dec 2026.
+- Notes: Read; a direct request times out or is refused (403). The order sets a single reply factum from the appellants for that date; it does not name a respondents' reply. Row says replies from appellants and respondents; the order read names the appellants only. Outcome pending, scored on 18 Dec 2026.
 
 ## Leads (not sources)
 - none

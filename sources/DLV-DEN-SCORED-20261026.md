@@ -30,7 +30,7 @@ Claim tested (row wording, verbatim): PASS: Denison Mines holds a CNSC licence t
 - Read date: 2026-10-27
 - Read by the Register
 - Wayback snapshot URL: not checked
-- Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403). Full filing URL as in the row. 
+- Notes: Read; a direct request times out or is refused (403). Full filing URL as in the row. 
 
 ## Leads (not sources)
 - none

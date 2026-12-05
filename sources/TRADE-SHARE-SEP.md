@@ -9,7 +9,7 @@ Claim tested (row wording, verbatim): PASS: Statistics Canada's 'Canadian intern
 - Primary URL: none read
 - Supports: none
 - Read date: 2026-10-27
-- Notes: StatCan release schedule not read (statcan.gc.ca times out from the desk box). Outcome pending, scored on 4 Nov 2026.
+- Notes: StatCan release schedule not read (statcan.gc.ca times out). Outcome pending, scored on 4 Nov 2026.
 
 ## Source 1
 - Row ID: TRADE-SHARE-SEP

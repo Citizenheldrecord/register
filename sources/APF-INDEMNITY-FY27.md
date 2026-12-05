@@ -32,7 +32,7 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Read date: 2026-10-27
 - Read by the Register (batch 5b, rule A)
 - Wayback snapshot URL: none checked
-- Notes: Read via curl. Backs the dated basis of the test only. ONS series MF7A for FY2026-27 not yet published; indemnity text not read.
+- Notes: Read. Backs the dated basis of the test only. ONS series MF7A for FY2026-27 not yet published; indemnity text not read.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-23c.csv (desk publication; test definition "DESK-SET: scored 30 Apr 2027 on the ONS PSF March 2027 release (April 2027); BoE operational notice due by April 2027 (Market Notice 17 Sep 2026)")

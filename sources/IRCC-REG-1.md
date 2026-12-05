@@ -17,7 +17,7 @@ Promise tested: IRCC's own promise of an exit-confirmation system by the end of 
 - Read date: 2026-10-27
 - Read by the Register
 - Wayback snapshot URL: not checked
-- Notes: Read with WebFetch 27 Oct 2026. The page uses em dashes around "22%" and "permits"; shown here as hyphens to keep straight text. Outcome pending, scored 15 Jan 2027.
+- Notes: Read 27 Oct 2026. The page uses em dashes around "22%" and "permits"; shown here as hyphens to keep straight text. Outcome pending, scored 15 Jan 2027.
 
 ## Source 2
 - Row ID: IRCC-REG-1

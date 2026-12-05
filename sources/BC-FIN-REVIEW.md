@@ -29,7 +29,7 @@ Test definition: entered from drafts PROPOSED-bc-finance-review-row-2026-10-27.m
 - Exact supporting line (verbatim, straight quotes): "New cabinet sworn in with focus on restoring confidence, building a stronger B.C."
 - Supports: partial
 - Read date: 2026-11-21 10:43 CST
-- Read by the Register; (box curl 10:43 CST).
+- Read by the Register; (read 10:43 CST).
 - Wayback snapshot URL: https://web.archive.org/web/20261121164850/https://news.gov.bc.ca/releases/2026PREM0069-001142
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at intake and re-opened 2026-11-21 11:11 CST (HTTP 200, capture Sat, 21 Nov 2026 16:48:50 GMT, Wayback capture 20261121164850 of the original). This release names the Premier and the Minister of Finance; it does not reprint the platform's panel promise, so it supports the trigger and owner only.
 

@@ -15,7 +15,7 @@ Claim tested (row wording): Russian producer diesel export ban runs to 31 Oct; G
 - Read date: 2026-10-27
 - Read by the Register, re-read 2026-10-27
 - Wayback snapshot URL: not checked
-- Notes: Read through fetch on 2026-10-27; direct curl returned 500.
+- Notes: Read on 27 Oct 2026; a direct request returned 500.
 
 ## Source 2
 - Row ID: RU1

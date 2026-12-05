@@ -15,7 +15,7 @@ Claim tested (row wording): fixed election date, third Monday of October 2029 (d
 - Read date: 2026-10-27
 - Read by the Register, re-read 2026-10-27
 - Wayback snapshot URL: not checked
-- Notes: s. 56.1(2); s. 56.1(1) preserves the power to dissolve early. Read through fetch; direct curl timed out.
+- Notes: s. 56.1(2); s. 56.1(1) preserves the power to dissolve early. Read; a direct request timed out.
 
 ## Leads (not sources)
 - none

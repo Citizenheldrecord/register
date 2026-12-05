@@ -3,7 +3,7 @@
 Status: SOURCED
 Claim coverage: full
 Claim tested (row wording, verbatim): PASS: GAC, PMO or Türkiye's trade ministry confirms by 4 Dec 2026 that the first negotiating round took place (dates stated). FAILED: no official confirmation by 4 Dec 2026, or only a future date announced
-Test definition: score companion of TR-FTA-R1, scored FAILED with the register date 4 Dec 2026 (the Register's clock), entered 5 Dec 2026 on Barry's go. Blocking layer: official confirmation by GAC, the PMO or Türkiye's Ministry of Trade that the first round took place, with dates stated.
+Test definition: score companion of TR-FTA-R1, scored FAILED with the register date 4 Dec 2026 (the Register's clock), entered 5 Dec 2026. Blocking layer: official confirmation by GAC, the PMO or Türkiye's Ministry of Trade that the first round took place, with dates stated.
 
 ## Source 1
 - Row ID: TR-FTA-R1-SCORED-20261204

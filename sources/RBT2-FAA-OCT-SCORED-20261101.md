@@ -14,7 +14,7 @@ Claim tested (row wording, verbatim): PASS: by 31 Oct 2026 Fisheries and Oceans 
 - Exact supporting line (verbatim, straight quotes): "We have a joint commitment with government and regulators to receive a decision on this permit no later than October 2026."
 - Supports: full
 - Read date: 2026-11-01
-- Read by the Register, 1 Nov 2026 ~9:55 AM CST (WebFetch); no statement of a decision received anywhere on the page
+- Read by the Register, 1 Nov 2026 ~9:55 AM CST; no statement of a decision received anywhere on the page
 - Wayback snapshot URL: not checked
 
 ## Source 2
@@ -27,7 +27,7 @@ Claim tested (row wording, verbatim): PASS: by 31 Oct 2026 Fisheries and Oceans 
 - Exact supporting line (verbatim, straight quotes): "August 10, 2026 - An administrative update has been made to the Decision Statement."
 - Supports: full
 - Read date: 2026-11-01
-- Read by the Register, 1 Nov 2026 ~9:55 AM CST (WebFetch)
+- Read by the Register, 1 Nov 2026 ~9:55 AM CST
 - Wayback snapshot URL: not checked
 
 ## Source 3
@@ -40,7 +40,7 @@ Claim tested (row wording, verbatim): PASS: by 31 Oct 2026 Fisheries and Oceans 
 - Exact supporting line (verbatim, straight quotes): "Today's listing decision provides upfront certainty on the remaining applicable federal regulatory authorizations, and accelerates the project's commercial operations by up to four years, from 2039 to 2035."
 - Supports: full
 - Read date: 2026-11-01
-- Read by the Register, 1 Nov 2026 ~9:55 AM CST (WebFetch); release names no DFO decision issued or refused
+- Read by the Register, 1 Nov 2026 ~9:55 AM CST; release names no DFO decision issued or refused
 - Wayback snapshot URL: not checked
 
 ## Leads (not sources)

@@ -47,4 +47,4 @@ Claim tested (row wording, verbatim): PASS: a CBSA or Canada Gazette primary sta
 - none
 
 ## Entry note
-Entered 2026-12-04 under Barry go, card t4706s23646 / GO-0910 / AS-397, from drafts/DRAFT-ROW-CBSA-RABC-CLOSE-20261130-2026-12-04.md. Scored the same run as CBSA-RABC-CLOSE-20261130-SCORED-20261204.
+Entered 2026-12-04, from drafts/DRAFT-ROW-CBSA-RABC-CLOSE-20261130-2026-12-04.md. Scored the same run as CBSA-RABC-CLOSE-20261130-SCORED-20261204.

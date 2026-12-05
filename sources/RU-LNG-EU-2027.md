@@ -18,7 +18,7 @@ Test definition: desk publication https://github.com/citizenheldrecord/register/
 - Read date: 2026-10-27
 - Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261011142256/https://eur-lex.europa.eu/eli/reg/2026/261/oj/eng
-- Notes: Read from the Wayback snapshot: the live EUR-Lex site gave 202 with 0 bytes to curl and timed out in WebFetch. Article 3(2) is the LNG prohibition. The Eurostat Q1 2027 share is not published yet.
+- Notes: Read from the Wayback snapshot: the live EUR-Lex site gave 202 with 0 bytes and timed out. Article 3(2) is the LNG prohibition. The Eurostat Q1 2027 share is not published yet.
 
 ## Leads (not sources)
 - https://github.com/citizenheldrecord/register/blob/main/public-live-rows-2026-10-25m.csv (desk publication; test definition "DESK-SET: scoring date set by the register (entered 25 Oct 2026), mid-year after the 1 Jan 2027 ban in Regulation (EU) 2026/261")

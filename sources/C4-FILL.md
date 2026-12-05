@@ -16,7 +16,7 @@ Claim tested (row wording, verbatim): PASS: GAC or CBSA publishes, or confirms o
 - Read date: 2026-10-27
 - Read by the Register
 - Wayback snapshot URL: not checked
-- Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403). This is Canada's account. China's Tariff Commission Announcement 2026 No. 2 itself was not read. Same release: "initial country-specific annual quota of 49,000 Chinese electric vehicles". SOR/2026-32 (quota year) was not read; the scoring date is DESK-SET. Outcome pending, scored on 28 Feb 2027.
+- Notes: Read; a direct request times out or is refused (403). This is Canada's account. China's Tariff Commission Announcement 2026 No. 2 itself was not read. Same release: "initial country-specific annual quota of 49,000 Chinese electric vehicles". SOR/2026-32 (quota year) was not read; the scoring date is DESK-SET. Outcome pending, scored on 28 Feb 2027.
 
 ## Leads (not sources)
 - none

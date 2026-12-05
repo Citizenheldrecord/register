@@ -14,10 +14,10 @@ Test definition: score companion of MRNA-NEJM-PUB, scored PASS as at 1 Dec 2026,
 - Document date: 2026-11-11
 - Exact supporting line (verbatim, straight quotes): "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma."
 - Supports: full
-- Read date: 2026-12-01 02:42 CST (WebFetch); re-opened 02:47 CST (WebFetch)
+- Read date: 1 Dec 2026, 02:42 CST; re-opened 02:47 CST
 - Read by the Register
 - Wayback snapshot URL: not opened at entry
-- Notes: Official host pubmed.ncbi.nlm.nih.gov, classified primary. Box curl of this URL returned HTTP 203, a cookies/challenge page, 5590 bytes, no article text. WebFetch opened the PubMed BioC record for pmid 43013837 this run. Saved page text (sha256 2db7fe84cd7617889c93b3cbfb4df3814e580c5b01b1285ec3943c49bc32fc9a).
+- Notes: Official host pubmed.ncbi.nlm.nih.gov, classified primary. A request of this URL returned HTTP 203, a cookies/challenge page, 5590 bytes, no article text. The PubMed BioC record was opened for pmid 43013837 this run. Saved page text (sha256 2db7fe84cd7617889c93b3cbfb4df3814e580c5b01b1285ec3943c49bc32fc9a).
 
 ## Source 2
 - Row ID: MRNA-NEJM-PUB-SCORED-20261201
@@ -31,7 +31,7 @@ Test definition: score companion of MRNA-NEJM-PUB, scored PASS as at 1 Dec 2026,
 - Read date: 2026-12-01 02:43 CST (HTTP 200, 7789 bytes)
 - Read by the Register
 - Wayback snapshot URL: not opened at entry
-- Notes: Official host eutils.ncbi.nlm.nih.gov, classified primary. Same-run official MEDLINE fetch, sha256 5958a5e9ca857ffe729dff0ad8ae59b1db623fe03f630fc0313278419e6b5077,. The same record also carries DP - 2026 Nov 11, LID - 10.1056/NEJMoa2609762 [doi], and PMID- 43013837. A same-run esummary JSON (HTTP 200) has pubdate and epubdate 2026 Nov 11.
+- Notes: Official host eutils.ncbi.nlm.nih.gov, classified primary. official MEDLINE fetch, sha256 5958a5e9ca857ffe729dff0ad8ae59b1db623fe03f630fc0313278419e6b5077,. The same record also carries DP - 2026 Nov 11, LID - 10.1056/NEJMoa2609762 [doi], and PMID- 43013837. A esummary JSON (HTTP 200) has pubdate and epubdate 2026 Nov 11.
 
 ## Source 3
 - Row ID: MRNA-NEJM-PUB-SCORED-20261201
@@ -42,10 +42,10 @@ Test definition: score companion of MRNA-NEJM-PUB, scored PASS as at 1 Dec 2026,
 - Document date: 2026-11-11
 - Exact supporting line (verbatim, straight quotes): "This article was published on November 11, 2026, at NEJM.org." Also: "for the INTerpath-001 Investigators" and "Funded by Merck Sharp and Dohme and Moderna; ClinicalTrials.gov number, NCT05933577."
 - Supports: supporting
-- Read date: 2026-12-01 02:10 CST (WebFetch)
+- Read date: 1 Dec 2026, 02:10 CST
 - Read by the Register
 - Wayback snapshot URL: not opened at entry
-- Notes: Kept as supporting. NEJM host returns HTTP 403 to a box curl and classifies as lead under the .org fallback; it is not used as sole full support. The page was opened by WebFetch this run.
+- Notes: Kept as supporting. NEJM host returns HTTP 403 and classifies as lead under the .org fallback; it is not used as sole full support. The page was opened this run.
 
 ## Source 4
 - Row ID: MRNA-NEJM-PUB-SCORED-20261201

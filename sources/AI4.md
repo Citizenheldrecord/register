@@ -20,4 +20,4 @@ Reason class (batch 4, 2026-10-27): no primary exists yet
 - Publisher: Anthropic (9 Sep 2026)
 - Exact supporting line (verbatim): "Our initial agreement runs for eight weeks, with the option to extend by mutual agreement."
 - Covers the row's premise only: the METR independent investigation and its eight-week initial term. No METR report yet. Effect: none on the test.
-- Read date: 2026-10-31 (HTTP 200 from the box). From SOURCE-TRACE-2026-10-31.
+- Read date: 2026-10-31 (HTTP 200). From SOURCE-TRACE-2026-10-31.

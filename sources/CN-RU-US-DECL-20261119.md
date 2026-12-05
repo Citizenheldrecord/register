@@ -15,7 +15,7 @@ Test definition: entered exactly as drafted. Date basis: GOVERNMENT RECORD, scor
 - Exact supporting line (verbatim, straight quotes): "Xi Jinping, President of the People's Republic of China, Vladimir Putin, President of the Russian Federation, and Donald J. Trump, President of the United States of America, met in Shenzhen on November 19, 2026."
 - Supports: full
 - Read date: 2026-11-19 08:37:33 CST
-- Read by the Register;, sha256 09b512bd2e21577c422e614f9a3c4ac4caf3f70b2f277672d88050e659b2c0a1, 15514 bytes, box curl HTTP 200.
+- Read by the Register;, sha256 09b512bd2e21577c422e614f9a3c4ac4caf3f70b2f277672d88050e659b2c0a1, 15514 bytes, HTTP 200.
 - Wayback snapshot URL: https://web.archive.org/web/20261119134648/https://english.www.gov.cn/news/202611/19/content_WS6afeda1ac6d00ca5f9a0e790.html
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 08:54 CST (HTTP 200; capture Thu, 19 Nov 2026 13:46:48 GMT). The silence on Ukraine, Iran, a ceasefire and any limit on nuclear arsenals is a read of this full text (search for those words returns nothing). Entered by the Register, 19 Nov 2026.
 
@@ -29,7 +29,7 @@ Test definition: entered exactly as drafted. Date basis: GOVERNMENT RECORD, scor
 - Exact supporting line (verbatim, straight quotes): "U.S.-Russia-China Heads of State Declaration toward Peace"
 - Supports: full (same four numbered points and same substance as Source 1; country order follows the publisher)
 - Read date: 2026-11-19 08:37:33 CST
-- Read by the Register;, sha256 8477bba57c25fcbd8710344ac1829750a743e99e9dcc738cdb2124a5c2b545b3, 294984 bytes, box curl HTTP 200.
+- Read by the Register;, sha256 8477bba57c25fcbd8710344ac1829750a743e99e9dcc738cdb2124a5c2b545b3, 294984 bytes, HTTP 200.
 - Wayback snapshot URL: https://web.archive.org/web/20261119145330/https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 08:54 CST (HTTP 200; capture Thu, 19 Nov 2026 14:53:30 GMT). Differences from gov.cn: country order follows the publisher; gov.cn writes "U.N.", the White House "UN"; the White House styles Xi Jinping "State Chairman of the People's Republic of China", gov.cn "President of the People's Republic of China". Quotes in the row are from gov.cn. The Kremlin text was retried at 08:46 CST; every kremlin.ru and en.kremlin.ru URL returned HTTP 500 (0 bytes) or a TLS fail; Russian text unread; not treated as absence; source line not added.
 

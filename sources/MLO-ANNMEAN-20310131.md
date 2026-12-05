@@ -3,7 +3,7 @@
 Status: PROMISE SOURCED, OUTCOME PENDING
 Claim coverage: promise full, outcome pending
 Claim tested (row wording, verbatim): PASS: NOAA's Global Monitoring Laboratory Mauna Loa annual mean file (https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.txt), read on or after 31 Jan 2031, shows the 2029 annual mean below the 2028 annual mean and the 2030 annual mean below the 2029 annual mean. FAILED: otherwise
-Test definition: desk test proposed in itchy/PROPOSED-fixes-mauna-loa-corridor-2026-12-03.md decision (b); Barry go card t4698s23552, 3 Dec 2026 ("enter the new WATCH row"). Date basis: the essay's own horizon, "continued year-on-year increases through 2030"; 31 Jan 2031 is the Register's date, not a holder date. The file's latest rows today are 2024 424.61 and 2025 427.35 ppm, so the 2029 and 2030 values do not exist yet.
+Test definition: desk test proposed in itchy/PROPOSED-fixes-mauna-loa-corridor-2026-12-03.md decision (b).. Date basis: the essay's own horizon, "continued year-on-year increases through 2030"; 31 Jan 2031 is the Register's date, not a holder date. The file's latest rows today are 2024 424.61 and 2025 427.35 ppm, so the 2029 and 2030 values do not exist yet.
 
 ## Source 1
 - Row ID: MLO-ANNMEAN-20310131

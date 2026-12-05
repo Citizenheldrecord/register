@@ -15,7 +15,7 @@ Claim tested (row wording): CIS 2024 median after-tax income $75,500, released 2
 - Read date: 2026-10-27
 - Read by the Register, re-read 2026-10-27
 - Wayback snapshot URL: not checked
-- Notes: Read through fetch; direct curl timed out.
+- Notes: Read; a direct request timed out.
 
 ## Leads (not sources)
 - none

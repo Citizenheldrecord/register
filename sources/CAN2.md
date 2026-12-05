@@ -16,7 +16,7 @@ Claim tested (row wording, verbatim): PASS: a written extension or replacement o
 - Read date: 2026-10-27
 - Read by the Register
 - Wayback snapshot URL: not checked
-- Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403). This is Canada's account. China's Tariff Commission Announcement 2026 No. 2 itself was not read. Same release: "initial country-specific annual quota of 49,000 Chinese electric vehicles".  Outcome pending, scored on 31 Dec 2026.
+- Notes: Read; a direct request times out or is refused (403). This is Canada's account. China's Tariff Commission Announcement 2026 No. 2 itself was not read. Same release: "initial country-specific annual quota of 49,000 Chinese electric vehicles".  Outcome pending, scored on 31 Dec 2026.
 
 ## Leads (not sources)
 - Xinhua, 27 Feb 2026. Wire, a lead only.

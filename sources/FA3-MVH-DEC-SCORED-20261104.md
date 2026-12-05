@@ -15,7 +15,7 @@ Claim tested (row wording, verbatim): PASS: on or before Mon 2 Nov 2026, a Sched
 - Second line, same letter: "a Canada Gazette comment period was also initiated on August 29, 2026"
 - Supports: full
 - Read date: 2026-11-04 (19:04 CST)
-- Read by the Register, curl and pdftotext
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261105010617/https://new.reviewboard.ca/sites/default/files/project_document/goc-and-gnwt-to-parties-september-18-2026-continuation-of-consultation-for-expanded-mvh-project.pdf
 
 ## Source 2
@@ -29,7 +29,7 @@ Claim tested (row wording, verbatim): PASS: on or before Mon 2 Nov 2026, a Sched
 - Second line, same page: "with the intent for the Minister of One Canadian Economy to make a recommendation for Governor in Council decision by the end of the year."
 - Third line, same page: "On August 28, 2026, Canada provided notice in the Canada Gazette that the Governor in Council may amend Schedule 1 of the Building Canada Act to list the MVH project as a project of national interest."
 - Supports: full
-- Read date: 2026-11-04 (19:06 CST, WebFetch; the archive copy below read 19:07 CST carries the same three lines)
+- Read date: 4 Nov 2026, 19:06 CST (the archive copy below read 19:07 CST carries the same three lines)
 - Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261105010650/https://www.canada.ca/en/privy-council/major-projects-office/projects/national/mackenzie.html
 
@@ -43,7 +43,7 @@ Claim tested (row wording, verbatim): PASS: on or before Mon 2 Nov 2026, a Sched
 - Exact supporting line (verbatim, straight quotes): none (evidence of absence). The index lists SOR/2026-209 to SOR/2026-228 and SI/2026-59 to SI/2026-61; none is made under the Building Canada Act and none names the Mackenzie Valley Highway. The only "Schedule 1" entries amend the Canadian Environmental Protection Act, 1999.
 - Supports: full (absence)
 - Read date: 2026-11-04 (19:06 CST)
-- Read by the Register, curl
+- Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261105010709/https://gazette.gc.ca/rp-pr/p2/2026/2026-11-04/html/index-eng.html
 
 ## Source 4
@@ -55,7 +55,7 @@ Claim tested (row wording, verbatim): PASS: on or before Mon 2 Nov 2026, a Sched
 - Document date: 2026-08-28
 - Exact supporting line (verbatim, straight quotes): "Publication of the notices does not constitute a decision to list either project." Quick facts: notices "will be published in the Canada Gazette" on 29 August 2026.
 - Supports: full
-- Read date: 2026-11-04 (19:09 CST, WebFetch)
+- Read date: 4 Nov 2026, 19:09 CST
 - Read by the Register
 - Wayback snapshot URL: https://web.archive.org/web/20261105010922/https://www.canada.ca/en/one-canadian-economy/news/2026/08/canada-takes-next-step-in-potential-listing-of-mackenzie-valley-highway-and-roberts-bank-terminal-2-projects-under-building-canada-act.html
 

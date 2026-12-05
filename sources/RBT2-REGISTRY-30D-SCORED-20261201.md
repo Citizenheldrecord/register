@@ -14,7 +14,7 @@ Test definition: score companion of RBT2-REGISTRY-30D, scored PASS as at 1 Dec 2
 - Document date: not printed on the page
 - Exact supporting line (verbatim, straight quotes): "Proponent: Vancouver Fraser Port Authority (VFPA)"; "Location: Delta, British Columbia"; "The Project's estimated capital cost is $5.9 billion, excluding financing costs."; "2028 - Start of Construction 2035 - Phase One Commercial Operation 2037 - Phase Two Commercial Operation"
 - Supports: full
-- Read date: 2026-12-01 02:10 CST (WebFetch; canada.ca blocks box curl)
+- Read date: 1 Dec 2026, 02:10 CST
 - Read by the Register
 - Wayback snapshot URL: not opened at entry
 - Notes: Same fields present on the 2026-11-27 19:50 CST desk read, (the 23 Nov read showed Pacific Link only).

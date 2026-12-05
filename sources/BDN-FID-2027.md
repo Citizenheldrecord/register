@@ -15,7 +15,7 @@ Test definition: entered as drafted item 1 and reports/CANDIDATES.md. Date basis
 - Exact supporting line (verbatim, straight quotes): "This is a critical regulatory milestone, enabling Equinor and its project partner, Shell, to advance toward a Final Investment Decision (FID) in early 2027."
 - Supports: full
 - Read date: 2026-11-21 10:49 CST
-- Read by the Register; headless Chrome page text and screenshot saved at read time (R5.22). Box curl had an HTTP/2 error.
+- Read by the Register; headless Chrome page text and screenshot saved at read time (R5.22). A request had an HTTP/2 error.
 - Wayback snapshot URL: https://web.archive.org/web/20261121171106/https://www.canada.ca/en/natural-resources-canada/news/2026/11/canada-and-newfoundland-and-labrador-advance-the-bay-du-nord-project.html
 - Notes: The 10:47 CST intake archive_source.sh run returned no location header (latest-snapshot URL also failed TLS). This run saved a Wayback copy at 2026-11-21 11:11 CST; ARCHIVE LINK OPENED by tools/check_archive_link.py at 2026-11-21 11:11 CST (HTTP 200, capture Sat, 21 Nov 2026 17:11:06 GMT, Wayback capture 20261121171106 of the original). The quoted sentence is on the saved page text. Screenshot plus saved page text also on file (R1.8, R5.22).
 

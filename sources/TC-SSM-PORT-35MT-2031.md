@@ -15,7 +15,7 @@ Test definition: entered as tested. Date basis: DESK-SET, desk arithmetic from "
 - Exact supporting line (verbatim, straight quotes): "announced an investment of up to $125 million through the Trade Diversification Corridors Fund to support the development of the Port of Sault Ste. Marie, led by the Hamilton-Oshawa Port Authority. This investment will fund a series of improvements to unlock the Port's potential as a key transportation and trade hub, increasing its cargo-handling capacity to more than 3.5 million metric tonnes annually by 2031, a three-fold increase over current volumes."
 - Supports: full
 - Read date: 2026-11-20 10:45 CST (intake); archive re-opened 2026-11-20 10:58 CST
-- Read by the Register; quote first read from the archive copy at intake (box curl to canada.ca timed out); saved archive page (sha256 de055a33c0dc219c64b5193223f808807202b19cc287ffe8891ded95e17eab34).
+- Read by the Register; quote first read from the archive copy at intake (a request to canada.ca timed out); saved archive page (sha256 de055a33c0dc219c64b5193223f808807202b19cc287ffe8891ded95e17eab34).
 - Wayback snapshot URL: https://web.archive.org/web/20261120164418/https://www.canada.ca/en/transport-canada/news/2026/11/the-government-of-canada-together-with-the-province-of-ontario-invests-in-strengthening-trade-capacity-and-supply-chain-resilience-through-the-port.html
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py at 2026-11-20 10:58 CST (HTTP 200, capture Fri, 20 Nov 2026 16:44:18 GMT [source-time] of the original, equal to 10:44 CST). The quoted sentence is on the saved archive page. The job figures are not tested.
 

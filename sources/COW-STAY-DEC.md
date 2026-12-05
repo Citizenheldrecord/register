@@ -16,7 +16,7 @@ Claim tested (row wording, verbatim): PASS: the BC Court of Appeal issues a date
 - Read date: 2026-11-01
 - Read by the Register
 - Wayback snapshot URL: not checked
-- Notes: Judgment gives no calendar expiry; 18 months from 7 Aug 2025 is 7 Feb 2027 (scoring date). bccourts.ca and CanLII copies did not load from the desk box this run. Outcome (a BCCA stay decision) cannot exist before it issues.
+- Notes: Judgment gives no calendar expiry; 18 months from 7 Aug 2025 is 7 Feb 2027 (scoring date). bccourts.ca and CanLII copies did not load  this run. Outcome (a BCCA stay decision) cannot exist before it issues.
 
 ## Leads (not sources)
 - CBC 9.7383876 (stay arguments; hearings Jan 2027): lead until BCCA registry confirms.

@@ -14,7 +14,7 @@ Claim tested (row wording, verbatim): PASS: by 1 Dec 2026 a Finance Canada, CBSA
 - Exact supporting line (verbatim, straight quotes): "The TRQ will replace the provisional safeguard measure and enter into force on December 1, 2026, and will remain in effect until June 17, 2029."
 - Supports: full (premise: the announced in-force date and TRQ terms; outcome of the TRQ being in force is pending)
 - Read date: 2026-11-25 19:24 CST
-- Read by the Register, live page opened by WebFetch 2026-11-25 19:21 CST (box curl to www.canada.ca hung); Wayback snapshot 20261125215140 fetched HTTP 200, 37948 bytes, sha256 b0c7704cd011467e2f71e5fdfac084942fae45858e825065274138736db93c43; page text, sha256 d247b9598d44a8b435c4299cf016ecd4d7c7ad63b28854f2ffd2286138687b4f
+- Read by the Register, live page opened by read 25 Nov 2026, 19:21 CST ; Wayback snapshot 20261125215140 fetched HTTP 200, 37948 bytes, sha256 b0c7704cd011467e2f71e5fdfac084942fae45858e825065274138736db93c43; page text, sha256 d247b9598d44a8b435c4299cf016ecd4d7c7ad63b28854f2ffd2286138687b4f
 - Wayback snapshot URL: https://web.archive.org/web/20261125215140/https://www.canada.ca/en/department-finance/news/2026/11/canada-moves-forward-with-final-safeguard-measure-on-canned-vegetables-imports-to-protect-canadian-producers.html
 - Notes: The same release also states: "The quota will be set at 13,000,000 kg for the first year, and a tariff of 50 per cent will be imposed on above-quota imports." Both lines are in the saved page text. Outcome pending. Scoring venue is a Finance Canada, CBSA or Canada Gazette primary showing the TRQ in force.
 

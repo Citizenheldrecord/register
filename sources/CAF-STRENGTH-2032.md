@@ -16,7 +16,7 @@ Claim tested (row wording, verbatim): PASS: a DND primary shows Regular Force st
 - Read date: 2026-10-27
 - Read by the Register
 - Wayback snapshot URL: not checked
-- Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403). Same page: Regular Force 68,714 at 31 Aug 2026.  Outcome pending, scored on 31 Mar 2032.
+- Notes: Read; a direct request times out or is refused (403). Same page: Regular Force 68,714 at 31 Aug 2026.  Outcome pending, scored on 31 Mar 2032.
 
 ## Leads (not sources)
 - none

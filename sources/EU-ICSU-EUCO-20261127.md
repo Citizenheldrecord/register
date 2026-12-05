@@ -15,7 +15,7 @@ Test definition: entered exactly as drafted. Date basis: DESK-SET, scoring date 
 - Exact supporting line (verbatim, straight quotes): "I look forward to the next European Council next week - where I will present this proposal."
 - Supports: full for the promise to present; the agreement test is desk-set
 - Read date: 2026-11-19 05:20 CST
-- Read by the Register;, sha256 2b049d6f2e27c73976ae48a8c84765b709fe520834e2e11b821dde88b5204d9e, box curl HTTP 200.
+- Read by the Register;, sha256 2b049d6f2e27c73976ae48a8c84765b709fe520834e2e11b821dde88b5204d9e, HTTP 200.
 - Wayback snapshot URL: https://web.archive.org/web/20261119112431/https://www.eeas.europa.eu/delegations/ukraine/press-point-president-von-der-leyen-together-commissioners-dombrovskis-and-kubilius-instrument_en?s=232
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 05:26 CST (HTTP 200). Source dash shown as a hyphen (straight-quote house style). Entered by the Register, 19 Nov 2026.
 
@@ -28,7 +28,7 @@ Test definition: entered exactly as drafted. Date basis: DESK-SET, scoring date 
 - Document date: meeting 26-27 November 2026
 - Exact supporting line (verbatim, straight quotes): "Special European Council, 26-27 November 2026"
 - Supports: full for the meeting date
-- Read date: 2026-11-19 05:21 CST (Wayback copy; box curl HTTP 403 at 05:20 CST; live page read by web fetch HTTP 200 at about 05:05 CST)
+- Read date: 2026-11-19 05:21 CST (Wayback copy; a request returned HTTP 403 at 05:20 CST; live page read, HTTP 200 at about 05:05 CST)
 - Read by the Register.
 - Wayback snapshot URL: https://web.archive.org/web/20261110195120/https://www.consilium.europa.eu/en/meetings/european-council/2026/11/26-27/
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 05:26 CST (HTTP 200). Entered by the Register, 19 Nov 2026.

@@ -15,7 +15,7 @@ Test definition: entered exactly as drafted. Date basis: DESK-SET, scoring date 
 - Exact supporting line (verbatim, straight quotes): "A proposal to amend the current Multiannual Financial Framework Regulation enabling the EU budget to guarantee the new loan."
 - Supports: full for the proposal; 31 Dec 2026 is desk-set
 - Read date: 2026-11-19 05:20 CST
-- Read by the Register;, sha256 0f9c7d19910d67ae0e0a49fe7d74a9301d8fdcaf962896c110715a8a84e1fddf, box curl HTTP 200.
+- Read by the Register;, sha256 0f9c7d19910d67ae0e0a49fe7d74a9301d8fdcaf962896c110715a8a84e1fddf, HTTP 200.
 - Wayback snapshot URL: https://web.archive.org/web/20261119112446/https://enlargement.ec.europa.eu/news/commission-proposes-eur45-billion-additional-financial-support-ukraine-2027-2026-11-18_en
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 05:26 CST (HTTP 200). Entered by the Register, 19 Nov 2026.
 
@@ -29,7 +29,7 @@ Test definition: entered exactly as drafted. Date basis: DESK-SET, scoring date 
 - Exact supporting line (verbatim, straight quotes): "On 23 February 2026, Hungary and Slovakia blocked the amendment of the MFF in the Council, which needs unanimity."
 - Supports: context
 - Read date: 2026-11-19 05:20 CST
-- Read by the Register;, sha256 66633babc253cef9f67b267709bdf65cb628b1a59e4b19c777e95ce4492a8ea2, box curl HTTP 200.
+- Read by the Register;, sha256 66633babc253cef9f67b267709bdf65cb628b1a59e4b19c777e95ce4492a8ea2, HTTP 200.
 - Wayback snapshot URL: https://web.archive.org/web/20261119112539/https://research.europarl.europa.eu/EPRS_BRI(2026)782649
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-19 05:26 CST (HTTP 200). Whether the February 2026 amendment was later adopted was not verified at entry. Entered by the Register, 19 Nov 2026.
 

@@ -16,7 +16,7 @@ Claim tested (row wording, verbatim): PASS: by 4 Dec 2026, a government primary 
 - Read date: 2026-10-27
 - Read by the Register
 - Wayback snapshot URL: not checked
-- Notes: Read with WebFetch; direct fetch from the desk box times out or is refused (403).  Outcome pending, scored on 4 Dec 2026.
+- Notes: Read; a direct request times out or is refused (403).  Outcome pending, scored on 4 Dec 2026.
 
 ## Leads (not sources)
 - none

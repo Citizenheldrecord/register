@@ -15,7 +15,7 @@ Test definition: entered by the Register (24 Nov 2026 16:18 CST, exact text "Go 
 - Exact supporting line (verbatim, straight quotes): "% of aerospace key fleets that are serviceable to meet training, readiness, and operational requirements | At least 70% Footnote 3 | March 2032 | 2023-24: 48.9% 2024-25: 42.3% 2025-26: 41.9% Footnote 3"
 - Supports: full (baseline and indicator wording)
 - Read date: 2026-11-24 16:21 CST
-- Read by the Register; saved page text, sha256 2f1815efaf896db5990e0bdc3e3742f1a20e6cd997eb656404129550d487f348 (WebFetch of the official page, HTTP 200). The same Table 2.2 line was also live-read earlier the same day at 16:07 CST.
+- Read by the Register; saved page text, sha256 2f1815efaf896db5990e0bdc3e3742f1a20e6cd997eb656404129550d487f348 (read of the official page, HTTP 200). The same Table 2.2 line was also live-read earlier the same day at 16:07 CST.
 - Wayback snapshot URL: https://web.archive.org/web/20261124222530/https://www.canada.ca/en/department-national-defence/corporate/reports-publications/departmental-results-report/drr-2025-26.html
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-24 16:26 CST (HTTP 200, capture 16:25 CST 24 Nov (Tue, 24 Nov 2026 22:25:30 GMT) [source-time]). Footnote 3 on the same table: "Current performance remains below the long-term target which was increased in FY 2026-27 to 85% to be achieved by 2036 to align with the Defence Industrial Strategy." The March 2032 / 2036 target dates are not this row's scoring date.
 

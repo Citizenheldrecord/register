@@ -19,7 +19,7 @@ Test definition: Owner: Minister of National Defence / Defence Investment Agency
 - Wayback snapshot URL: none
 - Screenshot: /workspace/sovereign-realism/_primary/self-archive/2026-12-04/www-canada-ca-en-department-national-defence-news-2026-12-minister-mcguinty-anno-0910/screenshot.png
 - Saved page text: /workspace/sovereign-realism/_primary/self-archive/2026-12-04/www-canada-ca-en-department-national-defence-news-2026-12-minister-mcguinty-anno-0910/page.txt
-- Archive block: Wayback Save Page Now timed out (curl rc=28, 0 bytes) on 2026-12-04 09:10 CST; save failed. archive.today TLS connect also failed. Self-held capture HTTP 200, FreeTSA and Sectigo tokens verified.
+- Archive block: Wayback Save Page Now timed out (request failed, rc=28, 0 bytes) on 2026-12-04 09:10 CST; save failed. archive.today TLS connect also failed. Self-held capture HTTP 200, FreeTSA and Sectigo tokens verified.
 - Notes: Opened in the same run as the entry, from the self-held copy taken 09:10 CST. The release prints no day in October 2027; 31 Oct 2027 is the Register's clock (the last day of that month). archive link not opened at entry (UNCONFIRMED, read 09:21 CST 2026-12-04); record rests on screenshot + saved page text.
 
 ## Source 2
@@ -36,11 +36,11 @@ Test definition: Owner: Minister of National Defence / Defence Investment Agency
 - Wayback snapshot URL: none
 - Screenshot: /workspace/sovereign-realism/_primary/self-archive/2026-12-04/canadabuys-canada-ca-en-tender-opportunities-award-notice-cw2467737-0911/screenshot.png
 - Saved page text: /workspace/sovereign-realism/_scratch/enter-mcm-usv-20261204/canadabuys-CW2467737-page.txt
-- Archive block: canadabuys.canada.ca returned HTTP 403 to a direct curl. Wayback Save Page Now timed out (curl rc=28, 0 bytes) on 2026-12-04 09:11 CST; save failed. The self-held capture and the fetch tool both opened the award notice (HTTP 200).
+- Archive block: canadabuys.canada.ca returned HTTP 403 to a direct request. Wayback Save Page Now timed out (request failed, rc=28, 0 bytes) on 2026-12-04 09:11 CST; save failed. The self-held capture and the fetch tool both opened the award notice (HTTP 200).
 - Notes: Opened in the same run as the entry, from the self-held copy taken 09:11 CST. Contract number CW2467737, solicitation WS5872432708, title W8472-275993. The notice also prints "Contract award date 2026/11/19", "Publication date 2026/11/20", "The contract will be for a period of 24 month(s), from 2026/11/19 to 2028/11/18.", awarded to Dominion Dynamics, and the MCM USV description. archive link not opened at entry (UNCONFIRMED, read 09:21 CST 2026-12-04); record rests on screenshot + saved page text.
 
 ## Leads (not sources)
 - none
 
 ## Entry note
-Entered 2026-12-04 under Barry go, card answer 4 Dec 2026 9:16 AM CST, exact text: "Go MCM-USV-PROTO-20271031, scored 31 Oct 2027" (GO-0915 / AS-402). No message id was supplied with the card answer in the dispatch. Promise sourced, outcome pending; scored on 31 Oct 2027 on a DND, DIA or CanadaBuys primary opened at that time. The 4 Dec release remains the announcement exhibit only.
+Entered 2026-12-04, exact text: "Go MCM-USV-PROTO-20271031, scored 31 Oct 2027". No message id was supplied with the card answer in the dispatch. Promise sourced, outcome pending; scored on 31 Oct 2027 on a DND, DIA or CanadaBuys primary opened at that time. The 4 Dec release remains the announcement exhibit only.

@@ -15,7 +15,7 @@ Test definition: entered, card answered 08:08 CST 24 Nov 2026, exact text "Go: s
 - Exact supporting line (verbatim, straight quotes): "Today, we present our 22nd package of sanctions."
 - Supports: full (establishes that the 22nd package has been presented and is therefore before the Council; adoption remains to be shown by Official Journal publication)
 - Read date: 2026-11-24 08:11 CST
-- Read by the Register;, sha256 d051c03431bd83a3f43509ff18d4cfa036f5a37cf1b6dd0d92ca5885940b2ec0, box curl HTTP 200, 90981 bytes.
+- Read by the Register;, sha256 d051c03431bd83a3f43509ff18d4cfa036f5a37cf1b6dd0d92ca5885940b2ec0, HTTP 200, 90981 bytes.
 - Wayback snapshot URL: https://web.archive.org/web/20261124141340/https://cyprus.representation.ec.europa.eu/news/statement-president-von-der-leyen-22nd-package-sanctions-against-russia-2026-11-23_en
 - Notes: ARCHIVE LINK OPENED by tools/check_archive_link.py with --original at entry 2026-11-24 08:14 CST (HTTP 200, capture 08:13 CST 24 Nov (Tue, 24 Nov 2026 14:13:40 GMT) [source-time]). The same statement continues: "The aim is to keep pressure on Russia to end their war of aggression in Ukraine." This row does not test presentation. Presentation is the test on live row EU-SANC22-20261127.
 
@@ -29,7 +29,7 @@ Test definition: entered, card answered 08:08 CST 24 Nov 2026, exact text "Go: s
 - Exact supporting line (verbatim, straight quotes): not extracted as plain text this pass (the press-corner page is a scripted app shell; the file was saved). Supporting context only.
 - Supports: supporting
 - Read date: 2026-11-24 08:11 CST
-- Read by the Register; saved, sha256 fcd3851ddce9cd9e1a0a463360517be7ad3a317a45e4da9abcfd970ada8cd657, box curl HTTP 200, 53266 bytes.
+- Read by the Register; saved, sha256 fcd3851ddce9cd9e1a0a463360517be7ad3a317a45e4da9abcfd970ada8cd657, HTTP 200, 53266 bytes.
 - Wayback snapshot URL: not opened this pass
 - Notes: Source 1 is the scoring-context primary. Score the row against Official Journal publication of the adopted 22nd package, or the absence of that publication, on 31 December 2026.
 

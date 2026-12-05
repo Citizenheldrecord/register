@@ -16,7 +16,7 @@ Claim tested (row wording, verbatim): PASS: by 20 Jan 2027 the UK government pub
 - Read date: 2026-10-27
 - Read by the Register
 - Wayback snapshot URL: not checked
-- Notes: Gives the report's publication date only. The Inquiry FAQ (covid19.public-inquiry.uk) returns 403 to both fetch routes; a Wayback copy was tried through WebFetch and timed out. The three month line is unverified. Note the Welsh Government states six months (see UK-M6-RESP). Outcome pending, scored on 20 Jan 2027.
+- Notes: Gives the report's publication date only. The Inquiry FAQ (covid19.public-inquiry.uk) returns 403 to both fetch routes; a Wayback copy was tried and timed out. The three month line is unverified. Note the Welsh Government states six months (see UK-M6-RESP). Outcome pending, scored on 20 Jan 2027.
 
 ## Leads (not sources)
 - none

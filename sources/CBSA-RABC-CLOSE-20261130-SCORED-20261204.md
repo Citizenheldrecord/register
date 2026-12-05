@@ -3,7 +3,7 @@
 Status: SOURCED
 Claim coverage: full
 Claim tested (row wording, verbatim): PASS: a CBSA or Canada Gazette primary states that the Remote Area Border Crossing Program closed on 1 Dec 2026, or that it closed at 11:59 p.m. on 30 Nov 2026, or that the program is closed after that time. FAILED: a CBSA or Canada Gazette primary states that the program remains open after 1 Dec 2026.
-Test definition: score companion of CBSA-RABC-CLOSE-20261130, scored PASS as at 4 Dec 2026 from a same-run re-open of the CBSA program page.
+Test definition: score companion of CBSA-RABC-CLOSE-20261130, scored PASS as at 4 Dec 2026 from a re-open of the CBSA program page.
 
 ## Source 1
 - Row ID: CBSA-RABC-CLOSE-20261130-SCORED-20261204
@@ -22,4 +22,4 @@ Test definition: score companion of CBSA-RABC-CLOSE-20261130, scored PASS as at 
 - none
 
 ## Entry note
-Entered 2026-12-04 under Barry go, card t4706s23646 / GO-0910 / AS-397. Original row CBSA-RABC-CLOSE-20261130 and its test are unchanged.
+Entered 2026-12-04. Original row CBSA-RABC-CLOSE-20261130 and its test are unchanged.
