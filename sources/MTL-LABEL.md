@@ -1,7 +1,7 @@
 # SOURCES RECORD: MTL-LABEL
 
-Status: UNSOURCED
-Claim coverage: none
+Status: PARTLY SOURCED
+Claim coverage: partial ( final joint statement text read; the label and exclusion absences are searches of the saved text, not quotes)
 Claim tested (row wording, verbatim): PASS (desk thesis holds): the final Montreal summit joint statement is published by 30 Oct 2026 and the "associate membership" label either survives only with European Commission attribution ("put forward / proposed by the European Commission") or is dropped, with no published exclusions list. FAILED: the statement publishes an exclusions list (no free movement, no dynamic alignment, no unvoted contribution) adopted by all 27. Result line records whether the label was kept, kept only as a Commission proposal, or dropped
 
 ## Source 1
@@ -12,6 +12,23 @@ Claim tested (row wording, verbatim): PASS (desk thesis holds): the final Montre
 - Notes: Press only (Rapporteur, Politico). No summit text yet. Outcome pending, scored on 30 Oct 2026.
 
 Reason class (batch 4, 2026-10-27): not found
+
+## Source 2
+- Row ID: MTL-LABEL
+- Claim tested: the final Canada-EU Summit joint statement (30 Oct 2026) is published and its wording on the association label
+- Primary URL: https://www.pm.gc.ca/en/news/statements/2026/10/30/joint-statement-canada-and-european-union-building-together-alliance
+- Publisher: Prime Minister of Canada, Joint Statement, Canada-EU Summit
+- Source type: official government joint statement (primary)
+- Document date: 2026-10-30
+- Exact supporting line (verbatim, straight quotes): "work to define by the 2027 EU-Canada Summit the concept of an ever-closer association of Canada to the EU, short of full membership itself"
+- Supports: partial (the final text is published and prints this association wording; a search of the saved text finds no 'associate' and no 'exclusion', which is the basis of the scored reading, but an absence is not proved by a quote)
+- Read date: 2026-12-06 07:48 CST (HTTP 200, 75615 bytes, sha256 15d8ba3a000cbc8829e18a48a53ecd6995f43dd6b15a93f689274c3dadd362b7)
+- Read by: the Register, this run; self-held copy 07:49 CST /workspace/sovereign-realism/_primary/self-archive/2026-12-06/www-pm-gc-ca-en-news-statements-2026-10-30-joint-statement-canada-and-european-u-0749/ (manifest sha256 c483dbc9f2d5d93eff700a5944f773b45a9df567bf271142e055735123e60886, FreeTSA and Sectigo tokens verified)
+- Wayback snapshot URL: https://web.archive.org/web/20261206135001/https://www.pm.gc.ca/en/news/statements/2026/10/30/joint-statement-canada-and-european-union-building-together-alliance (ARCHIVE LINK OPENED 2026-12-06 07:56 CST, HTTP 200, quote present on the capture); earlier capture 20261104222109 is cited in the 4 Nov correction below
+- Screenshot: /workspace/sovereign-realism/_primary/self-archive/2026-12-06/www-pm-gc-ca-en-news-statements-2026-10-30-joint-statement-canada-and-european-u-0749/screenshot.png
+- Saved page text: /workspace/sovereign-realism/_primary/self-archive/2026-12-06/www-pm-gc-ca-en-news-statements-2026-10-30-joint-statement-canada-and-european-u-0749/page.txt
+- Archive block: none needed; Wayback capture confirmed and opened.
+- Notes: Added 2026-12-06 under Barry go t4818u (sourcing work, append only: this block is inserted before the Leads section; no earlier line is changed except the Status and Claim coverage header lines, which now match the block; the row, its test, date, outcome and scoring are unchanged). This replaces the 'none read' Source 1 above as the counted primary; Source 1 and the 4 Nov correction are kept as history. Press leads (Rapporteur, Politico) stay leads. Effect on the test: none; MTL-LABEL-SCORED-20261030 is not touched.
 
 ## Leads (not sources)
 - Press and wire reports named in the row cells. Leads only, not sources.
