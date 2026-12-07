@@ -228,3 +228,4 @@ Last checked: 2026-12-06, 16:38 CST. rows 587; FAILED 50 (as counted on the page
 Last checked: 2026-12-06, 17:26 CST. rows 587; FAILED 50 (as counted on the page; a recorded baseline is not FAILED)
 Last checked: 2026-12-06, 21:21 CST. rows 590 (staging; 587 live); FAILED 50 live, 1 staged (TSAT-GEO-REFI-20261206-SCORED-20261206, not uploaded); sourced 234; promise pending 146; scored 27; partly 110; unsourced 72; missing record 1; failed entry incomplete 0; passed-not-scored 0
 Last checked: 2026-12-07, 03:28 CST. rows 588; FAILED 51 (as counted on the page; a recorded baseline is not FAILED)
+Last checked: 2026-12-07, 05:21 CST. rows 588; FAILED 51 (as counted on the page; a recorded baseline is not FAILED)
