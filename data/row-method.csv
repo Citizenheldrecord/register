@@ -588,3 +588,5 @@ G1/G2-20261130-SCORED-20261206,2026-12-07,not recorded (existing row; method sid
 EV-JOBS-COUNT-20270331,2026-12-07,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 TSAT-GEO-REFI-20261206-SCORED-20261206,2026-12-07,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
 KOBOLD-END-20261231,2026-12-07,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+SA1-SCORED-20261208,2026-12-08,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
+TEAM-RS-BONUS-PAY-20261207-SCORED-20261208,2026-12-08,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
