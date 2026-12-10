@@ -239,3 +239,4 @@ Last checked: 2026-12-08, 16:19 CST. rows 592; FAILED 53 (as counted on the page
 Last checked: 2026-12-08, 21:17 CST. rows 592; FAILED 53 (as counted on the page; a recorded baseline is not FAILED)
 Last checked: 2026-12-09, 21:14 CST. rows 598 (staging; 592 live; 6 staged PROPOSED not uploaded); sourced 236; promise pending 149; scored 28; partly 112; unsourced 72; missing record 1; over-claims 2 (HVE-NEGCTRL-PHAC-20271231, IAEA-HEU-VERIFY-20271231, staging-only); failed entries 54; passed-not-scored 0; overdue 0. Nothing uploaded.
 Last checked: 2026-12-10, 16:24 CST. rows 592; FAILED 53 (as counted on the page; a recorded baseline is not FAILED)
+Last checked: 2026-12-10, 17:25 CST. rows 592; FAILED 53 (as counted on the page; a recorded baseline is not FAILED) Correction: the 2026-12-10, 16:24 CST line above was written before its upload, which went live at 16:40 CST.
