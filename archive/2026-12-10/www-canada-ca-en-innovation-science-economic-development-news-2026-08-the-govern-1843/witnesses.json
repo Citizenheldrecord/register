@@ -1,0 +1,19 @@
+{
+  "tried_at_cst": "2026-12-10 18:43 CST",
+  "witnesses": [
+    {
+      "witness": "wayback",
+      "held": true,
+      "status": "CONFIRMED",
+      "url": "https://web.archive.org/web/20261211004304/https://www.canada.ca/en/innovation-science-economic-development/news/2026/08/the-government-of-canada-is-expanding-high-speed-internet-access-in-ontario.html",
+      "note": "saved and OPENED, same capture"
+    },
+    {
+      "witness": "archive.today",
+      "held": false,
+      "status": "FAILED",
+      "url": "",
+      "note": "no capture (curl rc=35) curl: (35) Send failure: Broken pipe"
+    }
+  ]
+}

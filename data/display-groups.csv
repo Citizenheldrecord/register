@@ -650,3 +650,5 @@ G1/G2-20261130-SCORED-20261206,recorded,"result entry for G1/G2-20261130 (RECORD
 EV-JOBS-COUNT-20270331,also_watched,test and date set by the register; 31 Mar 2027 is the Register's clock; file section CANADA.
 KOBOLD-END-20261231,also_watched,date is the Register's clock: 15 Jan 2027 is a confirm window after the government's 31 Dec 2026 end date; publication test only; file section CANADA.
 RH-DETAILS-20270331,also_watched,"Government promise with no printed day: Budget 2026 chapter 3 prints ""early in the new year""; 31 Mar 2027 is set by the register (the end of the first quarter and the federal fiscal year end, the Register's clock); file section CANADA."
+BROADBAND-98-2026,also_watched,"Government goal with a printed end date but a desk-set scoring date: 30 Jun 2027 is the Register's clock, because ISED household availability data lags year end; file section CANADA."
+BROADBAND-100-2030,also_watched,"Government goal with a printed end date but a desk-set scoring date: 30 Jun 2031 is the Register's clock, because ISED household availability data lags year end; follows BROADBAND-98-2026; file section CANADA."
