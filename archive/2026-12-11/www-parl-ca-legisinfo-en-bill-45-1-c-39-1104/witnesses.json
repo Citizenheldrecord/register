@@ -1,0 +1,20 @@
+{
+  "tried_at_cst": "2026-12-11 11:04 CST",
+  "witnesses": [
+    {
+      "witness": "wayback",
+      "held": false,
+      "status": "UNCONFIRMED",
+      "url": "",
+      "unconfirmed_address": "https://web.archive.org/web/20261211170437/https://www.parl.ca/legisinfo/en/bill/45-1/c-39",
+      "note": "UNCONFIRMED: save returned an address that did not confirm (check_archive_link UNVERIFIED: no response (timeout or network error): [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029))"
+    },
+    {
+      "witness": "archive.today",
+      "held": false,
+      "status": "FAILED",
+      "url": "",
+      "note": "no capture (curl rc=35) curl: (35) Send failure: Broken pipe"
+    }
+  ]
+}

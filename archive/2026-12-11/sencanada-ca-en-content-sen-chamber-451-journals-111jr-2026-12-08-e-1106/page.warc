@@ -1,0 +1,1242 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-11T17:06:02Z
+WARC-Record-ID: <urn:uuid:89c9da1f-7116-40ff-80a5-6648276be379>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:HFZJSGAPDCYLTXDH23YFSXNPBD2ZSDUV
+Content-Length: 453
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://sencanada.ca/en/content/sen/chamber/451/journals/111jr_2026-12-08-e" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://sencanada.ca/en/content/sen/chamber/451/journals/111jr_2026-12-08-e>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-11T17:06:03Z
+WARC-Record-ID: <urn:uuid:c2bddb73-a450-4e01-9410-f6e771c9de6a>
+WARC-IP-Address: 198.18.128.9
+WARC-Warcinfo-ID: <urn:uuid:89c9da1f-7116-40ff-80a5-6648276be379>
+WARC-Block-Digest: sha1:CVCGEKRH6FZZMKKM4IE2FROEATJTRF2M
+Content-Length: 243
+
+GET /en/content/sen/chamber/451/journals/111jr_2026-12-08-e HTTP/1.1
+Host: sencanada.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:8fceb2e5-4596-4505-814d-a63a7617f6ed>
+WARC-Warcinfo-ID: <urn:uuid:89c9da1f-7116-40ff-80a5-6648276be379>
+WARC-Concurrent-To: <urn:uuid:c2bddb73-a450-4e01-9410-f6e771c9de6a>
+WARC-Target-URI: <https://sencanada.ca/en/content/sen/chamber/451/journals/111jr_2026-12-08-e>
+WARC-Date: 2026-12-11T17:06:03Z
+WARC-IP-Address: 198.18.128.9
+WARC-Block-Digest: sha1:FWHQFDIIBF4EJCZXQ5KBC4GKYKPFWUHD
+WARC-Payload-Digest: sha1:BOTSF3L2B4NLD7ZIRAXMNEOO3UHXLZJ4
+Content-Type: application/http;msgtype=response
+Content-Length: 142600
+
+HTTP/1.1 200 OK
+Cache-Control: private,max-age=0
+Transfer-Encoding: chunked
+Content-Type: text/html; charset=utf-8
+Vary: User-Agent
+Server: Microsoft-IIS/10.0
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=63072000; preload
+X-XSS-Protection: 1; mode=block
+Content-Security-Policy: default-src 'self' blob: http://www.google-analytics.com https://e1.envoke.com *.parl.gc.ca www.gstatic.com https://senparlvu.parl.gc.ca https://senvuvideo02.azureedge.net https://ssl.google-analytics.com https://intunesenatecart-sencan.msappproxy.net https://our.umbraco.com cdn.datatables.net www.youtube.com www.googletagmanager.com www.facebook.com *.twitter.com www.emailhippo.com  *.abstractapi.com *.sencanada.ca *.sen.ca wss://cart.sencanada.ca https://www.youtube-nocookie.com www.google.com *.gstatic.com *.recaptcha.net *.google.com; style-src 'self' 'unsafe-inline' *.twitter.com *.sencanada.cawww.gstatic.com  *.sen.ca wss://cart.sencanada.ca *.parl.gc.ca cdn.datatables.net *.gstatic.com *.recaptcha.net *.devexpress.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' www.gstatic.com https://e1.envoke.com www.gstatic.com  www.google.com  http://www.google-analytics.com *.parl.gc.ca https://senparlvu.parl.gc.ca https://senvuvideo02.azureedge.net https://www.google-analytics.com https://www.googletagmanager.com *.twitter.com media.campaigner.com *.sencanada.ca *.sen.ca wss://cart.sencanada.ca cdn.datatables.net *.gstatic.com *.recaptcha.net https://www.instagram.com; frame-src 'self' https://e1.envoke.com https://senparlvu.parl.gc.ca *.parl.gc.ca www.gstatic.com cdn.datatables.net www.youtube.com www.googletagmanager.com www.facebook.com *.twitter.com www.emailhippo.com *.abstractapi.com *.sencanada.ca *.sen.ca wss://cart.sencanada.ca https://www.youtube-nocookie.com  wwww.google.com *.google.com https://youtube.com https://secure.campaigner.com https://www.nfb.ca https://www.onf.ca https://www.instagram.com *.gstatic.com *.recaptcha.net https://www.linkedin.com/; connect-src 'self' https://e1.envoke.com https://senvuvideo02.azureedge.net https://ssl.google-analytics.com https://intunesenatecart-sencan.msappproxy.net https://our.umbraco.com www.gstatic.com cdn.datatables.net *.parl.gc.ca www.youtube.com www.googletagmanager.com www.facebook.com *.twitter.com www.emailhippo.com *.abstractapi.com *.sencanada.ca *.sen.ca wss://cart.sencanada.ca https://www.youtube-nocookie.com wwww.google.com *.google.com *.gstatic.com *.recaptcha.net https://www.google-analytics.com; media-src 'self' 'unsafe-inline' 'unsafe-eval' www.gstatic.com https://e1.envoke.com https://senparlvu.parl.gc.ca https://senvuvideo02.azureedge.net blob:; font-src 'self' *.devexpress.com; worker-src 'self' blob:; img-src 'self' data: https:; 
+X-Powered-By: ASP.NET
+Date: Fri, 11 Dec 2026 17:06:02 GMT
+
+4000
+
+<!DOCTYPE html>
+<html class="lang-en" lang="en">
+<head>
+    
+<script src="/js/devextreme/jquery.min.js"></script>
+
+
+<title>Journals, Issue 111 (December 8, 2026)</title>
+
+<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+
+<meta name="author" content="Senate of Canada" />
+<meta name="description" content="Follow the latest activities in the Senate Chamber" />
+
+
+
+<meta property="og:title" content="Journals, Issue 111 (December 8, 2026)" />
+
+<meta property="og:type" content="website" />
+
+<meta property="og:image" content="/Assets/Images/SenateBuilding.jpg" />
+
+<meta property="og:url" content="/en/in-the-chamber/" />
+
+<meta property="og:locale" content="en" /> 
+<meta property="og:locale:alternate" content="fr" />
+
+<meta property="og:site_name" content="SenCanada" /> 
+
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TBCPMSPRVK"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-TBCPMSPRVK');
+    </script>
+    <!-- End Google Analytics -->
+
+
+<link type="text/css" rel="stylesheet" href="/css/main.min.css" />
+<link type="text/css" rel="stylesheet" href="/Assets/Styles/vendors/fontawesome/css/all.min.css" />
+<link type="text/css" rel="stylesheet" href="/css/devextreme/dx.light.css" />
+    
+</head>
+<body id="top" class="sc-page-in-the-chamber ProdFrontEnd external" data-lb="2" data-generated-on="2026-12-11 12:06:03 p.m.">
+    
+    
+<script type="text/javascript">
+
+    try {
+
+         if (navigator.userAgent.indexOf('MSIE') != -1)
+                var detectIEregexp = /MSIE (\d+\.\d+);/ //test for MSIE x.x
+            else // if no "MSIE" string in userAgent
+                var detectIEregexp = /Trident.*rv[ :]*(\d+\.\d+)/ //test for rv:x.x or rv x.x where Trident string exists
+
+            if (detectIEregexp.test(navigator.userAgent)) {
+                var ieversion = new Number(RegExp.$1)
+                if (ieversion <= 11) {
+                    document.write("<p class='browserupgrade'>You are using an <strong>outdated</strong> browser. Please <a href='http://browsehappy.com/?locale=en'>upgrade your browser</a> to improve your experience.</p>")
+                }
+
+            }
+
+    } catch (error) {
+        console.error(error);
+    }
+
+</script>
+
+
+    <a class="visually-hidden-focusable sc-skip-link" href="#sc-main-content">Skip to main content</a>
+
+    <header class="sc-header">
+        
+
+<div class="sc-header-top">
+    <nav aria-label="External links and language selection">
+        <div class="container">
+            <div class="row space-between">
+                <div class="col">
+                    <a href="https://parl.ca" target="_blank" rel="noopener noreferrer" class="sc-header-top-parliament">
+                        <span class="visually-hidden">Opens in a new window</span>
+                        Parliament of Canada
+                    </a>
+                </div>
+                <div class="col">
+                    <div class="float-end">
+                        <a href="https://lop.parl.ca/sites/Visit/default/en_CA" rel="noopener noreferrer">
+                            <span class="d-none d-sm-inline">
+                                Visit Parliament
+                            </span>
+                            <span class="d-inline d-sm-none">
+                                Visit
+                            </span>
+                        </a>
+
+                        <a href="/fr/content/sen/chamber/451/journals/111jr_2026-12-08-f" data-url-update-session="false" rel="noopener noreferrer" class="sc-header-top-lang">
+                            <span class="d-none d-sm-inline">
+                                Fran&#xE7;ais
+                            </span>
+                            <span class="d-inline d-sm-none">
+                                Fr
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+</div> 
+<div class="sc-header-banner">
+    <nav class="navbar navbar-expand-lg navbar-light" aria-label="Main">
+        <div class="container-lg">
+            <div class="row navbar-images">
+                <div class="col">
+                        <div class="h1">
+        <a href="/en" class="sc-header-banner-logo navbar-brand">
+            <img class="seo-header-menu-image" src="/media/kx2pbwjw/senate-canada-logo-en.svg" width="354" height="63" alt="Senate of Canada" loading="eager">
+        </a>
+                        </div>
+                </div>
+                <div class="col-3 d-flex d-lg-none justify-content-end align-items-center mb-4">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </div>
+            <div class="row collapse navbar-collapse" id="navbarSupportedContent">
+                <div class="col sc-header-banner-menu">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                                <li class="nav-item dropdown sc-header-banner-menu-heading position-static">
+                                    <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <span>Senators</span>
+                                        <i class="fa-solid fa-chevron-right d-lg-none" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-chevron-down d-lg-none" aria-hidden="true"></i>
+                                    </a>
+                                    <div class="container-fluid dropdown-menu sc-header-banner-menu-dropdown">
+                                        <div class="container-lg">
+                                            <div class="row align-items-start">
+                                                <div class="col-lg-2 col-12 sc-header-banner-menu-dropdown-description">
+                                                    <div class="sc-header-banner-menu-dropdown-description-heading">Senators</div>
+                                                    <div class="sc-header-banner-menu-dropdown-description-text my-3">Canada&#x2019;s 105 senators give regions and underrepresented groups a strong voice in Parliament.</div>
+                                                    <a href="/en/senators/" role="button" class="btn sc-header-banner-menu-dropdown-description-btn">Go to Senators</a>
+                                                </div>
+                                                <div class="col-lg-3 sc-header-banner-menu-dropdown-main">
+                                                    <ul class="sc-header-banner-menu-dropdown-main-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/senators/?v=tiles">
+List of Senators                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/senators/?v=contact">
+Contact Information                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/senators/?v=standings">
+Standings                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="https://www.parl.ca/diplomacy/en" target="_blank">
+Parliamentary Diplomacy                </a>
+        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="col sc-header-banner-menu-dropdown-special">
+                                                        <ul class="sc-header-banner-menu-dropdown-special-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/speakers/raymonde-gagne/">
+The Speaker                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/speakers/raymonde-gagne/biography/">
+Biography                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/speakers/raymonde-gagne/role-speaker/">
+Role of the Speaker                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/speakers/raymonde-gagne/rulings-and-statements/">
+Rulings and Statements                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/speakers/raymonde-gagne/news-events/">
+News &amp; Events                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/speakers/raymonde-gagne/contact-us/">
+Contact                </a>
+            </li>
+                                                        </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="nav-item dropdown sc-header-banner-menu-heading position-static">
+                                    <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <span>Chamber</span>
+                                        <i class="fa-solid fa-chevron-right d-lg-none" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-chevron-down d-lg-none" aria-hidden="true"></i>
+                                    </a>
+                                    <div class="container-fluid dropdown-menu sc-header-banner-menu-dropdown">
+                                        <div class="container-lg">
+                                            <div class="row align-items-start">
+                                                <div class="col-lg-2 col-12 sc-header-banner-menu-dropdown-description">
+                                                    <div class="sc-header-banner-menu-dropdown-description-heading">Chamber</div>
+                                                    <div class="sc-header-banner-menu-dropdown-description-text my-3">Read or watch the latest Senate debates and see how senators represent you in Parliament.</div>
+                                                    <a href="/en/in-the-chamber/" role="button" class="btn sc-header-banner-menu-dropdown-description-btn">Go to Chamber</a>
+                                                </div>
+                                                <div class="col-lg-3 sc-header-banner-menu-dropdown-main">
+                                                    <ul class="sc-header-banner-menu-dropdown-main-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/in-the-chamber/order-papers-notice-papers/">
+<em>Order Paper and Notice Paper</em>                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/in-the-chamber/journals/">
+<em>Journals of the Senate</em>                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/in-the-chamber/debates/">
+<em>Debates of the Senate</em>&nbsp;(Hansard)                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/in-the-chamber/votes/">
+Votes                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="https://www.parl.ca/legisinfo/en/overview" target="_blank">
+LEGISinfo                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="http://senparlvu.parl.gc.ca/" target="_blank">
+Watch &amp; Listen                </a>
+        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="col sc-header-banner-menu-dropdown-special">
+                                                        <ul class="sc-header-banner-menu-dropdown-special-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/calendar/">
+Calendar                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/about/procedural-references/">
+Procedural References                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/procedural-references/rules/">
+Rules of the Senate                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/procedural-references/companion-to-the-rules-of-the-senate/">
+Companion to the Rules of the Senate                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/procedural-references/notes/">
+Procedural Notes                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/speakers/rulings/">
+Speaker&#x27;s Rulings                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/procedural-references/senate-procedure-in-practice/">
+Senate Procedure in Practice                </a>
+            </li>
+                                                        </ul>
+                                                </div>
+                                            </
+1e1cc
+div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="nav-item dropdown sc-header-banner-menu-heading position-static">
+                                    <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <span>Committees</span>
+                                        <i class="fa-solid fa-chevron-right d-lg-none" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-chevron-down d-lg-none" aria-hidden="true"></i>
+                                    </a>
+                                    <div class="container-fluid dropdown-menu sc-header-banner-menu-dropdown">
+                                        <div class="container-lg">
+                                            <div class="row align-items-start">
+                                                <div class="col-lg-2 col-12 sc-header-banner-menu-dropdown-description">
+                                                    <div class="sc-header-banner-menu-dropdown-description-heading">Committees</div>
+                                                    <div class="sc-header-banner-menu-dropdown-description-text my-3">Senate committees perform in-depth studies of bills and investigate issues that matter to you.</div>
+                                                    <a href="/en/committees/" role="button" class="btn sc-header-banner-menu-dropdown-description-btn">Go to Committees</a>
+                                                </div>
+                                                <div class="col-lg-3 sc-header-banner-menu-dropdown-main">
+                                                    <ul class="sc-header-banner-menu-dropdown-main-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+            <span class="sc-header-banner-menu-dropdown-main-list-item-heading">
+Business            </span>
+            <br />
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/committees/allmeetings/">
+Schedule of All Meetings                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/committees/studiesandbills/">
+Studies &amp; Bills                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/committees/reports/">
+Reports                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/committees/members-subcommittees-agenda-and-procedure/">
+Members of Subcommittees on Agenda and Procedure                </a>
+            </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+            <span class="sc-header-banner-menu-dropdown-main-list-item-heading">
+Get Involved            </span>
+            <br />
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/committees/forwitnesses/">
+For Witnesses                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/media-centre/">
+Media centre                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/committees/alerts/login/">
+Subscribe to Committee Alerts                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/enewsletter/">
+eNewsletter                </a>
+            </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+            <span class="sc-header-banner-menu-dropdown-main-list-item-heading">
+Resources            </span>
+            <br />
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/committees/about/">
+About Committees                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="https://senparlvu.parl.gc.ca/Harmony" target="_blank">
+Watch &amp; Listen                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="https://www.parl.ca/legisinfo/en/legislation-at-a-glance" target="_blank">
+LEGISinfo                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/procedural-references/">
+Procedural References                </a>
+            </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="col sc-header-banner-menu-dropdown-special">
+                                                            <div data-ajaxpartial-controller="CommitteesAjax" data-ajaxpartial-action="GetCommitteeListPartialView" data-ajaxpartial-priority="OnPageLoad" data-ajaxpartial-data="{&quot;parlsession&quot;:&quot;&quot;}"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="nav-item dropdown sc-header-banner-menu-heading position-static">
+                                    <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <span>News</span>
+                                        <i class="fa-solid fa-chevron-right d-lg-none" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-chevron-down d-lg-none" aria-hidden="true"></i>
+                                    </a>
+                                    <div class="container-fluid dropdown-menu sc-header-banner-menu-dropdown">
+                                        <div class="container-lg">
+                                            <div class="row align-items-start">
+                                                <div class="col-lg-2 col-12 sc-header-banner-menu-dropdown-description">
+                                                    <div class="sc-header-banner-menu-dropdown-description-heading">News</div>
+                                                    <div class="sc-header-banner-menu-dropdown-description-text my-3">Stay up to date with Senate activities and find articles about the Senate&#x2019;s people, history and procedure.</div>
+                                                    <a href="/en/newsroom/" role="button" class="btn sc-header-banner-menu-dropdown-description-btn">Go to News</a>
+                                                </div>
+                                                <div class="col-lg-3 sc-header-banner-menu-dropdown-main">
+                                                    <ul class="sc-header-banner-menu-dropdown-main-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/newsroom/#?NewsType=newsrelease">
+News Releases                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/newsroom/#?NewsType=mediaadvisory">
+Media Advisories                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/media-centre/">
+Media Centre                </a>
+        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="col sc-header-banner-menu-dropdown-special">
+                                                        <ul class="sc-header-banner-menu-dropdown-special-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/sencaplus/">
+SenCA&#x2B;                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/sencaplus/people/">
+People                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/sencaplus/news/">
+News                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/sencaplus/opinion/">
+Opinion                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/sencaplus/how-why/">
+How &amp; Why                </a>
+            </li>
+                                                        </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="nav-item dropdown sc-header-banner-menu-heading position-static">
+                                    <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <span>About</span>
+                                        <i class="fa-solid fa-chevron-right d-lg-none" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-chevron-down d-lg-none" aria-hidden="true"></i>
+                                    </a>
+                                    <div class="container-fluid dropdown-menu sc-header-banner-menu-dropdown">
+                                        <div class="container-lg">
+                                            <div class="row align-items-start">
+                                                <div class="col-lg-2 col-12 sc-header-banner-menu-dropdown-description">
+                                                    <div class="sc-header-banner-menu-dropdown-description-heading">About</div>
+                                                    <div class="sc-header-banner-menu-dropdown-description-text my-3">Find procedural references, financial reports and information about the rehabilitation of Parliament Hill.</div>
+                                                    <a href="/en/about/" role="button" class="btn sc-header-banner-menu-dropdown-description-btn">Go to About</a>
+                                                </div>
+                                                <div class="col-lg-3 sc-header-banner-menu-dropdown-main">
+                                                    <ul class="sc-header-banner-menu-dropdown-main-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/about/senate-explained/">
+The Senate&nbsp;<em>Explained</em>                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/about/art-architecture/">
+Art &amp; Architecture                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/art-architecture/art-heritage/">
+Artwork &amp; Heritage                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/art-architecture/art-heritage/online-collection/">
+Online Collection                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/art-architecture/architecture-rehabilitation/">
+Architecture &amp; Rehabilitation                </a>
+            </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/about/transparency-accountability/">
+Transparency &amp; Accountability                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/proactive/">
+Financial Reports                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/attendance/">
+Senators&#x27; Attendance                </a>
+            </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/about/administration-support/">
+Administration &amp; Support                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/accessibility/">
+Accessibility                </a>
+        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="col sc-header-banner-menu-dropdown-special">
+                                                        <ul class="sc-header-banner-menu-dropdown-special-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/about/visit-the-senate/">
+Visit                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/art-architecture/virtual-tours/">
+Virtual tours                </a>
+            </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/about/careers/">
+Careers                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/careers/page-program/">
+Page Program                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/careers/student-employment/">
+Student Employment Program                </a>
+            </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+            <span class="sc-header-banner-menu-dropdown-main-list-item-heading">
+Resources            </span>
+            <br />
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/publications/">
+Publications                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/photo-gallery/">
+Photo Gallery                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/procedural-references/">
+Procedural References                </a>
+            </li>
+                                                        </ul>
+                                                </div>
+                                                    <div class="col sc-header-banner-menu-dropdown-feature">
+                                                        <ul class="sc-header-banner-menu-dropdown-feature-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub sc-cta" href="/en/about/publications/">
+                    <img sizes="(min-width: 1400px) 1400px, (min-width: 1200px) 1200px, (min-width: 992px) 992px, (min-width: 768px) 768px, (min-width: 576px) 576px, 576px" srcset="/media/icnmdsce/com_web_nav-publication-featured-2_e.jpg?quality=90&amp;format=webp 576w, /media/icnmdsce/com_web_nav-publication-featured-2_e.jpg?quality=90&amp;format=webp 768w, /media/icnmdsce/com_web_nav-publication-featured-2_e.jpg?quality=90&amp;format=webp 992w, /media/icnmdsce/com_web_nav-publication-featured-2_e.jpg?quality=90&amp;format=webp 1200w, /media/icnmdsce/com_web_nav-publication-featured-2_e.jpg?quality=90&amp;format=webp 1400w" src="/media/icnmdsce/com_web_nav-publication-featured-2_e.jpg?quality=90" alt="" loading="lazy">
+                    <span>Publications</span>
+                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub sc-cta" href="/en/about/careers/">
+                    <img sizes="(min-width: 1400px) 1400px, (min-width: 1200px) 1200px, (min-width: 992px) 992px, (min-width: 768px) 768px, (min-width: 576px) 576px, 576px" srcset="/media/zzwhlzgs/com_web_nav-careers-featured.jpg?quality=90&amp;format=webp 576w, /media/zzwhlzgs/com_web_nav-careers-featured.jpg?quality=90&amp;format=webp 768w, /media/zzwhlzgs/com_web_nav-careers-featured.jpg?quality=90&amp;format=webp 992w, /media/zzwhlzgs/com_web_nav-careers-featured.jpg?quality=90&amp;format=webp 1200w, /media/zzwhlzgs/com_web_nav-careers-featured.jpg?quality=90&amp;format=webp 1400w" src="/media/zzwhlzgs/com_web_nav-careers-featured.jpg?quality=90" alt="" loading="lazy">
+                    <span>Careers</span>
+                </a>
+        </li>
+                                                        </ul>
+                                                    </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="nav-item dropdown sc-header-banner-menu-heading position-static">
+                                    <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <span>Participate</span>
+                                        <i class="fa-solid fa-chevron-right d-lg-none" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-chevron-down d-lg-none" aria-hidden="true"></i>
+                                    </a>
+                                    <div class="container-fluid dropdown-menu sc-header-banner-menu-dropdown">
+                                        <div class="container-lg">
+                                            <div class="row align-items-start">
+                                                <div class="col-lg-2 col-12 sc-header-banner-menu-dropdown-description">
+                                                    <div class="sc-header-banner-menu-dropdown-description-heading">Participate</div>
+                                                    <div class="sc-header-banner-menu-dropdown-description-text my-3">Find out how you can visit the Senate, engage with its work and follow Senate proceedings.</div>
+                                                    <a href="/en/participate/" role="button" class="btn sc-header-banner-menu-dropdown-description-btn">Go to Participate</a>
+                                                </div>
+                                                <div class="col-lg-3 sc-header-banner-menu-dropdown-main">
+                                                    <ul class="sc-header-banner-menu-dropdown-main-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/sengage/">
+SENgage                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/sengage/model-senate/">
+Model Senate                </a>
+            </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/about/visit-the-senate/">
+Visit                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/art-architecture/virtual-tours/">
+Virtual tours                </a>
+            </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="https://senparlvu.parl.gc.ca/Harmony" target="_blank">
+Watch &amp; Listen                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="https://www.parl.ca/legisinfo" target="_blank">
+LEGISinfo                </a>
+        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="col sc-header-banner-menu-dropdown-special">
+                                                        <ul class="sc-header-banner-menu-dropdown-special-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/committees/forwitnesses/">
+Committee Witnesses                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/committees/alerts/login/">
+Committee Alerts                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/enewsletter/">
+eNewsletter                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/contactus/">
+Contact Us                </a>
+        </li>
+                                                        </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                        <li class="nav-item sc-header-banner-menu-search">
+                            <a class="nav-link">
+                                <span class="visually-hidden">Search</span>
+                                <i class="fa-solid fa-search" style="color:#000;" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div id="home-page-parl-vu-accordion-placeholder"></div>
+</div>
+
+
+
+    </header>
+    <main id="sc-main-content" class="sc-main" tabindex="-1">
+        
+<div class="sc-in-the-chamber">
+    
+
+
+
+
+            
+<div class="container-fluid sc-in-the-chamber-header">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 col-sm-12">
+        <div class="sc-in-the-chamber-nav-html-page-card">
+            <div class="sc-in-the-chamber-nav-html-page-card-prevtitle">Previous Sittings</div>
+            <div class="sc-in-the-chamber-nav-html-page-prevlink">
+                <a class="stretched-link" href="/en/in-the-chamber/order-papers-notice-papers/"><em>Order Paper and Notice Paper</em></a>
+            </div>
+        </div>
+            </div>
+            <div class="col-md-4 col-sm-12">
+        <div class="sc-in-the-chamber-nav-html-page-card">
+            <div class="sc-in-the-chamber-nav-html-page-card-prevtitle">Previous Sittings</div>
+            <div class="sc-in-the-chamber-nav-html-page-prevlink">
+                <a class="stretched-link" href="/en/in-the-chamber/journals/"><em>Journals of the Senate</em></a>
+            </div>
+        </div>
+            </div>
+            <div class="col-md-4 col-sm-12">
+        <div class="sc-in-the-chamber-nav-html-page-card">
+            <div class="sc-in-the-chamber-nav-html-page-card-prevtitle">Previous Sittings</div>
+            <div class="sc-in-the-chamber-nav-html-page-prevlink">
+                <a class="stretched-link" href="/en/in-the-chamber/debates/"><em>Debates of the Senate</em> (Hansard)</a>
+            </div>
+        </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container sc-in-the-chamber-nav">
+    <div class="row justify-content-between">
+        <div class="col-6 d-flex justify-content-start">
+                <a class="btn btn-secondary" href="/en/content/sen/chamber/451/journals/110jr_2026-12-03-e">
+                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                    <span>&nbsp;Previous</span>
+                </a>
+        </div>
+        <div class="col-6 d-flex justify-content-end">
+                <a class="btn btn-secondary" href="/en/content/sen/chamber/451/journals/112jr_2026-12-09-e">
+                    <span>Next&nbsp;</span>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                </a>
+            </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+            <div class="container">
+                <div class="row clearfix">
+                    <div class="col-12">
+                        <div>
+                            <div class="sen-blockgrid">
+<div class="sen-blockgrid-default">
+    
+
+            <div class="sen-BlockGridLayout_FullWidth sc-grid-row " style="" data-grid-block="BlockGridLayout_FullWidth">
+                <div class="container">
+                    <div class="row">
+                        
+
+<div class="col-md-12 sen-blockgrid-area">
+    
+
+            <div class="sen-blockgrid-items-BlockElement_rte " style="" data-grid-block="BlockElement_rte">
+                <link type="text/css" rel="stylesheet" href="/css/blocks/BlockElement_rte.css" />
+                    <h1><strong><em>Journals of the Senate</em></strong></h1>
+<p><span class="sc-header-underline"></span></p>
+
+<link type="text/css" rel="stylesheet" href="/css/webcomms/rte.css" />
+            </div>
+
+</div>
+
+                    </div>
+                </div>
+            </div>
+
+</div>
+</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        <div class="container">
+                <div class="row">
+                    <div class="col-12 text-end sc-in-the-chamber-content-download-pdf">
+                        <a href="/content/sen/chamber/451/journals/pdf/111jr_2026-12-08.pdf" target="_blank">
+                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>Download as PDF
+                            <span class="visually-hidden-focusable">Opens a new window</span>
+                        </a>
+                    </div>
+                </div>
+            <div class="row">
+                <div class="col-12">
+                    <div id="content-viewer-document" class="progress_html_page content-viewer-document">
+                        
+		
+	
+ 
+ 
+ 
+ 
+ 
+ 
+ <div id="portal-middle" >
+ <div id="grey-box">
+ <div id="buttons-container">
+		 
+ </div>
+ <h2><span class="georgia-18">5 Charles III
+ , A.D. 2026, Canada
+ </span></h2>
+ <h2><span class="georgia-18">1st Session, 45th Parliament</span></h2>
+ <h2 class="georgia-18">
+ Issue 111
+ (Unrevised)
+ </h2>
+ <h2>Tuesday, December 8, 2026<br>2 p.m.</h2>
+ <h2 class="georgia-18">The Honourable RAYMONDE GAGNÉ, Speaker</h2>
+ </div>
+ </div>
+ <br />
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Members convened were:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senators</p>
+ <p ><span class="spanMembersList">Adler</span><span class="spanMembersList">Arnold</span><span class="spanMembersList">Arnot</span><span class="spanMembersList">Ataullahjan</span><span class="spanMembersList">Aucoin</span><span class="spanMembersList">Audette</span><span class="spanMembersList">Batters</span><span class="spanMembersList">Bernard</span><span class="spanMembersList">Black</span><span class="spanMembersList">Boehm</span><span class="spanMembersList">Boudreau</span><span class="spanMembersList">Burey</span><span class="spanMembersList">Cardozo</span><span class="spanMembersList">Clement</span><span class="spanMembersList">Cormier</span><span class="spanMembersList">Coyle</span><span class="spanMembersList">Cuzner</span><span class="spanMembersList">Dalphond</span><span class="spanMembersList">Deacon (<i>Nova Scotia</i>)</span><span class="spanMembersList">Dean</span><span class="spanMembersList">Downe</span><span class="spanMembersList">Duncan</span><span class="spanMembersList">Francis</span><span class="spanMembersList">Fridhandler</span><span class="spanMembersList">Gagné</span><span class="spanMembersList">Gerba</span><span class="spanMembersList">Gignac</span><span class="spanMembersList">Greenwood</span><span class="spanMembersList">Harder</span><span class="spanMembersList">Hay</span><span class="spanMembersList">Hébert</span><span class="spanMembersList">Henkel</span><span class="spanMembersList">Housakos</span><span class="spanMembersList">Ince</span><span class="spanMembersList">Karetak-Lindell</span><span class="spanMembersList">Kingston</span><span class="spanMembersList">Klyne</span><span class="spanMembersList">LaBoucane-Benson</span><span class="spanMembersList">Loffreda</span><span class="spanMembersList">MacAdam</span><span class="spanMembersList">MacDonald</span><span class="spanMembersList">Manning</span><span class="spanMembersList">Martel</span><span class="spanMembersList">Martin</span><span class="spanMembersList">McCallum</span><span class="spanMembersList">McNair</span><span class="spanMembersList">Miville-Dechêne</span><span class="spanMembersList">Mohamed</span><span class="spanMembersList">Moncion</span><span class="spanMembersList">Moodie</span><span class="spanMembersList">Moreau</span><span class="spanMembersList">Muggli</span><span class="spanMembersList">Osler</span><span class="spanMembersList">Oudar</span><span class="spanMembersList">Ouellette</span><span class="spanMembersList">Pate</span><span class="spanMembersList">Patterson</span><span class="spanMembersList">Petitclerc</span><span class="spanMembersList">Petten</span><span class="spanMembersList">Pitfield</span><span class="spanMembersList">Prosper</span><span class="spanMembersList">Pupatello</span><span class="spanMembersList">Quinn</span><span class="spanMembersList">Ravalia</span><span class="spanMembersList">Ringuette</span><span class="spanMembersList">Robinson</span><span class="spanMembersList">Ross</span><span class="spanMembersList">Senior</span><span class="spanMembersList">Simons</span><span class="spanMembersList">Sorensen</span><span class="spanMembersList">Surette</span><span class="spanMembersList">Tannas</span><span class="spanMembersList">Tucker</span><span class="spanMembersList">Varone</span><span class="spanMembersList">Verner</span><span class="spanMembersList">Wells (<i>Alberta</i>)</span><span class="spanMembersList">Wells (<i>Newfoundland and Labrador</i>)</span><span class="spanMembersList">White</span><span class="spanMembersList">Wilson</span><span class="spanMembersList">Woo</span><span class="spanMembersList">Youance</span><span class="spanMembersList">Yussuff</span></p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Members in attendance to business were:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senators</p>
+ <p ><span class="spanMembersList">Adler</span><span class="spanMembersList">Arnold</span><span class="spanMembersList">Arnot</span><span class="spanMembersList">Ataullahjan</span><span class="spanMembersList">Aucoin</span><span class="spanMembersList">Audette</span><span class="spanMembersList">Batters</span><span class="spanMembersList">Bernard</span><span class="spanMembersList">Black</span><span class="spanMembersList">Boehm</span><span class="spanMembersList">Boudreau</span><span class="spanMembersList">Burey</span><span class="spanMembersList">Cardozo</span><span class="spanMembersList">Clement</span><span class="spanMembersList">Cormier</span><span class="spanMembersList">Coyle</span><span class="spanMembersList">Cuzner</span><span class="spanMembersList">Dalphond</span><span class="spanMembersList">Deacon (<i>Nova Scotia</i>)</span><span class="spanMembersList">Dean</span><span class="spanMembersList">Downe</span><span class="spanMembersList">Duncan</span><span class="spanMembersList">Francis</span><span class="spanMembersList">Fridhandler</span><span class="spanMembersList">Gagné</span><span class="spanMembersList">Gerba</span><span class="spanMembersList">Gignac</span><span class="spanMembersList">Greenwood</span><span class="spanMembersList">Harder</span><span class="spanMembersList">Hay</span><span class="spanMembersList">Hébert</span><span class="spanMembersList">Henkel</span><span class="spanMembersList">Housakos</span><span class="spanMembersList">Ince</span><span class="spanMembersList">Karetak-Lindell</span><span class="spanMembersList">Kingston</span><span class="spanMembersList">Klyne</span><span class="spanMembersList">LaBoucane-Benson</span><span class="spanMembersList">Loffreda</span><span class="spanMembersList">MacAdam</span><span class="spanMembersList">MacDonald</span><span class="spanMembersList">Manning</span><span class="spanMembersList">Martel</span><span class="spanMembersList">Martin</span><span class="spanMembersList">McCallum</span><span class="spanMembersList">McNair</span><span class="spanMembersList">Miville-Dechêne</span><span class="spanMembersList">Mohamed</span><span class="spanMembersList">Moncion</span><span class="spanMembersList">Moodie</span><span class="spanMembersList">Moreau</span><span class="spanMembersList">Muggli</span><span class="spanMembersList">Osler</span><span class="spanMembersList">Oudar</span><span class="spanMembersList">Ouellette</span><span class="spanMembersList">Pate</span><span class="spanMembersList">Patterson</span><span class="spanMembersList">Petitclerc</span><span class="spanMembersList">Petten</span><span class="spanMembersList">Pitfield</span><span class="spanMembersList">Prosper</span><span class="spanMembersList">Pupatello</span><span class="spanMembersList">Quinn</span><span class="spanMembersList">Ravalia</span><span class="spanMembersList">Ringuette</span><span class="spanMembersList">Robinson</span><span class="spanMembersList">Ross</span><span class="spanMembersList">Senior</span><span class="spanMembersList">Simons</span><span class="spanMembersList">Sorensen</span><span class="spanMembersList">Surette</span><span class="spanMembersList">Tannas</span><span class="spanMembersList">Tucker</span><span class="spanMembersList">Varone</span><span class="spanMembersList">Verner</span><span class="spanMembersList">Wells (<i>Alberta</i>)</span><span class="spanMembersList">Wells (<i>Newfoundland and Labrador</i>)</span><span class="spanMembersList">White</span><span class="spanMembersList">Wilson</span><span class="spanMembersList">Woo</span><span class="spanMembersList">Youance</span><span class="spanMembersList">Yussuff</span></p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The first list records senators present in the Senate Chamber during the course of the sitting.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >An asterisk in the second list indicates a senator who, while not present during the sitting, was in attendance to business, as defined in subsections 8(2) and (3) of the <a href="/en/content/sen/Chamber/361/Journals/067app_1998-06-03-e?Language=E&amp;Parl=36&amp;Ses=1"><i>Senators Attendance Policy</i></a>.</p>
+ <h3 >PRAYERS</h3>
+ <h2 style="text-transform:uppercase;" >Senators’ Statements</h2>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Some Honourable Senators made statements.</p>
+ <h2 style="text-transform:uppercase;" >ROUTINE PROCEEDINGS</h2>
+ <h3 >Tabling of Documents</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator LaBoucane-Benson tabled the following:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Charter Statement prepared by the Minister of Justice in relation to Bill C-39, An Act respecting certain measures to strengthen the economy, pursuant to the <i>Department of Justice Act</i>, R.S.C. 1985, c. J-2, sbs. 4.2(1).—Sessional Paper No. 1/45-1713.</p>
+ <h3 >Presenting or Tabling Reports from Committees</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Coyle, Chair of the Standing Senate Committee on Energy, the Environment and Natural Resources, informed the Senate that, pursuant to the orders adopted by the Senate on October 8, 2025, and March 12, 2026, the committee deposited with the Clerk of the Senate on December 7, 2026, its fifth report entitled <i>Drilling Down: Responsible Petroleum Development in Newfoundland and Labrador’s Offshore</i>.—Sessional Paper No. 1/45-1709S.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Coyle moved, seconded by the Honourable Senator Karetak-Lindell, that the report be placed on the Orders of the Day for consideration at the next sitting.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Loffreda, Chair of the Standing Committee on Internal Economy, Budgets and Administration, tabled the seventh report of the committee, entitled <i>Financial Statements of the Senate of Canada for the year ended March 31, 2026</i>.—Sessional Paper No. 1/45-1714S.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Loffreda, Chair of the Standing Committee on Internal Economy, Budgets and Administration, presented the eighth report of the committee, entitled <i>Senate Budget 2027-28</i>.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" ><a href="https://sencanada.ca/content/sen/chamber/451/journals/pdf/111jr_2026-12-08.pdf">(<i>The report is printed as an appendix at pages 1500-1506 (available in print format PDF).</i>)</a></p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" ><a href="https://sencanada.ca/en/committees/CIBA/report/158619/45-1">(<i>The HTML version of the report is available on the committee website.</i>)</a></p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Loffreda moved, seconded by the Honourable Senator Moncion, that the report be placed on the Orders of the Day for consideration at the next sitting.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <h3 >Tabling of Reports from Interparliamentary Delegations</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Gerba tabled the following:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Report of the Canadian Branch of the <i>Assemblée parlementaire de la Francophonie</i>, Meeting of the APF Education, Culture and Communication Committee and the Sub-Committee “Parliamentary Network on Pandemics”, Libreville, Gabon, from April 22 to 24, 2026.—Sessional Paper No. 1/45-1715.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Report of the Canadian Branch of the <i>Assemblée parlementaire de la Francophonie</i>, Meeting of the Committee on Economic, Social and Environmental Affairs, Geneva, Switzerland, May 28 and 29, 2026.—Sessional Paper No. 1/45-1716.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Report of the Canadian Branch of the <i>Assemblée parlementaire de la Francophonie</i>, 41st Session of the APF America Regional Assembly, Winnipeg, Manitoba, August 4 to 7, 2026.—Sessional Paper No. 1/45-1717.</p>
+ <h2 style="text-transform:uppercase;" >Question Period</h2>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Senate proceeded to Question Period.</p>
+ <h2 style="text-transform:uppercase;" >Orders of the Day</h2>
+ <h2 style="text-transform:uppercase;" >Government Business</h2>
+ <h3 >Motions</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator LaBoucane-Benson moved, seconded by the Honourable Senator Moreau, P.C.:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >That, notwithstanding any provision of the Rules, previous order or usual practice:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">1.</span>in relation to Bill S-7, An Act to modernize certain regulatory and administrative processes:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(a)</span>if, on Friday, December 11, 2026, at 10 a.m., the Standing Senate Committee on Banking, Commerce and the Economy has not reported the bill, it be deemed to have reported the bill without amendment and the bill be placed on the Orders of the Day for third reading at the next sitting;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(b)</span>if the committee reports the bill with amendment:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(i)</span>the report be placed on the Orders of the Day for consideration at the next sitting; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(ii)</span>once the Senate decides on the report, it be placed on the Orders of the Day for third reading at the next sitting; </p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(c)</span>if, on Tuesday, December 15, 2026, at 5 p.m., the Senate has not concluded proceedings on the report, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the report without further debate, provided that if the report has not yet been moved for adoption at that time, the chair of the committee, or a designate, be recognized solely to move the adoption of the report; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(d)</span>if, on Thursday, December 17, 2026, at 6 p.m., the Senate has not concluded proceedings on the bill, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at third reading without further debate, provided that if the bill has not yet been moved for third reading at that time, the sponsor, or a designate, be recognized solely to move third reading;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">2.</span>in relation to Bill C-22, An Act respecting lawful access, as amended:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(a)</span>if, on Friday, December 4, 2026, at 1 p.m., the Senate has not concluded proceedings on the bill, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at third reading without further debate;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">3.</span>in relation to Bill C-31, A second Act to implement certain provisions of the budget tabled in Parliament on November 4, 2025:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(a)</span>if, on Thursday, December 10, 2026, at 5 p.m., the Standing Senate Committee on National Finance has not reported the bill, it be deemed to have reported the bill without amendment;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(b)</span>if the committee reports the bill with amendment: </p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(i)</span>the report be placed on the Orders of the Day for consideration at the next sitting; and </p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(ii)</span>once the Senate decides on the report, the bill be placed on the Orders of the Day for third reading at the next sitting; </p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(c)</span>if, on Friday, December 11, 2026, at 11 a.m., the Senate has not concluded proceedings on the report, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the report without further debate, provided that if the report has not yet been moved for adoption at that time, the chair of the committee, or a designate, be recognized solely to move the adoption of the report; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(d)</span>if, on Tuesday, December 15, 2026, at 9 p.m., the Senate has not concluded proceedings on the bill, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at third reading without further debate, provided that if the bill has not yet been moved for third reading at that time, the sponsor, or a designate, be recognized solely to move third reading;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">4.</span>in relation to Bill C-39, An Act respecting certain measures to strengthen the economy:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(a)</span>if, on Friday, December 11, 2026, at 1 p.m., the Senate has not disposed of the bill at second reading, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at second reading without further debate, provided that if the bill has not yet been moved for second reading at that time, the sponsor, or a designate, be recognized solely to move second reading;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(b)</span>if the bill is adopted at second reading, it stand referred to the Special Committee on Building Canada Strong Act;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(c)</span>if, on Wednesday, December 16, 2026, at 2:30 p.m., the committee has not reported the bill, it be deemed to have reported the bill without amendment;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(d)</span>if the committee reports the bill without amendment, the bill be placed on the Orders of the Day for third reading later that sitting, provided that if the Senate has already passed the point where it would deal with the bill at third reading, it be taken into consideration at third reading forthwith, or, if another item is under consideration at that time, the bill be placed on the Orders of the Day for consideration at third reading as the next item of business;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(e)</span>if the committee reports the bill with amendment:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(i)</span>the report be taken into consideration forthwith or, if another item is under consideration at that time, it be placed on the Orders of the Day for consideration as the next item of business; </p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(ii)</span>on Wednesday, December 16, 2026, at 6:30 p.m., the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the report without further debate, provided that if the report has not yet been moved for adoption at that time, the chair of the committee, or a designate, be recognized solely to move the adoption of the report; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(iii)</span>	once the Senate decides on the report, the bill be placed on the Orders of the Day for third reading at the next sitting; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(f)</span>if, on Friday, December 18, 2026, at 1 p.m., the Senate has not concluded proceedings on the bill, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at third reading without further debate, provided that if the bill has not yet been moved for third reading at that time, the sponsor, or a designate, be recognized solely to move third reading;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">5.</span>in relation to Bill C-40, An Act respecting production, procurement and investment in relation to national defence and national security:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(a)</span>if the Senate receives the bill, once read a first time, it be placed on the Orders of the Day for second reading no later than Friday, December 11, 2026, provided that if the Senate has already passed the point where it would deal with the bill at second reading, it be taken into consideration at second reading forthwith, or, if another item is under consideration at that time, the bill be placed on the Orders of the Day for consideration at second reading as the next item of business;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(b)</span>if, before this order is adopted, the bill has been placed on the Orders of the Day for second reading at a sitting subsequent to the one identified in paragraph 5(a), immediately after the adoption of this order, the bill be brought forward and taken into consideration at second reading as the next item of business;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(c)</span>if, on Friday, December 11, 2026, at 3 p.m., the Senate has not disposed of the bill at second reading, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at second reading without further debate, provided that if the bill has not yet been moved for second reading at that time, the sponsor, or a designate, be recognized solely to move second reading;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(d)</span>if the bill is adopted at second reading, it stand referred to the Standing Senate Committee on National Security, Defence and Veterans Affairs;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(e)</span>if, on Wednesday, December 16, 2026, at 5 p.m., the committee has not reported the bill, it be deemed to have reported the bill without amendment;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(f)</span>if the committee reports the bill without amendment, the bill be placed on the Orders of the Day for third reading later that sitting, provided that if the Senate has already passed the point where it would deal with the bill at third reading, it be taken into consideration at third reading forthwith, or, if another item is under consideration at that time, the bill be placed on the Orders of the Day for consideration at third reading as the next item of business;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(g)</span>if the committee reports the bill with amendment:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(i)</span>the report be taken into consideration forthwith or, if another item is under consideration at that time, it be placed on the Orders of the Day for consideration as the next item of business;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(ii)</span>on Wednesday, December 16, 2026, at 10 p.m., the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the report without further debate, provided that if the report has not yet been moved for adoption at that time, the chair of the committee, or a designate, be recognized solely to move the adoption of the report; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(iii)</span>once the Senate decides on the report, the bill be placed on the Orders of the Day for third reading at the next sitting; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(h)</span>if, on Friday, December 18, 2026, at 3 p.m., the Senate has not concluded proceedings on the bill, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at third reading without further debate, provided that if the bill has not yet been moved for third reading at that time, the sponsor, or a designate, be recognized solely to move third reading;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">6.</span>in relation to Bill C-42, An Act respecting certain measures related to affordability and housing:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(a)</span>if, on Tuesday, December 8, 2026, at 4 p.m., the Senate has not disposed of the bill at second reading, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at second reading without further debate;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(b)</span>if the bill is adopted at second reading, it be placed on the Orders of the Day for third reading at the next sitting; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(c)</span>if, on Thursday, December 10, 2026, at 4 p.m., the Senate has not concluded proceedings on the bill, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at third reading without further debate, provided that if the bill has not yet been moved for third reading at that time, the sponsor, or a designate, be recognized solely to move third reading;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">7.</span>any committee required to report a bill to the Senate under the terms of this order be authorized to present its report at any time while the Senate is sitting, except during Question Period;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">8.</span>committees studying any of the bills governed by this order be authorized to meet for this purpose even though the Senate may then be sitting or adjourned, with rules 12-18(1) and (2) being suspended in relation thereto;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">9.</span>proceedings at any stage under the terms of this order not be adjourned;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">10.</span>if a vote on one of the bills governed by this order had previously been deferred so that it would normally take place after the time provided for the interruption of any of the proceedings specified in this order, that vote be brought forward forthwith, after a 15-minute bell;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">11.</span>if, under the terms of this order, the Speaker is at any time required to interrupt proceedings then before the Senate in order to put all questions necessary to dispose of a bill at a particular stage without further debate, no further debate or amendment be permitted, and, if a standing vote is requested, the vote not be deferred, the bells ring once, without being rung again for subsequent votes necessary to dispose of the bill at the stage in question;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">12.</span>for greater certainty, if, at the time this order provides that something is to happen in relation to any bill governed by this order, the bells are either ringing for another vote, another vote is underway, or a Committee of the Whole or Question Period is underway, the time provided for in this order be understood as if it were at the end of that other vote, Committee of the Whole or Question Period; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">13.</span>on Friday, December 18, 2026, the Senate sitting continue beyond the ordinary time of adjournment, if necessary, until all business required to take place pursuant to this order has been completed.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >In amendment, the Honourable Senator Moreau, P.C., moved, seconded by the Honourable Senator Petten:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >That the motion be not now adopted, but that it be amended:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">1.</span>in point 4(e)(ii), by replacing the words “Wednesday, December 16, 2026, at 6:30 p.m.” with the words “Thursday, December 17, 2026, at the start of the Orders of the Day”;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">2.</span>in point 4(e)(iii), by replacing the words “at the next sitting” with the words “forthwith or, if another item is under consideration at that time, it be placed on the Orders of the Day for consideration as the next item of business”;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">3.</span>in point 4(f), by replacing the words “1 p.m.” with the words “4 p.m.”; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">4.</span>in point 9, by replacing all the words with the words “proceedings at any stage under the terms of this order may be adjourned, except on a day on which this order requires that a bill or report be disposed of or otherwise dealt with by a specified time;”.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion in amendment, it was adopted, on division.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Resuming debate on the motion, as amended, of the Honourable Senator LaBoucane-Benson, seconded by the Honourable Senator Moreau, P.C.:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >That, notwithstanding any provision of the Rules, previous order or usual practice:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">1.</span>in relation to Bill S-7, An Act to modernize certain regulatory and administrative processes:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(a)</span>if, on Friday, December 11, 2026, at 10 a.m., the Standing Senate Committee on Banking, Commerce and the Economy has not reported the bill, it be deemed to have reported the bill without amendment and the bill be placed on the Orders of the Day for third reading at the next sitting;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(b)</span>if the committee reports the bill with amendment:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(i)</span>the report be placed on the Orders of the Day for consideration at the next sitting; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(ii)</span>once the Senate decides on the report, it be placed on the Orders of the Day for third reading at the next sitting; </p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(c)</span>if, on Tuesday, December 15, 2026, at 5 p.m., the Senate has not concluded proceedings on the report, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the report without further debate, provided that if the report has not yet been moved for adoption at that time, the chair of the committee, or a designate, be recognized solely to move the adoption of the report; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(d)</span>if, on Thursday, December 17, 2026, at 6 p.m., the Senate has not concluded proceedings on the bill, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at third reading without further debate, provided that if the bill has not yet been moved for third reading at that time, the sponsor, or a designate, be recognized solely to move third reading;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">2.</span>in relation to Bill C-22, An Act respecting lawful access, as amended:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(a)</span>if, on Friday, December 4, 2026, at 1 p.m., the Senate has not concluded proceedings on the bill, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at third reading without further debate;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">3.</span>in relation to Bill C-31, A second Act to implement certain provisions of the budget tabled in Parliament on November 4, 2025:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(a)</span>if, on Thursday, December 10, 2026, at 5 p.m., the Standing Senate Committee on National Finance has not reported the bill, it be deemed to have reported the bill without amendment;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(b)</span>if the committee reports the bill with amendment: </p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(i)</span>the report be placed on the Orders of the Day for consideration at the next sitting; and </p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(ii)</span>once the Senate decides on the report, the bill be placed on the Orders of the Day for third reading at the next sitting; </p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(c)</span>if, on Friday, December 11, 2026, at 11 a.m., the Senate has not concluded proceedings on the report, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the report without further debate, provided that if the report has not yet been moved for adoption at that time, the chair of the committee, or a designate, be recognized solely to move the adoption of the report; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(d)</span>if, on Tuesday, December 15, 2026, at 9 p.m., the Senate has not concluded proceedings on the bill, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at third reading without further debate, provided that if the bill has not yet been moved for third reading at that time, the sponsor, or a designate, be recognized solely to move third reading;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">4.</span>in relation to Bill C-39, An Act respecting certain measures to strengthen the economy:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(a)</span>if, on Friday, December 11, 2026, at 1 p.m., the Senate has not disposed of the bill at second reading, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at second reading without further debate, provided that if the bill has not yet been moved for second reading at that time, the sponsor, or a designate, be recognized solely to move second reading;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(b)</span>if the bill is adopted at second reading, it stand referred to the Special Committee on Building Canada Strong Act;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(c)</span>if, on Wednesday, December 16, 2026, at 2:30 p.m., the committee has not reported the bill, it be deemed to have reported the bill without amendment;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(d)</span>if the committee reports the bill without amendment, the bill be placed on the Orders of the Day for third reading later that sitting, provided that if the Senate has already passed the point where it would deal with the bill at third reading, it be taken into consideration at third reading forthwith, or, if another item is under consideration at that time, the bill be placed on the Orders of the Day for consideration at third reading as the next item of business;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(e)</span>if the committee reports the bill with amendment:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(i)</span>the report be taken into consideration forthwith or, if another item is under consideration at that time, it be placed on the Orders of the Day for consideration as the next item of business; </p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(ii)</span>on Thursday, December 17, 2026, at the start of the Orders of the Day, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the report without further debate, provided that if the report has not yet been moved for adoption at that time, the chair of the committee, or a designate, be recognized solely to move the adoption of the report; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(iii)</span>	once the Senate decides on the report, the bill be placed on the Orders of the Day for third reading forthwith or, if another item is under consideration at that time, it be placed on the Orders of the Day for consideration as the next item of business; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(f)</span>if, on Friday, December 18, 2026, at 4 p.m., the Senate has not concluded proceedings on the bill, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at third reading without further debate, provided that if the bill has not yet been moved for third reading at that time, the sponsor, or a designate, be recognized solely to move third reading;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">5.</span>in relation to Bill C-40, An Act respecting production, procurement and investment in relation to national defence and national security:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(a)</span>if the Senate receives the bill, once read a first time, it be placed on the Orders of the Day for second reading no later than Friday, December 11, 2026, provided that if the Senate has already passed the point where it would deal with the bill at second reading, it be taken into consideration at second reading forthwith, or, if another item is under consideration at that time, the bill be placed on the Orders of the Day for consideration at second reading as the next item of business;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(b)</span>if, before this order is adopted, the bill has been placed on the Orders of the Day for second reading at a sitting subsequent to the one identified in paragraph 5(a), immediately after the adoption of this order, the bill be brought forward and taken into consideration at second reading as the next item of business;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(c)</span>if, on Friday, December 11, 2026, at 3 p.m., the Senate has not disposed of the bill at second reading, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at second reading without further debate, provided that if the bill has not yet been moved for second reading at that time, the sponsor, or a designate, be recognized solely to move second reading;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(d)</span>if the bill is adopted at second reading, it stand referred to the Standing Senate Committee on National Security, Defence and Veterans Affairs;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(e)</span>if, on Wednesday, December 16, 2026, at 5 p.m., the committee has not reported the bill, it be deemed to have reported the bill without amendment;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(f)</span>if the committee reports the bill without amendment, the bill be placed on the Orders of the Day for third reading later that sitting, provided that if the Senate has already passed the point where it would deal with the bill at third reading, it be taken into consideration at third reading forthwith, or, if another item is under consideration at that time, the bill be placed on the Orders of the Day for consideration at third reading as the next item of business;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(g)</span>if the committee reports the bill with amendment:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(i)</span>the report be taken into consideration forthwith or, if another item is under consideration at that time, it be placed on the Orders of the Day for consideration as the next item of business;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(ii)</span>on Wednesday, December 16, 2026, at 10 p.m., the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the report without further debate, provided that if the report has not yet been moved for adoption at that time, the chair of the committee, or a designate, be recognized solely to move the adoption of the report; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.625in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(iii)</span>once the Senate decides on the report, the bill be placed on the Orders of the Day for third reading at the next sitting; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(h)</span>if, on Friday, December 18, 2026, at 3 p.m., the Senate has not concluded proceedings on the bill, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at third reading without further debate, provided that if the bill has not yet been moved for third reading at that time, the sponsor, or a designate, be recognized solely to move third reading;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">6.</span>in relation to Bill C-42, An Act respecting certain measures related to affordability and housing:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(a)</span>if, on Tuesday, December 8, 2026, at 4 p.m., the Senate has not disposed of the bill at second reading, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at second reading without further debate;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(b)</span>if the bill is adopted at second reading, it be placed on the Orders of the Day for third reading at the next sitting; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(c)</span>if, on Thursday, December 10, 2026, at 4 p.m., the Senate has not concluded proceedings on the bill, the Speaker interrupt any proceedings then before the Senate in order to put all questions necessary to dispose of the bill at third reading without further debate, provided that if the bill has not yet been moved for third reading at that time, the sponsor, or a designate, be recognized solely to move third reading;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">7.</span>any committee required to report a bill to the Senate under the terms of this order be authorized to present its report at any time while the Senate is sitting, except during Question Period;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">8.</span>committees studying any of the bills governed by this order be authorized to meet for this purpose even though the Senate may then be sitting or adjourned, with rules 12-18(1) and (2) being suspended in relation thereto;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">9.</span>proceedings at any stage under the terms of this order may be adjourned, except on a day on which this order requires that a bill or report be disposed of or otherwise dealt with by a specified time;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">10.</span>if a vote on one of the bills governed by this order had previously been deferred so that it would normally take place after the time provided for the interruption of any of the proceedings specified in this order, that vote be brought forward forthwith, after a 15-minute bell;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">11.</span>if, under the terms of this order, the Speaker is at any time required to interrupt proceedings then before the Senate in order to put all questions necessary to dispose of a bill at a particular stage without further debate, no further debate or amendment be permitted, and, if a standing vote is requested, the vote not be deferred, the bells ring once, without being rung again for subsequent votes necessary to dispose of the bill at the stage in question;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">12.</span>for greater certainty, if, at the time this order provides that something is to happen in relation to any bill governed by this order, the bells are either ringing for another vote, another vote is underway, or a Committee of the Whole or Question Period is underway, the time provided for in this order be understood as if it were at the end of that other vote, Committee of the Whole or Question Period; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">13.</span>on Friday, December 18, 2026, the Senate sitting continue beyond the ordinary time of adjournment, if necessary, until all business required to take place pursuant to this order has been completed.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, as amended, it was adopted, on division.</p>
+ <h3 >Bills – Second Reading</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Second reading of Bill C-39, An Act respecting certain measures to strengthen the economy.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Boehm moved, seconded by the Honourable Senator Ringuette, that the bill be read for the second time.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >After debate,</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Martin moved, seconded by the Honourable Senator Batters, that further debate on the motion be adjourned until the next sitting.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <h3 >Bills – Third Reading</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Third reading of Bill C-42, An Act respecting certain measures related to affordability and housing.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Boudreau moved, seconded by the Honourable Senator Surette, that the bill be read for the third time.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >After debate,</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The bill was then read for the third time and passed.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Ordered, That a message be sent to the House of Commons to acquaint that House that the Senate has passed this bill, without amendment.</p>
+ <h3 >Reports of Committees – Other</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Orders No. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29 and 30 were called and postponed until the next sitting.</p>
+ <h3 >Motions</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Orders No. 1 and 106 were called and postponed until the next sitting.</p>
+ <h3 >Inquiries</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Orders No. 1, 2, 3 and 4 were called and postponed until the next sitting.</p>
+ <h2 style="text-transform:uppercase;" >Other Business</h2>
+ <h3 >Senate Public Bills – Third Reading</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Resuming debate on the motion of the Honourable Senator Quinn, seconded by the Honourable Senator Batters, for the third reading of Bill S-216, An Act to declare the Chignecto Isthmus Dykeland System and related works to be for the general advantage of Canada, as amended.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >After debate,</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Kingston moved, seconded by the Honourable Senator Clement, that further debate on the motion be adjourned until the next sitting.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Order No. 2 was called and postponed until the next sitting.</p>
+ <h3 >Commons Public Bills – Third Reading</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Third reading of Bill C-222, An Act to amend the Employment Insurance Act and the Canada Labour Code (death of a child).</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Burey moved, seconded by the Honourable Senator Black, that the bill be read for the third time.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >After debate,</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The bill was then read for the third time and passed.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Ordered, That a message be sent to the House of Commons to acquaint that House that the Senate has passed this bill, without amendment.</p>
+ <h3 >Senate Public Bills – Reports of Committees</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Consideration of the fourth report of the Standing Senate Committee on Energy, the Environment and Natural Resources (<i>Bill S-229, An Act to amend the National Capital Act (Gatineau Park)</i><i>, with amendments and observations</i>), presented in the Senate on December 1, 2026.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Coyle moved, seconded by the Honourable Senator McNair, that the report be adopted.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >After debate,</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Martin moved, seconded by the Honourable Senator Ataullahjan, that further debate on the motion be adjourned until the next sitting.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <h3 >Senate Public Bills – Second Reading</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Orders No. 1 and 2 were called and postponed until the next sitting.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" > Resuming debate on the motion of the Honourable Senator Pate, seconded by the Honourable Senator Moncion, for the second reading of Bill S-208, An Act to amend the Criminal Code (independence of the judiciary).</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The bill was then read for the second time.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Pate moved, seconded by the Honourable Senator Arnot, that the bill be referred to the Standing Senate Committee on Legal and Constitutional Affairs.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Orders No. 4, 5, 6, 7, 8, 9 and 10 were called and postponed until the next sitting.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Second reading of Bill S-250, An Act to amend the Department of Justice Act.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Greenwood moved, seconded by the Honourable Senator Ravalia, that the bill be read for the second time.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Greenwood moved, seconded by the Honourable Senator Clement, that further debate on the motion be adjourned until the next sitting.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" > Resuming debate on the motion of the Honourable Senator Coyle, seconded by the Honourable Senator Pate, for the second reading of Bill S-251, An Act to establish a national strategy to end energy poverty.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >After debate,</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The bill was then read for the second time.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Coyle moved, seconded by the Honourable Senator Karetak-Lindell, that the bill be referred to the Standing Senate Committee on Energy, the Environment and Natural Resources.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Orders No. 13 and 14 were called and postponed until the next sitting.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Second reading of Bill S-255, An Act to amend the Veterans Well-being Act.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Housakos moved, seconded by the Honourable Senator Batters, that the bill be read for the second time.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >After debate,</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Kingston moved, seconded by the Honourable Senator Dalphond, that further debate on the motion be adjourned until the next sitting.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <h3 >Commons Public Bills – Second Reading</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Orders No. 1, 2 and 3 were called and postponed until the next sitting.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Second reading of Bill C-268, An Act respecting the Spectrum Policy Framework for Canada.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Aucoin moved, seconded by the Honourable Senator Gignac, that the bill be read for the second time.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >After debate,</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Martin moved, seconded by the Honourable Senator Manning, that further debate on the motion be adjourned until the next sitting.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <h3 >Reports of Committees – Other</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Orders No. 14, 19, 20, 24, 29, 30, 35, 36, 37, 39, 41 and 42 were called and postponed until the next sitting.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Consideration of the eighth report of the Standing Senate Committee on Human Rights, entitled <i>Artificial Intelligence and Human Rights: Navigating the Risks and Opportunities of AI</i>, tabled in the Senate on December 1, 2026.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Senior moved, seconded by the Honourable Senator Clement:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >That the eighth report of the Standing Senate Committee on Human Rights, entitled <i>Artificial Intelligence and Human Rights: Navigating the Risks and Opportunities of AI, </i>tabled on December 1, 2026, be adopted and that, pursuant to rule 12-23(1), the Senate request a complete and detailed response from the government, with the Minister of Artificial Intelligence and Digital Innovation being identified as minister responsible for responding to the report, in consultation with the Minister of Industry and the Minister of Jobs and Families.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Consideration of the ninth report of the Standing Senate Committee on Human Rights (<i>Budget—examine and report on the health, safety, and wellbeing of 2SLGBTQI+ youth in Canada</i><i>—power to hire staff and to travel</i>), presented in the Senate on December 3, 2026.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Senior moved, seconded by the Honourable Senator Kingston, that the report be adopted.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Consideration of the eleventh report of the Standing Senate Committee on Indigenous Peoples (<i>Budget—examine any matters related to the duty to consult and accommodate Indigenous Peoples</i><i>—power to travel</i>), presented in the Senate on December 3, 2026.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Audette moved, seconded by the Honourable Senator Muggli, that the report be adopted.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Consideration of the third report of the Standing Senate Committee on Fisheries and Oceans (<i>Budget—examine and report on the commercial fisheries licensing regime on Canada’s Pacific Coast</i><i>—power to hire staff and to travel</i>), presented in the Senate on December 3, 2026.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Manning moved, seconded by the Honourable Senator Ataullahjan, that the report be adopted.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <h3 >Motions</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Orders No. 3 and 4 were called and postponed until the next sitting.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Resuming debate on the motion of the Honourable Senator Simons, seconded by the Honourable Senator Woo:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >That the Senate call on the Government of Canada to investigate the creation of a sovereign, domestic Verified Travellers Program for Canadians.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >After debate,</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted, on division.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Orders No. 7, 83, 96 and 103 were called and postponed until the next sitting.</p>
+ <h3 >Inquiries</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Resuming debate on the inquiry of the Honourable Senator Moodie, calling the attention of the Senate to the need for the safe and productive development and use of artificial intelligence in Canada.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >After debate,</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Kingston moved, seconded by the Honourable Senator Moncion, that further debate on the inquiry be adjourned until the next sitting.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Orders No. 2, 3, 5, 8, 12, 13, 16, 17, 18, 20 and 21 were called and postponed until the next sitting.</p>
+ <h2 style="text-transform:uppercase;" >MOTIONS</h2>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Gignac moved, seconded by the Honourable Senator Patterson:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >That, notwithstanding the order of the Senate adopted on Thursday, September 25, 2025, the date for the final report of the Standing Senate Committee on Banking, Commerce and the Economy in relation to its study relating to banking, commerce and the economy generally be extended from December 31, 2026, to December 31, 2027.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Patterson moved, seconded by the Honourable Senator Robinson:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >That the Senate of Canada call upon the Government of Canada to:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(a)</span>establish and maintain an adequate, stable, predictable and sustainable multi-year funding framework for the Canadian Cadet Organizations and the Junior Canadian Rangers Program, commensurate with current and projected enrolment, inflation, operational requirements and the geographic realities of delivering these programs across Canada;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(b)</span>ensure that funding is sufficient to support the full range of training and developmental activities, including local training, weekend exercises, summer training, leadership development, expeditions, educational opportunities, competitions and community engagement activities;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(c)</span>ensure that funding allocated to local cadet corps, squadrons and Junior Canadian Ranger patrols adequately reflects their operational requirements, including the costs of transportation, facilities, equipment and program delivery, particularly in rural, remote, northern and Indigenous communities;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(d)</span>ensure that participation in these programs remains accessible to Canadian youth, regardless of their geographic location, socioeconomic circumstances or their families’ ability to contribute financially;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(e)</span>recognize the distinct but complementary contributions of the Cadet Program and the Junior Canadian Rangers Program to Canada’s national resilience, civic engagement, workforce development and social cohesion, while preserving their primary mandates as youth development programs;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(f)</span>ensure that additional investments intended to expand participation, introduce new training opportunities or support skilled trades development are accompanied by sufficient resources to sustain existing programming, infrastructure and personnel;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(g)</span>consult with the Navy League of Canada, the Army Cadet League of Canada, the Air Cadet League of Canada, Indigenous and northern community leaders, program personnel, volunteers, parents and other relevant stakeholders in developing a long-term funding and sustainability framework; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(h)</span>table in both houses of Parliament, within 180 days of the adoption of this motion, a report outlining its long-term funding strategy for the Canadian Cadet Organizations and the Junior Canadian Rangers Program, including projected enrolment, anticipated expenditures, measures to address existing funding pressures and mechanisms to assess the social and economic outcomes of these investments.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >After debate,</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <h2 style="text-transform:uppercase;" >MESSAGES FROM THE HOUSE OF COMMONS </h2>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >A message was brought from the House of Commons with Bill C-44, An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027, to which it desires the concurrence of the Senate.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The bill was read the first time.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Moreau, P.C., moved, seconded by the Honourable Senator Petten, that the bill be placed on the Orders of the Day for a second reading two days hence.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <h2 style="text-transform:uppercase;" >ADJOURNMENT
+</h2>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Petten moved, seconded by the Honourable Senator Moreau, P.C.:
+</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >That the Senate do now adjourn.
+</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.
+</p>
+ <p style="margin-top:6mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >(<i>Accordingly, at 7:20 p.m., the Senate was continued until tomorrow at 2 p.m.</i>)</p>
+ <h2 style="text-transform:uppercase;" >DOCUMENTS DEPOSITED WITH THE CLERK OF THE SENATE PURSUANT TO RULE 14-1(7)</h2>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Fifth report of the Standing Senate Committee on Energy, the Environment and Natural Resources, entitled <i>Drilling Down: Responsible Petroleum Development in Newfoundland and Labrador’s Offshore</i>, deposited with the Clerk of the Senate on December 7, 2026, pursuant to the orders adopted by the Senate on October 8, 2025 and March 12, 2026.—Sessional Paper No. 1/45-1709S.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Report of the National Security and Intelligence Review Agency for the year ended December 31, 2025, pursuant to the <i>National Security and Intelligence Review Agency Act</i>, S.C. 2019, c. 13, s. 2 “38(2)”.—Sessional Paper No. 1/45-1710.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Special Report of the National Security and Intelligence Review Agency, pursuant to the <i>National Security and Intelligence Review Agency Act</i>, S.C. 2019, c. 13, s. 2 “40(2)”.—Sessional Paper No. 1/45-1711.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Report on activities of the College of Immigration and Citizenship Consultants, together with the Auditors’ Report, for the fiscal year ended March 31, 2026, pursuant to the <i>College of Immigration and Citizenship Consultants Act</i>, S.C. 2019, c. 29, s. 292 “15(2)”.—Sessional Paper No. 1/45-1712.</p>
+ <h3 ><i>Changes in Membership of Committees Pursuant to Rule 12-5</i></h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" ><b>Standing Senate Committee on Banking, Commerce and the Economy</b></p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator MacDonald replaced the Honourable Senator Ataullahjan (<i>December 8, 2026</i>).</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Quinn was added to the membership (<i>December 7, 2026</i>).</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Manning was removed from the membership of the committee, substitution pending (<i>December 7, 2026</i>).</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" ><b>Standing Senate Committee on National Finance</b></p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Oudar replaced the Honourable Senator Forest (<i>December 8, 2026</i>).</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Kingston replaced the Honourable Senator Coyle (<i>December 8, 2026</i>).</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Galvez replaced the Honourable Senator Mohamed (<i>December 8, 2026</i>).</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Coyle replaced the Honourable Senator Kingston (<i>December 8, 2026</i>).</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Mohamed replaced the Honourable Senator Galvez (<i>December 8, 2026</i>).</p>
+ 
+
+                    </div>
+                </div>
+            </div>
+        </div>
+</div>
+
+
+<link type="text/css" rel="stylesheet" href="/css/views/inthechamber/inthechamber.css" />
+    <link type="text/css" rel="stylesheet" href="/css/old_website/senate-debates-styles.css" />
+
+        <a href="#top" id="backtotop" class="hide">
+            <i class="fa-regular fa-arrow-alt-circle-up" aria-hidden="true"></i>
+            <span class="visually-hidden">Back to top</span>
+        </a>
+    </main>
+    <footer class="sc-footer">
+        <div data-ajaxpartial-controller="LayoutAjax" data-ajaxpartial-action="GetFooter" data-ajaxpartial-priority="OnPageLoad"></div>
+        
+
+
+    </footer>
+
+    <script>
+    // JS Namespaces
+    var sen = sen || {};
+    sen.ajax = sen.ajax || {};
+    sen.lang = 'en';
+    
+    //Control if ssome logs are shown using a debug mode
+    sen.debugMode = false;
+
+    sen.sencanada = sen.sencanada || {};
+    sen.sencanada.konami = sen.sencanada.konami || {};
+
+    sen.sencanada.lang = 'en';
+</script>
+    <script src="/js/bootstrap/5.3.9/bootstrap.bundle.min.js"></script>
+<script src="/Assets/Scripts/underscore.js/underscore-min.js"></script>
+<script src="/Assets/Scripts/navigo/navigo.min.js"></script>
+
+<script src="/js/devextreme/dx.web.js"></script>
+<script src="/js/devextreme/devextreme-license.js" type="text/javascript"></script>
+
+<script src="/Assets/Scripts/sen/ajax.js"></script>
+<script src="/Assets/Scripts/sen/back-to-top.js"></script>
+<script src="/Assets/Scripts/main.js"></script>
+<script src="/Assets/Scripts/sen/calendar.bundle.js"></script>
+<script src="/Assets/Scripts/sen/print.js"></script>
+
+<script src="/Assets/Scripts/clappr/0.4.3/clappr.min.js"></script>
+<!-- HLS Playback -->
+<script src="/Assets/Scripts/clappr/hlsjs-playback.min.js"></script>
+<!-- SenateClpprPlugins -->
+<script src="/Assets/Scripts/sen/sen.web.scripts.clappr.plugins/sen.web.scripts.clappr.plugins.js"></script>
+<!-- Load configs into SenateClapprPlayer -->
+<script src="/Assets/Scripts/sen/parl-vu-accordion-player.js"></script>    
+
+
+    
+</body>
+</html> 
+0
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:ee4b53fe-2104-4ff9-b7a4-4830484be02d>
+WARC-Warcinfo-ID: <urn:uuid:89c9da1f-7116-40ff-80a5-6648276be379>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-11T17:06:03Z
+WARC-Block-Digest: sha1:C2CSJ3ZZFAQBSC7Z7JA6DGJTUOUHUXEC
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:89c9da1f-7116-40ff-80a5-6648276be379>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:904b52fd-c755-4487-b1d1-6ffb2c7f8292>
+WARC-Warcinfo-ID: <urn:uuid:89c9da1f-7116-40ff-80a5-6648276be379>
+WARC-Concurrent-To: <urn:uuid:ee4b53fe-2104-4ff9-b7a4-4830484be02d>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-11T17:06:03Z
+WARC-Block-Digest: sha1:RFU4JVJPYC4INI73JYFIKGAF6ADCNFKO
+Content-Type: text/plain
+Content-Length: 273
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://sencanada.ca/en/content/sen/chamber/451/journals/111jr_2026-12-08-e" 
+
+
