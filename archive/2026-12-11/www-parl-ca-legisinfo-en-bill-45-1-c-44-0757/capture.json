@@ -1,0 +1,15 @@
+{
+  "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-44",
+  "row_id": "SEB-SUPPLY-20261210-SCORED-20261210",
+  "read_time_cst": "2026-12-11 07:57 CST",
+  "read_time_utc": "2026-12-11T13:57:36Z",
+  "http_status": "200",
+  "tools": {
+    "wget": "GNU Wget 1.25.0 built on linux-gnu.",
+    "chrome": "Google Chrome 157.0.8103.78",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "screenshot": "1280 px wide, top 6000 px of the page",
+  "notes": [],
+  "made_by": "tools/archive_self.py, Citizen Held Record desk (AS-347, Barry go t4571u)"
+}

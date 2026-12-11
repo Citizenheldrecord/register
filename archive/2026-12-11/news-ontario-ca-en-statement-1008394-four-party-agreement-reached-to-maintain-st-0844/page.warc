@@ -1,0 +1,96 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-11T14:44:21Z
+WARC-Record-ID: <urn:uuid:5220eacd-cae2-4281-9d41-03d48e1e1895>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:PORHU6SI4Z2Y5TQ5YZ2ZEVPQGGKYPTEY
+Content-Length: 515
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://news.ontario.ca/en/statement/1008394/four_party_agreement_reached_to_maintain_stellantis_ownership_of_the_brampton_assembly_plant" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://news.ontario.ca/en/statement/1008394/four_party_agreement_reached_to_maintain_stellantis_ownership_of_the_brampton_assembly_plant>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-11T14:44:21Z
+WARC-Record-ID: <urn:uuid:d4563a58-33a1-4673-9b15-4e87e2aa703b>
+WARC-IP-Address: 198.18.128.72
+WARC-Warcinfo-ID: <urn:uuid:5220eacd-cae2-4281-9d41-03d48e1e1895>
+WARC-Block-Digest: sha1:XMIXSK4AFX743FHTQ2U6I4POCWEZUT7G
+Content-Length: 305
+
+GET /en/statement/1008394/four_party_agreement_reached_to_maintain_stellantis_ownership_of_the_brampton_assembly_plant HTTP/1.1
+Host: news.ontario.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:ecaebdbe-8ab7-40e3-8216-0253501ea1b7>
+WARC-Warcinfo-ID: <urn:uuid:5220eacd-cae2-4281-9d41-03d48e1e1895>
+WARC-Concurrent-To: <urn:uuid:d4563a58-33a1-4673-9b15-4e87e2aa703b>
+WARC-Target-URI: <https://news.ontario.ca/en/statement/1008394/four_party_agreement_reached_to_maintain_stellantis_ownership_of_the_brampton_assembly_plant>
+WARC-Date: 2026-12-11T14:44:21Z
+WARC-IP-Address: 198.18.128.72
+WARC-Block-Digest: sha1:NXKOEYS2WUE7GVTTJF57SSPVAWJXOGKH
+WARC-Payload-Digest: sha1:CAPJFMY76WP4UP67DYQPXUUIMNLY5JX5
+Content-Type: application/http;msgtype=response
+Content-Length: 1937
+
+HTTP/1.1 200 OK
+Content-Type: text/html
+Content-Length: 1505
+Connection: keep-alive
+Server: AmazonS3
+Last-Modified: Sat, 14 Nov 2026 15:38:34 GMT
+Date: Fri, 11 Dec 2026 14:44:22 GMT
+ETag: "b464f08b0cc0c73101e33316c2872c9d"
+X-Cache: Error from cloudfront
+Via: 1.1 eeea929831a24a4960e38874e63fe5c6.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: IAD61-P13
+X-Amz-Cf-Id: 5Je3hub7iwgnsOtHepT0wboySwyCsYTTuHAxK0bJ76O8ZRMP2YEkyA==
+
+<!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1"><link rel=icon href=/favicon.png><title>Ontario Newsroom</title><script>window.dataLayer = window.dataLayer || [];</script><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-P7383B7');</script><link href=/css/app.cba04e63.css rel=preload as=style><link href=/css/chunk-vendors.a1839bfa.css rel=preload as=style><link href=/js/app.459d4f36.js rel=preload as=script><link href=/js/chunk-vendors.cae9c052.js rel=preload as=script><link href=/css/chunk-vendors.a1839bfa.css rel=stylesheet><link href=/css/app.cba04e63.css rel=stylesheet></head><body><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P7383B7" height=0 width=0 style=display:none;visibility:hidden title="Google Tag Manager" aria-hidden=true></iframe></noscript><noscript><strong>We're sorry but Ontario Newsroom doesn't work properly without JavaScript enabled. Please enable it to continue.</strong></noscript><div id=app></div><script src=/js/chunk-vendors.cae9c052.js></script><script src=/js/app.459d4f36.js></script></body></html>
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:1fcfc347-4b43-46f0-af85-76e076a049b7>
+WARC-Warcinfo-ID: <urn:uuid:5220eacd-cae2-4281-9d41-03d48e1e1895>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-11T14:44:21Z
+WARC-Block-Digest: sha1:A4SGOIBF5OM7ARSGPKR6NOK5KZLNR4S7
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:5220eacd-cae2-4281-9d41-03d48e1e1895>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:66f83366-3271-4176-9508-3fa79e7bc6a2>
+WARC-Warcinfo-ID: <urn:uuid:5220eacd-cae2-4281-9d41-03d48e1e1895>
+WARC-Concurrent-To: <urn:uuid:1fcfc347-4b43-46f0-af85-76e076a049b7>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-11T14:44:21Z
+WARC-Block-Digest: sha1:OIQE6RBMJ2P7UF4IEAGGKDEFYDRKETCJ
+Content-Type: text/plain
+Content-Length: 335
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://news.ontario.ca/en/statement/1008394/four_party_agreement_reached_to_maintain_stellantis_ownership_of_the_brampton_assembly_plant" 
+
+

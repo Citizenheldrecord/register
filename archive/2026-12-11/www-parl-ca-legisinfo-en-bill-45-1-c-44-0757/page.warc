@@ -1,0 +1,1252 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-11T13:57:36Z
+WARC-Record-ID: <urn:uuid:476978e9-42b9-4c1d-a683-357d771dc0df>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:MFI7CSIHWOQWOYVN33OWHV6PCPPJYN2R
+Content-Length: 425
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.parl.ca/legisinfo/en/bill/45-1/c-44" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://www.parl.ca/legisinfo/en/bill/45-1/c-44>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-11T13:57:36Z
+WARC-Record-ID: <urn:uuid:b2269e9c-d598-41bf-88cb-eec8916f087b>
+WARC-IP-Address: 198.18.128.38
+WARC-Warcinfo-ID: <urn:uuid:476978e9-42b9-4c1d-a683-357d771dc0df>
+WARC-Block-Digest: sha1:B4FY7HGFWYH2IJD6FGALECMVPDGLXGA6
+Content-Length: 215
+
+GET /legisinfo/en/bill/45-1/c-44 HTTP/1.1
+Host: www.parl.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:350fa66a-1f23-4868-b1ae-8b8dc659f8fc>
+WARC-Warcinfo-ID: <urn:uuid:476978e9-42b9-4c1d-a683-357d771dc0df>
+WARC-Concurrent-To: <urn:uuid:b2269e9c-d598-41bf-88cb-eec8916f087b>
+WARC-Target-URI: <https://www.parl.ca/legisinfo/en/bill/45-1/c-44>
+WARC-Date: 2026-12-11T13:57:36Z
+WARC-IP-Address: 198.18.128.38
+WARC-Block-Digest: sha1:K76LQKKFIAXSMXBTQMH7GZRLIXIDEUWO
+WARC-Payload-Digest: sha1:VUS4WGYAPP3RPMAQYGZ5OGNBMUBFFL6G
+Content-Type: application/http;msgtype=response
+Content-Length: 48854
+
+HTTP/1.1 200 OK
+Date: Fri, 11 Dec 2026 13:57:37 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: Kestrel
+Request-Context: appId=cid-v1:41932c10-c91b-44ff-a846-1dc47a7d7ae2
+
+bde0
+
+<!DOCTYPE html>
+<html lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>C-44 (45-1) - LEGISinfo - Parliament of Canada</title>
+    <meta name="description" content="C-44 (45-1) - LEGISinfo - Parliament of Canada" />
+    
+
+    <script src='/CommonElementsV3/js/jquery-3.5.1.min.js'></script>
+<script src='/CommonElementsV3/js/bootstrap.bundle.min.js'></script>
+<link rel='stylesheet' type='text/css' media='all' href='/CommonElementsV3/styles/bootstrap.min.css' />
+<link rel='stylesheet' type='text/css' media='all' href='/CommonElementsV3/styles/ce-parl-main.min.css' />
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({"gtm.start":new Date().getTime(),event:"gtm.js"});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src="https://www.googletagmanager.com/gtm.js?id="+i;f.parentNode.insertBefore(j,f);})(window,document,"script","dataLayer","GTM-KHLLT5PZ");</script>
+
+
+    <link href="/legisinfo/css/site.min.css?v=QHwat6bOEjySunpFV1AuqiEMZB0J90sgQYZ_HWUER14" rel="stylesheet" type="text/css" />
+    <link href="/legisinfo/css/legisinfo-icons.css?v=rQ5L6JNE7w5GVeHoynuQblZMfIihK-XTGiDhkDD8KKY" rel="stylesheet" type="text/css" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+    <link href="/legisinfo/css/tippy-light-theme-v6.2.7.min.css?v=ye9FRhX7tDhiztwCD1Lq6j1tqz_Qxn1wuWxqqThZOrg" rel="stylesheet" type="text/css" />    
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/legisinfo/images/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/legisinfo/images/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/legisinfo/images/favicons/favicon-16x16.png">
+    <link rel="manifest" href="/legisinfo/images/favicons/webmanifest.json">
+    <link rel="mask-icon" href="/legisinfo/images/favicons/safari-pinned-tab.svg" color="#215c66">
+    <link rel="shortcut icon" href="/legisinfo/images/favicons/favicon.ico">
+    <meta name="apple-mobile-web-app-title" content="LEGISinfo">
+    <meta name="application-name" content="LEGISinfo">
+    <meta name="msapplication-TileColor" content="#215c66">
+    <meta name="msapplication-config" content="~/images/favicons/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">        
+</head>
+<body class="body-wrapper ce-parl vh-100">
+    <header class="d-print-none">
+		    <!-- Skip to Content -->
+		    <div id="skip local-anchor-container">
+		        <a href="#StartOfContent" class="ce-parl-skipnav sr-only sr-only-focusable">Skip to main content</a>
+		    </div>
+		    <div class="ce-global ce-parl-header-bar">
+		        <div class="container">
+		            <div class="row">
+		                <div class="col">
+		                    <a href="//www.parl.ca" class="ce-parl-btn float-left text-nowrap" >Parliament of Canada</a>
+		                </div>
+		                <div class="col">
+		                    <ul role="menu" class="float-right">
+		                        <li role="menuitem">
+		                            <a href="https://visit.parl.ca/index-e.html"  rel="external" >
+		                                <span class="d-none d-md-block">Visit Parliament</span>
+		                                <span class="d-block d-md-none">Visit</span>
+		                            </a>
+		                        </li>
+		                        <li role="menuitem">
+		                            <a href="https://www.parl.ca:443/legisinfo/fr/projet-de-loi/45-1/c-44" >
+		                                <span lang="fr-CA" class="d-none d-md-block">Français</span>
+		                                <span lang="fr-CA" class="d-block d-md-none">FR</span>
+		                            </a>
+		                        </li>
+		                    </ul>
+		                </div>
+		            </div>
+		        </div>
+		    </div>
+		</header>
+		<!-- Parl Navigation -->
+		<nav class="navbar navbar-expand ce-global ce-parl-nav" aria-label="Main">
+		    <div class="container">
+		        <div class="collapse navbar-collapse" id="navbarNav">
+		            <div class="navbar-nav">
+		                <a class="nav-link ce-parl-nav-senate-link" href="//sencanada.ca/en"  rel="external"   aria-label="Visit the Senate website" >Senate</a>
+		                <a class="nav-link ce-parl-nav-hoc-link" href="//www.ourcommons.ca"   aria-label="Visit the House of Commons website" >House of Commons</a>
+		            </div>
+		        </div>
+		    </div>
+		</nav>
+    
+<nav id="legisinfo-submenu" aria-label="LegisInfo Website Navigation">
+    <div id="top" class="submenu">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <!-- only display on md screens and up -->
+                    <div class="navbar-header navbar-expand-md navbar-light d-none d-sm-block">
+                        <a class="d-inline-block" aria-label="LEGISinfo home" href="/legisinfo/en/overview">
+                            <img class="legisinfo-logo-img" alt="LEGISinfo home" src="/legisinfo/images/legisinfo-logo.svg" />
+                        </a>
+                    </div>
+                    <!-- only display on xs screens -->
+                    <a href="javascript:void(0);" class="navbar-header navbar-expand-md navbar-light d-block d-sm-none" data-toggle="collapse" data-target="#collapsibleNavbar">
+                        <img class="legisinfo-logo-img" alt="Open LEGISinfo menu" src="/legisinfo/images/legisinfo-logo.svg" />                        
+                        <em class="hoc-navbar-toggler-icon hoc-icon icon-down"></em>
+                    </a>
+                </div>
+                <div class="col-lg-6 searchbox-container">
+                    <div class="input-group pt-2 ">
+                        <label for="search-text" class="sr-only" aria-hidden="false">Search bills</label>
+                        <input type="text" class="form-control mr-1" id="search-text" aria-hidden="false" required />
+                        <button type="submit" class="btn btn-clear-search-text" id="btn-clear-search-text" aria-label="Clear your search" aria-hidden="false"><em class="legisinfo-icons icon-times"></em></button>
+                        <button type="submit" class="btn btn-search" id="btn-search-bills" aria-label="Submit" aria-hidden="false"><em class="legisinfo-icons icon-search"></em></button>
+                    </div>
+                </div>
+            </div>
+            <div class="navbar navbar-expand-sm navbar-light">
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                    <ul class="navbar-nav">
+                        <li class="nav-item pr-md-3 pr-xs-0 pr-sm-0 "><a class="nav-link" href="/legisinfo/en/overview">Overview</a></li>
+                        <li class="nav-item pr-md-3 pr-xs-0 active"><a class="nav-link" href="/legisinfo/en/bills">Bills</a></li>
+                        <li class="nav-item pr-md-3 pr-xs-0 "><a class="nav-link" href="/legisinfo/en/legislation-at-a-glance">Legislation at a glance</a></li>
+                        <li class="nav-item pr-md-3 pr-xs-0 "><a class="nav-link" href="/legisinfo/en/help">Help</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+    
+
+
+
+    <main class="container">
+        <a id="StartOfContent" tabindex="-1"></a>
+        
+
+
+<div id="bill-profile-container" class="house">
+
+
+
+<section class="bill-identity" data-bill-id="14415752">
+
+    <header>
+        <div class="row">
+            <div class="col-md-9">
+                <h1>
+                    <span class="bill-number-session">
+                        <span class="bill-number">C-44</span>
+                        <span class="sr-only">, </span>
+                        <span class="bill-session">
+                            <span class="parl-session"><span class="parl-session-number">45th</span> Parliament, <span class="parl-session-number">1st</span> session</span>
+                            <span class="session-date-range">Monday, May 26, 2025, to present</span>
+                        </span>
+                    </span>
+                </h1>
+                <div class="bill-long-title">
+                    An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027
+                </div>
+                    <div class="attribute">
+                        <span class="label">Short title:</span>
+                        <span>Appropriation Act No. 4, 2026-27</span>
+                    </div>
+            </div>
+
+            <div class="col-md-3 identity-attributes">
+                <div class="attribute-container">
+                    <div class="attribute-icon icon-bookmark-2"></div>
+                    <div class="attribute">
+                        <div class="label">Bill type</div>
+                        <div>House Government Bill</div>
+                            <div class="bill-form">Appropriation</div>
+                    </div>
+                </div>
+
+                    <div class="attribute-container">
+                        <div class="attribute-icon icon-person"></div>
+                        <div class="attribute">
+                            <div class="label">Sponsor</div>
+                            <div><a href="//www.ourcommons.ca/Members/en/shafqat-ali(110339)">President of the Treasury Board</a></div>
+                        </div>
+                    </div>
+
+                <div>
+                        <a class="publication btn btn-primary" href="/DocumentViewer/en/45-1/bill/C-44/third-reading"><em class="icon-sheet"></em> <span>Text of the bill</span></a>
+                </div>
+
+            </div>
+        </div>
+
+    </header>
+
+</section>
+
+
+<section class="bill-state">
+
+    <div class="card">
+
+            <div class="card-head">
+                <h2 class="h5">Summary</h2>
+            </div>
+            <div id="14415752-60030" class="card-body ">
+                <div class="row">
+                    <div class="col-md">
+                        <div class="row state-attributes">
+                            <div class="col-md">
+                                <div class="attribute-container">
+                                    <div class="attribute-icon icon-calendar"></div>
+                                    <div class="attribute">
+                                        <div class="label">Current status</div>
+                                        <div class="attribute-status-name">At third reading in the Senate<div class=""></div></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md">
+                                <div class="attribute-container">
+                                    <div class="attribute-icon icon-bookmark"></div>
+                                    <div class="attribute">
+                                        <div class="label">Latest activity</div>
+                                        <div>Second reading on Thursday, December 10, 2026 (Senate)</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+
+</section>
+
+        <ul class="nav nav-pills nav-fill flex-column flex-md-row" id="bill-profile-tabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <a class="nav-link active justify-content-center progress-tab-tooltip" id="progress-tab" data-toggle="tab" href="#progress" role="tab" aria-controls="progress" aria-selected="true">Progress</a>
+            </li>
+            <li class="nav-item" role="presentation">
+                <a class="nav-link" id="details-tab" data-toggle="tab" href="#details" role="tab" aria-controls="details" aria-selected="false">Details</a>
+            </li>
+            <li class="nav-item" role="presentation">
+                <a class="nav-link" id="about-tab" data-toggle="tab" href="#about" role="tab" aria-controls="about" aria-selected="false">About</a>
+            </li>
+        </ul>
+        <div class="tab-content">
+
+            <div class="tab-pane fade show active stages-container" id="progress" role="tabpanel" aria-labelledby="progress-tab">
+
+                <h2 class="sr-only">Progress</h2>
+
+                <div class="row">
+                    <div class="col-lg-6">
+
+
+<div class="chamber house-stages">
+        <a class="chamber-expand-collapse" href="" data-target=".house-stages .card .collapse" aria-controls="house-stage-1 house-stage-2 house-stage-3 house-stage-4 house-stage-5 " aria-expanded="false" role="button"><h3 class="h4">House of Commons</h3></a>
+
+
+
+<div class="card clickable">
+
+    <div class="card-head stage-completed">
+            <a id="house-stage-1" class="collapsed" href="#house-first-reading-1" data-toggle="collapse" aria-expanded="false">
+                <div class="first-reading"></div>
+                <div>
+                    <h4>First reading</h4>
+                    <div class="legisinfo-progress-status">Completed on Tuesday, December 8, 2026</div>
+                </div>
+            </a>
+    </div>
+
+
+
+        <div id="house-first-reading-1" class="collapse ">
+            <div class="card-body">
+
+                    <div class="stage-attributes-container closing-events-container">
+                        <div class="closing-events">
+                            <div>
+                                End of stage activity
+                            </div>
+
+                            <div>
+                                <div class="events">
+                                        <div>
+                                                <div>First reading, Tuesday, December 8, 2026</div>
+
+                                        </div>
+                                </div>
+
+
+
+                            </div>
+
+                        </div>
+                    </div>
+
+
+
+
+                    <h5>Chamber sittings</h5>
+                    <table class="table table-striped meeting-info">
+                        <thead>
+                            <tr>
+                                <th class="table-date">Sitting date</th>
+                                <th class="table-meeting">Debates (Hansard)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                                <tr>
+                                    <td><div>Tuesday, December 8, 2026</div></td>
+                                    <td>
+                                        <div>
+                                                <a href="//www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-181/hansard">Sitting 181</a>
+
+                                        </div>
+                                    </td>
+                                </tr>
+                        </tbody>
+                    </table>
+
+            </div>
+        </div>
+</div>
+
+
+
+<div class="card clickable">
+
+    <div class="card-head stage-completed">
+            <a id="house-stage-2" class="collapsed" href="#house-second-reading-2" data-toggle="collapse" aria-expanded="false">
+                <div class="second-reading"></div>
+                <div>
+                    <h4>Second reading</h4>
+                    <div class="legisinfo-progress-status">Completed on Tuesday, December 8, 2026</div>
+                </div>
+            </a>
+    </div>
+
+
+
+        <div id="house-second-reading-2" class="collapse ">
+            <div class="card-body">
+
+                    <div class="stage-attributes-container closing-events-container">
+                        <div class="closing-events">
+                            <div>
+                                End of stage activity
+                            </div>
+
+                            <div>
+                                <div class="events">
+                                        <div>
+                                                <div>Second reading and referral to committee, Tuesday, December 8, 2026</div>
+
+                                        </div>
+                                </div>
+
+
+
+                            </div>
+
+                        </div>
+                    </div>
+
+
+
+
+                    <h5>Chamber sittings</h5>
+                    <table class="table table-striped meeting-info">
+                        <thead>
+                            <tr>
+                                <th class="table-date">Sitting date</th>
+                                <th class="table-meeting">Debates (Hansard)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                                <tr>
+                                    <td><div>Tuesday, December 8, 2026</div></td>
+                                    <td>
+                                        <div>
+                                                <a href="//www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-181/hansard">Sitting 181</a>
+
+                                                <div>
+                                                    <div class="additional-info">
+
+
+
+                                                                <span class="decision">
+                                                                    <span class="decision-popup" data-template="decision-popup-14423202">
+                                                                        <em class="legisinfo-icons icon-checkbox"></em>Agreed to 
+                                                                    </span>
+                                                                        <span>(<a href="//www.ourcommons.ca/Members/en/votes/45/1/248">Vote 248</a>)</span>
+                                                                </span>
+                                                                <div style="display: none;">
+                                                                    <div id="decision-popup-14423202">
+                                                                        <div class="decision-popup-container">
+                                                                            <div>2nd reading and referral to committee - WHOL</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                    </div>
+                                                </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                        </tbody>
+                    </table>
+
+            </div>
+        </div>
+</div>
+
+
+
+<div class="card clickable">
+
+    <div class="card-head stage-completed">
+            <a id="house-stage-3" class="collapsed" href="#house-committee-3" data-toggle="collapse" aria-expanded="false">
+                <div class="committee"></div>
+                <div>
+                    <h4>Consideration in committee</h4>
+                    <div class="legisinfo-progress-status">Completed on Tuesday, December 8, 2026</div>
+                </div>
+            </a>
+    </div>
+
+
+
+        <div id="house-committee-3" class="collapse ">
+            <div class="card-body">
+
+                    <div class="stage-attributes-container closing-events-container">
+                        <div class="closing-events">
+                            <div>
+                                End of stage activity
+                            </div>
+
+                            <div>
+                                <div class="events">
+                                        <div>
+                                                <div>Committee report presented without an amendment, Tuesday, December 8, 2026</div>
+
+                                        </div>
+                                </div>
+
+
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="committee-info">
+                            <div>Committee of the Whole</div>
+                    </div>
+
+
+
+                    <h5>Chamber sittings</h5>
+                    <table class="table table-striped meeting-info">
+                        <thead>
+                            <tr>
+                                <th class="table-date">Sitting date</th>
+                                <th class="table-meeting">Debates (Hansard)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                                <tr>
+                                    <td><div>Tuesday, December 8, 2026</div></td>
+                                    <td>
+                                        <div>
+                                                <a href="//www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-181/hansard">Sitting 181</a>
+
+                                        </div>
+                                    </td>
+                                </tr>
+                        </tbody>
+                    </table>
+
+            </div>
+        </div>
+</div>
+
+
+
+<div class="card clickable">
+
+    <div class="card-head stage-completed">
+            <a id="house-stage-4" class="collapsed" href="#house-report-stage-4" data-toggle="collapse" aria-expanded="false">
+                <div class="report-stage"></div>
+                <div>
+                    <h4>Report stage</h4>
+                    <div class="legisinfo-progress-status">Completed on Tuesday, December 8, 2026</div>
+                </div>
+            </a>
+    </div>
+
+
+
+        <div id="house-report-stage-4" class="collapse ">
+            <div class="card-body">
+
+                    <div class="stage-attributes-container closing-events-container">
+                        <div class="closing-events">
+                            <div>
+                                End of stage activity
+                            </div>
+
+                            <div>
+                                <div class="events">
+                                        <div>
+                                                <div>Concurrence at report stage, Tuesday, December 8, 2026</div>
+
+                                        </div>
+                                </div>
+
+
+
+                            </div>
+
+                        </div>
+                    </div>
+
+
+
+
+                    <h5>Chamber sittings</h5>
+                    <table class="table table-striped meeting-info">
+                        <thead>
+                            <tr>
+                                <th class="table-date">Sitting date</th>
+                                <th class="table-meeting">Debates (Hansard)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                                <tr>
+                                    <td><div>Tuesday, December 8, 2026</div></td>
+                                    <td>
+                                        <div>
+                                                <a href="//www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-181/hansard">Sitting 181</a>
+
+                                        </div>
+                                    </td>
+                                </tr>
+                        </tbody>
+                    </table>
+
+            </div>
+        </div>
+</div>
+
+
+
+<div class="card clickable">
+
+    <div class="card-head stage-completed">
+            <a id="house-stage-5" class="collapsed" href="#house-third-reading-5" data-toggle="collapse" aria-expanded="false">
+                <div class="third-reading"></div>
+                <div>
+                    <h4>Third reading</h4>
+                    <div class="legisinfo-progress-status">Completed on Tuesday, December 8, 2026</div>
+                </div>
+            </a>
+    </div>
+
+
+
+        <div id="house-third-reading-5" class="collapse ">
+            <div class="card-body">
+
+                    <div class="stage-attributes-container closing-events-container">
+                        <div class="closing-events">
+                            <div>
+                                End of stage activity
+                            </div>
+
+                            <div>
+                                <div class="events">
+                                        <div>
+                                                <div>Third reading, Tuesday, December 8, 2026</div>
+
+                                        </div>
+                                </div>
+
+
+
+                            </div>
+
+                        </div>
+                    </div>
+
+
+
+
+                    <h5>Chamber sittings</h5>
+                    <table class="table table-striped meeting-info">
+                        <thead>
+                            <tr>
+                                <th class="table-date">Sitting date</th>
+                                <th class="table-meeting">Debates (Hansard)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                                <tr>
+                                    <td><div>Tuesday, December 8, 2026</div></td>
+                                    <td>
+                                        <div>
+                                                <a href="//www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-181/hansard">Sitting 181</a>
+
+                                                <div>
+                                                    <div class="additional-info">
+
+
+
+                                                                <span class="decision">
+                                                                    <span class="decision-popup" data-template="decision-popup-14423204">
+                                                                        <em class="legisinfo-icons icon-checkbox"></em>Agreed to 
+                                                                    </span>
+                                                                        <span>(<a href="//www.ourcommons.ca/Members/en/votes/45/1/250">Vote 250</a>)</span>
+                                                                </span>
+                                                                <div style="display: none;">
+                                                                    <div id="decision-popup-14423204">
+                                                                        <div class="decision-popup-container">
+                                                                            <div>3rd reading</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                    </div>
+                                                </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                        </tbody>
+                    </table>
+
+            </div>
+        </div>
+</div>
+
+</div>
+                    </div>
+                    <div class="col-lg-6">
+
+
+<div class="chamber senate-stages">
+        <a class="chamber-expand-collapse" href="" data-target=".senate-stages .card .collapse" aria-controls="senate-stage-1 senate-stage-2 senate-stage-3 " aria-expanded="false" role="button"><h3 class="h4">Senate</h3></a>
+
+
+
+<div class="card clickable">
+
+    <div class="card-head stage-completed">
+            <a id="senate-stage-1" class="collapsed" href="#senate-first-reading-1" data-toggle="collapse" aria-expanded="false">
+                <div class="first-reading"></div>
+                <div>
+                    <h4>First reading</h4>
+                    <div class="legisinfo-progress-status">Completed on Tuesday, December 8, 2026</div>
+                </div>
+            </a>
+    </div>
+
+
+
+        <div id="senate-first-reading-1" class="collapse ">
+            <div class="card-body">
+
+                    <div class="stage-attributes-container closing-events-container">
+                        <div class="closing-events">
+                            <div>
+                                End of stage activity
+                            </div>
+
+                            <div>
+                                <div class="events">
+                                        <div>
+                                                <div>First reading, Tuesday, December 8, 2026</div>
+
+                                        </div>
+                                </div>
+
+
+
+                            </div>
+
+                        </div>
+                    </div>
+
+
+
+
+                    <h5>Chamber sittings</h5>
+                    <table class="table table-striped meeting-info">
+                        <thead>
+                            <tr>
+                                <th class="table-date">Sitting date</th>
+                                <th class="table-meeting">Debates (Hansard)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                                <tr>
+                                    <td><div>Tuesday, December 8, 2026</div></td>
+                                    <td>
+                                        <div>
+                                                <a href="https://sencanada.ca/en/content/sen/chamber/451/debates/111db_2026-12-08-e?language=e">Sitting 111</a>
+
+                                        </div>
+                                    </td>
+                                </tr>
+                        </tbody>
+                    </table>
+
+            </div>
+        </div>
+</div>
+
+
+
+<div class="card clickable">
+
+    <div class="card-head stage-completed">
+            <a id="senate-stage-2" class="collapsed" href="#senate-second-reading-2" data-toggle="collapse" aria-expanded="false">
+                <div class="second-reading"></div>
+                <div>
+                    <h4>Second reading</h4>
+                    <div class="legisinfo-progress-status">Completed on Thursday, December 10, 2026</div>
+                </div>
+            </a>
+    </div>
+
+
+
+        <div id="senate-second-reading-2" class="collapse ">
+            <div class="card-body">
+
+                    <div class="stage-attributes-container closing-events-container">
+                        <div class="closing-events">
+                            <div>
+                                End of stage activity
+                            </div>
+
+                            <div>
+                                <div class="events">
+                                        <div>
+                                                <div>Second reading, Thursday, December 10, 2026</div>
+
+                                        </div>
+                                </div>
+
+
+
+                            </div>
+
+                        </div>
+                    </div>
+
+
+
+
+                    <h5>Chamber sittings</h5>
+                    <table class="table table-striped meeting-info">
+                        <thead>
+                            <tr>
+                                <th class="table-date">Sitting date</th>
+                                <th class="table-meeting">Debates (Hansard)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                                <tr>
+                                    <td><div>Thursday, December 10, 2026</div></td>
+                                    <td>
+                                        <div>
+                                                <a href="https://sencanada.ca/en/content/sen/chamber/451/debates/113db_2026-12-10-e?language=e">Sitting 113</a>
+
+                                        </div>
+                                    </td>
+                                </tr>
+                        </tbody>
+                    </table>
+
+            </div>
+        </div>
+</div>
+
+
+
+<div class="card ">
+
+    <div class="card-head at-stage">
+            <div class="third-reading"></div>
+            <div>
+                <div>Third reading</div>
+                <div class="legisinfo-progress-status">No activity</div>
+            </div>
+    </div>
+
+
+
+</div>
+
+</div>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+            <div class="tab-pane fade" id="details" role="tabpanel" aria-labelledby="details-tab">
+                <h2 class="sr-only">Details</h2>
+<div class="details-tab">
+    <div class="row">
+        <div class="col-lg-6">
+            <div class="legisinfo-flex-box">
+                <div class="header-box"><h3 class="h4">Recorded votes</h3></div>
+
+<div>
+    <h4>
+        House of Commons
+    </h4>
+
+
+<div class="votes-details">
+    <div class="vote-title">
+        <span><a class="vote-number" href="//www.ourcommons.ca/Members/en/votes/45/1/248">Vote 248</a> — Tuesday, December 8, 2026</span>
+        <dl class="vote-result">
+            <dt>Result:</dt>
+            <dd>Agreed To</dd>
+        </dl>
+    </div>
+    <div class="vote-subject">
+        2nd reading of Bill C-44, An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027
+    </div>
+    <dl class="votes">
+        <dt>Yeas:</dt>
+        <dd>168</dd>
+        <dt>Nays:</dt>
+        <dd>151</dd>
+        <dt>Paired:</dt>
+        <dd>8</dd>
+        <dt>Total:</dt>
+        <dd>327</dd>
+    </dl>
+</div>
+
+<div class="votes-details">
+    <div class="vote-title">
+        <span><a class="vote-number" href="//www.ourcommons.ca/Members/en/votes/45/1/249">Vote 249</a> — Tuesday, December 8, 2026</span>
+        <dl class="vote-result">
+            <dt>Result:</dt>
+            <dd>Agreed To</dd>
+        </dl>
+    </div>
+    <div class="vote-subject">
+        Concurrence at report stage of Bill C-44, An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027
+    </div>
+    <dl class="votes">
+        <dt>Yeas:</dt>
+        <dd>168</dd>
+        <dt>Nays:</dt>
+        <dd>151</dd>
+        <dt>Paired:</dt>
+        <dd>8</dd>
+        <dt>Total:</dt>
+        <dd>327</dd>
+    </dl>
+</div>
+
+<div class="votes-details">
+    <div class="vote-title">
+        <span><a class="vote-number" href="//www.ourcommons.ca/Members/en/votes/45/1/250">Vote 250</a> — Tuesday, December 8, 2026</span>
+        <dl class="vote-result">
+            <dt>Result:</dt>
+            <dd>Agreed To</dd>
+        </dl>
+    </div>
+    <div class="vote-subject">
+        3rd reading and adoption of Bill C-44, An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027
+    </div>
+    <dl class="votes">
+        <dt>Yeas:</dt>
+        <dd>168</dd>
+        <dt>Nays:</dt>
+        <dd>151</dd>
+        <dt>Paired:</dt>
+        <dd>8</dd>
+        <dt>Total:</dt>
+        <dd>327</dd>
+    </dl>
+</div>
+
+</div>
+
+
+
+                <div class="mt-3">
+                    <h4>
+                        Senate
+                    </h4>
+
+                    To view the complete list of standing votes that have taken place in the Senate, please refer to the <a href="https://sencanada.ca/en/in-the-chamber/votes">Votes</a> page of the <a href="https://sencanada.ca/en/">Senate of Canada</a> website.
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6">
+<div class="legisinfo-flex-box">
+    <div class="header-box"><h3 class="h4">Speaker&#x27;s rulings and statements</h3></div>
+
+        <div class="empty-msg">
+            There are currently no Speaker&#x27;s rulings and statements.
+        </div>
+</div>
+
+
+
+
+
+    <div class="legisinfo-flex-box">
+        <div class="header-box"><h3 class="h4">Major speeches at second reading</h3></div>
+
+            <div class="empty-msg">
+                There are currently no major speeches for this bill.
+            </div>
+    </div>
+        </div>
+    </div>
+</div>            </div>
+
+            <div class="tab-pane fade" id="about" role="tabpanel" aria-labelledby="about-tab">
+                <h2 class="sr-only">About</h2>
+
+<div class="about-tab">
+    <div class="row">
+        <div class="col-lg-6">
+
+            <div id="bill-about-legislative-summary">
+                    <div class="legisinfo-flex-box">
+                        <div class="header-box"><h3 class="h4">Legislative summary</h3></div>
+                        <div class="mt-1 title-section empty-msg">
+                            No legislative summary is available
+                        </div>
+                    </div>
+            </div>
+
+            <div id="bill-about-similar-bills" class="legisinfo-flex-box">
+                <div class="header-box"><h3 class="h4">Similar bills</h3></div>
+                <div class="mt-1">
+                        <div class="title-section empty-msg">
+                            No similar bills were introduced during previous sessions or Parliaments
+                        </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="col-lg-6">
+
+            <div class="legisinfo-flex-box">
+                <div class="header-box"><h3 class="h4">More on this bill</h3></div>
+
+
+                <div class="title-header-section"><h4>From the Library of Parliament</h4></div>
+
+                <div>
+                    <div class="links mb-1">
+                        <a href="https://lop.parl.ca/sites/PublicWebsite/default/en_CA/ResearchPublications">Search research publications</a>
+                    </div>
+                    <div>
+                        The Library of Parliament&#x2019;s research publications provide non-partisan, reliable and timely information and analysis on current and emerging issues, legislation and major public policy topics.
+                    </div>
+                </div>
+
+
+
+
+                    <div class="title-section"><h4>Further reading</h4></div>
+                        <div class="links">
+                                    <div class="webreference-relatedlinks"><a href="https://www.ourcommons.ca/procedure/procedure-and-practice-4/ch18-1-e.html">&#x201C;Chapter 18, Financial Procedures&#x201D;, House of Commons Procedure and Practice, 4th ed., 2025, edited by Eric Janse and Jeffrey LeBlanc.</a></div>
+                                    <div class="webreference-relatedlinks"><a href="https://www.canada.ca/en/treasury-board-secretariat/services/planned-government-spending/appropriation-acts.html">Canada. Treasury Board Secretariat. Appropriation Acts (Supply Bills).</a></div>
+                                    <div class="webreference-relatedlinks"><a href="https://lop.parl.ca/sites/PublicWebsite/default/en_CA/ResearchPublications/202510E">The Parliamentary Financial Cycle, Shaowei Pu, Library of Parliament, 1 May 2025.</a></div>
+                        </div>
+                    <div class="blockquote-footer">
+                        Some publications are only available in English or French.
+                    </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>            </div>
+
+        </div>
+            <div class="open-data">
+                <div class="pt-2">
+                    Export as:
+                    <a id="btn-exportAsJson-OnAgenda" class="btn btn-export-as" data-download="json" href="/legisinfo/en/bill/45-1/c-44/json">
+                        <i class="legisinfo-icons icon-download align-middle"></i> JSON
+                    </a>
+                    <a id="btn-exportAsXml-OnAgenda" class="btn btn-export-as" data-download="xml" href="/legisinfo/en/bill/45-1/c-44/xml">
+                        <i class="legisinfo-icons icon-download align-middle"></i> XML
+                    </a>
+                    <p class="mt-1">For more data options, please see <a href="//www.ourcommons.ca/en/open-data">Open Data</a></p>
+                </div>
+            </div>
+
+</div>
+
+
+
+
+        <a href="#top" id="returnToTop" title="Top of page" class="btn btn-primary scroll-top">
+            <i class="legisinfo-icons icon-up"></i><span class="sr-only">Top of page</span>
+        </a>
+    </main>
+    <footer class="ce-global ce-parl-footer d-print-none">
+		    <div class="ce-parl-footer-top">
+		        <div class="container">
+		            <div class="row ce-parl-footer-vc">
+		                <div class="col-md-4 order-md-2 text-center">
+		                    <img src="/CommonElementsV3/images/ce-parl-emblem-e.png" alt="Parliament of Canada" />
+		                </div>
+		                <div class="col-md-4 order-md-1">
+		                    <ul class="ce-parl-footer-external-links">
+		                        <li>
+		                            <a href="//sencanada.ca/en" class="ce-parl-footer-senate-link"  rel="external" >Senate</a>
+		                        </li>
+		                        <li>
+		                            <a href="//www.ourcommons.ca" class="ce-parl-footer-hoc-link" >House of Commons</a>
+		                        </li>
+		                        <li>
+		                            <a href="//lop.parl.ca/About/Library/VirtualLibrary/library-of-parliament-e.html" class="ce-parl-footer-lop-link"  rel="external" >Library of Parliament</a>
+		                        </li>
+		                        <li>
+		                            <a href="http://jobs-emplois.parl.ca/?Language&#x3D;E" class="ce-parl-footer-employment" >Employment at Parliament</a>
+		                        </li>
+		                    </ul>
+		                </div>              
+		                <div class="col-md-4 order-md-3 d-sm-none">
+		                </div>
+		            </div>
+		        </div>
+		    </div>
+		    <div class="ce-parl-footer-bottom">
+		        <div class="container">
+		            <div class="row">
+		                <div class="col-sm-12 text-center">
+		                    <ul class="ce-parl-footer-bottom-links">
+		                        <li>
+		                            <a href="//www.parl.ca/ImportantNotices-e.html" >Important Notices</a>
+		                        </li>
+		                    </ul>
+		                </div>
+		            </div>
+		        </div>
+		    </div>
+		</footer>
+    <script src="/legisinfo/js/popper-v2.10.2.min.js?v=bO-nmpttsdqVN6-LyTk-tYpdUxuFhxYQYoP6f3BsEEc"></script>
+    <script src="/legisinfo/js/tippy-v6.3.1.min.js?v=4wdrgKucW7nC-5EaDDPdZlTtHSUg_R85Moqv2_Su-D8"></script>
+    
+    <script src="/legisinfo/js/jquery.i18n-v1.0.7.min.js?v=Xe5TCNN0b3K98e99_oWJr0FOiSTILqWWWEaDCY48V5E"></script>
+    <script src="/legisinfo/js/jquery.i18n.messagestore-v1.0.7.min.js?v=dxDziD29LGTvKo6LXzZmm8o8W87YCu4BOh-tsrDJd4k"></script>
+
+    <script src="/legisinfo/js/moment-v2.29.1.min.js?v=D_SW0JTJPBVxcKjgrxTI8e8R4GIHyxHQk8om9AQL_OY"></script>
+    <script src="/legisinfo/js/duetdatepicker-v1.4.0.min.js?v=zJELky71tytNM7sqY5ghW0ftSlw4XxyHiI37XhwV3qo" type="module"></script>
+
+    <script src="/legisinfo/js/site.min.js?v=B4y53pTSPbARBK8vLNsiLYg7b3ZAPrENs-jmGfwGK4Q"></script>    
+
+    <script>
+
+        $(document).ready(function () {
+            initializeBillTilePopups();
+            initializeBillStatusPopups();
+        });
+
+        tippy('#details-tab', {
+            content: "<div><div>Recorded votes</div><div>Speaker&#x27;s rulings and statements</div><div>Major speeches</div></div>",
+            allowHTML: true,
+            theme: 'light',
+            interactive: false,
+            hideOnClick: true,
+            trigger: (isMobileDevice() ? '' : 'mouseenter focus')
+        });
+
+        var htmlTitlePopUp = '<div>';
+        htmlTitlePopUp = htmlTitlePopUp + '<div>Legislative summary</div>';
+        htmlTitlePopUp = htmlTitlePopUp + '<div>Similar bills (0)</div>';
+        htmlTitlePopUp = htmlTitlePopUp + '';
+        htmlTitlePopUp = htmlTitlePopUp + '<div>More on this bill</div>';
+        htmlTitlePopUp = htmlTitlePopUp + '</div>';
+
+        tippy('#about-tab', {
+            content: htmlTitlePopUp,
+            allowHTML: true,
+            theme: 'light',
+            interactive: false,
+            hideOnClick: true,
+            trigger: (isMobileDevice() ? '' : 'mouseenter focus')
+        });
+
+        $('.show-more-button>a').on('click', function () {
+                if ($(this).parent().parent().hasClass('show-more-expanded')) {
+                $(this).parent().parent().removeClass('show-more-expanded');
+                $(this).text("Show more");
+                } else {
+                $(this).parent().parent().addClass('show-more-expanded');
+
+                $(this).text("Show less");
+                }
+
+        });
+
+
+
+
+
+        function initializeBillStatusPopups() {
+
+            tippy('.outside-order-of-precedence', {
+                content: 'A private member&#x2019;s bill can only be debated if the member&#x2019;s name has been added to the Order of Precedence and the member has selected the bill for debate.',
+                allowHTML: true,
+                theme: 'light',
+                interactive: false,
+                hideOnClick: true,
+                trigger: (isMobileDevice() ? '' : 'mouseenter focus')
+            });
+
+            tippy('.introduced-as-proforma', {
+                content: 'Pro forma bills are introduced at the beginning of each session and do not proceed further than first reading.',
+                allowHTML: true,
+                theme: 'light',
+                interactive: false,
+                hideOnClick: true,
+                trigger: (isMobileDevice() ? '' : 'mouseenter focus')
+            });
+
+            tippy('.royal-assent-awaiting', {
+                content: 'Both Houses of Parliament have passed this bill but it has not yet received royal assent.',
+                allowHTML: true,
+                theme: 'light',
+                interactive: false,
+                hideOnClick: true,
+                trigger: (isMobileDevice() ? '' : 'mouseenter focus')
+            });
+
+            //Progress PopUp
+            tippy('.progress-tab-tooltip', {
+                content: 'Stages of a bill&#x27;s progress in each chamber',
+                allowHTML: true,
+                theme: 'light',
+                interactive: false,
+                hideOnClick: true,
+                trigger: (isMobileDevice() ? '' : 'mouseenter focus')
+            });
+
+
+            tippy('.bill-not-proceeded-title-icon', {
+                content: 'Bill withdrawn or dropped from the Order Paper.',
+                allowHTML: true,
+                theme: 'light',
+                interactive: false,
+                hideOnClick: true,
+                trigger: (isMobileDevice() ? '' : 'mouseenter focus')
+            });
+        }
+
+    </script>
+
+</body>
+</html>
+
+0
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:2310f4d7-369f-4041-8d24-bdb157934375>
+WARC-Warcinfo-ID: <urn:uuid:476978e9-42b9-4c1d-a683-357d771dc0df>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-11T13:57:37Z
+WARC-Block-Digest: sha1:6EQCJ6KWR6SGM7DX4MDVE2D6L6XTQHUF
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:476978e9-42b9-4c1d-a683-357d771dc0df>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:27895fab-4333-4eb2-8e8e-82940e2f18b9>
+WARC-Warcinfo-ID: <urn:uuid:476978e9-42b9-4c1d-a683-357d771dc0df>
+WARC-Concurrent-To: <urn:uuid:2310f4d7-369f-4041-8d24-bdb157934375>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-11T13:57:37Z
+WARC-Block-Digest: sha1:SM4IWQAMXWFLG2J3AKDM5LGZOMSRM3Z2
+Content-Type: text/plain
+Content-Length: 245
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.parl.ca/legisinfo/en/bill/45-1/c-44" 
+
+
