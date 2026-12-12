@@ -1,0 +1,15 @@
+{
+  "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cptpp-ptpgp/agreement-entente.aspx?lang=eng",
+  "row_id": "CPTPP-UK-EIF-20260901",
+  "read_time_cst": "2026-12-12 07:55 CST",
+  "read_time_utc": "2026-12-12T13:55:20Z",
+  "http_status": "200",
+  "tools": {
+    "wget": "GNU Wget 1.25.0 built on linux-gnu.",
+    "chrome": "Google Chrome 157.0.8103.78",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "screenshot": "1280 px wide, top 6000 px of the page",
+  "notes": [],
+  "made_by": "tools/archive_self.py, Citizen Held Record desk (AS-347, Barry go t4571u)"
+}

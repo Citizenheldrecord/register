@@ -1,0 +1,1404 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-12T13:52:54Z
+WARC-Record-ID: <urn:uuid:49db1fc1-92d7-4cc7-9a20-2f3c0e2809a1>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:CGIZNFCLKHLUKLE6VHK6AHAVHERWZ3XP
+Content-Length: 429
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://news.gov.bc.ca/releases/2026EMPR0059-001179" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://news.gov.bc.ca/releases/2026EMPR0059-001179>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-12T13:52:55Z
+WARC-Record-ID: <urn:uuid:1fe36318-46b7-4ce4-9c5b-c35b6155ecce>
+WARC-IP-Address: 198.18.128.20
+WARC-Warcinfo-ID: <urn:uuid:49db1fc1-92d7-4cc7-9a20-2f3c0e2809a1>
+WARC-Block-Digest: sha1:XVRMW5AVTCXE7X2JZALIVJZTX257VCAX
+Content-Length: 219
+
+GET /releases/2026EMPR0059-001179 HTTP/1.1
+Host: news.gov.bc.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:7d1ec964-ffab-4264-bdd8-afa976c116c5>
+WARC-Warcinfo-ID: <urn:uuid:49db1fc1-92d7-4cc7-9a20-2f3c0e2809a1>
+WARC-Concurrent-To: <urn:uuid:1fe36318-46b7-4ce4-9c5b-c35b6155ecce>
+WARC-Target-URI: <https://news.gov.bc.ca/releases/2026EMPR0059-001179>
+WARC-Date: 2026-12-12T13:52:55Z
+WARC-IP-Address: 198.18.128.20
+WARC-Block-Digest: sha1:YERUPR4T7OWJG4NRBLYKGSP7D6B4VEPE
+WARC-Payload-Digest: sha1:ROOVCNY3KR63BJHXJKBTYDX5SJ2QLINI
+Content-Type: application/http;msgtype=response
+Content-Length: 73224
+
+HTTP/1.1 200 OK
+date: Sat, 12 Dec 2026 13:52:54 GMT
+content-type: text/html; charset=utf-8
+server: Kestrel
+transfer-encoding: chunked
+set-cookie: 0195474273b197422d5db032b455a367=72741d3c68bfc42b290d493abf1a4e47; path=/; HttpOnly; Secure; SameSite=None
+
+3415
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BC Gov News</title>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="twitter:card" content="summary_large_image">
+
+        <meta property="og:image" content="https://live.staticflickr.com/65535/55703291839_6a586db088_b.jpg" />
+        <meta property="twitter:image" content="https://live.staticflickr.com/65535/55703291839_6a586db088_b.jpg" />
+    
+    <meta property="og:title" content="Building a stronger, more competitive resource sector in B.C." />
+    <meta property="og:description" content="New royalty framework will support investment, drive growth, deliver value to people in B.C." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BC Gov News" />
+                <meta property="og:image" content="https://live.staticflickr.com/65535/55703291839_6a586db088_b.jpg" />
+
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@BCGovNews">
+    <meta name="twitter:title" content="Building a stronger, more competitive resource sector in B.C.">
+    <meta name="twitter:description" content="New royalty framework will support investment, drive growth, deliver value to people in B.C.">
+                <meta name="twitter:image" content="https://news.gov.bc.ca/releases/2026EMPR0059-001179/image" />
+
+
+        <link rel="canonical" href="https://news.gov.bc.ca/releases/2026EMPR0059-001179" />
+
+
+    
+    
+        <!-- Latest compiled and minified CSS -->
+        <link rel="stylesheet" href="/lib/bootstrap5/css/bootstrap.min.css?v=x_O6hHKraukhCTek8hyFy1F1duoeFlOVIP3GXny7Thc" media="screen" rel="stylesheet">
+        <link rel="stylesheet" href="/Content/site.css?v=Zzh9XricMIc18b8T30WDhWcdNw8Am8HNSgCMQlvMwQQ" media="screen" type="text/css" />
+        <link rel="stylesheet" href="/Content/components.css?v=jLRhyoQqkynuVcf1C8vr4ebt9DyUJQcTr2XptVoiheM" media="screen" type="text/css" />
+        <link rel="stylesheet" href="/Content/custom.css?v=8Ibflpa7fTdgT6BHQA-5G5lj3ha4vud4rC7J00WB02U" media="screen" type="text/css" />
+        <link rel="stylesheet" href="/Content/minimenu.css?v=DVKTrHAmOpaNO8wvdU2IxgC43WBYg20PFbtGy8Bq7IM" media="screen" type="text/css" />
+        <link rel="stylesheet" href="/Content/transforms.css?v=h2rg66iwIQa7zzFNHrG5-DvYB3OzhQ_KEZGI5WSwmm8" media="screen" type="text/css" />
+        <link rel="stylesheet" href="/Content/print.css?v=KckfrL7W7eXPWDqMc7zVSoUMpOP6usSDxIRULZ-IVyU" media="print" type="text/css" />
+        <link rel="stylesheet" href="/Content/css/all.min.css?v=CTSx_A06dm1B063156EVh15m6Y67pAjZZaQc89LLSrU" media="screen" type="text/css" />
+        <link rel="stylesheet" href="/Content/fontawesome6/css/fontawesome.min.css?v=TBe0l9PhFaVR3DwHmA2jQbUf1y6yQ22RBgJKKkNkC50">
+        <link rel="stylesheet" href="/Content/fontawesome6/css/brands.min.css?v=lvqQzfgRxG8QBB5QMqpZGrljg5T_hNmC3vC7i3zntlI">
+        <!-- COVID style sheet-->
+        <link rel="stylesheet" href="/Content/covid-banner-style.css?v=DgTI4Vz92-YK8vULurLh_1Pb23Ym_xY8g2PlyhzTjDY" media="screen" type="text/css">
+        <link rel="stylesheet" href="/Content/accessibility-styles.css?v=j2YakVnW8VW3OZKonPxb4C9OR_pQWrDP8Inu06cKvGw" media="screen" type="text/css">
+        <!-- end of COVID style sheet-->
+    
+
+    
+    <meta name="description" content="New royalty framework will support investment, drive growth, deliver value to people in B.C." />
+    <meta name="keywords" content="" />
+
+    <meta name="MBCTERMS.contentType" content="News" />
+
+    <meta name="DC.date.issued" content="2026-12-11" />
+
+    <meta name="DCTERMS.creator" content="Energy  Mines and Petroleum Resources" />
+
+    <meta name="NEWSTERMS.contentPath" content="releases" />
+    <meta name="NEWSTERMS.ministryKeys" content="energy-mines-and-petroleum-resources" />
+
+    <!-- Latest compiled and minified JavaScript -->
+    <script src="/Scripts/jquery-1.12.4.min.js" type="text/javascript"></script>
+    <script src="/lib/bootstrap5/js/bootstrap.bundle.min.js" type="text/javascript"></script>
+
+    <script src="/Scripts/jquery.cookie.js" type="text/javascript"></script>
+
+        <script src="/Scripts/webanalytics.js" type="text/javascript"></script>
+
+
+
+</head>
+<body>
+    <!--googleoff: all-->
+    <!--banner-->
+    <div id="banner">
+                <div id="site-banner" class="info-blue-banner container-fluid sm-g-0">
+    <div class="content container-xl sm-g-0">
+        <div style="align-content:center;">
+            <i class="fa fa-info-circle fa-lg" aria-hidden="true"></i>
+        </div>
+        <div>
+            Changes to this website are underway, check back soon for updates.
+        </div>
+        <div style="align-content:center;">
+            <a id="btnCloseBanner"><i class="fa fa-xmark fa-lg" aria-hidden="true"></i></a>
+        </div>
+    </div>
+</div>
+
+<!-- red banner -->
+
+    </div>
+    <!--end of banner-->
+    <header class="container-fluid sm-g-0 header nav-border" id="main-nav">
+        <div class="container-xl sm-g-0" id="main-nav-contaier">
+            <nav class="navbar navbar-expand-md" aria-label="Main menu" id="main-nav" style="padding-right:8px;">
+                <a href="https://gov.bc.ca">     
+                    <img id="BCGov-logo" src="/Content/Images/Gov/BCID_H_rgb_pos_LH_crop.svg" alt="Government of B.C." class="granville-bridge-off d-none d-md-block">
+                    <img id="sm-BCGov-logo" src="/Content/Images/Gov/BC_Mark.svg" alt="Government of B.C." class="granville-bridge-on d-md-none">
+                    <img id="BCGov-logo-bridge" src="/Content/Images/Gov/BCID_H_rgb_pos_LH_crop_bridge.svg" alt="Government of B.C." class="granville-bridge-off">
+                    <img id="sm-BCGov-logo-bridge" src="/Content/Images/Gov/BC_Mark_bridge.svg" alt="Government of B.C." class="d-md-none granville-bridge-off">
+                </a>
+                <a class="navbar-brand ps-3" href="/">BC Gov News</a>
+                
+                <!-- skip links for accessibility-->
+                <div class="access">
+                    <ul>
+                        <li aria-label="Skip to main content">
+                            <a class="btn skip-link" href="#main-content-release">Skip to main content</a>
+                        </li>
+                        <li aria-label="Skip to footer">
+                            <a class="btn skip-link" href="#footer" onclick="window.scrollTo(0,0);">Skip to footer</a>
+                        </li>
+                    </ul>
+                </div>
+                <!-- end of skip links for accessibility-->
+
+                <div class="d-xs-block d-sm-block d-md-none banner-toggle-container">
+                    <a class="btn btn-link banner-toggle-btn"><img src="/Content/Images/banner-toggle.svg" /></a>
+                </div>
+                <button id="nav-menu-sm" class="navbar-toggler collapse-menu-icon menu-icon" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa fa-bars"></i>
+                </button>
+                <div class="d-xs-block d-sm-block d-md-none search-toggle-container">
+                    <button id="search-md-button" class="input-group-text btn-primary-outline search-md menu-icon" data-bs-toggle="collapse" data-bs-target="#smd-search-container">
+                        <i class="fa fa-search" aria-hidden="true"></i>
+                    </button>
+                </div>
+                
+                    <a href="/live" class="btn btn-primary-blue live_button live_button_hide d-none d-lg-block">Live Webcast</a>
+                
+                <div class="container-fluid" id="sm-nav-container">
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent" data-bs-parent="#main-nav">
+                        <ul class="navbar-nav ms-auto mb-2 me-3 mb-lg-0 gap-2" id="sm-nav-ul">
+                            <li class="nav-item dropdown d-none d-md-block ministry-dropdown" id="ministry-dropdown">
+                                <a class="nav-link " href="#" id="news-dropdown" data-bs-toggle="collapse" data-bs-target="#menu" aria-expanded="false">
+                                    News&nbsp;&nbsp;
+                                    <span id="icon-dropdown"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                </a>
+                                
+                            </li>
+                            <li class="nav-item dropdown d-md-none ministry-dropdown" id="ministry-dropdown">
+                                
+                                <a class="nav-link " href="#" id="sm-news-dropdown" data-bs-toggle="collapse" data-bs-target="#sm-menu" aria-expanded="false">
+                                    News&nbsp;&nbsp;
+                                    <span id="sm-icon-dropdown"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                </a>
+                            </li>
+                            <!-- ministry drop down menu for screen size xs and sm screen -->
+                            <div class="container-fluid collapse d-md-none" id="sm-menu" aria-labelledby="ministry-dropdown-menu" data-bs-parent="#navbarSupportedContent">
+                                <div class="menu container-xl">
+                                    <div class="list-unstyled list-title">By Ministry</div>
+                                    <ul>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/office-of-the-premier">Office of the Premier</a></li>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/agriculture">Agriculture</a></li>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/attorney-general">Attorney General</a></li>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/children-and-family-development">Children and Family Development</a></li>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/citizens-services-and-technology">Citizens&#x2019; Services and Technology</a></li>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/economic-development-and-tourism">Economic Development and Tourism</a></li>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/education-and-child-care">Education and Child Care</a></li>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/energy-mines-and-petroleum-resources">Energy, Mines and Petroleum Resources</a></li>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/environment">Environment</a></li>
+
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/finance">Finance</a></li>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/forests">Forests</a></li>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/health">Health</a></li>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/indigenous-relations-and-reconciliation">Indigenous Relations and Reconciliation</a></li>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/intergovernmental-relations-secretariat">Intergovernmental Relations Secretariat</a></li>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/local-government-housing-sport-and-culture">Local Government, Housing, Sport and Culture</a></li>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/post-secondary-education-and-labour">Post-Secondary Education and Labour</a></li>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/public-safety-and-solicitor-general">Public Safety and Solicitor General</a></li>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/social-development">Social Development</a></li>
+                                            <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/transportation-and-infrastructure">Transportation and Infrastructure</a></li>
+                                            <li class="list-unstyled" role="menuitem
+24D4
+"><a href="https://news.gov.bc.ca/ministries/water-land-and-natural-resource-operations">Water, Land and Natural Resource Operations</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <!-- end of ministry drop down menu for screen size md and larger -->
+
+                            <!-- hide news archive -->
+                            <!--
+                                <li class="nav-item">
+                                <a class="nav-link" href="https://archive.news.gov.bc.ca/" target="_blank">News Archive</a>
+                            </li>
+                            -->
+                            <!-- end of hide news archive-->
+                            
+                            <li class="nav-item">
+                                <a class="nav-link" href="/subscribe?ministries=energy-mines-and-petroleum-resources&amp;sectors=government-operations&amp;sectors=services">Subscribe</a>
+                            </li>
+                            <!-- #banner toggle -->
+                            <li class="nav-item-link d-none d-md-block">
+                                <a class="nav-link" id="bannerToggleLink" style="width: 40px;"><img src="/Content/Images/banner-toggle.svg" /></a>
+                            </li>
+                            <!-- #end of banner toggle -->
+                        </ul>
+                    </div>
+                    
+<form action="/Search" class="d-flex search d-none d-lg-block" method="get">                            <div class="input-group" >
+                                <input name="q" id="mini-site-search-input" type="text" class="form-control" aria-label="search">
+                                <span class="input-group-text btn-primary-outline search-trigger"><i class="fa fa-search" aria-hidden="true"></i></span>
+                            </div>
+</form>                        <div class="d-none d-md-block d-lg-none search-md-block">
+                            <button id="search-md-button" class="input-group-text btn-primary-outline search-md menu-icon" data-bs-toggle="collapse" data-bs-target="#smd-search-container">
+                                <i class="fa fa-search" aria-hidden="true"></i>
+                                </button>
+                        </div>
+
+                        <a href="/live" class="btn btn-primary-blue live_button live_button_hide d-none d-lg-block">Live Webcast</a>
+                    
+                </div>
+            </nav>
+        </div>
+
+        <!-- search input for md and smaller screen-->
+        <div class="container-fluid collapse d-lg-none" id="smd-search-container" data-bs-parent="#main-nav">
+<form action="/Search" class="search" method="get">                    <div class="input-group">
+                        <input name="q" id="site-search-input" type="text" class="form-control" aria-label="search">
+                        <button class="input-group-text search-trigger"><i class="fa fa-search" aria-hidden="true"></i></button>
+                    </div>
+</form>        </div>
+        <!-- end of search input for md and smaller screen-->
+
+        <!-- ministry drop down menu for screen size md and larger -->
+        <div class="container-fluid collapse" id="menu" aria-labelledby="ministry-dropdown-menu" data-bs-parent="#main-nav">
+            <div class="menu container-xl">
+                <div class="list-unstyled list-title">By Ministry</div>
+                <ul>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/office-of-the-premier">Office of the Premier</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/agriculture">Agriculture</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/attorney-general">Attorney General</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/children-and-family-development">Children and Family Development</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/citizens-services-and-technology">Citizens&#x2019; Services and Technology</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/economic-development-and-tourism">Economic Development and Tourism</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/education-and-child-care">Education and Child Care</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/energy-mines-and-petroleum-resources">Energy, Mines and Petroleum Resources</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/environment">Environment</a></li>
+                    
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/finance">Finance</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/forests">Forests</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/health">Health</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/indigenous-relations-and-reconciliation">Indigenous Relations and Reconciliation</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/intergovernmental-relations-secretariat">Intergovernmental Relations Secretariat</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/local-government-housing-sport-and-culture">Local Government, Housing, Sport and Culture</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/post-secondary-education-and-labour">Post-Secondary Education and Labour</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/public-safety-and-solicitor-general">Public Safety and Solicitor General</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/social-development">Social Development</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/transportation-and-infrastructure">Transportation and Infrastructure</a></li>
+                        <li class="list-unstyled" role="menuitem"><a href="https://news.gov.bc.ca/ministries/water-land-and-natural-resource-operations">Water, Land and Natural Resource Operations</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- end of ministry drop down menu for screen size md and larger -->
+    </header>
+   
+    
+    
+    <div class="story-navigator">
+        <div class="story-top">
+            <div class="story-details">
+                <div class="segment titles">
+                    <h3>Energy, Mines and Petroleum Resources</h3>
+                    <h2 class="story-lang primary">Building a stronger, more competitive resource sector in B.C.</h2>
+                </div>
+                <div class="segment share">
+                    <div class="resource-links connect share">
+    <h3>Share</h3>
+    <ul>
+        <li><a class="share-facebook" href="#" title="Facebook" aria-label="share on Facebook"><i class="fa-brands fa-facebook fa-customized-sm" aria-hidden="true"></i> </a></li>
+        <li><a class="share-twitter" href="#" title="X" aria-label="share on X"><i class="fa-brands fa-square-x-twitter fa-customized-sm" aria-hidden="true"></i></a></li>
+        <li><a class="share-instagram" href="#" title="Instagram" aria-label="share on Instagram"><i class="fa-brands fa-instagram fa-customized-sm" aria-hidden="true"></i> </a></li>
+        <li><a class="share-threads" href="#" title="Threads" aria-label="share on Threads"><i class="fa-brands fa-threads fa-customized-sm" aria-hidden="true"></i> </a></li>
+        <li><a class="share-bluesky" href="#" title="Bluesky" aria-label="share on Bluesky"><i class="fa-brands fa-bluesky fa-customized-sm" aria-hidden="true"></i> </a></li>
+        <li><a href="mailto:?subject=Building a stronger, more competitive resource sector in B.C.&body=https://news.gov.bc.ca/releases/2026EMPR0059-001179" title="Email" aria-label="send emails"><i class="fa fa-envelope fa-customized-sm" aria-hidden="true"></i> </a></li>
+    </ul>
+</div>
+
+
+                </div>
+                <div class="segment search">
+                    <a aria-label="search" class="search-panel-trigger"><i class="fa fa-search fa-customized-sm" aria-hidden="true"></i></a>
+                    <div class="border-hider"> </div>
+                </div>
+                <div class="segment more">
+<a class="more-ministry-trigger" href="">More from this Ministry</a>                    <div class="border-hider"> </div>
+                </div>
+                <div class="segment print">
+                    <a class="print-document" aria-lable="Print 
+446C
+this page" ><i class="fa fa-print fa-customized-sm" aria-hidden="true"></i> </a>
+                </div>
+                <div class="clear"></div>
+            </div>
+        </div>
+        <div class="story-bottom">
+            <div class="search-stories" style="display: none;">
+                <div class="search-box">
+<form action="/Search" method="get">                        <div class="search-box-bar">
+                            <label class="sr-only" id="search-story-label" for="search-story-box">Search</label>
+                            <input name="q" type="text" placeholder="Search news.gov.bc.ca" id="search-story-box" />
+                            <div class="search-trigger"></div>
+                        </div>
+</form>                </div>
+            </div>
+            <div class="search-more-ministry" style="display: none;">
+                <div class="search-more-content">
+                    <div class="more-menu-side">
+                            
+
+    <div class="resource-links minister">
+        <a href="https://www2.gov.bc.ca/assets/gov/government/ministries-organizations/premier-cabinet-mlas/minister-large/Larry_Neufeld_large.jpg"><img src="https://www2.gov.bc.ca/assets/download/F6F94A9608E7420CBF91FD43CE6E003D" alt="Honourable Larry Neufeld" title="Honourable Larry Neufeld"/></a>
+        <h3>Honourable Larry Neufeld</h3>
+
+        <p> Honourable Larry Neufeld  </p>
+
+        <a href="https://news.gov.bc.ca/ministries/energy-mines-and-petroleum-resources/biography" class="read-more">Read Bio</a>
+
+            <h4>Contact</h4>
+            <p class="minister-email">Email: <a href="mailto:EMPR.Minister@gov.bc.ca">EMPR.Minister@gov.bc.ca</a></p>
+    </div>
+
+<script type="text/javascript">
+</script>
+                    </div>
+                    <div class="more-menu-content">
+                        
+
+<div class="menu-content-item">
+    <h2>
+        <img class="close-menu" src="/Content/Images/close-icon.png" alt="close menu" />
+        Energy, Mines and Petroleum Resources
+    </h2>
+
+        <div class="top-item">
+            <h3><a href="https://news.gov.bc.ca/releases/2026EMPR0059-001179">Building a stronger, more competitive resource sector in B.C.</a></h3>
+            <div class="item-date">December 11, 2026 11:00 AM</div>
+            <div class="item-content">
+                <div class="item-asset">
+                        <div class='asset flickr'><a href='https://news.gov.bc.ca/releases/2026EMPR0059-001179'><img src='https://media.news.gov.bc.ca/proxy?url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55703291839_6a586db088_b.jpg&amp;token=n8MOt4wYWG%2FQvGL0vHzoMJkB7rhEEbfwGR9pMY8%2Bck8%3D' alt="Building a stronger, more competitive resource sector in B.C." title="Building a stronger, more competitive resource sector in B.C."/></a>
+                        </div>
+                </div>
+                <div class="item-summary">
+                    New royalty framework will support investment, drive growth, deliver value to people in B.C.
+                    <br/>
+                    <a href="https://news.gov.bc.ca/releases/2026EMPR0059-001179" class="read-more"><i class="fa fa-caret-right" aria-hidden="true"></i>&nbsp;&nbsp;Read More</a>
+                </div>
+                <div class="clear"></div>
+            </div>
+        </div>
+
+    <div class="other-items">
+
+            <div class="other-item">
+                <h4><a href="https://news.gov.bc.ca/releases/2026EMPR0057-001149">Increasing electricity capacity to boost natural-gas growth in South Peace region</a></h4>
+                <div class="item-date">November 27, 2026 9:45 AM</div>
+            </div>
+            <a href="https://news.gov.bc.ca/ministries/energy-mines-and-petroleum-resources" class="link-button">ALL NEWS FROM THIS MINISTRY</a>
+    </div>
+
+    <div class="resource-links more-info">
+            <h5>More from  this Ministry</h5>
+            <ul>
+                <li><a href="https://news.gov.bc.ca/ministries/energy-mines-and-petroleum-resources/factsheets">Factsheets &amp; Opinion Editorials</a></li>
+                <li><a href="/Search?ministry=energy-mines-and-petroleum-resources">Search News</a></li>
+                        <li><a href="https://news.gov.bc.ca/ministries/energy-mines-and-petroleum-resources/biography">Minister's Bio</a></li>
+            </ul>
+    </div>
+</div>
+                    </div>
+                    <div class="clear"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="main-content" class="template container-xl">
+        <main style="display: flex;">
+            
+
+
+
+
+
+
+<div class="story-page pt-4">
+    <div class="access">
+        <ul>
+            <li aria-label="Skip to main content">
+                <a href="#main-content-release">Skip to main content</a>
+            </li>
+            <li aria-label="Skip to footer">
+                <a href="#footer" onclick="window.scrollTo(0,0);">Skip to footer</a>
+            </li>
+        </ul>
+    </div>
+
+    <a class="print-document" aria-label="Print this page"><i class="fa fa-print fa-2x" aria-hidden="true"></i> Print</a>
+
+        <h3><a href="https://news.gov.bc.ca/ministries/energy-mines-and-petroleum-resources">Energy, Mines and Petroleum Resources</a></h3>
+
+    <div class="print-title">British Columbia News</div>
+
+    <!--googleon: all-->
+    <h2 class="story-lang primary">Building a stronger, more competitive resource sector in B.C.</h2>
+    <!--googleoff: all-->
+
+    <div class="print-url">https://news.gov.bc.ca/34394</div>
+    <div class="print-date">Friday, December 11, 2026 11:00 AM</div>
+
+        <!--googleon: all-->
+        <h3 class="story-lang primary subheadline">New royalty framework will support investment, drive growth, deliver value to people in B.C.</h3>
+        <!--googleoff: all-->
+
+<div class="story-info">
+    <div class="row" style="margin-left:0;">
+    </div>
+    <div class="mobile-toolbar row" style="margin-left:0;">
+        <div class="resource-links connect share">
+    <h3>Share</h3>
+    <ul>
+        <li><a class="share-facebook" href="#" title="Facebook" aria-label="share on Facebook"><i class="fa-brands fa-facebook fa-customized-sm" aria-hidden="true"></i> </a></li>
+        <li><a class="share-twitter" href="#" title="X" aria-label="share on X"><i class="fa-brands fa-square-x-twitter fa-customized-sm" aria-hidden="true"></i></a></li>
+        <li><a class="share-instagram" href="#" title="Instagram" aria-label="share on Instagram"><i class="fa-brands fa-instagram fa-customized-sm" aria-hidden="true"></i> </a></li>
+        <li><a class="share-threads" href="#" title="Threads" aria-label="share on Threads"><i class="fa-brands fa-threads fa-customized-sm" aria-hidden="true"></i> </a></li>
+        <li><a class="share-bluesky" href="#" title="Bluesky" aria-label="share on Bluesky"><i class="fa-brands fa-bluesky fa-customized-sm" aria-hidden="true"></i> </a></li>
+        <li><a href="mailto:?subject=Building a stronger, more competitive resource sector in B.C.&body=https://news.gov.bc.ca/releases/2026EMPR0059-001179" title="Email" aria-label="send emails"><i class="fa fa-envelope fa-customized-sm" aria-hidden="true"></i> </a></li>
+    </ul>
+</div>
+
+
+        
+        <div class="resource-links">
+            <h3 class="story-lang primary">News Release</h3>
+
+                <h6 style="margin-top:0">Victoria</h6>
+            <div class="story-lang primary">
+                Friday, December 11, 2026 11:00 AM
+            </div>
+        </div>
+       
+    </div>
+    <div class="location-and-date row" style="padding-bottom: 0; margin-left: 0;">
+
+
+
+    </div>
+    
+</div>
+
+    <div class="story-features" id="sidebar">
+
+        <div class="resource-links connect share">
+    <h3>Share</h3>
+    <ul>
+        <li><a class="share-facebook" href="#" title="Facebook" aria-label="share on Facebook"><i class="fa-brands fa-facebook fa-customized-sm" aria-hidden="true"></i> </a></li>
+        <li><a class="share-twitter" href="#" title="X" aria-label="share on X"><i class="fa-brands fa-square-x-twitter fa-customized-sm" aria-hidden="true"></i></a></li>
+        <li><a class="share-instagram" href="#" title="Instagram" aria-label="share on Instagram"><i class="fa-brands fa-instagram fa-customized-sm" aria-hidden="true"></i> </a></li>
+        <li><a class="share-threads" href="#" title="Threads" aria-label="share on Threads"><i class="fa-brands fa-threads fa-customized-sm" aria-hidden="true"></i> </a></li>
+        <li><a class="share-bluesky" href="#" title="Bluesky" aria-label="share on Bluesky"><i class="fa-brands fa-bluesky fa-customized-sm" aria-hidden="true"></i> </a></li>
+        <li><a href="mailto:?subject=Building a stronger, more competitive resource sector in B.C.&body=https://news.gov.bc.ca/releases/2026EMPR0059-001179" title="Email" aria-label="send emails"><i class="fa fa-envelope fa-customized-sm" aria-hidden="true"></i> </a></li>
+    </ul>
+</div>
+
+
+
+        <div class="resource-links location-and-date">
+            <h3 class="story-lang primary">News Release</h3>
+            <h4>Victoria</h4>
+            <div class="story-lang primary">
+                Friday, December 11, 2026 11:00 AM
+            </div>
+
+
+        </div>
+
+            <div class="resource-links comm-contacts story-lang primary">
+                <div class="comm-contacts"><h3>Media Contacts</h3>
+<div class="comm-contact"><h4>Ministry of Energy, Mines and Petroleum Resources</h4>Media Relations<br />Energymedia@gov.bc.ca</div></div>
+            </div>
+
+
+        
+
+
+    <div class="resource-links">
+
+        
+            <h3>More from this Ministry</h3>
+
+    <ul>
+
+            <li><a href="https://news.gov.bc.ca/ministries/energy-mines-and-petroleum-resources/factsheets">Factsheets</a></li>
+
+            <li><a href="http://gov.bc.ca/empr" target="_blank">Ministry Website</a></li>
+
+            <li><a href="https://www.flickr.com/photos/bcgovphotos/albums/72177720336949015/" target="_blank">Ministry Photos</a></li>
+
+            <li><a href="https://www.youtube.com/user/ProvinceofBC" target="_blank">Ministry Videos</a></li>
+    </ul>
+    
+
+    </div>
+
+
+            
+
+    <div class="resource-links">
+        <h3>Featured Topics</h3>
+        <ul>
+                <li><a href="https://www2.gov.bc.ca/gov/content/industry/electricity-alternative-energy">Electricity &amp; Alternative Energy</a></li>
+                <li><a href="https://www2.gov.bc.ca/gov/content/industry/electricity-alternative-energy/energy-efficiency-conservation">Energy Conservation, Efficiency and Rebates</a></li>
+                <li><a href="https://www2.gov.bc.ca/gov/content/industry/electricity-alternative-energy/community-energy-solutions">Community Energy Systems</a></li>
+                <li><a href="https://www2.gov.bc.ca/gov/content/industry/electricity-alternative-energy/transportation-energies/renewable-low-carbon-fuels">Renewable Energy &amp; Low Carbon Fuels</a></li>
+                <li><a href="https://www.sitecproject.com/">Site C Clean Energy Project</a></li>
+        </ul>
+    </div>
+
+
+            
+
+    <div class="resource-links">
+        <h3>Featured Services</h3>
+        <ul>
+                <li><a href="https://www2.gov.bc.ca/gov/content/environment/climate-change/industry/bc-output-based-pricing-system">B.C. Output-Based Pricing System</a></li>
+                <li><a href="https://www2.gov.bc.ca/gov/content/environment/climate-change/data/provincial-inventory">Greenhouse Gas Emissions</a></li>
+                <li><a href="https://www2.gov.bc.ca/gov/content/environment/climate-change/industry/cleanbc-industry-fund">Clean Industry Fund</a></li>
+        </ul>
+    </div>
+
+
+
+    </div>
+
+    <div class="story-body" id="main-content-release" role="main">
+
+            <div class="story-copy primary-asset">
+                <html><head></head><body><div class="asset flickr"><a href="https://www.flickr.com/photos/bcgovphotos/55703291839/"><img src="https://media.news.gov.bc.ca/proxy?url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55703291839_6a586db088_b.jpg&amp;token=n8MOt4wYWG%2FQvGL0vHzoMJkB7rhEEbfwGR9pMY8%2Bck8%3D" alt="Building a stronger, more competitive resource sector in B.C." title="Building a stronger, more competitive resource sector in B.C."></a><span class="subscript"> (flickr.com) </span></div></body></html>
+            </div>
+
+
+
+        <div class="story-copy story-lang primary collapsed">
+            <div class="story-expander">
+                <article>
+                    <!--googleon: all-->
+                    <p>&nbsp;</p><p><strong><em>Summary</em></strong></p><ul>
+	<li><em>The Province is implementing a new royalty framework, which will replace the existing outdated and complex royalty system, providing certainty for the oil-and-gas industry and building a competitive investment environment to support more jobs in B.C.</em></li>
+	<li><em>A new regulatory framework keeps B.C. competitive with other jurisdictions by aligning key aspects with Alberta&rsquo;s royalty system, reducing red tape and making interprovincial investment easier for the industry </em></li>
+	<li><em>The n</em><em>ew royalty framework</em> <em>will take effect on Friday, Jan. 1, 2027, and will replace the interim Transition Royalty System introduced in September 2022</em></li>
+</ul><p><em>____________</em></p><p>The Province is creating greater certainty for industry through the New Royalty Framework, helping unlock economic opportunities, drive investment, create jobs and fuel growth throughout B.C.&rsquo;s economy.</p><p>&ldquo;After years of stakeholders seeking greater clarity and predictability, we&rsquo;re replacing an outdated, complex royalty system with a simpler, more transparent framework that gives industry clear, predictable rules and sends a strong message that B.C. is open for business,&rdquo; said Larry Neufeld, Minister of Energy, Mines and Petroleum Resources. &ldquo;This approach will strengthen our competitive resource sector, create new jobs and ensure British Columbians receive fair value from resource development by generating revenues that support essential services like schools and hospitals.&rdquo;</p><p>The new royalty framework will take effect on Friday, Jan. 1, 2027, and will modernize how B.C. collects royalties from the development of publicly owned natural resources.</p><p><strong>Fair public returns</strong>&nbsp;</p><p>The new framework ensures people in B.C. receive a balanced return on the value of petroleum and natural-gas resources, while recognizing the costs of developing the resources and keeping B.C. competitive with other jurisdictions. It will bring investment to the province, driving economic growth and providing more job opportunities to people.</p><p>Under the new framework, new wells will pay a minimum royalty of 5% while recovering eligible capital costs. Once the costs have been recovered, the wells will transition to a price-sensitive royalty rate that adjusts based on commodity prices. The approach allows B.C. to receive a greater share of revenue when market conditions are strong, while providing greater certainty and protecting investment during periods of market volatility.</p><p><strong>Industry certainty&nbsp;</strong></p><p>The new framework simplifies royalty collection, reduces red tape and aligns B.C.&rsquo;s royalty system with Alberta&rsquo;s, making it easier for companies to invest and supporting a stable, competitive oil and natural-gas industry in B.C. The Province has also commissioned an independent report from Wood Mackenzie that demonstrates the new royalty framework is competitive with Alberta&rsquo;s.</p><p><strong>Quotes: </strong></p><p><strong>Jennifer Winter, professor of economics and public policy, University of Calgary &ndash;</strong></p><p>&ldquo;Regular review and reform of royalty systems are important for ensuring they remain fit for purpose. B.C.&rsquo;s modernized royalty system reduces complexity and promises to meet B.C.&rsquo;s policy objectives.&rdquo;</p><p><strong>Tristan Goodman, president and CEO, The Explorers and Producers Association of Canada (EPAC)&nbsp;</strong><strong>&ndash;</strong></p><p>&ldquo;B.C.&rsquo;s unique natural-gas and oil resources are among the best in the world. EPAC supports the royalty framework being advanced by the Province to improve certainty for producers in B.C., which is needed to support immediate capital investment decisions and incent increased new production. We look forward to continued work with the B.C. government to evolve the royalty system going forward and capture all investment opportunities for growth in British Columbia.&rdquo;</p><p><strong>Lisa Baiton, president and CEO, Canadian Association of Petroleum Producers (CAPP) &ndash;</strong></p><p>&ldquo;CAPP welcomes Premier Doerkson&rsquo;s ambition to make B.C. one of the world&rsquo;s most competitive places to invest and grow natural-gas production, along with the commitment to a competitive, predictable royalty framework that recognizes development costs and gives producers confidence to make long-term investments. This is an important first step, and we look forward to continuing our work with the Province on royalties and building an investment environment that attracts new capital, creates jobs and generates lasting revenues for British Columbians.&rdquo;</p><p><strong>Quick Facts:</strong></p><ul>
+	<li>B.C.&rsquo;s oil-and-gas sector contributed more than $13 billion to gross domestic product in 2024.</li>
+	<li>B.C. collected an average of more 
+A88
+than $1.1 billion a year in natural-gas royalties over the past five years.</li>
+	<li>The Province has undertaken extensive policy development, technical analysis, systems modernization and engagement with Treaty 8 First Nations and industry to prepare for implementation of the New Royalty Framework.&nbsp;</li>
+</ul><p><strong>Learn More:</strong></p><ul>
+	<li>To know more about the new royalty framework, visit: <a href="https://www2.gov.bc.ca/gov/content/taxes/natural-resource-taxes/royalty-transition/updates-new-royalty-framework">https://www2.gov.bc.ca/gov/content/taxes/natural-resource-taxes/royalty-transition/updates-new-royalty-framework</a></li>
+</ul>
+                    <!--googleoff: all-->
+                    <div> </div>
+                </article>
+            </div>
+        </div>
+
+        <div class="comm-contacts-body-section">
+                <div class="comm-contacts-body comm-contacts story-lang primary">
+                    <div class="comm-contacts"><h3>Media Contacts</h3>
+<div class="comm-contact"><h4>Ministry of Energy, Mines and Petroleum Resources</h4>Media Relations<br />Energymedia@gov.bc.ca</div></div>
+                </div>
+
+        </div>
+
+
+
+                <div class="share-options">
+                    <div class="share-permalink">
+                        https://news.gov.bc.ca/34394
+                    </div>
+                </div>
+
+        <div class="clear"></div>
+    </div>
+    <div class="clear"></div>
+</div>
+
+
+
+            <div class="clear"></div>
+        </main>
+    </div>
+
+    
+    <div class="media-container">
+        <div class="story-parts">
+            <div class="related-articles">
+                <h3>Related Articles</h3>
+                        <div class="related-article">
+                            <h4><a href="https://news.gov.bc.ca/releases/2026EMPR0057-001149">Increasing electricity capacity to boost natural-gas growth in South Peace region</a></h4>
+                            <div class="item-date">November 27, 2026 9:45 AM</div>
+                        </div>
+                        <div class="related-article">
+                            <h4><a href="https://news.gov.bc.ca/releases/2026ECS0056-001118">Tilbury Phase 2 a major economic, clean-energy opportunity for B.C.</a></h4>
+                            <div class="item-date">September 21, 2026 5:11 PM</div>
+                        </div>
+                        <div class="related-article">
+                            <h4><a href="https://news.gov.bc.ca/releases/2026ECS0055-001114">Supporting industry to cut emissions, stay competitive</a></h4>
+                            <div class="item-date">September 21, 2026 3:45 PM</div>
+               
+A88
+         </div>
+            </div>
+
+                <div class="related-image">
+                    <img src="/Content/Images/Gov/default-og-meta-image-1.jpg" alt="BC Gov News" title="BC Gov News" />
+                </div>
+
+            <div class="connect-with-bc">
+                <h3>Connect with the Ministry</h3>
+                <h4><a href="https://www.flickr.com/photos/bcgovphotos/albums/72177720336949015/" target="_blank">Photos</a></h4>
+                <p>View the Ministry's latest photos on Flickr.</p>
+
+                <h4><a href="https://www.youtube.com/user/ProvinceofBC" target="_blank">Videos</a></h4>
+                <p>Watch the Ministry's latest videos on YouTube.</p>
+            </div>
+        </div>
+    </div>
+
+    
+    <div id="landAcknowledgement" class="container-fluid">
+        <div class="container-xl">
+            <p style="font-size:14px; font-weight:500; ">The B.C. Public Service acknowledges the territories of First Nations 
+            around B.C. and is grateful to carry out our work on these lands. We acknowledge the rights, interests, priorities, and concerns of 
+            all Indigenous Peoples - First Nations, Métis, and Inuit - respecting and acknowledging their distinct cultures, histories, rights, 
+            laws, and governments.</p>
+        </div>
+    </div>
+    <div id="footer" class="container-fluid" role="navigation">
+        <div class="top container-xl">
+            <div class="footer-bc">
+                <img id="BCGov-logo-footer" src="/Content/Images/Gov/BCID_H_rgb_pos_LH_crop.svg" alt="Government of B.C." class="granville-bridge-on">
+                <img id="BCGov-logo-footer-bridge" src="/Content/Images/Gov/BCID_H_rgb_pos_LH_crop_bridge.svg" alt="Government of B.C." class="granville-bridge-off">
+               
+                <p>We can help in over 220 languages and through other accessible options. &nbsp; 
+                    <a class="" href="https://www2.gov.bc.ca/gov/content/home/get-help-with-government-services">Call, email or text us</a>, or
+                    <a class="" href="https://www2.gov.bc.ca/gov/content/home/services-a-z">find a service centre</a>.
+                </p>
+            </div>
+            <div class="footer-connect">
+                <h4>Connect with Us</h4>
+                <ul class="" role="menu">
+                    <li role="menuitem"><a id="footerNewsletters" href="/subscribe">Subscribe</a></li>
+                    <li role="menuitem"><a id="footerRSSFeeds" href="/connect">Social and RSS</a></li>
+                </ul>
+            </div>
+            <div class="footer-more-info">
+                <h4>More Info</h4>
+                <ul class="pull-left" role="menu">
+   
+34A0
+                 <li role="menuitem"><a id="footerHome" href="https://gov.bc.ca">BC Gov</a></li>
+                    <li role="menuitem"><a id="footerDisclaimer" href="https://www2.gov.bc.ca/gov/admin/disclaimer.page">Disclaimer</a></li>
+                    <li role="menuitem"><a id="footerPrivacy" href="https://www2.gov.bc.ca/gov/content/home/privacy">Privacy</a></li>
+                    <li role="menuitem"><a id="footerAccessibility" href="https://www2.gov.bc.ca/gov/admin/accessibility.page">Accessibility</a></li>
+                    <li role="menuitem"><a id="footerCopyright" href="https://www2.gov.bc.ca/gov/admin/copyright.page">Copyright</a></li>
+                    <li role="menuitem"><a id="footerContact" href="/contact">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <hr />
+        </div>
+        <div class="container-xl bottom">
+            <div class="copyright">
+                © <!-- -->2026<!-- --> Government of British Columbia
+            </div>
+        </div>
+        
+    </div>
+    <!--
+        <div id="end-cap">
+            <ul>
+                <li class="connect-label">Connect</li>
+                <li><a aria-label="connect on facebook" href="/connect#facebook"><i class="fa-brands fa-square-facebook fa-lg" aria-hidden="true"></i></a></li>
+                <li><a aria-label="connect on x" href="/connect#x"><i class="fa-brands fa-square-x-twitter fa-lg" aria-hidden="true"></i></a></li>
+                <li><a aria-label="connect on flickr" href="/connect#flickr"><i class="fa-brands fa-flickr fa-lg" aria-hidden="true"></i></a></li>
+                <li><a aria-label="connect on youtube" href="/connect#youtube"><i class="fa-brands fa-youtube fa-lg" aria-hidden="true"></i></a></li>
+                <li><a aria-label="connect on weibo" href="/connect#weibo"><i class="fa-brands fa-weibo fa-lg" aria-hidden="true"></i></a></li>
+            </ul>
+            <a href="/connect" class="read-more view-all-media">View all Social Media</a>
+        </div>
+    -->
+    
+    <input id="hostingEnv" type="hidden" value=Production />
+
+
+    <script type="text/javascript">
+        window.allowFade = true;
+
+    $(function () {
+        $('.back-to-top').on('click', function () {
+            $('html, body').animate({
+                scrollTop: 0
+            });
+            return false;
+        });
+
+        $(window).on('load', function () {
+            var images = $('.ministry-listing .article .item-asset img, .story-page .primary-asset img');
+            images.each(function (i, image) {
+                var width = image.naturalWidth;
+                var height = image.naturalHeight;
+                if (height >= width) {
+                    $(image).addClass("tall-image");
+                }
+            });
+        });
+
+        $(".search-trigger").on('click', function (e) {
+            e.preventDefault();
+            //$('form:first').submit();
+            $(this).parent().parent().submit();
+        });
+
+            var collapsibleRegions = $(".collapsible-regions");
+
+            if (collapsibleRegions.length != 0) {
+                // Clone on the client instead of having the server to duplicate and send them
+                $('.home-features').append(collapsibleRegions.children().clone());
+                collapsibleRegions.find(".resource-links > h3").on('click', function () {
+                    var headerToggler = $(this);
+                    headerToggler.parent().find('ul,div').toggle();
+                    headerToggler.toggleClass('open');
+                });
+            }
+
+        $("#smd-search-container").on('show.bs.collapse', function() {
+            $(".d-md-block #search-md-button").find('i.fa').removeClass('fa-search').addClass('fa-times');
+            $(".d-md-none #search-md-button").find('i.fa').removeClass('fa-search').addClass('fa-times');
+            $(".d-md-block #search-md-button").addClass('active');
+            $(".d-md-none #search-md-button").addClass('active');
+        });
+
+        $("#smd-search-container").on('hidden.bs.collapse', function() {
+            $(".d-md-block #search-md-button").find('i.fa').removeClass('fa-times').addClass('fa-search');
+            $(".d-md-none #search-md-button").find('i.fa').removeClass('fa-times').addClass('fa-search');
+            $(".d-md-none #search-md-button").removeClass('active');
+            $(".d-md-block #search-md-button").removeClass('active');
+        });
+
+        $("#navbarSupportedContent").on({
+            'shown.bs.collapse': function() {
+                $("#nav-menu-sm").find('i.fa').removeClass('fa-bars').addClass('fa-times');
+                $('body').css('overflow-y', 'hidden');
+                $('#sm-nav-container').css('z-index', '100');
+                $("#nav-menu-sm").addClass("active");
+            },
+            'hidden.bs.collapse': function() {
+                $("#nav-menu-sm").find('i.fa').removeClass('fa-times').addClass('fa-bars');
+                $('#sm-menu').collapse('hide');
+                $('#sm-nav-container').css('z-index', '1');
+                $("#nav-menu-sm").removeClass("active");
+                $('body').css('overflow-y', 'scroll');
+            },
+        });
+        
+        $('#menu').on({
+            "show.bs.collapse": function (e) {
+                $("#icon-dropdown").find('i.fa').removeClass('fa-angle-down').addClass('fa-angle-up');
+                    $('body').css('overflow-y', 'hidden');
+                    $("#ministry-dropdown").addClass("active");
+            },
+            "hide.bs.collapse": function (e) {
+                $("#icon-dropdown").find('i.fa').removeClass('fa-angle-up').addClass('fa-angle-down');
+                //$("#menu").attr("aria-hidden","true");
+                $('body').css('overflow-y', 'scroll');
+                $("#ministry-dropdown").removeClass("active");
+            }
+        });
+
+        $('#sm-menu').on({
+            "show.bs.collapse": function (e) {
+                    e.stopPropagation();
+                $('#sm-nav-ul').css('min-height', '1600px');
+                
+            },
+            "shown.bs.collapse": function (e) {
+                e.stopPropagation();
+                $("#sm-icon-dropdown").find('i.fa').removeClass('fa-angle-down').addClass('fa-angle-up');
+                //$("#sm-menu").attr("aria-hidden", "false");
+                $("#navbarSupportedContent").find('#sm-news-dropdown').css("background-color", "#f2f2f2");
+                $('#sm-nav-container').css('overflow-y', 'scroll');
+                $(".ministry-dropdown").addClass('active');
+            },
+            "hide.bs.collapse": function (e) {
+                    e.stopPropagation();
+                $("#sm-icon-dropdown").find('i.fa').removeClass('fa-angle-up').addClass('fa-angle-down');
+                //$("#sm-menu").attr("aria-hidden","true");
+                $("#navbarSupportedContent").find('#sm-news-dropdown').css("background-color", "#FFF");
+                $('body').css('overflow-y', 'hidden');
+                $(".ministry-dropdown").removeClass('active');
+            },
+            "hidden.bs.collapse": function (e) {
+                e.stopPropagation();
+                $('#sm-nav-container').css('overflow-y', 'hidden');  
+            }
+        });
+
+
+        $('.menu').on('click', function (event) {
+            event.stopPropagation();
+        });
+        
+        $(".print-document").on('click', function (event) {
+            event.preventDefault();
+            window.print();
+        });
+
+            setTimeout(manualPolling, 60 * 1000);
+            setTimeout(manualGranvillePolling, 60 * 1000);
+    });
+
+    function manualPolling() {
+        $.ajax({ url: "/api/live/playlist" })
+        .done(function (result) {
+            if (result && result.length > 0 && result[0]) {
+                isLiveCallback(true, result);
+            } else {
+                isLiveCallback(false, null);
+            }
+        })
+        .fail(function (err) {
+            // console.log("error", err);
+        })
+        .always(function () {
+            // console.log("again...");
+            setTimeout(manualPolling, 60 * 1000);
+        });
+
+        }
+
+        function manualGranvillePolling() {
+            $.ajax({ url: "/api/live/granville" })
+                .done(function (result) {
+                    if (result) {
+                        isGranvilleLiveCallback(true);
+                    } else {
+                        isGranvilleLiveCallback(false);
+                    }
+                })
+                .fail(function (err) {
+                })
+                .always(function () {
+                    setTimeout(manualGranvillePolling, 60 * 1000);
+                });
+        }
+
+        function isLiveCallback(webcastingEnabled, links) {
+            var live_button = $('.live_button');
+
+            if (webcastingEnabled === true) {
+                live_button.removeClass("live_button_hide");
+                live_button.addClass("live_button_show");
+            }
+            else {
+                live_button.removeClass("live_button_show");
+                live_button.addClass("live_button_hide");
+            }
+
+            //if (typeof secondaryIsLiveCallback !== "undefined")
+            //  secondaryIsLiveCallback(webcastingEnabled, links);
+        };
+
+        function isGranvilleLiveCallback(isLive) {
+            var header = $("#main-nav");
+            var banner = $('#bridge-banner');
+            //var header = $('#main-nav');
+            var logo = $('#BCGov-logo');
+            var logo_granville = $('#BCGov-logo-bridge');
+            var granville_style_sheet = $('link[rel=stylesheet][href~="/Content/granville-bridge-theme.css"]');
+            const hostingEnv = document.getElementById('hostingEnv').value;
+
+            if (isLive) {
+                if ($("#site-banner").length){
+                    $("#site-banner").addClass("d-none");
+                }
+
+                if (!banner.length) {
+                    $('<div id="bridge-banner" class="info-black-banner" role="alert"><div class="content container-xl sm-g-0"><i class="fa fa-exclamation-circle" aria-hidden="true"></i> His Majesty King Charles III, King of Canada, has passed away at the age of 78.<a id="btnCloseBannerBridge"><i class="fa fa-xmark fa-lg" aria-hidden="true"></i></a></div></div>').insertBefore(header);
+                }
+
+                $('#BCGov-logo').removeClass("d-md-block");
+                $('#sm-BCGov-logo').removeClass("d-md-none");
+                $('#BCGov-logo').hide();
+                $('#sm-BCGov-logo').hide();
+
+                $("#BCGov-logo-bridge").show();
+                $("#BCGov-logo-bridge").addClass("d-none d-md-block");
+                $("#sm-BCGov-logo-bridge").show();
+                $("#sm-BCGov-logo-bridge").addClass("d-md-none");
+                
+                $("#BCGov-logo-footer").hide();
+                $("#BCGov-logo-footer-bridge").show();
+
+                if (!granville_style_sheet.length) {
+                    if (hostingEnv == "Staging" || hostingEnv == "Production") {
+                        $('head').append('<link rel="stylesheet" type="text/css" media="screen" asp-append-version="true" href="/Content/granville-bridge-theme.css">');
+                    } else {
+                        $('head').append('<link rel="stylesheet" type="text/css" media="screen" href="/Content/granville-bridge-theme.css">');
+                    }
+                }
+            } else {
+                if (banner.length) {
+                    banner.remove();
+                }
+                if ($("#site-banner").hasClass("d-none")){
+                    $("#site-banner").removeClass("d-none");
+                }
+                /* logo */
+                $("#BCGov-logo").show();
+                $("#BCGov-logo").addClass("d-none d-md-block");
+                $("#sm-BCGov-logo").show();
+                $("#sm-BCGov-logo").addClass("d-md-none");
+
+                $('#BCGov-logo-bridge').removeClass("d-md-block");
+                $('#sm-BCGov-logo-bridge').removeClass("d-md-none");
+                $('#BCGov-logo-bridge').hide();
+                $('#sm-BCGov-logo-bridge').hide();
+
+                $("#BCGov-logo-footer").show();
+                $("#BCGov-logo-footer-bridge").hide();
+
+                if (granville_style_sheet.length) {
+                    granville_style_sheet.remove();
+                }
+            }
+        };
+
+        $(document).ready(function () {
+            
+            $("#btnCloseBanner").click(function (e) {
+                e.preventDefault();
+                $("#banner").hide();
+                
+            });
+
+            $("#btnCloseBannerBridge").click(function (e) {
+                e.preventDefault();
+                $("#banner").hide();
+                
+            });
+
+            // Target the link by its new ID
+            $('#bannerToggleLink').on('click', function(event) {
+                // Prevent the default link navigation behavior
+                event.preventDefault();
+                $('#banner').toggle();
+            });
+
+            $('.banner-toggle-btn').on('click', function(event) {
+                // Prevent the default link navigation behavior
+                event.preventDefault();
+                $('#banner').toggle();
+            });
+
+        });
+    </script>
+
+    
+    <script type="text/javascript" src="/Scripts/media-assets.js"></script>
+    <script type="text/javascript">
+        $(function () {
+            $('.st
+35C3
+ory-copy .expand').on('click', function(event) {
+                $(this).parent().removeClass('collapsed').addClass('expanded');
+                event.preventDefault();
+            });
+
+            $('.story-copy .collapse').on('click', function (event) {
+                window.location.hash = "";
+                var target = $(this);
+                $(target).parent().removeClass('expanded').addClass('collapsed');
+                $(target).parent().find('.story-expander').animate({scrollTop : 0});
+                $('html, body').animate({
+                    scrollTop: $(".story-copy:visible").position.top - 40
+                });
+                event.preventDefault();
+            });
+
+            function openAssetsExpander(element) {
+                if (element) {
+                    // if we clicked a "show assets" or "show translations" button, open the closest div, since they
+                    // both have an id of "assets" for styling and backwards compatibility reasons
+                    element.closest('#assets').removeClass('collapsed').addClass('expanded');
+                    return;
+                }
+                $("#assets").removeClass('collapsed').addClass('expanded');
+            }
+
+            $('.assets .expand').on('click', function (event) {
+                var el = $(this);
+                openAssetsExpander(el);
+                event.preventDefault();
+            });
+
+            $('.learn-more .expand').on('click', function(event) {
+                $(this).parent().removeClass('collapsed').addClass('expanded');
+                event.preventDefault();
+            });
+
+            $('.learn-more .collapse').on('click', function(event) {
+                $(this).parent().removeClass('expanded').addClass('collapsed');
+                $('html, body').animate({
+                    scrollTop: $(".learn-more").position.top - 40
+                });
+                event.preventDefault();
+            });
+
+            function toggleBackgrounder(trigger) {
+                var isOpen = trigger.hasClass('active');
+                trigger.parent().find('.backgrounder-content').toggle();
+
+                if (isOpen) {
+                    trigger.removeClass('active');
+                } else {
+                    trigger.addClass('active');
+                }
+            }
+
+            $('.background-control').on('click', function(event) {
+                var trigger = $(this);
+                toggleBackgrounder(trigger);
+                event.preventDefault();
+            });
+
+            $('.bottom-background-control').on('click', function(event) {
+                var trigger = $(this).parent().parent().find('.background-control');
+                toggleBackgrounder(trigger);
+                event.preventDefault();
+            });
+
+            function changeLanguage(element) {
+                var selectLanguage = element.data('story-selection');
+                $('.story-lang').hide();
+                $('.story-lang.' + selectLanguage).fadeIn('fast');
+                $('.language-selector a').removeClass('active');
+                element.addClass('active');
+                checkForShortStories();
+            }
+
+            if ($(".language-selector").length > 0) {
+                changeLanguage($(".language-selector a[data-story-selection='primary']"));
+            }
+
+            $('.language-selector a').on('click', function(event) {
+                changeLanguage($(this));
+                event.preventDefault();
+            });
+
+            $('.search-panel-trigger').on('click', function() {
+                var container = $(this).parent();
+                var isActive = container.hasClass('active');
+                var panel = $(".search-stories");
+                container.find('i').toggleClass('fa-search')
+                if (isActive) {
+                    container.removeClass('active');
+
+                    panel.slideUp('fast');
+                } else {
+                    container.addClass('active');
+                    //container.find('i').toggleClass('fa-times')
+                    panel.slideDown('fast');
+                }
+                return false;
+            });
+
+            function toggleMenu() {
+                var container = $('.more-ministry-trigger').parent();
+                var isActive = container.hasClass('active');
+                var panel = $(".search-more-ministry");
+                if (isActive) {
+                    container.removeClass('active');
+                    panel.slideUp('fast');
+                } else {
+                    container.addClass('active');
+                    panel.slideDown('fast');
+                }
+            }
+
+            function closeMenu() {
+                var container = $('.more-ministry-trigger').parent();
+                var isActive = container.hasClass('active');
+                if (!isActive)
+                    return;
+                var panel = $(".search-more-ministry");
+                container.removeClass('active');
+                panel.slideUp('fast');
+            }
+
+            $(".search-more-ministry").on('click', function(e) {
+                event.stopPropagation();
+                window.menuCloseTimeout = setTimeout(function () {
+                    closeMenu();
+                }, window.menuCloseDelay);
+            });
+
+            $('html').on('click', function () {
+                closeMenu();
+            });
+
+            $('.more-ministry-trigger, .close-menu').on('click', function (event) {
+                event.stopPropagation();
+                toggleMenu();
+                return false;
+            });
+
+            function hideMoreMinistryPanel() {
+                $('.more-ministry-trigger').parent().removeClass('active');
+                $(".search-more-ministry").hide();
+            }
+
+            function toggleStoryNavigator() {
+                var nav = $("#nav-container:visible");
+                if (nav.length === 0)
+                    nav = $("#header");
+                var bodyScroll = $(window).scrollTop();
+                var triggerPositon = nav.height() + nav.position.top + 20;
+                var navigator = $(".story-navigator");
+                var showNavigator = bodyScroll > triggerPositon;
+
+                //hideMoreMinistryPanel();
+
+                if (showNavigator) {
+                    navigator.show();
+                } else {
+                    navigator.hide();
+                }
+            }
+
+            function checkForShortStories() {
+                $('.story-copy .story-expander').each(function () {
+                    var totalHeightOfStoryCopy = 0;
+                    $(this).find(':not(.article-fade)').each(function () {
+                        totalHeightOfStoryCopy += $(this).height();
+                    });
+
+                    var expandStoryLink = $(this).parent().find('.expand');
+                    var articleFadeDiv = $(this).parent().find('.article-fade');
+                    $(expandStoryLink).removeClass('no-need-to-expand');
+                    $(articleFadeDiv).removeClass('no-need-to-fade');
+                    $(this).css("height", "");
+
+                    if (totalHeightOfStoryCopy < 240) {
+                        $(expandStoryLink).addClass('no-need-to-expand');
+                        $(articleFadeDiv).addClass('no-need-to-fade');
+                        $(this).height(totalHeightOfStoryCopy+20);
+                    }
+                });
+            }
+
+            $(window).on('resize', function() {
+                hideMoreMinistryPanel();
+            });
+
+            $(window).on('scroll', function() {
+                toggleStoryNavigator();
+            });
+            toggleStoryNavigator();
+            checkForShortStories();
+
+            $('a.share-twitter').on('click', function (event) {
+                var top = event.pageY;
+                var left = event.pageX;
+                var url = "https://twitter.com/intent/tweet?url=https://news.gov.bc.ca/releases/2026EMPR0059-001179";
+
+                window.open(url, "Share on X", "top=" + top + ",left=" + left + ",width=500,height=300,scrollbars=1,toolbar=0,resizable=0");
+                event.preventDefault();
+            });
+
+            $('a.share-facebook').on('click', function (event) {
+                var top = event.pageY;
+                var left = event.pageX;
+                var url = "https://www.facebook.com/sharer/sharer.php?u=https://news.gov.bc.ca/releases/2026EMPR0059-001179";
+
+                window.open(url, "Share on Facebook", "top=" + top + ",left=" + left + ",width=500,height=300,scrollbars=1,toolbar=0,resizable=1");
+                event.preventDefault();
+            });
+
+            $('a.share-instagram').on('click', function (event) {
+                var top = event.pageY;
+                var left = event.pageX;
+                // Link to the official Instagram profile instead
+                var url = "https://www.instagram.com/governmentofbc/";
+
+                window.open(url, "Share on Instagram", "top=" + top + ",left=" + left + ",width=500,height=300,scrollbars=1,toolbar=0,resizable=1");
+                event.preventDefault();
+            });
+
+            $('a.share-threads').on('click', function (event) {
+                var top = event.pageY;
+                var left = event.pageX;
+                var url = "https://threads.net/intent/post?text=https://news.gov.bc.ca/releases/2026EMPR0059-001179";
+
+                window.open(url, "Share on Threads", "top=" + top + ",left=" + left + ",width=500,height=300,scrollbars=1,toolbar=0,resizable=1");
+                event.preventDefault();
+            });
+
+            $('a.share-bluesky').on('click', function (event) {
+                var top = event.pageY;
+                var left = event.pageX;
+                var url = "https://bsky.app/intent/compose?text=" + encodeURIComponent("https://news.gov.bc.ca/releases/2026EMPR0059-001179");
+
+                window.open(url, "Share on Bluesky", "top=" + top + ",left=" + left + ",width=500,height=300,scrollbars=1,toolbar=0,resizable=1");
+                event.preventDefault();
+            });
+
+            $(".assets-link").on('click', function (e) {
+                e.preventDefault();
+                openAssetsExpander();
+                $('html, body').animate({
+                    scrollTop: $("#assets").first().position.top - 40
+                });
+            });
+
+            function expandByHash() {
+                var hash = window.location.hash;
+                if (hash == "#read-more") {
+                    $('.story-copy .expand').click();
+                } else if (hash.indexOf('#') === 0 && hash.length > 1 && hash != "#assets" && hash != "#translations") {
+                    $('.story-copy .expand').parent().removeClass('collapsed').addClass('expanded');
+                    if ($(hash).length <= 0) {
+                        return;
+                    }
+                    $('html, body').animate({
+                        scrollTop: $(hash).offset().top - 60
+                    });
+                } else if (hash != '' && hash != '#') {
+                    if (hash === '#assets') {
+                        $(hash + " a.expand").first().click();
+                        return;
+                    }
+                    $('a:contains("SHOW TRANSLATIONS")').click();
+                }
+            }
+
+            $(window).bind('hashchange', function (e) {
+                e.preventDefault();
+                expandByHash();
+            });
+
+            //Called on load
+            expandByHash();
+            $('.story-copy .story-expander a[href^="#"][href!="#"]').on('click', function (event) {
+                var currentHash = window.location.hash;
+                var hash = $(this).attr("href");
+                if ($(hash).length <= 0) {
+                    event.preventDefault();
+                    return;
+                }
+                window.location.hash = hash;
+                if (currentHash == hash) {
+                    expandByHash();
+                }
+            });
+
+            $('.backgrounder-content a[href^="#"][href!="#"]').on('click', function (event) {
+                var currentHash = window.location.hash;
+                var hash = $(this).attr("href");
+                if ($(hash).length <= 0) {
+                    event.preventDefault();
+                    return;
+                }
+                window.location.hash = hash;
+                if (currentHash == hash) {
+                    expandByHash();
+                }
+            });
+
+
+            $(".search-trigger").on('click', function () {
+                $(this).parents('form:first').submit();
+            });
+
+            $(window).resize(function () {
+                checkForShortStories();
+            });
+
+            $(document).ready(function () {
+                initializeEmbeddedMediaPlaceholders("https://media.news.gov.bc.ca/embed/");
+                $(document).on("click", ".asset .placeholder-container .overlay-container .outer .inner .play-button", function () {
+                    playMedia(this, false);
+                });
+                $(document).on("click", ".asset .placeholder-container .overlay-container .outer .inner .play-instructions .save-preference", function () {
+                    playMedia(this, true);
+                });
+                $(document).on("click", ".asset .placeholder-container .overlay-container .outer .inner .play-instructions .play-close a", function () {
+                    closeInstructions(this);
+                });
+                $(window).resize(function () {
+                    resizeEmbeddedMediaAssets();
+                });
+            });
+        });
+
+
+    </script>
+
+    <!--googleon: all-->
+</body>
+</html>
+
+0
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:9fff6807-0b74-4a2e-ad81-806634ccbd6c>
+WARC-Warcinfo-ID: <urn:uuid:49db1fc1-92d7-4cc7-9a20-2f3c0e2809a1>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-12T13:52:55Z
+WARC-Block-Digest: sha1:4TTFQAW6DTKB7I4TYNYYVCEB732CLKVF
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:49db1fc1-92d7-4cc7-9a20-2f3c0e2809a1>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:d18cc8e1-12f1-4296-a911-8b3e6f6a7064>
+WARC-Warcinfo-ID: <urn:uuid:49db1fc1-92d7-4cc7-9a20-2f3c0e2809a1>
+WARC-Concurrent-To: <urn:uuid:9fff6807-0b74-4a2e-ad81-806634ccbd6c>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-12T13:52:55Z
+WARC-Block-Digest: sha1:6IQMF6R7L4O2ZCY542WHNLHWXDVGEHOV
+Content-Type: text/plain
+Content-Length: 249
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://news.gov.bc.ca/releases/2026EMPR0059-001179" 
+
+
