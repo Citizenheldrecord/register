@@ -257,3 +257,5 @@ Last checked: 2026-12-12, 09:17 CST. rows 605; FAILED 57 (as counted on the page
 Last checked: 2026-12-12, 09:39 CST. rows 605; FAILED 57 (as counted on the page; a recorded baseline is not FAILED)
 Last checked: 2026-12-12, 17:34 CST. rows 607; FAILED 57 (as counted on the page; a recorded baseline is not FAILED)
 Last checked: 2026-12-12, 18:21 CST. rows 607; FAILED 57 (as counted on the page; a recorded baseline is not FAILED)
+Last checked: 2026-12-12, 21:12 CST. rows 607 live; nothing changed since REGISTER-UPLOAD-2026-12-12f-links-india-cepa.
+Last checked: 2026-12-13, 06:41 CST. rows 607; FAILED 57 (as counted on the page; a recorded baseline is not FAILED)
