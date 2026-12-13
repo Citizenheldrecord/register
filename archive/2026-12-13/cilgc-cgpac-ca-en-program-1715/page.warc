@@ -1,0 +1,807 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-13T23:15:12Z
+WARC-Record-ID: <urn:uuid:d8b581bb-3c7d-4dfc-94b4-1216645b342c>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:A7B74KP4AECOVWN4AWPODR2SLEOFW6O4
+Content-Length: 411
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://cilgc-cgpac.ca/en/program" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://cilgc-cgpac.ca/en/program>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-13T23:15:12Z
+WARC-Record-ID: <urn:uuid:bca5e478-8e7e-4168-ad87-807b0a2cc6b2>
+WARC-IP-Address: 198.18.128.30
+WARC-Warcinfo-ID: <urn:uuid:d8b581bb-3c7d-4dfc-94b4-1216645b342c>
+WARC-Block-Digest: sha1:OS7SLAPRSWGHV2QUYNJADXNWUX634NMQ
+Content-Length: 201
+
+GET /en/program HTTP/1.1
+Host: cilgc-cgpac.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:d74f9c99-788a-4247-bd73-9a499e4b9ef3>
+WARC-Warcinfo-ID: <urn:uuid:d8b581bb-3c7d-4dfc-94b4-1216645b342c>
+WARC-Concurrent-To: <urn:uuid:bca5e478-8e7e-4168-ad87-807b0a2cc6b2>
+WARC-Target-URI: <https://cilgc-cgpac.ca/en/program>
+WARC-Date: 2026-12-13T23:15:12Z
+WARC-IP-Address: 198.18.128.30
+WARC-Block-Digest: sha1:R4AKDAGMOMSATMESHHL7Z7QRP7XATUK5
+WARC-Payload-Digest: sha1:SZTJXVFLEX2N2RJQVEY7WVK735QMFUYH
+Content-Type: application/http;msgtype=response
+Content-Length: 74673
+
+HTTP/1.1 200 OK
+Connection: Keep-Alive
+Keep-Alive: timeout=5, max=100
+X-Powered-By: PHP/8.4.28
+Content-Type: text/html; charset=UTF-8
+Link: <https://cilgc-cgpac.ca/wp-json/>; rel="https://api.w.org/"
+Link: <https://cilgc-cgpac.ca/wp-json/wp/v2/pages/139>; rel="alternate"; title="JSON"; type="application/json"
+Link: <https://cilgc-cgpac.ca/?p=139>; rel=shortlink
+Transfer-Encoding: chunked
+Date: Sun, 13 Dec 2026 23:15:12 GMT
+Server: LiteSpeed
+alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000
+
+10000
+<!DOCTYPE html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name='robots' content='index, follow, max-image-preview:large' />
+
+	<title>Indigenous Loan Guarantee Program | Canada Indigenous Loan Guarantee Corporation (CILGC)</title>
+	<link rel="canonical" href="https://cilgc-cgpac.ca/en/program" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Indigenous Loan Guarantee Program | Canada Indigenous Loan Guarantee Corporation (CILGC)" />
+	<meta property="og:description" content="Application Process If you are interested in applying for a loan guarantee through the Indigenous Loan Guarantee Program (ILGP), please first review the Applicant Guide to understand program requirements and documentation. Applicants are strongly encouraged to contact our team to discuss their specific investment opportunity in advance of submitting a formal application, further details on [&hellip;]" />
+	<meta property="og:url" content="https://cilgc-cgpac.ca/en/program" />
+	<meta property="og:site_name" content="Canada Indigenous Loan Guarantee Corporation (CILGC)" />
+	<meta property="article:modified_time" content="2026-11-17T14:55:40+00:00" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:label1" content="Est. reading time" />
+	<meta name="twitter:data1" content="1 minute" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/cilgc-cgpac.ca\/en\/program","url":"https:\/\/cilgc-cgpac.ca\/en\/program","name":"Indigenous Loan Guarantee Program | Canada Indigenous Loan Guarantee Corporation (CILGC)","isPartOf":{"@id":"https:\/\/cilgc-cgpac.ca\/#website"},"datePublished":"2024-10-26T15:32:33+00:00","dateModified":"2026-11-17T14:55:40+00:00","breadcrumb":{"@id":"https:\/\/cilgc-cgpac.ca\/en\/program#breadcrumb"},"inLanguage":"en","potentialAction":[{"@type":"ReadAction","target":["https:\/\/cilgc-cgpac.ca\/en\/program"]}]},{"@type":"BreadcrumbList","@id":"https:\/\/cilgc-cgpac.ca\/en\/program#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/cilgc-cgpac.ca\/"},{"@type":"ListItem","position":2,"name":"Home (EN)","item":"https:\/\/cilgc-cgpac.ca\/en"},{"@type":"ListItem","position":3,"name":"Indigenous Loan Guarantee Program"}]},{"@type":"WebSite","@id":"https:\/\/cilgc-cgpac.ca\/#website","url":"https:\/\/cilgc-cgpac.ca\/","name":"Canada Indigenous Loan Guarantee Corporation (CILGC)","description":"","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/cilgc-cgpac.ca\/search\/{search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en"}]}</script>
+
+
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel="stylesheet" href="/wp-content/plugins/contact-form-7/includes/css/styles.css"><link rel="stylesheet" href="/wp-content/themes/default/build/assets/public-j07Ujmur.css"><link rel="stylesheet" href="/wp-content/themes/default/assets/css/overrides.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans%3Aital%2Cwght%400%2C300..800%3B1%2C300..800&amp;display=swap"><link rel="stylesheet" href="/wp-includes/blocks/heading/style.min.css"><link rel="stylesheet" href="/wp-includes/blocks/paragraph/style.min.css"><meta name="generator" content="Site Kit by Google 1.188.0" /><!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LB7DZEEBR3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LB7DZEEBR3');
+</script><!-- Stream WordPress user activity plugin v4.4.0 -->
+<style id="wp-custom-css">
+.wp-block-columns.pt-32.px-10.is-layout-flex.wp-container-core-columns-is-layout-9d6595d7.wp-block-columns-is-layout-flex {
+	padding-left: 0;
+	padding-right: 0;
+}
+
+/* This code is added to fix the styling of the header menu */
+@media screen and (max-width: 1170px) {
+	.header-wrap {
+		padding-bottom: 0 !important;
+	}
+}
+.header-nav {
+	display: none;
+}
+.mobile-header-nav {
+	width: 100%;
+	padding: 20px 0;
+	margin-top: 20px;
+	background-color: #801324;
+}
+.mobile-header-nav ul {
+	justify-content: center;
+}
+.mobile-header-nav ul li a {
+	color: white !important;
+}
+
+@media screen and (max-width: 420px) {
+	.mobile-header-nav ul li a {
+		font-size: 9.5px;
+	}
+}
+@media screen and (min-width: 420px) and (max-width: 580px) {
+	.mobile-header-nav ul li a {
+		font-size: 11.5px;
+	}
+}
+.desktop-header-nav {
+	display: none;
+	padding: 0 30px;
+	margin-top: 8px;
+}
+
+@media screen and (min-width: 1300px) {
+	.mobile-header-nav {
+		display: none;
+	}
+	.desktop-header-nav {
+		display: block;
+	}
+}
+
+
+main #news, main #nouvelle-et-projets {
+	padding-bottom: 6rem;
+}
+main #publications {
+	padding-top: 0;
+}
+/* *************************** */
+.self-assessment #self-assessment-form div.pt-36.pb-32 {
+	padding: 20px 0 0;
+	max-height: 157px;
+}
+.self-assessment #self-assessment-form a.mt-12 {
+	display: none;
+}
+.page-id-783 #self-assessment-form div.pt-36.pb-32 {
+	padding: 20px 0 0;
+	max-height: 157px;
+}
+.page-id-783 #self-assessment-form a.mt-12 {
+	display: none;
+}
+
+</style>
+
+            <link rel="alternate" hreflang="fr" href="https://cilgc-cgpac.ca/fr/programme">
+    
+    <link rel="icon" type="image/png" href="https://cilgc-cgpac.ca/wp-content/themes/default/favicon-96x96.png" sizes="32x32">
+    <link rel="icon" type="image/svg+xml" href="https://cilgc-cgpac.ca/wp-content/themes/default/favicon.svg" sizes="any">
+    <link rel="shortcut icon" href="https://cilgc-cgpac.ca/wp-content/themes/default/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://cilgc-cgpac.ca/wp-content/themes/default/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="Canada Indigenous Loan Guarantee Corporation" />
+    <link rel="manifest" href="https://cilgc-cgpac.ca/wp-content/themes/default/site.webmanifest">
+    <link rel="stylesheet" href="https://cilgc-cgpac.ca/wp-content/themes/default/css/general.css">
+
+<style id="wp-block-button-inline-css">
+.wp-block-button__link{align-content:center;box-sizing:border-box;cursor:pointer;display:inline-block;height:100%;text-align:center;word-break:break-word}.wp-block-button__link.aligncenter{text-align:center}.wp-block-button__link.alignright{text-align:right}:where(.wp-block-button__link){border-radius:9999px;box-shadow:none;padding:calc(.667em + 2px) calc(1.333em + 2px);text-decoration:none}.wp-block-button[style*=text-decoration] .wp-block-button__link{text-decoration:inherit}.wp-block-buttons>.wp-block-button.has-custom-width{max-width:none}.wp-block-buttons>.wp-block-button.has-custom-width .wp-block-button__link{width:100%}.wp-block-buttons>.wp-block-button.has-custom-font-size .wp-block-button__link{font-size:inherit}.wp-block-buttons>.wp-block-button[class*=wp-block-button__width]{width:calc(var(--wp--block-button--width)*1% - var(--wp--style--block-gap, .5em)*(1 - var(--wp--block-button--width)/100))}.wp-block-buttons>.wp-block-button.wp-block-button__width-25{width:calc(25% - var(--wp--style--block-gap, .5em)*.75)}.wp-block-buttons>.wp-block-button.wp-block-button__width-50{width:calc(50% - var(--wp--style--block-gap, .5em)*.5)}.wp-block-buttons>.wp-block-button.wp-block-button__width-75{width:calc(75% - var(--wp--style--block-gap, .5em)*.25)}.wp-block-buttons>.wp-block-button.wp-block-button__width-100{flex-basis:100%;width:100%}.wp-block-buttons.is-vertical>.wp-block-button[class*=wp-block-button__width]{width:calc(var(--wp--block-button--width)*1%)}.wp-block-buttons.is-vertical>.wp-block-button.wp-block-button__width-25{width:25%}.wp-block-buttons.is-vertical>.wp-block-button.wp-block-button__width-50{width:50%}.wp-block-buttons.is-vertical>.wp-block-button.wp-block-button__width-75{width:75%}.wp-block-button.is-style-squared,.wp-block-button__link.wp-block-button.is-style-squared{border-radius:0}.wp-block-button.no-border-radius,.wp-block-button__link.no-border-radius{border-radius:0!important}:root :where(.wp-block-button .wp-block-button__link.is-style-outline),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link){border:2px solid;padding:.667em 1.333em}:root :where(.wp-block-button .wp-block-button__link.is-style-outline:not(.has-text-color)),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link:not(.has-text-color)){color:currentColor}:root :where(.wp-block-button .wp-block-button__link.is-style-outline:not(.has-background)),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link:not(.has-background)){background-color:transparent;background-image:none}
+/*# sourceURL=https://cilgc-cgpac.ca/wp-includes/blocks/button/style.min.css */
+</style>
+<style id="wp-block-buttons-inline-css">
+.wp-block-buttons{box-sizing:border-box}.wp-block-buttons.is-vertical{flex-direction:column}.wp-block-buttons.is-vertical>.wp-block-button:last-child{margin-bottom:0}.wp-block-buttons>.wp-block-button{display:inline-block;margin:0}.wp-block-buttons.is-content-justification-left{justify-content:flex-start}.wp-block-buttons.is-content-justification-left.is-vertical{align-items:flex-start}.wp-block-buttons.is-content-justification-center{justify-content:center}.wp-block-buttons.is-content-justification-center.is-vertical{align-items:center}.wp-block-buttons.is-content-justification-right{justify-content:flex-end}.wp-block-buttons.is-content-justification-right.is-vertical{align-items:flex-end}.wp-block-buttons.is-content-justification-space-between{justify-content:space-between}.wp-block-buttons.aligncenter{text-align:center}.wp-block-buttons:not(.is-content-justification-space-between,.is-content-justification-right,.is-content-justification-left,.is-content-justification-center) .wp-block-button.aligncenter{margin-left:auto;margin-right:auto;width:100%}.wp-block-buttons[style*=text-decoration] .wp-block-button,.wp-block-buttons[style*=text-decoration] .wp-block-button__link{text-decoration:inherit}.wp-block-buttons.has-custom-font-size .wp-block-button__link{font-size:inherit}.wp-block-buttons .wp-block-button__link{width:100%}.wp-block-button.aligncenter{text-align:center}
+/*# sourceURL=https://cilgc-cgpac.ca/wp-includes/blocks/buttons/style.min.css */
+</style>
+<style id="wp-block-columns-inline-css">
+.wp-block-columns{box-sizing:border-box;display:flex;flex-wrap:wrap!important}@media (min-width:782px){.wp-block-columns{flex-wrap:nowrap!important}}.wp-block-columns{align-items:normal!important}.wp-block-columns.are-vertically-aligned-top{align-items:flex-start}.wp-block-columns.are-vertically-aligned-center{align-items:center}.wp-block-columns.are-vertically-aligned-bottom{align-items:flex-end}@media (max-width:781px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:100%!important}}@media (min-width:782px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column[style*=flex-basis]{flex-grow:0}}.wp-block-columns.is-not-stacked-on-mobile{flex-wrap:nowrap!important}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column[style*=flex-basis]{flex-grow:0}:where(.wp-block-columns){margin-bottom:1.75em}:where(.wp-block-columns.has-background){padding:1.25em 2.375em}.wp-block-column{flex-grow:1;min-width:0;overflow-wrap:break-word;word-break:break-word}.wp-block-column.is-vertically-aligned-top{align-self:flex-start}.wp-block-column.is-vertically-aligned-center{align-self:center}.wp-block-column.is-vertically-aligned-bottom{align-self:flex-end}.wp-block-column.is-vertically-aligned-stretch{align-self:stretch}.wp-block-column.is-vertically-aligned-bottom,.wp-block-column.is-vertically-aligned-center,.wp-block-column.is-vertically-aligned-top{width:100%}
+/*# sourceURL=https://cilgc-cgpac.ca/wp-includes/blocks/columns/style.min.css */
+</style>
+<style id="core-block-supports-inline-css">
+.wp-container-core-buttons-is-layout-fe48e5de{justify-content:center;}.wp-container-core-columns-is-layout-8f761849{flex-wrap:nowrap;}
+/*# sourceURL=core-block-supports-inline-css */
+</style>
+
+</head>
+
+<body class="wp-singular page page-id-139 page-child parent-pageid-7 wp-embed-responsive wp-theme-default lang-en program">
+
+    <header class="header-wrap">
+        <div class="header-wrap_inside">
+            <div class="header-logo_wrap">
+                <a href="https://cilgc-cgpac.ca/en">
+                                            <img src="https://cilgc-cgpac.ca/wp-content/themes/default/images/logo-full.svg"
+                             width="288"
+                             height="59"
+                             alt="Canada Indigenous Loan Guarantee Corporation">
+                                    </a>
+                <span class="flex gap-x-3 mt-2">
+
+                    
+                                            <a href="https://cilgc-cgpac.ca/en/program" class="en-fr-active">EN</a>
+                        <a href="https://cilgc-cgpac.ca/fr/programme">FR</a>
+                                    </span>
+            </div>
+
+            <nav class="header-nav"><ul id="menu-en-main" class="header-menu"><li id="menu-item-947" class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor current-custom-parent menu-item-947 header-nav_item"><a href="https://cilgc-cgpac.ca/en">Home</a></li>
+<li id="menu-item-1737" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1737 header-nav_item"><a href="https://cilgc-cgpac.ca/en/about">About</a>
+<ul class="sub-menu header-submenu">
+	<li id="menu-item-798" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-798"><a href="/en/about#introduction">Introduction</a></li>
+	<li id="menu-item-799" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-799"><a href="/en/about#objectives">Objectives</a></li>
+	<li id="menu-item-800" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-800"><a href="/en/about#team">Team</a></li>
+	<li id="menu-item-1800" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1800"><a href="/en/about#careers">Careers</a></li>
+</ul>
+</li>
+<li id="menu-item-861" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-139 current_page_item current-menu-ancestor current-menu-parent current_page_parent current_page_ancestor menu-item-has-children menu-item-861 header-nav_item"><a href="https://cilgc-cgpac.ca/en/program" aria-current="page">Program</a>
+<ul class="sub-menu header-submenu">
+	<li id="menu-item-802" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-802"><a href="/en/program#principles" aria-current="page">Key Principles</a></li>
+	<li id="menu-item-803" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-803"><a href="/en/program#eligibility" aria-current="page">Eligibility</a></li>
+	<li id="menu-item-804" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-804"><a href="/en/program#application" aria-current="page">Application Process</a></li>
+	<li id="menu-item-805" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-805"><a href="/en/program#resources" aria-current="page">Resources</a></li>
+	<li id="menu-item-806" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-806"><a href="/en/program#faq" aria-current="page">FAQ</a></li>
+</ul>
+</li>
+<li id="menu-item-2710" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2710 header-nav_item"><a href="#">Publications</a>
+<ul class="sub-menu header-submenu">
+	<li id="menu-item-2764" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2764"><a href="https://cilgc-cgpac.ca/en/access-to-information-and-privacy">Access to Information and Privacy</a></li>
+	<li id="menu-item-2767" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2767"><a href="https://cilgc-cgpac.ca/annual-reports">Annual Reports</a></li>
+	<li id="menu-item-2711" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2711"><a href="https://cilgc-cgpac.ca/en/summaries-of-corporate-plans-en">Corporate Plan Summary</a></li>
+	<li id="menu-item-2712" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2712"><a href="https://cilgc-cgpac.ca/en/interim-reports-en">Interim Reports</a></li>
+	<li id="menu-item-2774" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2774"><a href="https://cilgc-cgpac.ca/en/travel-and-hospitality-disclosures">Travel and Hospitality Disclosures​</a></li>
+</ul>
+</li>
+<li id="menu-item-2606" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2606 header-nav_item"><a href="https://cilgc-cgpac.ca/en/news-and-publications">News</a></li>
+<li id="menu-item-862" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-862 header-nav_item"><a href="https://cilgc-cgpac.ca/en/contact">Contact</a></li>
+</ul></nav><nav class="desktop-header-nav"><ul id="menu-en-main-1" class="header-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor current-custom-parent menu-item-947 header-nav_item"><a href="https://cilgc-cgpac.ca/en">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1737 header-nav_item"><a href="https://cilgc-cgpac.ca/en/about">About</a>
+<ul class="sub-menu header-submenu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-798"><a href="/en/about#introduction">Introduction</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-799"><a href="/en/about#objectives">Objectives</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-800"><a href="/en/about#team">Team</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1800"><a href="/en/about#careers">Careers</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-139 current_page_item current-menu-ancestor current-menu-parent current_page_parent current_page_ancestor menu-item-has-children menu-item-861 header-nav_item"><a href="https://cilgc-cgpac.ca/en/program" aria-current="page">Program</a>
+<ul class="sub-menu header-submenu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-802"><a href="/en/program#principles" aria-current="page">Key Principles</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-803"><a href="/en/program#eligibility" aria-current="page">Eligibility</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-804"><a href="/en/program#application" aria-current="page">Application Process</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-805"><a href="/en/program#resources" aria-current="page">Resources</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-806"><a href="/en/program#faq" aria-current="page">FAQ</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2710 header-nav_item"><a href="#">Publications</a>
+<ul class="sub-menu header-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2764"><a href="https://cilgc-cgpac.ca/en/access-to-information-and-privacy">Access to Information and Privacy</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2767"><a href="https://cilgc-cgpac.ca/annual-reports">Annual Reports</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2711"><a href="https://cilgc-cgpac.ca/en/summaries-of-corporate-plans-en">Corporate Plan Summary</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2712"><a href="https://cilgc-cgpac.ca/en/interim-reports-en">Interim Reports</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2774"><a href="https://cilgc-cgpac.ca/en/travel-and-hospitality-disclosures">Travel and Hospitality Disclosures​</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2606 header-nav_item"><a href="https://cilgc-cgpac.ca/en/news-and-publications">News</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-862 header-nav_item"><a href="https://cilgc-cgpac.ca/en/contact">Contact</a></li>
+</ul></nav>        </div>
+        
+        <nav class="mobile-header-nav"><ul id="menu-en-main-2" class="header-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor current-custom-parent menu-item-947 header-nav_item"><a href="https://cilgc-cgpac.ca/en">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1737 header-nav_item"><a href="https://cilgc-cgpac.ca/en/about">About</a>
+<ul class="sub-menu header-submenu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-798"><a href="/en/about#introduction">Introduction</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-799"><a href="/en/about#objectives">Objectives</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-800"><a href="/en/about#team">Team</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1800"><a href="/en/about#careers">Careers</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-139 current_page_item current-menu-ancestor current-menu-parent current_page_parent current_page_ancestor menu-item-has-children menu-item-861 header-nav_item"><a href="https://cilgc-cgpac.ca/en/program" aria-current="page">Program</a>
+<ul class="sub-menu header-submenu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-802"><a href="/en/program#principles" aria-current="page">Key Principles</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-803"><a href="/en/program#eligibility" aria-current="page">Eligibility</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-804"><a href="/en/program#application" aria-current="page">Application Process</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-805"><a href="/en/program#resources" aria-current="page">Resources</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-806"><a href="/en/program#faq" aria-current="page">FAQ</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2710 header-nav_item"><a href="#">Publications</a>
+<ul class="sub-menu header-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2764"><a href="https://cilgc-cgpac.ca/en/access-to-information-and-privacy">Access to Information and Privacy</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2767"><a href="https://cilgc-cgpac.ca/annual-reports">Annual Reports</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2711"><a href="https://cilgc-cgpac.ca/en/summaries-of-corporate-plans-en">Corporate Plan Summary</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2712"><a href="https://cilgc-cgpac.ca/en/interim-reports-en">Interim Reports</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2774"><a href="https://cilgc-cgpac.ca/en/travel-and-hospitality-disclosures">Travel and Hospitality Disclosures​</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2606 header-nav_item"><a href="https://cilgc-cgpac.ca/en/news-and-publications">News</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-862 header-nav_item"><a href="https://cilgc-cgpac.ca/en/contact">Contact</a></li>
+</ul></nav>    </header>
+
+<main class="flow-root sssss">
+    <section class="herobar-wrap" style="background-image: linear-gradient(rgba(0,0,0,0.18), rgba(0,0,0,0.14)), url('/wp-content/uploads/2024/11/hero-canoes.jpg');">
+    <div class="herobar-content">
+        <div class="w-content pt-10 md:pt-0">
+            <h1 class="max-w-4xl sm:text-[3rem] text-white uppercase leading-none">
+                Indigenous Loan Guarantee Program            </h1>
+        </div>
+    </div>
+</section>
+
+
+<div class="menu-en-program-submenu-container"><ul id="menu-en-program-submenu" class="subnav"><li id="menu-item-390" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-390"><a href="/en/program#principles" aria-current="page">Key Principles</a></li>
+<li id="menu-item-391" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-391"><a href="/en/program#eligibility" aria-current="page">Eligibility</a></li>
+<li id="menu-item-392" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-392"><a href="/en/program#application" aria-current="page">Application Process</a></li>
+<li id="menu-item-393" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-393"><a href="/en/program#resources" aria-current="page">Resources</a></li>
+<li id="menu-item-394" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-394"><a href="/en/program#faq" aria-current="page">FAQ</a></li>
+</ul></div>
+
+
+<section class="py-32  lg:grid-cols-3"
+         id="principles">
+
+    <div class="w-content">
+                    <h2 class="mt-0">Key Principles</h2>
+                <div class="grid gap-6 lg:gap-10 lg:grid-cols-3">
+                            <!-- Coniditonal border -->
+                <div class="flex ">
+                    <div class="flex items-start gap-x-5
+                    ">
+                                                    <img decoding="async" width="1" height="1" src="/wp-content/uploads/2024/11/FR_check.svg" class="inline-block w-[58px] h-[58px]" alt="" />                        
+                        <!-- number -->
+                        <div class="md:w-5/6 text-lg">
+                            
+                            <h4 class="mt-0 mb-2">Indigenous governance</h4>
+                            <p>We operate with a diverse board of directors and executive team with robust Indigenous representation.</p>
+                        </div>
+                    </div>
+                </div>
+                            <!-- Coniditonal border -->
+                <div class="flex ">
+                    <div class="flex items-start gap-x-5
+                    ">
+                                                    <img decoding="async" width="1" height="1" src="/wp-content/uploads/2024/10/check.svg" class="inline-block w-[58px] h-[58px]" alt="" />                        
+                        <!-- number -->
+                        <div class="md:w-5/6 text-lg">
+                            
+                            <h4 class="mt-0 mb-2">Geographic diversity</h4>
+                            <p>We are committed to supporting Indigenous groups across the country, ensuring fair access to the program for groups from coast to coast to coast.</p>
+                        </div>
+                    </div>
+                </div>
+                            <!-- Coniditonal border -->
+                <div class="flex ">
+                    <div class="flex items-start gap-x-5
+                    ">
+                                                    <img decoding="async" width="1" height="1" src="/wp-content/uploads/2024/10/check.svg" class="inline-block w-[58px] h-[58px]" alt="" />                        
+                        <!-- number -->
+                        <div class="md:w-5/6 text-lg">
+                            
+                            <h4 class="mt-0 mb-2">Efficiency and timeliness</h4>
+                            <p>We aim to work at the speed of business, ensuring the Indigenous Loan Guarantee Program aligns with the timelines of Indigenous groups, project developers and lenders.</p>
+                        </div>
+                    </div>
+                </div>
+                            <!-- Coniditonal border -->
+                <div class="flex ">
+                    <div class="flex items-start gap-x-5
+                    ">
+                                                    <img decoding="async" width="1" height="1" src="/wp-content/uploads/2024/10/check.svg" class="inline-block w-[58px] h-[58px]" alt="" />                        
+                        <!-- number -->
+                        <div class="md:w-5/6 text-lg">
+                            
+                            <h4 class="mt-0 mb-2">Early engagement</h4>
+                            <p>We are able to connect with potential applicants to the program early in the process. By getting involved before applications are submitted, we can provide guidance on financing and risk and set projects up for success.</p>
+                        </div>
+                    </div>
+                </div>
+                            <!-- Coniditonal border -->
+                <div class="flex ">
+                    <div class="flex items-start gap-x-5
+                    ">
+                                                    <img decoding="async" width="1" height="1" src="/wp-content/uploads/2024/10/check.svg" class="inline-block w-[58px] h-[58px]" alt="" />                        
+                        <!-- number -->
+                        <div class="md:w-5/6 text-lg">
+                            
+                            <h4 class="mt-0 mb-2">Robust due diligence</h4>
+                            <p>We carefully assess each application and work with applicants to identify any risks or gaps. If more information is needed, we will guide applicants on next steps.</p>
+                        </div>
+                    </div>
+                </div>
+                            <!-- Coniditonal border -->
+                <div class="flex ">
+                    <div class="flex items-start gap-x-5
+                    ">
+                                                    <img decoding="async" width="1" height="1" src="/wp-content/uploads/2024/10/check.svg" class="inline-block w-[58px] h-[58px]" alt="" />                        
+                        <!-- number -->
+                        <div class="md:w-5/6 text-lg">
+                            
+                            <h4 class="mt-0 mb-2">Program stacking</h4>
+                            <p>Where possible, we work to align our program with provincial loan guarantee programs, allowing Indigenous groups to combine support for larger, more impactful opportunities.</p>
+                        </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+</section>
+
+
+
+
+<section class="bg-cdev-cream-200 bg-wave-cream section-resources "
+         id="eligibility" >
+    <div class="w-content pt-24 pb-32">
+        <h2 class="my-0">Eligibility</h2>
+        <div class="md:w-2/3 mt-0 mb-12 text-lg"><p>The Indigenous Loan Guarantee Program (ILGP) is designed to support the acquisition of equity stakes in major projects.  It is open to Indigenous groups with recognized Section 35 rights. The program supports a range of projects across the country. Our goal is to ensure that Indigenous Peoples, regardless of their location, can benefit from this opportunity to advance economic reconciliation and self-determination.</p>
+<p>The Canada Indigenous Loan Guarantee Corporation will consider applications that meet the following criteria:</p>
+<ul class="wp-block-list">
+<li><strong>Applicants:</strong> Only Indigenous groups, or their wholly owned subsidiaries, are eligible to apply. Applications must include a clear statement of support from the group’s leadership, such as a band council resolution or other formal decision document used by Métis, Inuit, or self-governing Indigenous groups.</li>
+<li><strong>Section 35 Rights:</strong> Applicants must have credibly asserted or affirmed rights under section 35 of the Constitution Act, 1982. Screening is exclusively for the purpose of determining loan guarantee eligibility and is not intended to be a rights-determination process.</li>
+<li><strong>Geographic Relevance:</strong> Applicants must have credibly asserted or affirmed section 35 rights in the project area, or the project must impact section 35 rights of the applicant. In cases where the applicant is a consortium of section 35 rights holders, a minimum of 25 per cent of the value of the investment must be contributed by Indigenous groups that meet this geographic impact criterion.</li>
+<li><strong>Major Projects: </strong>Investments must be in a major project, defined as a large-scale or capital-intensive initiative that involves the development, construction, or acquisition of significant in situ physical <span data-olk-copy-source="MessageBody">infrastructure</span> or assets and derives its revenue and cash flow primarily from the operation, leasing, or commercial use of those assets over time. Projects in the gaming and casino sector are not eligible.</li>
+<li><strong>Guarantee Thresholds:</strong> Generally, applicants must be seeking a minimum guaranteed amount of $20 million to a maximum amount of $1 billion.</li>
+<li><strong>Financial Separation of Investments:</strong> Applicants must confirm that investments will be made into financially ring-fenced assets or operations, which will be subject to confirmatory diligence. In some cases, there may be a requirement to restructure the assets or operations into separate legal entities to facilitate independent financial reporting and cash flow management.</li>
+</ul>
+<p>In addition, the Canada Indigenous Loan Guarantee Corporation will prioritize applications based on the following considerations:</p>
+<ul class="wp-block-list">
+<li><strong>Investment-Ready:</strong> Priority will be given to investment opportunities that are well-advanced and positioned to proceed without delay. Applicants should demonstrate that substantial diligence, transaction negotiation and structuring work has been completed, reflecting overall readiness for investment.</li>
+<li><strong>Demonstrated Cash Flow:</strong> Investments should be structured to generate stable cash flow, sufficient to repay the acquisition financing. Projects should be able to demonstrate predictable and stable cash flow which may be achieved through instruments such as power purchase agreements, delivery contracts, and offtake agreements, where applicable.</li>
+<li><strong>Projects of National Interest:</strong> Nation-building projects referred to the Major Projects Office will be prioritized by the Canada Indigenous Loan Guarantee Corporation, where appropriate.</li>
+</ul>
+<p>&nbsp;</p>
+<div style="text-align: center"><a class="wp-block-button__link wp-element-button" href="/en/self-assessment">Check eligibility</a></div>
+</div>
+    </div>
+</section>
+
+
+
+<div class="wp-block-columns pt-32 px-10 is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex" id="application">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:1140px">
+<h2 class="wp-block-heading has-text-align-center pb-8">Application Process</h2>
+
+
+
+<p class="has-text-align-left mb-10 wp-block-paragraph">If you are interested in applying for a loan guarantee through the Indigenous Loan Guarantee Program (ILGP), please first review the <a href="/wp-content/uploads/2026/04/CILGC-Applicant-Guide_ENG.pdf"><strong>Applicant Guide</strong></a> to understand program requirements and documentation. Applicants are strongly encouraged to contact our team to discuss their specific investment opportunity in advance of submitting a formal application, further details on how to engage with us are available on the <a href="https://cilgc-cgpac.ca/en/contact"><strong>Contact Us</strong></a> page.</p>
+
+
+
+<p class="has-text-align-left mb-10 wp-block-paragraph">Applying for an ILGP guarantee involves a thorough assessment of your project’s commercial and financial viability. We review applications and conduct due diligence to ensure each project meets the program’s standards. Early engagement helps improve the strength and completeness of your submission.</p>
+
+
+
+<div class="wp-block-buttons pt-2 is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-fe48e5de wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link has-text-align-center wp-element-button" href="/wp-content/uploads/2026/04/CILGC-Applicant-Guide_ENG.pdf" target="_blank" rel="noreferrer noopener">Applicant Guide (PDF)</a></div>
+</div>
+</div>
+</div>
+
+
+
+<section class="py-32  lg:grid-cols-3 "
+         id="">
+
+    <div class="w-content">
+                <div class="grid gap-6 lg:gap-10 lg:grid-cols-3 ">
+                            <!-- Coniditonal border -->
+                <div class="flex process-item-wrapper">
+                    <div class="flex items-start gap-x-5
+                    ">
+                                                    <img decoding="async" width="1" height="1" src="/wp-content/uploads/2024/11/FR_arrow-first.svg" class="inline-block w-[58px] h-[58px]" alt="" />                        
+                        <!-- number -->
+                        <div class="md:w-5/6 text-lg">
+                                                            <h2 class="text-[2.65rem] my-0 font-extrabold">
+                                    1</h2>
+                            
+                            <h4 class="mt-0 mb-2">Expression of Interest</h4>
+                            <p>Submit an Expression of Interest. CILGC will review the submission to assess alignment with program eligibility and overall project viability, and may invite you to submit a full application.</p>
+                        </div>
+                    </div>
+                </div>
+                            <!-- Coniditonal border -->
+                <div class="flex process-item-wrapper">
+                    <div class="flex items-start gap-x-5
+                    ">
+                                                    <img loading="lazy" decoding="async" width="1" height="1" src="/wp-content/uploads/2024/10/arrow.svg" class="inline-block w-[58px] h-[58px]" alt="" />                        
+                        <!-- number -->
+                        <div class="md:w-5/6 text-lg">
+                                                            <h2 class="text-[2.65rem] my-0 font-extrabold">
+                                    2</h2>
+                            
+                            <h4 class="mt-0 mb-2">Application</h4>
+                            <p>CILGC will work with you to complete the application form. Once finalized, the application will be submitted for review.</p>
+                        </div>
+                    </div>
+                </div>
+                            <!-- Coniditonal border -->
+                <div class="flex process-item-wrapper">
+                    <div class="flex items-start gap-x-5
+                    ">
+                                                    <img loading="lazy" decoding="async" width="1" height="1" src="/wp-content/uploads/2024/10/arrow.svg" class="inline-block w-[58px] h-[58px]" alt="" />                        
+                        <!-- number -->
+                        <div class="md:w-5/6 text-lg">
+                                                            <h2 class="text-[2.65rem] my-0 font-extrabold">
+                                    3</h2>
+                            
+                            <h4 class="mt-0 mb-2">Eligibility &amp; Prioritization</h4>
+                            <p>Your application will be assessed against program eligibility requirements. A decision will be made on whether to advance to due diligence.</p>
+                        </div>
+                    </div>
+                </div>
+                            <!-- Coniditonal border -->
+                <div class="flex process-item-wrapper">
+                    <div class="flex items-start gap-x-5
+                    ">
+                                                    <img loading="lazy" decoding="async" width="1" height="1" src="/wp-content/uploads/2024/10/arrow.svg" class="inline-block w-[58px] h-[58px]" alt="" />                        
+                        <!-- number -->
+                        <div class="md:w-5/6 text-lg">
+                                                            <h2 class="text-[2.65rem] my-0 font-extrabold">
+                                    4</h2>
+                            
+                            <h4 class="mt-0 mb-2">Due Diligence</h4>
+                            <p>CILGC will perform detailed due diligence across key areas, including financial, commercial, legal, and operational.</p>
+                        </div>
+                    </div>
+                </div>
+                            <!-- Coniditonal border -->
+                <div class="flex process-item-wrapper">
+                    <div class="flex items-start gap-x-5
+                    ">
+                                                    <img loading="lazy" decoding="async" width="1" height="1" src="/wp-content/uploads/2024/10/arrow.svg" class="inline-block w-[58px] h-[58px]" alt="" />                        
+                        <!-- number -->
+                        <div class="md:w-5/6 text-lg">
+                                                            <h2 class="text-[2.65rem] my-0 font-extrabold">
+                                    5</h2>
+                            
+                            <h4 class="mt-0 mb-2">Guarantee Term Sheet</h4>
+                            <p>Subject to completion of due diligence, a draft term sheet will be issued and negotiated.</p>
+                        </div>
+                    </div>
+                </div>
+                            <!-- Coniditonal border -->
+                <div class="flex process-item-wrapper">
+                    <div class="flex items-start gap-x-5
+                    ">
+                                                    <img loading="lazy" decoding="async" width="1" height="1" src="/wp-content/uploads/2024/10/arrow.svg" class="inline-block w-[58px] h-[58px]" alt="" />                        
+                        <!-- number -->
+                        <div class="md:w-5/6 text-lg">
+                                                            <h2 class="text-[2.65rem] my-0 font-extrabold">
+                                    6</h2>
+                            
+                            <h4 class="mt-0 mb-2">Approval</h4>
+                            <p>Following agreement on terms, a final decision will be made, including approval from the Minister of Finance.</p>
+                        </div>
+                    </div>
+                </div>
+                            <!-- Coniditonal border -->
+                <div class="flex process-item-wrapper">
+                    <div class="flex items-start gap-x-5
+                    ">
+                                                    <img loading="lazy" decoding="async" width="1" height="1" src="/wp-content/uploads/2024/11/FR_arrow.svg" class="inline-block w-[58px] h-[58px]" alt="" />                        
+                        <!-- number -->
+                        <div class="md:w-5/6 text-lg">
+                                                            <h2 class="text-[2.65rem] my-0 font-extrabold">
+                                    7</h2>
+                            
+                            <h4 class="mt-0 mb-2">Monitoring</h4>
+                            <p>Required community approvals (e.g., Band Council Resolutions or equivalent) will be obtained. Definitive documents will be finalized and signed, financing will be completed, and the loan guarantee will be issued.</p>
+                        </div>
+                    </div>
+                </div>
+                            <!-- Coniditonal border -->
+                <div class="flex process-item-wrapper">
+                    <div class="flex items-start gap-x-5
+                    ">
+                                                    <img loading="lazy" decoding="async" width="1" height="1" src="/wp-content/uploads/2024/10/arrow-end.svg" class="inline-block w-[58px] h-[58px]" alt="" />                        
+                        <!-- number -->
+                        <div class="md:w-5/6 text-lg">
+                                                            <h2 class="text-[2.65rem] my-0 font-extrabold">
+                                    8</h2>
+                            
+                            <h4 class="mt-0 mb-2">Ongoing Monitoring</h4>
+                            <p>CILGC will monitor the loan guarantee for its duration to ensure compliance with key financial and commercial terms.</p>
+                        </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+</section>
+
+
+
+
+<section class="bg-cdev-cream-200 bg-wave-cream section-resources "
+         id="resources" >
+    <div class="w-content pt-24 pb-32">
+        <h2 class="my-0">Resources</h2>
+        <div class="md:w-2/3 mt-0 mb-12 text-lg"><p><span style="text-decoration: underline"><a href="https://theaioc.com/" target="_blank" rel="noopener">Alberta Indigenous Opportunities Corporation</a></span></p>
+<p><span style="text-decoration: underline"><a href="https://www.ofina.on.ca/algp/" target="_blank" rel="noopener">Ontario Aboriginal Loan Guarantee Program</a></span></p>
+<p><span style="text-decoration: underline"><a href="https://siifc.ca/about/" target="_blank" rel="noopener">Saskatchewan Indigenous Investment Finance Corporation</a></span></p>
+<p><a href="https://buildingonfund.ca/iofp/">Indigenous Opportunities Financing Program (IOFP)</a></p>
+<p><a href="https://www.canada.ca/en/privy-council/major-projects-office.html">Major Projects Office (MPO)</a></p>
+</div>
+    </div>
+</section>
+
+
+
+<div class="wp-block-columns bg-cream-wave-simple is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow"></div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow"></div>
+</div>
+
+
+
+<div class="wp-block-columns w-content mx-auto py-24 is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<h2 id="faq" class="wp-block-heading w-content pb-10">Frequently Asked Questions</h2>
+
+
+
+<h4 class="wp-block-heading w-content uppercase">General</h4>
+
+
+
+<div class="js-faq w-content pb-6 " data-config-ref="faq-config-6b1f27001abe8"></div>
+<script id="faq-config-6b1f27001abe8" type="application/json">{"faqs":[{"question":"What does the program do and why?","answer":"<p>The Indigenous Loan Guarantee Program (ILGP) issues guarantees on loans to support Indigenous groups in acquiring an equity stake in commercially viable assets in Canada.<\/p>\n<p>The program aims to promote Indigenous economic reconciliation by enabling Indigenous groups to buy equity stakes in projects. This will support them in generating long-term financial benefits while lowering Indigenous investors\u2019 cost of capital to allow a greater share of returns to flow to Indigenous groups.<\/p>\n"},{"question":"What is an equity investment?","answer":"<p>An equity stake gives Indigenous groups whole or part ownership of a company or project. Equity held by Indigenous groups can help to align the interests of parties, share direct benefits, and build capacity.<\/p>\n"},{"question":"What is a loan guarantee?","answer":"<p>A loan guarantee is a financial instrument used to lower the cost of borrowing, by backing loans provided by a lender. By guaranteeing the loan, it assures lenders that the loan will be repaid even if the borrower cannot repay the debt. The federal loan guarantee will help lower the cost of borrowing for Indigenous groups that purchase an equity stake in a company or project.<\/p>\n"},{"question":"Who will provide the financing to Indigenous groups?","answer":"<p>In the case of ILGP, the government, through the Canada Indigenous Loan Guarantee Corporation, the Crown corporation responsible for delivering and managing the portfolio of loan guarantees, acts as the guarantor for loans provided to Indigenous groups by lenders (e.g., banks, insurance companies and bond investors). ILGP does not provide loans or direct financing for a project.<\/p>\n"},{"question":"Does this program provide funding or grants?","answer":"<p>A loan guarantee is not direct financing for a project. ILGP does not offer loans, grants, guarantees for non-equity loans, or other forms of financial support.<\/p>\n"},{"question":"How does ILGP benefit Indigenous groups in Canada?","answer":"<p>ILGP benefits Indigenous groups by reducing borrowing costs and improving lending terms for Indigenous groups, enabling them to invest in projects that generate long-term economic benefits. Through equity participation, Indigenous groups can share in the benefits of natural resource and energy projects and securely obtain stable investment returns, which can then be used to support groups\u2019 development priorities.<\/p>\n"},{"question":"How soon will loan guarantees be issued? ","answer":"<p>ILGP has $10 billion in loan guarantee authority from which to issue loan guarantees until March 2030. Eligible applicants may make applications to ILGP on an ongoing basis, and each application will be prioritized according to commercial and financial criteria and the eligibility criteria.<\/p>\n"}]}</script>
+
+
+
+<h4 class="wp-block-heading w-content uppercase">Eligibility</h4>
+
+
+
+<div class="js-faq w-content pb-6 " data-config-ref="faq-config-6b1f27001b25d"></div>
+<script id="faq-config-6b1f27001b25d" type="application/json">{"faqs":[{"question":"Do applicants have to be in Canada to qualify?","answer":"<p>Yes, only Indigenous groups in Canada, with recognized and affirmed Section 35 rights are eligible to apply.<\/p>\n"},{"question":"Are individuals eligible?","answer":"<p>No, individuals are not eligible for the ILGP. Only Indigenous groups, consortia or their wholly owned subsidiaries may apply.<\/p>\n"},{"question":"How can Indigenous groups or consortia of Indigenous groups apply for a loan guarantee?","answer":"<p>Prospective applicants should review the applicant guide, the self-assessment tool, and complete the application form to be considered for a loan guarantee. Should more information be required, applicants can <a href=\"https:\/\/cilgc-cgpac.ca\/en\/contact\">contact us<\/a>.<\/p>\n"},{"question":"Are consortia of more than one Indigenous community eligible for the ILGP?","answer":"<p>Yes, consortia of multiple Indigenous groups are eligible. A minimum of 25 per cent of the value of the investment must be contributed by Indigenous groups whose Section 35 rights are impacted by the project, or who exercise their Section 35 rights on the project area.<\/p>\n<p>ILGP encourages groups to form a single borrower to facilitate investment execution and reduce the cost of capital. Forming a consortium before applying could be viewed favorably as it demonstrates greater collaboration, project cohesion, and readiness to engage in the investment.<\/p>\n"}]}</script>
+
+
+
+<h4 class="wp-block-heading w-content uppercase">Application Process</h4>
+
+
+
+<div class="js-faq w-content pb-6 mb-24" data-config-ref="faq-config-6b1f27001b412"></div>
+<script id="faq-config-6b1f27001b412" type="application/json">{"faqs":[{"question":"What is the deadline to apply?","answer":"<p>There are no set deadlines for ILGP applications. Applications to ILGP will be accepted on an ongoing basis.<\/p>\n"},{"question":"Will support be available as I complete my application?","answer":"<p>If applicants face technical issues during the application process or have questions about the application form, please <a href=\"https:\/\/cilgc-cgpac.ca\/en\/contact\">contact us<\/a> for assistance.<\/p>\n"},{"question":"If an application is eligible, is it certain that a loan guarantee will be approved?","answer":"<p>No. Not all eligible applications will receive a loan guarantee. Applications will be subject to multiple assessments and approvals, including how aligned they are to ILGP\u2019s objectives.<\/p>\n"},{"question":"Can I apply more than once?","answer":"<p>Yes, applicants can submit multiple applications if they are seeking guarantees for different investment opportunities. Each application will be assessed individually based on the eligibility and selection criteria.<\/p>\n"},{"question":"Is there an application fee?","answer":"<p>No, there is no fee associated with the submission of an application. However, successful applicants will be charged an upfront fee for the provision of the guarantee, set as a percentage of the principal amount of the loan at the time the guarantee is entered into, and an annual monitoring &amp; administration fee, set as percentage of the outstanding balance of the loan.<\/p>\n"},{"question":"How long does it take to receive a response?","answer":"<p>The Canada Indigenous Loan Guarantee Corporation will be in ongoing communication with applicants throughout the process and will provide a timely response to each application. The timeline for receiving a decision on each application depends on the complexity of the application, the amount and quality of the work that has been completed leading up to the application and the due diligence process. Early engagement with the Canada Indigenous Loan Guarantee Corporation can help to better understand the timeline, which can vary in each case.<\/p>\n"},{"question":"Can I appeal the decision if I am not satisfied with the outcome?","answer":"<p><span data-contrast=\"auto\">There is no appeal process for decisions on ILG
+2197
+P applications<\/span><span data-contrast=\"auto\"> outside of the CILGC. CILGC is a crown corporation operating at arm\u2019s length from government <\/span><span data-contrast=\"auto\">making its decision-making independent<\/span><span data-contrast=\"auto\">.\u00a0<\/span><span data-ccp-props=\"{}\">\u00a0<\/span><\/p>\n<p><span data-contrast=\"auto\">However, the Canada Indigenous Loan Guarantee Corporation will ensure that unsuccessful applicants understand the rationale for each decision<\/span> <span data-contrast=\"auto\">taken and encourages ongoing dialogue with applicants should the<\/span><span data-contrast=\"auto\">ir perspective differ<\/span><span data-contrast=\"auto\">. Should applicants address the underlying causes of a rejection in a revised application, it would be considered by the Canada Indigenous Loan Guarantee Corporation.<\/span><span data-ccp-props=\"{}\">\u00a0<\/span><\/p>\n"},{"question":"How will the program ensure fair and transparent consideration of various Indigenous groups?","answer":"<p>Applications will be evaluated based on their commercial and financial viability. Outreach efforts, which will be a combination of in-person and online activities, will ensure that Indigenous groups across Canada are aware of ILGP. ILGP is open to all Indigenous groups who have recognized and affirmed Section 35 rights.<\/p>\n"},{"question":"What if I have additional questions?","answer":"<p>Please <a href=\"https:\/\/cilgc-cgpac.ca\/en\/contact\">contact us<\/a>.<\/p>\n"}]}</script>
+</div>
+</div>
+
+
+
+<p class="wp-block-paragraph"></p>
+</main>
+
+    <footer class="footer">
+        <div class="w-content">
+            <div class="mb-12">
+                <a href="https://cilgc-cgpac.ca/en" class="inline-block mr-8">
+                                            <img src="https://cilgc-cgpac.ca/wp-content/themes/default/images/logo-full-white.svg"
+                             width="260"
+                             height="74"
+                             alt="Canada Indigenous Loan Guarantee Corporation">
+                                    </a>
+            </div>
+
+            <div class="flex flex-col md:flex-row md:gap-x-16 lg:gap-x-4">
+                <div class="lg:w-1/4">
+                    <h4 class="footer-heading">
+                                                    <a href="https://cilgc-cgpac.ca/en/en">Home</a>
+                                            </h4>
+
+                    <ul id="menu-en-footer-home" class="footer-list"><li id="menu-item-978" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-978"><a href="/en/#pathway">About the Program</a></li>
+</ul>                </div>
+                <div class="lg:w-1/4">
+                    <h4 class="footer-heading">
+                                                    <a href="https://cilgc-cgpac.ca/en/about">About</a>
+                                            </h4>
+                    <ul id="menu-en-footer-about" class="footer-list"><li id="menu-item-550" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-550"><a href="/en/about#introduction">Introduction</a></li>
+<li id="menu-item-551" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-551"><a href="/en/about#objectives">Objectives</a></li>
+<li id="menu-item-552" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-552"><a href="/en/about#team">Team</a></li>
+<li id="menu-item-1802" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1802"><a href="/en/about#careers">Careers</a></li>
+</ul>                </div>
+                <div class="lg:w-1/4">
+                    <h4 class="footer-heading">
+                                                    <a href="https://cilgc-cgpac.ca/en/program">Program</a>
+                                            </h4>
+                    <ul id="menu-en-footer-program" class="footer-list"><li id="menu-item-554" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-554"><a href="/en/program#principles" aria-current="page">Key Principles</a></li>
+<li id="menu-item-555" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-555"><a href="/en/program#eligibility" aria-current="page">Eligibility Criteria</a></li>
+<li id="menu-item-556" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-556"><a href="https://cilgc-cgpac.ca/en/self-assessment">Self-Assessment Tool</a></li>
+<li id="menu-item-558" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-558"><a href="/en/program#resources" aria-current="page">Resources</a></li>
+<li id="menu-item-559" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-559"><a href="/en/program#faq" aria-current="page">FAQ</a></li>
+</ul>                </div>
+                <div class="lg:w-1/4">
+                    <h4 class="footer-heading">
+                                                    <a href="https://cilgc-cgpac.ca/en/contact">Contact</a>
+                                            </h4>
+                    <ul id="menu-en-footer-contact" class="footer-list"><li id="menu-item-560" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-560"><a href="https://cilgc-cgpac.ca/en/contact">Contact</a></li>
+</ul>                    <a href="https://www.linkedin.com/company/cilgc/" target="_blank" class="social-icon-links block" style="margin-top:-1.5rem;">
+                        <div class="social-icon-links__icon-text-wrapper flex" style="gap: 0.625rem; align-items: center;">
+                            <svg xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision"
+                                 text-rendering="geometricPrecision" image-rendering="optimizeQuality"
+                                 fill-rule="evenodd"
+                                 clip-rule="evenodd" viewBox="0 0 512 512" width="24" height="24" class="social-icon-links__icon">
+                                <path fill="#fff"
+                                      d="M474.919 0H38.592C17.72 0 0 16.504 0 36.841V475.14C0 495.496 11.629 512 32.492 512h436.327C489.718 512 512 495.496 512 475.14V36.841C512 16.504 495.809 0 474.919 0zM195.043 195.043h68.928v35.136h.755c10.505-18.945 41.541-38.177 79.921-38.177 73.655 0 94.214 39.108 94.214 111.538v135.321h-73.148V316.883c0-32.427-12.947-60.883-43.227-60.883-36.768 0-54.295 24.889-54.295 65.758v117.103h-73.148V195.043zM73.139 438.861h73.148V195.043H73.139v243.818zm82.289-329.148c0 25.258-20.457 45.715-45.715 45.715-25.258 0-45.715-20.457-45.715-45.715 0-25.258 20.457-45.715 45.715-45.715 25.258 0 45.715 20.457 45.715 45.715z"/>
+                            </svg>
+                            <p class="social-icon-links__text" style="font-size: 0.9375rem;">Follow us on social media</p>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="w-content">
+            <div class="text-sm mt-16 -mb-6 opacity-65">
+                ©2026                                    The Canada Indigenous Loan Guarantee Corporation All Rights Reserved
+                            </div>
+        </div>
+    </footer>
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/default/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="default/public.js-js-module" src="https://cilgc-cgpac.ca/wp-content/themes/default/build/assets/public-CVRYDxp6.js?ver=7.1.5" type="module"></script>
+<script src="/wp-includes/js/dist/hooks.min.js"></script><script src="/wp-includes/js/dist/i18n.min.js"></script><script>
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script><script src="/wp-content/plugins/contact-form-7/includes/swv/js/index.js"></script><script>
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/cilgc-cgpac.ca\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    },
+    "cached": 1
+};
+//# sourceURL=contact-form-7-js-before
+</script><script src="/wp-content/plugins/contact-form-7/includes/js/index.js"></script>
+<script src="https://cilgc-cgpac.ca/wp-content/themes/default/js/main.js"></script>
+</body>
+</html>
+
+0
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:f4a5e658-8ca3-467f-9278-11c2879e6ace>
+WARC-Warcinfo-ID: <urn:uuid:d8b581bb-3c7d-4dfc-94b4-1216645b342c>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-13T23:15:13Z
+WARC-Block-Digest: sha1:WDRNUH4KKDGIDRRFSQM7YVPNCR2L2K3P
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:d8b581bb-3c7d-4dfc-94b4-1216645b342c>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:c5741188-8a8d-49a5-bb8e-7a85b0408350>
+WARC-Warcinfo-ID: <urn:uuid:d8b581bb-3c7d-4dfc-94b4-1216645b342c>
+WARC-Concurrent-To: <urn:uuid:f4a5e658-8ca3-467f-9278-11c2879e6ace>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-13T23:15:13Z
+WARC-Block-Digest: sha1:OGOF2CN4UGL7PEK5KL4QLJLVW5MOAHYM
+Content-Type: text/plain
+Content-Length: 231
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://cilgc-cgpac.ca/en/program" 
+
+
