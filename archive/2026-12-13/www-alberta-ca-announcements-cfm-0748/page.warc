@@ -1,0 +1,1339 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-13T13:48:33Z
+WARC-Record-ID: <urn:uuid:90be25aa-a990-4de3-bc57-8724da3b65b5>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:TOEHZYQYSHRECZYSDIUL5UUMPYSGFKU3
+Content-Length: 463
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.alberta.ca/announcements.cfm?xID=98277FF1107BA-AD05-7445-421DEFE4CA5091EA" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://www.alberta.ca/announcements.cfm?xID=98277FF1107BA-AD05-7445-421DEFE4CA5091EA>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-13T13:48:33Z
+WARC-Record-ID: <urn:uuid:07e13c47-3cae-470c-8853-9e27982bdfb8>
+WARC-IP-Address: 198.18.128.49
+WARC-Warcinfo-ID: <urn:uuid:90be25aa-a990-4de3-bc57-8724da3b65b5>
+WARC-Block-Digest: sha1:FG72PECRF4BHQQ4EWZH2IQINFOXS6WXQ
+Content-Length: 253
+
+GET /announcements.cfm?xID=98277FF1107BA-AD05-7445-421DEFE4CA5091EA HTTP/1.1
+Host: www.alberta.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:5a1171a5-a235-4dc3-8235-83a7297e6b88>
+WARC-Warcinfo-ID: <urn:uuid:90be25aa-a990-4de3-bc57-8724da3b65b5>
+WARC-Concurrent-To: <urn:uuid:07e13c47-3cae-470c-8853-9e27982bdfb8>
+WARC-Target-URI: <https://www.alberta.ca/announcements.cfm?xID=98277FF1107BA-AD05-7445-421DEFE4CA5091EA>
+WARC-Date: 2026-12-13T13:48:33Z
+WARC-IP-Address: 198.18.128.49
+WARC-Block-Digest: sha1:YUY4AWXRMO7NNI7U46HSAPXAZ2GQYUL2
+WARC-Payload-Digest: sha1:VDQ6HF7JJ64AJTNGOHUSZL2FKCCFIFQM
+Content-Type: application/http;msgtype=response
+Content-Length: 14646
+
+HTTP/1.1 302 Found
+Date: Sun, 13 Dec 2026 13:48:33 GMT
+Content-Type: text/html;charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Cache-Control: no-cache
+Pragma: no-cache
+Location: /release.cfm?xID=98277FF1107BA-AD05-7445-421DEFE4CA5091EA
+X-UA-Compatible: IE=Edge
+X-Frame-Options: SAMEORIGIN
+cf-cache-status: HIT
+Server: cloudflare
+CF-RAY: a6956d53d9c11df4-IAD
+
+37a4
+<!DOCTYPE html>
+<html id="template-service" class="nojs" lang="en-CA" dir="ltr">
+    <head>
+        <meta http-equiv="content-type" content="text/html;charset=utf-8" />
+        
+        <title>Search news announcements | Alberta.ca</title>
+        
+        <meta name="id" content="159" />
+        <meta name="template" content="Service" />
+        <meta name="ministry id" content="04" />
+        <meta name="page type" content="program" />
+        <meta name="description" content="Search for Government of Alberta news releases." />
+        <meta name="published" content="2023-08-16T08:32:40-06:00" />
+        <meta name="last-modified" content="2020-04-07T09:31:53-06:00" />
+        <meta name="robots" content="index,follow,noarchive" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <meta name="HandheldFriendly" content="True" />
+        <meta name="MobileOptimized" content="320" />
+        
+        <meta name="twitter:card" content="summary" />
+        <meta property="og:type" content="article" />
+        <meta property="og:title" content="Search news announcements" />
+        <meta property="og:description" content="Search for Government of Alberta news releases." />
+        <meta property="og:image" content="https://www.alberta.ca/assets/sharing/alberta-share.png" />
+        <meta property="og:url" content="https://www.alberta.ca/announcements.cfm" />
+        
+        <link rel="shortcut icon" type="image/ico" href="/build/20230308/favicons/favicon.ico" /> <!-- 48x48 -->
+        <link rel="icon" type="image/png" href="/build/20230308/favicons/favicon.png" /> <!-- 48x48 -->
+        <link rel="icon" type="image/png" sizes="192x192" href="/build/20230308/favicons/favicon-192.png" /> <!-- 192x192 recommended for Android -->
+        <link rel="apple-touch-icon" href="/build/20230308/favicons/favicon-96.png"> <!-- 96x96 (precomposed) for iPhone 3GS, pre-2011 iPod Touch and older Android devices -->
+        <link rel="apple-touch-icon" sizes="144x144" href="/build/20230308/favicons/favicon-144.png"> <!-- 144x144 (precomposed) for iPad 3rd and 4th generation -->
+        
+        
+        
+        <link href="/build/20230308/css/ab-layouts.min.css" rel="stylesheet" media="screen,speech" />
+        <link href="/build/20230308/css/ab-layouts.print.min.css" rel="stylesheet" media="print" />
+        <link href="/build/20230308/css/goa-components.min.css" rel="stylesheet" media="screen,speech" />
+        <link href="/build/20230308/css/goa-components.print.min.css" rel="stylesheet" media="print" />
+        <link href="/build/20230308/css/ab-components.min.css" rel="stylesheet" media="screen,speech" />
+        <link href="/build/20230308/css/ab-components.print.min.css" rel="stylesheet" media="print" />
+
+        
+        
+        <script src="/build/20230308/js/ab-layouts.min.js"></script>
+        <script src="/build/20230308/js/goa-components.min.js"></script>
+        <script src="/build/20230308/js/ab-components.min.js"></script>
+        
+        <!-- Google Tag Manager -->
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[]; w[l].push({'gtm.start':new Date().getTime(), event: 'gtm.js'}); var f = d.getElementsByTagName(s)[0],j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src ='https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);})(window, document, 'script', 'dataLayer', 'GTM-P6MFS54');</script>
+    </head>
+    <body id="top">
+        <header>
+            <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P6MFS54" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+        
+            <div class="ab-skiplinks">
+                <a href="#main">Skip to content</a>
+            </div>
+            
+            
+                                
+
+        
+                            
+        
+            <div class="ab-header">
+                <div class="ab-wrapper">
+                    
+                    <!-- start: goa-logo -->
+                    <div class="ab-logo">
+                        <a href="/index.aspx"><svg xmlns="http://www.w3.org/2000/svg" width="149" height="42" viewBox="0 0 216 61" shape-rendering="geometricPrecision">
+                            <rect class="logo" fill="#00aad2" x="196.411" y="31.014" width="19.59" height="19.592" />
+                            <path class="logo" fill="#5f6a72" d="M91.271,47.934c-1.972,0.198-4.068,0.382-6.278,0.548c0.833-6.288,4.105-15.027,8.177-13.62C95.521,35.676,94.284,43.033,91.271,47.934 M86.106,52.264c-0.714,0.111-1.304,0.101-1.773,0.014c0.28-0.241,0.455-0.594,0.455-1.014c0-0.266,0.009-0.544,0.024-0.832c1.104-0.052,2.831-0.177,4.888-0.376C88.623,51.241,87.409,52.067,86.106,52.264 M111.223,37.314c2.598-2.413,3.89-2.237,4.231-1.589c0.736,1.403-2.325,6.345-8.184,9.047C107.774,42.114,109.176,39.216,111.223,37.314 M207.625,39.712c-0.251-4.887-4.579-5.683-5.176-4.293c-0.208,0.487,1.626,0.313,1.633,3.764c0.005,5.71-5.787,13.165-13.167,13.165c-8.04,0-10.114-6.254-10.502-9.348c-0.256-2.058,0.187-5.029-3.368-4.636c-2.486,0.28-4.733,5.12-7.885,9.196c-2.704,3.499-3.918,3.166-3.286,0.163c0.783-3.763,3.925-12.594,7.517-13.237c1.661-0.297,2.257,2.625,3.02,0.796c0.768-1.832,0.063-5.783-3.655-5.783c-2.605,0-5.73,2.762-8.292,5.905c-2.233,2.744-13.522,19.357-18.257,15.77c-2.215-1.676-2.035-8.506-0.643-16.553c5.618-2.167,10.292-1.456,12.936-0.188c1.305,0.626,1.485,0.532,0.929-0.903c-0.825-2.108-5.345-5.405-12.405-3.888c-0.17,0.033-0.336,0.079-0.505,0.119c0.569-2.613,1.231-5.268,1.954-7.849c0.661-2.364,2.6-6.454-2.462-7.242c-1.613-0.252-0.927,0.53-1.459,2.71c-0.978,4.015-2.214,9.227-3.109,14.458c-4.161,2.396-8.035,6.399-10.874,11.667c0.492-2.429,1.254-5.116,1.308-6.93c0.054-1.911-1.255-2.332-1.763-2.482c-1.111-0.314-2.453,0.236-3.776,2.106c-3.104,4.37-7.035,11.284-13.001,14.184c-4.28,2.081-6.157-0.015-6.262-3.238c0.845-0.259,1.601-0.525,2.24-0.813c7.756-3.437,10.419-8.621,8.448-11.774c-1.87-3-7.217-2.086-11.439,2.361c-2.081,2.193-3.684,5.956-3.871,9.387c-1.79,0.387-3.848,0.731-6.146,1.041c3.644-5.911,3.329-13.9-2.001-15.247c-6.182-1.561-9.309,4.44-10.633,9.436c0.408-4.996,1.206-11.077,2.335-16.725c0.472-2.361,2.087-6.455-3.041-7.24c-1.629-0.252-1.377,0.505-1.241,2.71c0.18,2.958-3.096,20.875-1.384,28.744c-2.206,0.714-3.101,2.375-0.264,4.127c1.955,1.203,6.258,1.603,10.605-0.537c1.559-0.771,2.909-1.854,4.034-3.125c2.59-0.326,5.314-0.744,7.796-1.241c0.425,3.45,2.677,6.095,7.905,5.606c7.433-0.691,14.035-9.826,16.528-14.226c-0.45,4.716-3.519,15.019,1.716,14.49c2.051-0.208,1.158-0.536,1.285-2.306c0.454-6.208,5.62-11.47,10.73-14.694c-0.887,7.602-0.579,14.391,2.868,16.546c6.341,3.963,15.326-6.477,20.27-12.862c-2.516,5.671-3.945,12.936-0.164,14.047c4.435,1.293,7.932-6.063,12.022-11.693c0.475,4.042,3.168,11.003,14.033,11.003C200.729,54.163,208.007,47.148,207.625,39.712 M51.101,52.114c-2.665-0.965-6.464-2.513-11.424-5.046c2.717-0.991,6.169-2.443,9.806-4.345C49.973,46.873,50.505,49.892,51.101,52.114M80.545,57.718c-0.125-0.258-0.849,0.105-1.587-0.003c-2.101-0.31-4.863-3.18-5.699-7.896c-1.504-8.489-0.612-16.865,1.88-29.348c0.47-2.361,2.084-6.451-3.041-7.243c-1.63-0.251-0.786,0.554-1.243,2.71c-1.971,9.297-9.574,15.999-17.207,20.493c-0.799-10.645-0.474-22.465,1.53-29.714c1.691-6.115,3.703-4.992,1.209-6.277c-2.624-1.352-5.445,0.435-7.726,4.989c-2.28,4.552-12.795,29.289-29.584,45.984c-8.592,8.545-16.363,4.146-17.919,2.831c-1.266-1.069-1.734,0.582-0.163,2.271c6.949,7.494,17.1,3.194,20.795-0.5c10.215-10.21,22.092-32.19,26.897-41.517c-0.443,5.251-0.593,14.058,0.385,24.379c-5.199,2.533-9.86,4.021-12.059,4.601c-2.381,0.624-3.854,1.593-3.898,2.697c-0.047,1.208,1.552,2.227,3.863,3.325c4.116,1.954,16.167,7.647,19.136,9.374c2.543,1.476,3.784,0.325,4.537-1.268c0.983-2.076-1.716-3.276-4.328-4.057c-1.006-3.495-1.81-8.196-2.345-13.377c6.126-3.772,12.158-8.793,15.635-15.068c-0.876,5.245-3.124,23.08,2.507,30.621c1.241,1.662,3.981,3.479,6.656,3.209C80.036,58.805,80.671,57.977,80.545,57.718" />
+                        </svg><span class="ab-logo">Alberta.ca</span></a>
+                    </div>
+                    <!-- end: goa-logo -->
+                    
+                    <!-- start: ab-menubar -->
+                    <div class="ab-menubar noindex">
+                        <div class="ab-wrapper">
+                            <ul>
+                                <li id="allservices"><a href="/index.aspx#main">All services</a></li><li><a href="/public-engagement.aspx">Public engagement</a></li><li><a href="/key-initiatives.aspx">Initiatives</a></li><li><a href="/news.aspx">News</a></li><li><a href="/about-government.aspx">About government</a></li><li><a href="/find-a-job.aspx">Jobs</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- end: ab-menubar -->
+                    
+                    <!-- start: ab-searchbar -->
+                    <div class="ab-searchbar noindex">
+                        <form action="/search-results.aspx" role="search">
+                            <label for="search-goa">Search</label>
+                            <input id="search-goa" name="q" type="search" /><button id="search-goa-button" aria-label="Search">
+                                <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="18" height="18" viewBox="0 0 18.01 18" shape-rendering="geometricPrecision">
+                                    <path fill="#000" d="M16.68,5.35a8,8,0,1,0-.75,12l3.37,3.37a1,1,0,1,0,1.41-1.42l-3.37-3.37a8,8,0,0,0-.66-10.57ZM6.76,15.27a6,6,0,1,1,8.5,0A6,6,0,0,1,6.76,15.27Z" transform="translate(-3 -3)"/>
+                                </svg>
+                            </button>
+                            
+                            <div class="ab-searchbar--popular-topics noindex">
+                                <h3>Popular topics:</h3>
+                                <ul>
+                                    <li><a href="/emergency.aspx">Wildfire emergency updates</a></li>
+                                    <li><a href="/foster-and-kinship-care.aspx">Foster and kinship care</a></li>
+                                    <li><a href="/get-help-elder-abuse.aspx">Elder abuse – Get help</a></li>
+                                    <li><a href="/affordability-action-plan.aspx">Affordability Action Plan</a></li>
+                                    <li><a href="/reconciliation-in-alberta.aspx">Reconciliation in Alberta</a></li>
+                                    <li><a href="/child-care-subsidy.aspx">Child care subsidy </a></li>
+                                    <li><a href="/vehicle-registration-renewal.aspx">Renew your vehicle registration</a></li>
+                                    <li><a href="/employment-standards.aspx">Employment standards</a></li>
+                                </ul>
+                            </div>
+                        </form>
+                    </div>
+                    <!-- end: ab-searchbar -->
+            
+                </div>
+            </div>
+            
+            <div class="goa-band--medium goa-band--header goa-band--blue">
+                    <div class="container">
+                        <div class="ab-breadcrumb noindex">
+                            <ul>
+                                <li><a href="/index.aspx">Home</a></li>
+                                <li><a href="/government.aspx">Government </a></li><li><a href="/communicate-with-government.aspx">Connect with government</a></li><li><a href="/government-news.aspx">Government news</a></li><li><a href="/news.aspx">News</a></li>
+                            </ul>
+                        </div>
+                    </div>
+        			<div class="goa-grid-100-100-100">
+                        <div class="container">
+                            <h1>Search news announcements</h1>
+                            
+                            <p class="lede">Search for Government of Alberta news and emergency updates.</p>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+            
+        </header>
+        
+        <main id="main" role="main">
+            <div class="goa-band--small goa-band--white"> <!-- goa-pagemenu-toc -->
+                <div class="goa-pagemenu-toc-wrapper goa-band--small" data-content="table-of-contents">
+                    <h2>Table of contents</h2>
+                    <div class="goa-pagemenu-toc">
+                <ul>
+                    <li class="goa-pagemenu-toc-item goa-pagemenu-toc-wrapper-label "><a href="/news.aspx">News</a></li><li class="goa-pagemenu-toc-level-1 goa-pagemenu-toc-item active"><a href="/announcements.cfm">Search news announcements</a></li><li class="goa-pagemenu-toc-level-1 goa-pagemenu-toc-item"><a href="/translated-news.aspx">Translated news</a></li><li class="goa-pagemenu-toc-level-1 goa-pagemenu-toc-item goa-pagemenu-toc-item-parent"><a href="/news-subscriptions.aspx">Subscribe to news</a><ul><li class="goa-pagemenu-toc-level-2 goa-pagemenu-toc-item"><a href="/media-subscribers.aspx">Media subscribers</a></li><li class="goa-pagemenu-toc-level-2 goa-pagemenu-toc-item"><a href="/public-subscribers.cfm">Public subscribers</a></li></ul></li><li class="goa-pagemenu-toc-level-1 goa-pagemenu-toc-item"><a href="/news-spokesperson-contacts.aspx">Media inquiries</a></li></ul></div> 
+                </div>
+            </div>
+                                
+            
+<div id="goa-band26714" class="goa-band--small goa-band--white">
+                    
+      
+    <div id="goa-grid189" class="goa-grid-100-100-100">
+                        <!--
+start form
+
+<div class="block">
+
+<form method="post" action="/announcements.cfm?p=Search&action=Search">
+
+<input type="text" name="search_criteria" style="width:250px;" value="">
+<input type="submit" class="cssDKBlue" style="padding:5px" value="Search"><br />
+
+</form>
+</div>
+
+end form
+
+-->
+                    </div>         
+        <div id="goa-grid687" class="goa-grid-100-100-100">
+                        
+0
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://www.alberta.ca/release.cfm?xID=98277FF1107BA-AD05-7445-421DEFE4CA5091EA>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-13T13:48:33Z
+WARC-Record-ID: <urn:uuid:e4923a4b-99dc-4f65-8301-30f4c3469bbe>
+WARC-IP-Address: 198.18.128.49
+WARC-Warcinfo-ID: <urn:uuid:90be25aa-a990-4de3-bc57-8724da3b65b5>
+WARC-Block-Digest: sha1:PHS2XMAGSHYNDCF6H3IXSNJWUHDKV5FX
+Content-Length: 247
+
+GET /release.cfm?xID=98277FF1107BA-AD05-7445-421DEFE4CA5091EA HTTP/1.1
+Host: www.alberta.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:3b9d46c2-422b-4d26-beba-a3f20798ef37>
+WARC-Warcinfo-ID: <urn:uuid:90be25aa-a990-4de3-bc57-8724da3b65b5>
+WARC-Concurrent-To: <urn:uuid:e4923a4b-99dc-4f65-8301-30f4c3469bbe>
+WARC-Target-URI: <https://www.alberta.ca/release.cfm?xID=98277FF1107BA-AD05-7445-421DEFE4CA5091EA>
+WARC-Date: 2026-12-13T13:48:33Z
+WARC-IP-Address: 198.18.128.49
+WARC-Block-Digest: sha1:NZNZ42MR4GTMPB7UEPNPD4LRLUKJOXIU
+WARC-Payload-Digest: sha1:LTX767ZOHMEWZOX7YCPX5NMQU32SZRTH
+Content-Type: application/http;msgtype=response
+Content-Length: 49107
+
+HTTP/1.1 200 OK
+Date: Sun, 13 Dec 2026 13:48:33 GMT
+Content-Type: text/html;charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-UA-Compatible: IE=Edge
+X-Frame-Options: SAMEORIGIN
+Accept-Ranges: bytes
+Age: 1378
+last-modified: Sun, 13 Dec 2026 13:37:07 GMT
+cf-cache-status: HIT
+Server: cloudflare
+CF-RAY: a6956d54dea11df4-IAD
+
+be65
+
+            
+            <!DOCTYPE html>
+            <html id="template-release" class="no-js" lang="en-CA">
+            <head>
+                <meta http-equiv="content-type" content="text/html;charset=utf-8" />
+
+                <title>15 school projects fast-tracked | Quinze projets d’école accélérés | alberta.ca</title>
+
+                <!-- page details -->
+                <meta name="id" content="n/a" />
+                <meta name="template" content="service" />
+                <meta name="ministry id" content="04" />
+                <meta name="description" content="Alberta&rsquo;s government is accelerating another 15 school projects through Schools Now, helping to deliver more than 12,300 new and upgraded student spaces sooner.">
+                <meta name="robots" content="noindex,nofollow,noarchive" />
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <meta name="HandheldFriendly" content="True" />
+                <meta name="MobileOptimized" content="320" />
+                <meta name="keywords" content="News Release, Education and Childcare, December 2026, Dec 2026, school,new,projects,schools,May,Catholic,students,now,Conseil,scolaire,accelerated,construction,Calgary,Alberta,Education,more,closer,spaces,months,growing,Prairie,families,Edmonton,n/a" />
+                <meta name="author" content="Government of Alberta" />
+
+                <!-- social -->
+                <meta name="twitter:card" content="summary" />
+                <!--<meta name="twitter:image" content="https://www.alberta.ca/assets/sharing/alberta-share.png" />-->
+                <!--<meta name="twitter:image:alt" content="Government of Alberta" />-->
+                <meta property="og:type" content="article" />
+                <meta property="og:title" content="15 school projects fast-tracked | Quinze projets d’école accélérés" />
+                <meta property="og:description" content="Alberta&rsquo;s government is accelerating another 15 school projects through Schools Now, helping to deliver more than 12,300 new and upgraded student spaces sooner." />
+                <meta property="og:image" content="https://www.alberta.ca/assets/sharing/alberta-share.png" />
+                <meta property="og:image:alt" content="Government of Alberta" />
+                <meta property="og:url" content="https://www.alberta.ca/news.aspx" />
+
+
+                <!-- build include -->
+                    <link rel="shortcut icon" type="image/ico" href="/build/20220316/favicons/favicon.ico" /> <!-- 128x128 -->
+    <link rel="icon" type="image/png" href="/build/20220316/favicons/favicon.png" /> <!-- 128x128 -->
+    <link rel="icon" type="image/png" sizes="192x192" href="/build/20220316/favicons/favicon-192.png" /> <!-- 192x192 recommended for Android -->
+    <link rel="apple-touch-icon" href="/build/20220316/favicons/favicon-57.png"> <!-- 57x57 (precomposed) for iPhone 3GS, pre-2011 iPod Touch and older Android devices -->
+    <link rel="apple-touch-icon" sizes="72x72" href="/build/20220316/favicons/favicon-72.png"> <!-- 72x72 (precomposed) for 1st generation iPad, iPad 2 and iPad mini -->
+    <link rel="apple-touch-icon" sizes="114x114" href="/build/20220316/favicons/favicon-114.png"> <!-- 114x114 (precomposed) for iPhone 4, 4S, 5 and post-2011 iPod Touch -->
+    <link rel="apple-touch-icon" sizes="144x144" href="/build/20220316/favicons/favicon-144.png"> <!-- 144x144 (precomposed) for iPad 3rd and 4th generation -->
+    
+    <link href="/build/20220316/css/ab-layouts.min.css" rel="stylesheet" media="screen,speech" />
+    <link href="/build/20220316/css/ab-layouts.print.min.css" rel="stylesheet" media="print" />
+    <link href="/build/20220316/css/goa-components.min.css" rel="stylesheet" media="screen,speech" />
+    <link href="/build/20220316/css/goa-components.print.min.css" rel="stylesheet" media="print" />
+    <link href="/build/20220316/css/ab-components.min.css" rel="stylesheet" media="screen,speech" />
+    <link href="/build/20220316/css/ab-components.print.min.css" rel="stylesheet" media="print" />
+    
+    <link href="/build/20220316/css/goa-standalone.min.css" rel="stylesheet" media="screen,speech" />
+    <link href="/build/20220316/css/goa-standalone.print.min.css" rel="stylesheet" media="print" />
+    
+    <script src="/build/20220316/js/ab-layouts.min.js"></script>
+    <script src="/build/20220316/js/goa-components.min.js"></script>
+    <script src="/build/20220316/js/ab-components.min.js"></script>
+
+
+                <!-- custom page styles -->
+                <style>
+                      div.ab-title-lede h1 {
+                        margin: 32px 0px 24px;
+                      }
+                      /* button */
+                      div.ab-title-lede a.goa-cta.goa-cta {
+                        box-sizing: border-box;
+                        display: inline-block;
+                        margin: 24px 0 0;
+                        padding: 7px 12px;
+                        border: 1px solid #f1f1f1;
+                        border-radius: 0;
+                        background: #f1f1f1;
+                        color: #0070c4 !important;
+                        font-size: 18px;
+                        font-weight: 700;
+                        text-decoration: underline;
+                        line-height: 28px;
+                        vertical-align: top;
+                      }
+
+                      div.ab-title-lede a.goa-cta:hover {
+                        border-color: #004f84;
+                        color: #004f84;
+                      }
+
+                      div.ab-title-lede a.goa-cta::after {
+                        content: none;
+                      }
+
+                      div.section-title-lede {
+                        padding: 56px 24px 56px 24px;
+                        border-bottom: 8px solid #d0ef9a;
+                        background: #628000;
+                        color: #fff;
+                      }
+
+                        div.section-title-lede div.date {
+                          margin: 0px 0px 20px 0px;
+                          font-size: 1.5rem;
+                          width: 150px;
+                          float: left;
+                        }
+
+                        div.section-title-lede p {
+                          box-sizing: border-box;
+                          display: inline-block;
+                          width: 66%;
+                          margin: 0px;
+                          padding: 0px 0px 20px 0px;
+                          line-height: 32px;
+                          font-size: 1.5rem;
+                          color: #fff;
+                          text-align: left;
+                          vertical-align: top;
+                        }
+
+                      div.main, div.related {
+                        width: 768px;
+                        margin: auto;
+                        padding: 26px 0px 20px 0px;
+                        background: #fff;
+                        vertical-align: top;
+                      }
+
+                      div.section-footer {
+                        border-bottom: 16px solid #77b800;
+                      }
+
+                      div.figure {
+                        width: 100%;
+                        vertical-align: top;
+                      }
+
+                        div.figure img {
+                          width: 100%;
+                          height: auto;
+                          vertical-align: top;
+                        }
+
+                        div.figure p.figcaption {
+                          margin: 0px;
+                          padding: 10px;
+                          background: #f1f1f1;
+                        }
+
+                      /* start - fixes sizing issue on iframe video */
+                      .ab-iframe-container {
+                        position: relative;
+                        padding-bottom: 56.25%; /* 16:9 */
+                        padding-top: 25px;
+                        height: 0;
+                      }
+
+                        .ab-iframe-container iframe {
+                          position: absolute;
+                          top: 0;
+                          left: 0;
+                          width: 100%;
+                          height: 100%;
+                        }
+                      /* end - fixes sizing issue on iframe video */
+
+                      main table {
+                        width: 100%;
+                        margin: 20px 0px 0px 0px;
+                        border: 1px solid #d3d7d9;
+                        border-collapse: collapse;
+                        vertical-align: top;
+                        font-size: 18px;
+                        line-height: 24px;
+                      }
+
+                        main table thead {
+                          border-bottom: 1px solid #666;
+                        }
+
+                          main table thead th {
+                            vertical-align: bottom;
+                            background: #666;
+                            color: #fff;
+                          }
+
+
+                        main table th {
+                          padding: 12px;
+                          border: 1px solid #d3d7d9;
+                          border-collapse: collapse;
+                          background: #36424a;
+                          color: #fff;
+                          vertical-align: top;
+                          text-align: left
+                        }
+
+                        main table tbody tr {
+                          background: #fff;
+                        }
+
+                          /*main table tbody tr:nth-of-type(even) {
+                    background: #f1f1f1;
+                  }*/
+
+                          main table tbody tr:nth-of-type(2n+1) {
+                            background: #efefef;
+                          }
+
+                        main table td {
+                          padding: 12px;
+                          border: 1px solid #d3d7d9;
+                          border-collapse: collapse;
+                          vertical-align: top;
+                        }
+
+                          main table td *:first-child {
+                            margin-top: 0px !important;
+                          }
+
+                          main table td *:last-child {
+                            margin-bottom: 0px !important;
+                          }
+
+                        main table tfoot {
+                          border-top: 1px solid #666;
+                        }
+
+                      main h1 {
+                        margin: 32px 0px 24px;
+                        padding: 0px;
+                        font-size: 36px;
+                        font-weight: 400;
+                        line-height: 44px;
+                      }
+
+                      div.table th {
+                        background: #36424a;
+                        color: #fff;
+                      }
+
+                      div.table td, div.table th {
+                        padding: 8px;
+                        border: 1px solid #d3d7d9;
+                        border-collapse: collapse;
+                        vertical-align: top;
+                      }
+
+                      div.notifications a:before {
+                        top: 50% !important;
+                        margin-top: -12px;
+                      }
+
+                      #template-release .section-footer {
+                        background-color: #f1f1f1;
+                      }
+
+                      #template-release .section-title-lede {
+                        vertical-align: top;
+                        position: relative;
+                      }
+
+                        #template-release .section-title-lede .container {
+                          vertical-align: top;
+                        }
+
+                        #template-release .section-title-lede .meta {
+                          font-size: 16px;
+                          padding: 0;
+                          width: 150px;
+                          float: left;
+                          color: #fff;
+                        }
+
+                          #template-release .section-title-lede .meta a {
+                            color: #fff;
+                          }
+
+                      [role='main'] > *:first-child + .figure.has-image {
+                        margin-top: 30px;
+                      }
+
+                      #template-release .side-content ul, #template-release #media-contacts + ul {
+                        background-color: #f1f1f1;
+                        padding: 28px;
+                      }
+
+                        #template-release .side-content ul li, #template-release #media-contacts + ul li {
+                          list-style-type: none;
+                        }
+
+                      blockquote footer {
+                        margin-top: 28px;
+                      }
+
+                      hr {
+                        margin-top: 28px;
+                      }
+
+                      .side-content h1, .side-content h2 {
+                        line-height: 44px;
+                        font-size: 36px;
+                        font-weight: 400;
+                        margin: 24px 0 0;
+                        padding: 0;
+                        color: #333;
+                      }
+
+                      #template-release .side-content ul {
+                        padding: 0 0 0 48px;
+                        background: none;
+                      }
+
+                        #template-release .side-content ul li {
+                          list-style-type: initial;
+                        }
+
+                      .figure.has-image img {
+                        border-bottom: 8px solid #628000;
+                      }
+
+                      .figure {
+                        margin-top: 28px;
+                      }
+
+                      div.figure p.figcaption {
+                        padding: 18px 28px;
+                      }
+                </style>
+
+                <script>(function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' }); var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f); })(window, document, 'script', 'dataLayer', 'GTM-P6MFS54');</script>
+
+            </head>
+            <body id="top" class="announcement ">
+
+              <header>
+                <!-- header include -->
+                
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P6MFS54" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+        
+        <div class="ab-skiplinks">
+            <a href="#main">Skip to content</a>
+        </div>
+        <div class="ab-header">
+            <div class="ab-wrapper">
+                <div class="ab-logo">
+                    <a href="/index.aspx"><svg xmlns="http://www.w3.org/2000/svg" width="149" height="42" viewBox="0 0 216 61" shape-rendering="geometricPrecision">
+                        <rect class="logo" fill="#00aad2" x="196.411" y="31.014" width="19.59" height="19.592" />
+                        <path class="logo" fill="#5f6a72" d="M91.271,47.934c-1.972,0.198-4.068,0.382-6.278,0.548c0.833-6.288,4.105-15.027,8.177-13.62C95.521,35.676,94.284,43.033,91.271,47.934 M86.106,52.264c-0.714,0.111-1.304,0.101-1.773,0.014c0.28-0.241,0.455-0.594,0.455-1.014c0-0.266,0.009-0.544,0.024-0.832c1.104-0.052,2.831-0.177,4.888-0.376C88.623,51.241,87.409,52.067,86.106,52.264 M111.223,37.314c2.598-2.413,3.89-2.237,4.231-1.589c0.736,1.403-2.325,6.345-8.184,9.047C107.774,42.114,109.176,39.216,111.223,37.314 M207.625,39.712c-0.251-4.887-4.579-5.683-5.176-4.293c-0.208,0.487,1.626,0.313,1.633,3.764c0.005,5.71-5.787,13.165-13.167,13.165c-8.04,0-10.114-6.254-10.502-9.348c-0.256-2.058,0.187-5.029-3.368-4.636c-2.486,0.28-4.733,5.12-7.885,9.196c-2.704,3.499-3.918,3.166-3.286,0.163c0.783-3.763,3.925-12.594,7.517-13.237c1.661-0.297,2.257,2.625,3.02,0.796c0.768-1.832,0.063-5.783-3.655-5.783c-2.605,0-5.73,2.762-8.292,5.905c-2.233,2.744-13.522,19.357-18.257,15.77c-2.215-1.676-2.035-8.506-0.643-16.553c5.618-2.167,10.292-1.456,12.936-0.188c1.305,0.626,1.485,0.532,0.929-0.903c-0.825-2.108-5.345-5.405-12.405-3.888c-0.17,0.033-0.336,0.079-0.505,0.119c0.569-2.613,1.231-5.268,1.954-7.849c0.661-2.364,2.6-6.454-2.462-7.242c-1.613-0.252-0.927,0.53-1.459,2.71c-0.978,4.015-2.214,9.227-3.109,14.458c-4.161,2.396-8.035,6.399-10.874,11.667c0.492-2.429,1.254-5.116,1.308-6.93c0.054-1.911-1.255-2.332-1.763-2.482c-1.111-0.314-2.453,0.236-3.776,2.106c-3.104,4.37-7.035,11.284-13.001,14.184c-4.28,2.081-6.157-0.015-6.262-3.238c0.845-0.259,1.601-0.525,2.24-0.813c7.756-3.437,10.419-8.621,8.448-11.774c-1.87-3-7.217-2.086-11.439,2.361c-2.081,2.193-3.684,5.956-3.871,9.387c-1.79,0.387-3.848,0.731-6.146,1.041c3.644-5.911,3.329-13.9-2.001-15.247c-6.182-1.561-9.309,4.44-10.633,9.436c0.408-4.996,1.206-11.077,2.335-16.725c0.472-2.361,2.087-6.455-3.041-7.24c-1.629-0.252-1.377,0.505-1.241,2.71c0.18,2.958-3.096,20.875-1.384,28.744c-2.206,0.714-3.101,2.375-0.264,4.127c1.955,1.203,6.258,1.603,10.605-0.537c1.559-0.771,2.909-1.854,4.034-3.125c2.59-0.326,5.314-0.744,7.796-1.241c0.425,3.45,2.677,6.095,7.905,5.606c7.433-0.691,14.035-9.826,16.528-14.226c-0.45,4.716-3.519,15.019,1.716,14.49c2.051-0.208,1.158-0.536,1.285-2.306c0.454-6.208,5.62-11.47,10.73-14.694c-0.887,7.602-0.579,14.391,2.868,16.546c6.341,3.963,15.326-6.477,20.27-12.862c-2.516,5.671-3.945,12.936-0.164,14.047c4.435,1.293,7.932-6.063,12.022-11.693c0.475,4.042,3.168,11.003,14.033,11.003C200.729,54.163,208.007,47.148,207.625,39.712 M51.101,52.114c-2.665-0.965-6.464-2.513-11.424-5.046c2.717-0.991,6.169-2.443,9.806-4.345C49.973,46.873,50.505,49.892,51.101,52.114M80.545,57.718c-0.125-0.258-0.849,0.105-1.587-0.003c-2.101-0.31-4.863-3.18-5.699-7.896c-1.504-8.489-0.612-16.865,1.88-29.348c0.47-2.361,2.084-6.451-3.041-7.243c-1.63-0.251-0.786,0.554-1.243,2.71c-1.971,9.297-9.574,15.999-17.207,20.493c-0.799-10.645-0.474-22.465,1.53-29.714c1.691-6.115,3.703-4.992,1.209-6.277c-2.624-1.352-5.445,0.435-7.726,4.989c-2.28,4.552-12.795,29.289-29.584,45.984c-8.592,8.545-16.363,4.146-17.919,2.831c-1.266-1.069-1.734,0.582-0.163,2.271c6.949,7.494,17.1,3.194,20.795-0.5c10.215-10.21,22.092-32.19,26.897-41.517c-0.443,5.251-0.593,14.058,0.385,24.379c-5.199,2.533-9.86,4.021-12.059,4.601c-2.381,0.624-3.854,1.593-3.898,2.697c-0.047,1.208,1.552,2.227,3.863,3.325c4.116,1.954,16.167,7.647,19.136,9.374c2.543,1.476,3.784,0.325,4.537-1.268c0.983-2.076-1.716-3.276-4.328-4.057c-1.006-3.495-1.81-8.196-2.345-13.377c6.126-3.772,12.158-8.793,15.635-15.068c-0.876,5.245-3.124,23.08,2.507,30.621c1.241,1.662,3.981,3.479,6.656,3.209C80.036,58.805,80.671,57.977,80.545,57.718" />
+                    </svg><span class="ab-logo">Alberta.ca</span></a>
+                </div>
+                <div class="ab-menubar noindex">
+                    <div class="ab-wrapper">
+                        <ul>
+                            <li><a href="https://www.alberta.ca/all-services">All services</a></li><li><a href="https://www.alberta.ca/public-engagement">Public engagement</a></li><li><a href="https://www.alberta.ca/key-initiatives">Initiatives</a></li><li><a href="https://www.alberta.ca/news">News</a></li><li><a href="https://www.alberta.ca/about-government">About government</a></li><li><a href="https://www.alberta.ca/find-a-job">Jobs</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="ab-searchbar noindex">
+                    <form action="https://www.alberta.ca/search-results.aspx" role="search">
+                        <label for="search-goa">Search</label>
+                        <input id="search-goa" name="q" type="search" /><button id="search-goa-button" aria-label="Search">
+                            <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="18" height="18" viewBox="0 0 18.01 18" shape-rendering="geometricPrecision">
+                                <path fill="#000" d="M16.68,5.35a8,8,0,1,0-.75,12l3.37,3.37a1,1,0,1,0,1.41-1.42l-3.37-3.37a8,8,0,0,0-.66-10.57ZM6.76,15.27a6,6,0,1,1,8.5,0A6,6,0,0,1,6.76,15.27Z" transform="translate(-3 -3)"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+
+                <!-- start: goa-title-lede -->
+			          <div class="goa-band--medium goa-band--header goa-band--blue">
+                  <div class="container">
+                      <div class="ab-breadcrumb noindex">
+                          <ul>
+                            <li><a href="/government-news.aspx">Government news</a></li>
+                          </ul>
+                      </div>
+                  </div>
+
+                  <div class="goa-grid-100-100-100">
+                    <div class="container">
+                      <div class="date">
+                        <time class="time" datetime=" 2026-12-11"><i class="icon-time"></i> Dec 11, 2026</time>
+                      </div>
+                      
+                      <h1>15 school projects fast-tracked | Quinze projets d’école accélérés</h1>
+                      <p>Alberta&rsquo;s government is accelerating another 15 school projects through Schools Now, helping to deliver more than 12,300 new and upgraded student spaces sooner.</p>
+                    </div>
+                  </div>
+                </div>
+              </header>
+
+              <main id="main" role="main">
+                <div class="goa-band--small goa-band--white">
+                  <div class="goa-grid-100-100-100">
+                    <noscript>
+                      <div class="callout-important">
+                        <p><strong>Some parts of this page will not display.</strong><br />JavaScript is not available in this browser or may be turned off.</p>
+                      </div>
+                    </noscript>
+
+                    <!-- START Old Government Warning -->
+
+                    
+
+                    <!-- END Old Government Warning -->
+
+                    <div><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" height="394" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/hlvEbFsZpLU?si=0qO2D2t7Mo13MoZg" title="YouTube video player" width="702"></iframe></div>
+
+<p>With about 90,000 new students entering Alberta schools over four short years, Alberta&rsquo;s government continues to build and renovate schools throughout the province, so more students have room to learn and grow closer to home.</p>
+
+<blockquote>
+<p>&ldquo;Every month we save means we are one step closer to getting students into the classrooms they need. By accelerating these 15 projects, we are cutting timelines by about four months, with some projects already saving more than a year in the approval process. We are making every effort to get schools built faster for Alberta students and families.&rdquo;</p>
+
+<footer><em>Demetrios Nicolaides, Minister of Education and Childcare</em></footer>
+</blockquote>
+
+<div class="goa-image"><img alt="Photo" src="https://www.alberta.ca/system/files/news-Alberta-SchoolProjects-Announcement-15AB-Map-750px.jpg" width="100%" />
+<p class="figcaption"><em><small>Fifteen school projects are being accelerated in communities across Alberta.</small></em></p>
+</div>
+
+<p>Accelerating these projects is expected to shorten their timelines by about four months by moving them immediately to the next stage in the process, rather than waiting for the next budget cycle. Twelve of the projects were previously accelerated and are now advancing even faster.</p>
+
+<p>With this latest announcement, 77 school projects have been accelerated through Schools Now. Twenty-one projects have now benefited from multiple accelerations, resulting in 98 total accelerations since the program launched in September 2024.</p>
+
+<p>Through Schools Now, there are now 160 active school projects in the province, and 19 school projects have already been completed. This has created almost 12,000 new and renovated student spaces. Another 19 projects are expected to come online by the start of the 2027-28 school year, creating 15,000 more spaces for Alberta communities.</p>
+
+<blockquote>
+<p>&ldquo;Moving these projects forward sooner means we can get construction underway faster to deliver the learning spaces students and teachers need, and families want. We&rsquo;re focused on keeping that momentum going and getting these 15 new school projects built to support Alberta&rsquo;s growing communities.&rdquo;</p>
+
+<footer><em>Martin Long, Minister of Infrastructure</em></footer>
+</blockquote>
+
+<blockquote>
+<p>&ldquo;We&rsquo;re grateful for the province&rsquo;s investment through Schools Now. With full construction funding, we&rsquo;re one step closer to providing a much-needed K-9 Catholic school for students in Calgary&rsquo;s growing northwest community of Carrington.&rdquo;</p>
+
+<footer><em>Lory Iovinelli, board chair, Calgary Catholic School District</em></footer>
+</blockquote>
+
+<blockquote>
+<p>&ldquo;On behalf of Conseil scolaire FrancoSud, I would like to thank the Government of Alberta for its continued support and for the significant progress on these two new school projects. This construction funding represents an important milestone for our rapidly growing school division. Expanding access to francophone schools gives parents meaningful choice in their children&rsquo;s education, reduces travel times for students and families and enables more families to access quality francophone education closer to home.&rdquo;</p>
+
+<footer><em>Gregory van Duyse, board chair, Conseil scolaire FrancoSud&nbsp;&nbsp;</em></footer>
+</blockquote>
+
+<h2>Quick facts</h2>
+
+<ul>
+	<li>Through Schools Now, Alberta&rsquo;s government is investing $8.6 billion to deliver about 200,000 new and renovated student spaces by 2031-32.</li>
+	<li>All 15 projects being accelerated are approved for construction funding.</li>
+	<li>The 12 projects accelerated twice in this group of 15 have benefited from between five and 13.5 months in approval timeline savings.</li>
+</ul>
+
+<h2>Accelerated school projects (15) &ndash; Fall 2026</h2>
+
+<table border="”0”" cellpadding="”6”" cellspacing="”6”">
+	<tbody>
+		<tr>
+			<td style="”width:#px;”" valign="top">
+			<p><strong>Community</strong></p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p><strong>School authority</strong></p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p><strong>Project type/name</strong></p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p><strong>Previous acceleration</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="”width:#px;”" valign="top">
+			<p><strong>Airdrie</strong></p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>Rocky View Schools</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>New K-8 school in Lanark</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>May 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="2" style="width:16.54%;height:20px;" valign="top">
+			<p><strong>Beaumont (2)</strong></p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p align="left">Black Gold School Division</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>New 10-12 high school</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>May 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="”width:#px;”" valign="top">
+			<p align="left">St. Thomas Aquinas Roman Catholic School Division</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>New 9-12 Catholic school</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>May 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="4" style="width:16.54%;height:20px;" valign="top">
+			<p><strong>Calgary (4)</strong></p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p align="left">Calgary Board of Education</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>New 5-9 school in Saddle Ridge</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>May 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="”width:#px;”" valign="top">
+			<p align="left">Calgary Catholic School District</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>New K-9 school in Carrington</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>May 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="2" style="width:24.34%;height:20px;" valign="top">
+			<p align="left">Conseil scolaire FrancoSud (2)</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>New K-9 Catholic school</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>February 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="”width:#px;”" valign="top">
+			<p>New 10-12 school</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>February 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="4" style="width:16.54%;height:20px;" valign="top">
+			<p><strong>Edmonton (4)</strong></p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p align="left">Conseil scolaire Centre-Nord</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>New K-6 school in Henderson</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>May 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="”width:#px;”" valign="top">
+			<p align="left">Edmonton Catholic Schools</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>New 10-12 school in The Meadows</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>May 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="2" style="width:24.34%;height:20px;" valign="top">
+			<p align="left">Edmonton Public Schools (2)</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>New K-6 school in Silver Berry</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>May 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="”width:#px;”" valign="top">
+			<p>New high school in Castle Downs</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>May 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="”width:#px;”" valign="top">
+			<p><strong>Fort McMurray</strong></p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>Fort McMurray Catholic Schools</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>Addition to 7 to 12 Holy Trinity Catholic</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>n/a</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="”width:#px;”" valign="top">
+			<p><strong>Grande Prairie</strong></p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>Grande Prairie School Division</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>Addition to Grande Prairie Composite High School</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>n/a</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="”width:#px;”" valign="top">
+			<p><strong>Lac La Biche</strong></p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>Conseil scolaire Centre-Est</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>Modernization of &Eacute;cole Sainte-Catherine</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>n/a</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="”width:#px;”" valign="top">
+			<p><strong>Plamondon</strong></p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>Conseil scolaire Centre-Est</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>Modernization of &Eacute;cole Beaus&eacute;jour</p>
+			</td>
+			<td style="”width:#px;”" valign="top">
+			<p>November 2025</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<h2>Related information</h2>
+
+<ul>
+	<li><a href="https://www.alberta.ca/schools-now">Schools Now</a></li>
+	<li><a href="https://www.alberta.ca/school-construction-accelerator-program">School Construction Accelerator Program</a></li>
+</ul>
+
+<h2>Related news</h2>
+
+<ul>
+	<li><a href="https://www.alberta.ca/announcements.cfm?xID=96471CACC833B-0731-41A0-E9F41DBA3194C7C0">Forty-one public school projects fast-tracked</a> (July 9, 2026)</li>
+	<li><a href="https://www.alberta.ca/announcements.cfm?xID=9573410ED1AD8-DE7F-DF66-A798654D0700135F">Budget 2026: Investing in what matters</a> (Feb. 26, 2026)</li>
+</ul>
+
+<h2>Multimedia</h2>
+
+<ul>
+	<li><a href="https://www.youtube.com/live/hlvEbFsZpLU">Watch the news conference</a></li>
+	<li><a href="https://soundcloud.com/your-alberta/schools-now-fast-tracks-more">Listen to the news conference</a></li>
+</ul>
+
+<hr />
+<h3>Le gouvernement de l&rsquo;Alberta acc&eacute;l&egrave;re 15 autres projets d&rsquo;&eacute;cole dans le cadre du programme Des &eacute;coles d&egrave;s maintenant (<em>Schools Now</em>), ce qui permettra d&rsquo;offrir plus rapidement aux &eacute;l&egrave;ves plus de 12&nbsp;300 places nouvelles ou modernis&eacute;es.</h3>
+
+<p>Alors que les &eacute;coles de l&rsquo;Alberta ont accueilli environ 90&nbsp;000 nouveaux &eacute;l&egrave;ves en seulement quatre ans, le gouvernement de l&rsquo;Alberta continue de construire et de r&eacute;nover des &eacute;coles partout dans la province afin que plus d&rsquo;&eacute;l&egrave;ves aient l&rsquo;espace pour apprendre et grandir plus pr&egrave;s de chez eux.</p>
+
+<blockquote>
+<p>&laquo;&nbsp;Chaque mois gagn&eacute; nous rapproche de l&#39;ouverture des salles de classe dont les &eacute;l&egrave;ves ont besoin.En acc&eacute;l&eacute;rant ces 15 projets, nous raccourcissons les &eacute;ch&eacute;anciers d&rsquo;environ quatre mois et certains projets ont d&eacute;j&agrave; vu leur d&eacute;lai d&rsquo;approbation r&eacute;duit de plus d&rsquo;un an. Nous mettons tout en &oelig;uvre pour construire plus rapidement des &eacute;coles pour les &eacute;l&egrave;ves et les familles de l&rsquo;Alberta.&nbsp;&raquo;</p>
+
+<footer><em>Demetrios Nicolaides, ministre de l&rsquo;&Eacute;ducation et de la Garde d&rsquo;enfants</em></footer>
+</blockquote>
+
+<p>L&rsquo;acc&eacute;l&eacute;ration de ces projets devrait raccourcir leurs &eacute;ch&eacute;anciers d&rsquo;environ quatre mois en les faisant passer directement &agrave; la prochaine &eacute;tape du processus plut&ocirc;t qu&rsquo;en les faisant attendre le prochain cycle budg&eacute;taire. Douze de ces projets avaient d&eacute;j&agrave; fait l&rsquo;objet d&rsquo;une acc&eacute;l&eacute;ration et progressent d&eacute;sormais encore plus rapidement.</p>
+
+<p>Cette r&eacute;cente annonce porte &agrave; 77 le nombre de projets d&rsquo;&eacute;cole acc&eacute;l&eacute;r&eacute;s dans le cadre du programme Des &eacute;coles d&egrave;s maintenant. Vingt-et-un projets ont &eacute;t&eacute; acc&eacute;l&eacute;r&eacute;s &agrave; plusieurs reprises, pour un total de 98 acc&eacute;l&eacute;rations depuis le lancement du programme en septembre 2024.</p>
+
+<p>Gr&acirc;ce au programme Des &eacute;coles d&egrave;s maintenant, 160 projets d&rsquo;&eacute;cole sont en cours dans la province et 19 projets ont d&eacute;j&agrave; &eacute;t&eacute; men&eacute;s &agrave; terme, cr&eacute;ant pr&egrave;s de 12&nbsp;000 places nouvelles ou r&eacute;nov&eacute;es. Dix-neuf autres projets devraient &ecirc;tre achev&eacute;s d&rsquo;ici le d&eacute;but de l&rsquo;ann&eacute;e scolaire 2027-2028, cr&eacute;ant ainsi 15&nbsp;000 places de plus pour les collectivit&eacute;s albertaines.</p>
+
+<blockquote>
+<p>&laquo;&nbsp;Faire avancer plus rapidement ces projets nous permet de commencer plus t&ocirc;t la construction afin d&rsquo;offrir les espaces d&rsquo;apprentissage dont les &eacute;l&egrave;ves et les enseignants ont besoin et que les familles souhaitent voir r&eacute;alis&eacute;s. Nous entendons maintenir cet &eacute;lan et mener &agrave; bien la construction de ces 15 nouveaux projets d&rsquo;&eacute;cole afin de soutenir les collectivit&eacute;s albertaines en pleine croissance.&nbsp;&raquo;</p>
+
+<footer><em>Martin Long, ministre de l&rsquo;Infrastructure</em></footer>
+</blockquote>
+
+<blockquote>
+<p>&laquo;&nbsp;Nous sommes reconnaissants &agrave; la province de son investissement dans le cadre du programme Des &eacute;coles d&egrave;s maintenant. Gr&acirc;ce au financement int&eacute;gral pour la construction, nous nous rapprochons de notre objectif de r&eacute;aliser le projet d&rsquo;&eacute;cole catholique M &agrave; 9 dont les &eacute;l&egrave;ves ont grandement besoin &agrave; Carrington, une communaut&eacute; en pleine croissance dans le nord-ouest de Calgary. &raquo;</p>
+
+<footer><em>Lory Iovinelli, pr&eacute;sidente, Calgary Catholic School District</em></footer>
+</blockquote>
+
+<blockquote>
+<p>&laquo;&nbsp;Au nom du Conseil scolaire FrancoSud, j&rsquo;aimerais remercier le gouvernement de l&rsquo;Alberta pour son soutien continu et pour les progr&egrave;s significatifs r&eacute;alis&eacute;s dans le cadre de ces deux nouveaux projets d&rsquo;&eacute;cole. Ce financement pour la construction repr&eacute;sente une &eacute;tape importante pour notre autorit&eacute; scolaire en pleine croissance. &Eacute;largir l&rsquo;acc&egrave;s aux &eacute;coles francophones offre aux parents un v&eacute;ritable choix quant &agrave; l&rsquo;&eacute;ducation de leur enfant, r&eacute;duit le temps de d&eacute;placement des &eacute;l&egrave;ves et des familles et permet &agrave; davantage de familles de b&eacute;n&eacute;ficier d&rsquo;une &eacute;ducation francophone de qualit&eacute; plus pr&egrave;s de chez elles.&nbsp;&raquo;</p>
+
+<footer><em>Gregory van Duyse, pr&eacute;sident, Conseil scolaire FrancoSud</em></footer>
+</blockquote>
+
+<h2>En bref</h2>
+
+<ul>
+	<li>Dans le cadre du programme Des &eacute;coles d&egrave;s maintenant, le gouvernement de l&rsquo;Alberta investit 8,6 milliards de dollars pour cr&eacute;er ou moderniser environ 200&thinsp;000 places d&rsquo;ici 2031-2032.</li>
+	<li>Les 15 projets acc&eacute;l&eacute;r&eacute;s sont tous approuv&eacute;s pour le financement de la construction.</li>
+	<li>Les 12 projets de ce groupe de 15 ayant fait l&rsquo;objet de deux acc&eacute;l&eacute;rations ont b&eacute;n&eacute;fici&eacute; d&rsquo;une r&eacute;duction de cinq &agrave; 13,5 mois de leur d&eacute;lai d&rsquo;approbation.</li>
+</ul>
+
+<h3>Projets d&rsquo;&eacute;cole acc&eacute;l&eacute;r&eacute;s (15) &ndash; automne 2026</h3>
+
+<table border="”0”" cellpadding="”6”" cellspacing="”6”">
+	<tbody>
+		<tr>
+			<td style="width:16.54%;height:20px;">
+			<p><strong>Collectivit&eacute;</strong></p>
+			</td>
+			<td style="width:24.34%;height:20px;">
+			<p><strong>Autorit&eacute; scolaire</strong></p>
+			</td>
+			<td style="width:40.86%;height:20px;">
+			<p><strong>Nom/type de projet</strong></p>
+			</td>
+			<td style="width:18.26%;height:20px;">
+			<p><strong>Acc&eacute;l&eacute;ration pr&eacute;c&eacute;dente</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:16.54%;height:20px;">
+			<p><strong>Airdrie</strong></p>
+			</td>
+			<td style="width:24.34%;height:20px;">
+			<p>Rocky View Schools</p>
+			</td>
+			<td style="width:40.86%;height:20px;">
+			<p>Nouvelle &eacute;cole M &agrave; 8 dans Lanark</p>
+			</td>
+			<td style="width:18.26%;height:20px;">
+			<p>mai 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="2" style="width:16.54%;height:20px;">
+			<p><strong>Beaumont (2)</strong></p>
+			</td>
+			<td style="width:24.34%;height:20px;">
+			<p align="left">Black Gold School Division</p>
+			</td>
+			<td style="width:40.86%;height:20px;">
+			<p>Nouvelle &eacute;cole secondaire 10 &agrave; 12</p>
+			</td>
+			<td style="width:18.26%;height:20px;">
+			<p>mai 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:24.34%;height:20px;">
+			<p align="left">St. Thomas Aquinas Roman Catholic School Division</p>
+			</td>
+			<td style="width:40.86%;height:20px;">
+			<p>Nouvelle &eacute;cole catholique 9 &agrave; 12</p>
+			</td>
+			<td style="width:18.26%;height:20px;">
+			<p>mai 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="4" style="width:16.54%;height:20px;">
+			<p><strong>Calgary (4)</strong></p>
+			</td>
+			<td style="width:24.34%;height:20px;">
+			<p align="left">Calgary Board of Education</p>
+			</td>
+			<td style="width:40.86%;height:20px;">
+			<p>Nouvelle &eacute;cole 5 &agrave; 9 dans Saddle Ridge</p>
+			</td>
+			<td style="width:18.26%;height:20px;">
+			<p>mai 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:24.34%;height:20px;">
+			<p align="left">Calgary Catholic School District</p>
+			</td>
+			<td style="width:40.86%;height:20px;">
+			<p>Nouvelle &eacute;cole M &agrave; 9 Carrington</p>
+			</td>
+			<td style="width:18.26%;height:20px;">
+			<p>mai 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="2" style="width:24.34%;height:20px;">
+			<p align="left">Conseil scolaire FrancoSud (2)</p>
+			</td>
+			<td style="width:40.86%;height:20px;">
+			<p>Nouvelle &eacute;cole catholique M &agrave; 9</p>
+			</td>
+			<td style="width:18.26%;height:20px;">
+			<p>f&eacute;vrier 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:40.86%;height:20px;">
+			<p>Nouvelle &eacute;cole 10 &agrave; 12</p>
+			</td>
+			<td style="width:18.26%;height:20px;">
+			<p>f&eacute;vrier 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="4" style="width:16.54%;height:20px;">
+			<p><strong>Edmonton (4)</strong></p>
+			</td>
+			<td style="width:24.34%;height:20px;">
+			<p align="left">Conseil scolaire Centre-Nord</p>
+			</td>
+			<td style="width:40.86%;height:20px;">
+			<p>Nouvelle &eacute;cole M &agrave; 6 dans Henderson</p>
+			</td>
+			<td style="width:18.26%;height:20px;">
+			<p>mai 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:24.34%;height:20px;">
+			<p align="left">Edmonton Catholic Schools</p>
+			</td>
+			<td style="width:40.86%;height:20px;">
+			<p>Nouvelle &eacute;cole 10 &agrave; 12 dans The Meadows</p>
+			</td>
+			<td style="width:18.26%;height:20px;">
+			<p>mai 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="2" style="width:24.34%;height:20px;">
+			<p align="left">Edmonton Public Schools (2)</p>
+			</td>
+			<td style="width:40.86%;height:20px;">
+			<p>Nouvelle &eacute;cole M &agrave; 6 dans Silver Berry</p>
+			</td>
+			<td style="width:18.26%;height:20px;">
+			<p>mai 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:40.86%;height:20px;">
+			<p>Nouvelle &eacute;cole secondaire dans Castle Downs</p>
+			</td>
+			<td style="width:18.26%;height:20px;">
+			<p>mai 2026</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:16.54%;height:20px;">
+			<p><strong>Fort McMurray</strong></p>
+			</td>
+			<td style="width:24.34%;height:20px;">
+			<p>Fort McMurray Catholic Schools</p>
+			</td>
+			<td style="width:40.86%;height:20px;">
+			<p>Agrandissement de l&rsquo;&eacute;cole 7 &agrave; 12 Holy Trinity Catholic</p>
+			</td>
+			<td style="width:18.26%;height:20px;">
+			<p>s.o.</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:16.54%;height:20px;">
+			<p><strong>Grande Prairie</strong></p>
+			</td>
+			<td style="width:24.34%;height:20px;">
+			<p>Grande Prairie School Division</p>
+			</td>
+			<td style="width:40.86%;height:20px;">
+			<p>Agrandissement de l&rsquo;&eacute;cole secondaire Grande Prairie Composite High</p>
+			</td>
+			<td style="width:18.26%;height:20px;">
+			<p>s.o.</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:16.54%;height:20px;">
+			<p><strong>Lac La Biche</strong></p>
+			</td>
+			<td style="width:24.34%;height:20px;">
+			<p>Conseil scolaire Centre-Est</p>
+			</td>
+			<td style="width:40.86%;height:20px;">
+			<p>Modernisation de l&rsquo;&Eacute;cole Sainte-Catherine</p>
+			</td>
+			<td style="width:18.26%;height:20px;">
+			<p>s.o.</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:16.54%;height:20px;">
+			<p><strong>Plamondon</strong></p>
+			</td>
+			<td style="width:24.34%;height:20px;">
+			<p>Conseil scolaire Centre-Est</p>
+			</td>
+			<td style="width:40.86%;height:20px;">
+			<p>Modernisation de l&rsquo;&Eacute;cole Beaus&eacute;jour</p>
+			</td>
+			<td style="width:18.26%;height:20px;">
+			<p>novembre 2025</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<h2>Renseignements connexes</h2>
+
+<ul>
+	<li><a href="https://www.alberta.ca/fr/schools-now">Des &eacute;coles d&egrave;s maintenant</a></li>
+	<li><a href="https://www.alberta.ca/fr/school-construction-accelerator-program">Programme pour acc&eacute;l&eacute;rer la construction d&#39;&eacute;coles</a></li>
+</ul>
+
+<h2>Nouvelles connexes</h2>
+
+<ul>
+	<li><a href="https://www.alberta.ca/announcements.cfm?xID=96471CACC833B-0731-41A0-E9F41DBA3194C7C0">Quarante-et-un projets d&#39;&eacute;cole acc&eacute;l&eacute;r&eacute;s</a> (9 juillet 2026)</li>
+	<li><a href="https://www.alberta.ca/announcements.cfm?xID=9573410ED1AD8-DE7F-DF66-A798654D0700135F">Budget 2026 : investir dans ce qui compte</a> (26 f&eacute;vrier 2026)</li>
+</ul> 
+                    
+                    
+                    <br clear="all" />
+                    
+
+                    
+
+                  </div>
+                </div>
+              </main>
+              <!-- Changed December 12, 2019 -->
+
+                  <div class="ab-footer">
+        <div class="ab-wrapper">
+			<div id="ab-quicklinks" class="goa-list">
+                <h3 class="sr-only">Quick links</h3>
+			    <ul>
+			        <li><a href="/find-a-job.aspx">Jobs</a></li>
+			        <li><a href="/staff-directory.cfm">Staff directory</a></li>
+			        <li><a href="/open-government-program.aspx">Open Government Program</a></li>
+			        <li><a href="/ministries.aspx">Ministries</a></li>
+			        <li><a href="/contact.cfm">Contact us</a></li>
+			        <li><a href="/social-media-directory.aspx">Social media directory</a></li>
+                </ul>
+			</div>
+			
+			<div id="ab-aboutlinks" class="goa-list">
+			    <h3 class="sr-only">About this site</h3>
+			    <ul>
+			        <li><a href="/usingthissite.aspx">Using Alberta.ca</a></li><li><a href="/disclaimer.aspx">Disclaimer</a></li><li><a href="/privacystatement.aspx">Alberta.ca privacy statement</a></li><li><a href="/accessibility.aspx">Accessibility</a></li>
+                    
+			    </ul>
+			</div>
+			
+            <div class="ab-copyright">
+                &copy; 2025 Government of Alberta
+            </div>
+        </div>
+    </div>
+
+              <!-- overlapping image script -->
+              <script type="text/javascript">
+                window.addEventListener('DOMContentLoaded', function () {
+                  /* overlapping image script ***/
+                  // if(document.querySelectorAll('[role="main"] > *:first-child + .figure').length > 0) {
+                  //   document.querySelector('.section-title-lede').className += ' has-image';
+                  //   document.querySelector('[role="main"] > *:first-child + .figure').className += ' has-image';
+                  // };
+
+                  /* responsive video ***/
+                  if (document.getElementsByTagName('iframe').length > 0) {
+                    document.getElementsByTagName('iframe')[0].parentNode.className += ' ab-iframe-container';
+                  };
+
+                }, false);
+              </script>
+
+              <script>
+
+                // dsComponents
+
+                if (goa) goa.init({
+                  debug: false
+                });
+
+                // abLayouts
+
+                if (ab) ab.init({
+                  menudata: '/index.aspx',
+                  enabletoc: true,
+                  debug: false
+                });
+
+                // abComponents
+
+                if (abComponents) abComponents.init({
+                  debug: true
+                });
+
+              </script>
+            </body>
+          </html>
+    
+0
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:84258d22-061f-4660-8d2b-64c2b72afce0>
+WARC-Warcinfo-ID: <urn:uuid:90be25aa-a990-4de3-bc57-8724da3b65b5>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-13T13:48:33Z
+WARC-Block-Digest: sha1:BEWRESHVD4E63NHI5YSKBN74MCYIVSJ2
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:90be25aa-a990-4de3-bc57-8724da3b65b5>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:af1989f8-cced-40b4-9027-4094d5748530>
+WARC-Warcinfo-ID: <urn:uuid:90be25aa-a990-4de3-bc57-8724da3b65b5>
+WARC-Concurrent-To: <urn:uuid:84258d22-061f-4660-8d2b-64c2b72afce0>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-13T13:48:33Z
+WARC-Block-Digest: sha1:5AYVRZRTTQ46ETYTPXXZQH7MGQFN2KLJ
+Content-Type: text/plain
+Content-Length: 283
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.alberta.ca/announcements.cfm?xID=98277FF1107BA-AD05-7445-421DEFE4CA5091EA" 
+
+

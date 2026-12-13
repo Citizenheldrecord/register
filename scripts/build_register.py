@@ -23,7 +23,7 @@ vanished against the previous manifest, or a printed checksum does not match.
 Nothing is written to the repository unless every check passes.
 """
 import subprocess
-import argparse, csv, glob, hashlib, html, json, os, re, shutil, sys, tempfile
+import atexit, argparse, csv, glob, hashlib, html, json, os, re, shutil, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import regcore as rc
 import hash_entries as he
@@ -367,6 +367,9 @@ def build_stamp(uid, iso, src_sha, n):
 
 
 SOURCES_COUNTS = os.path.join(rc.ROOT, "data", "sources-check-counts.csv")
+# 13 Dec 2026 (Barry t5065u): a draft or --out-dir build writes its counts to a scratch file (never the tracked data/ file) and the
+# page note reads that file, so a draft README.md and index.html carry the same AUDIT note as the real build.
+SOURCES_COUNTS_SCRATCH = None
 SOURCES_NOTE = ("Note, 27 Oct 2026: This register's rule is that every row rests on a primary source, read against that row. "
     "On 27 Oct the desk began a row-by-row audit of that rule. It found that many rows were checked against wire reports such as Reuters "
     "rather than against the body that made the decision, and that in a few rows the wording went further than the source. "
@@ -379,9 +382,10 @@ SOURCES_NOTE = ("Note, 27 Oct 2026: This register's rule is that every row rests
 def sources_note(iso):
     """Page note staged 27 Oct 2026 (Barry go 14:18 CST). Shown only when data/sources-check-counts.csv was
     written by tools/check_sources.py --counts-out for this build date; older builds reproduce unchanged."""
-    if not os.path.exists(SOURCES_COUNTS):
+    counts_path = SOURCES_COUNTS_SCRATCH or SOURCES_COUNTS
+    if not os.path.exists(counts_path):
         return None
-    with open(SOURCES_COUNTS, newline="") as f:
+    with open(counts_path, newline="") as f:
         r = list(csv.DictReader(f))
     if not r or r[0].get("date") != iso:
         print("SOURCES NOTE LEFT OUT: data/sources-check-counts.csv is not dated %s; run tools/check_sources.py --counts-out" % iso, file=sys.stderr)
@@ -915,11 +919,18 @@ def published_conflicts(stage, rels):
 def sources_gate(iso, out_dir):
     """Hard gate (Barry approval 27 Oct 2026 15:17 CST): scripts/check_sources.py without --report-only, after the
     row checks and before any page is written. A build into the upload root also writes data/sources-check-counts.csv
-    for the page note; draft and --out-dir builds run the gate read-only so the upload root stays untouched."""
+    for the page note; draft and --out-dir builds write the counts to a scratch file outside the repo so the page note matches and the upload root stays untouched."""
     gate = [sys.executable, os.path.join(ROOT, "scripts", "check_sources.py"), "--staging", ROOT,
             "--allowlist", os.path.join(ROOT, "data", "sources-gate-allowlist.csv"), "--audit-date", iso]
+    global SOURCES_COUNTS_SCRATCH
+    SOURCES_COUNTS_SCRATCH = None
     if os.path.abspath(out_dir) == os.path.abspath(ROOT):
         gate += ["--counts-out", SOURCES_COUNTS, "--counts-date", iso]
+    else:
+        scratch = tempfile.mkdtemp(prefix="sources-counts-")
+        atexit.register(shutil.rmtree, scratch, True)
+        SOURCES_COUNTS_SCRATCH = os.path.join(scratch, "sources-check-counts.csv")
+        gate += ["--counts-out", SOURCES_COUNTS_SCRATCH, "--counts-date", iso]
     # Forward-row fixtures (Barry go 27 Oct 2026 15:50 CST) run on every build, before the real gate.
     t = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "check_sources.py"), "--staging", ROOT, "--selftest"],
                        capture_output=True, text=True)
