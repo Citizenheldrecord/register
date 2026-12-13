@@ -1,0 +1,2071 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-13T21:01:09Z
+WARC-Record-ID: <urn:uuid:69f06814-3488-4e14-996d-328ad30a079f>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:XZLDDFPZG3MDVD2SPHN3TFN6NOHHEIQ2
+Content-Length: 488
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.kpler.com/blog/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://www.kpler.com/blog/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-13T21:01:09Z
+WARC-Record-ID: <urn:uuid:49543505-daa8-4d50-9f82-f2cfa8456398>
+WARC-IP-Address: 198.18.128.168
+WARC-Warcinfo-ID: <urn:uuid:69f06814-3488-4e14-996d-328ad30a079f>
+WARC-Block-Digest: sha1:YRJX7OAI4RV77NAQ74ERXZDK5ZFOXOKE
+Content-Length: 278
+
+GET /blog/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens HTTP/1.1
+Host: www.kpler.com
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:4e82b1a9-8f76-46e8-87e6-e8573db51e6e>
+WARC-Warcinfo-ID: <urn:uuid:69f06814-3488-4e14-996d-328ad30a079f>
+WARC-Concurrent-To: <urn:uuid:49543505-daa8-4d50-9f82-f2cfa8456398>
+WARC-Target-URI: <https://www.kpler.com/blog/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens>
+WARC-Date: 2026-12-13T21:01:09Z
+WARC-IP-Address: 198.18.128.168
+WARC-Block-Digest: sha1:WVM35Z3P2SXVYVMAGPEVXZWUYNA76QJV
+WARC-Payload-Digest: sha1:IRU7PWYIQK6PBNNIQ3INLRLXZH5J5WVH
+Content-Type: application/http;msgtype=response
+Content-Length: 180534
+
+HTTP/1.1 200 OK
+Date: Sun, 13 Dec 2026 21:01:09 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+set-cookie: _cfuvid=dtGgEQjY.O3_3WVHFPFJP7y6OsHKVgNwUFPdoVvGdW8-1797195669.4827218-1.0.1.1-R054mLTNd6W2j4orytnndPAsY.tuoHik6zPDH8NHV3I; HttpOnly; SameSite=None; Secure; Path=/; Domain=www.kpler.com
+CF-Ray: a697e7064b9e805e-IAD
+CF-Cache-Status: HIT
+Age: 188015
+Last-Modified: Fri, 11 Dec 2026 16:47:34 GMT
+Link: <https://cdn.prod.website-files.com>; rel=preconnect; crossorigin, <https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/css/kpler-2023.shared.20d14b1db.min.css>; rel=preload; as=style; crossorigin; integrity="sha384-INFLHb8BCheUHoLuYZAluc1Ma0OEVwUnUMWqpoh/GUeeopENlY0h60YKZo0FU1vV", <https://slater.app/20681/64886.css>; rel=preload; as=style
+Server: cloudflare
+Strict-Transport-Security: max-age=31536000
+Vary: accept-encoding
+X-Content-Type-Options: nosniff
+content-security-policy: frame-ancestors 'self' https://app.userled.io https://solutions.kpler.com
+surrogate-control: max-age=432000
+surrogate-key: www.kpler.com 64fc9df6b4daf05c9edad27a pageId:6509adb8b222a65450bcdace 6509adb7b222a65450bcdab3 651b3c5f788dca132bb29c00 651a4e355f975b54ee1b59d4 6509adb7b222a65450bcdab3 6992ac45633d630993539563 6a17c2cfcb7f9db773279b3e 6a17c45d72dfb618b00f06ff 6a17c4872ba04773f2f0e909 6636c02ab8ff2830a0a7ca49 sp:097fa79d6c9eaab923fd579bc1163982
+x-frame-options: SAMEORIGIN
+x-lambda-id: 0eacd6d2-a6a3-4b25-a82b-af3bb808e595
+x-wf-region: us-east-1
+alt-svc: h3=":443"; ma=86400
+
+4c06
+<!DOCTYPE html><!-- Last Published: Fri Dec 04 2026 10:49:03 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain="www.kpler.com" data-wf-page="6509adb8b222a65450bcdace" data-wf-site="64fc9df6b4daf05c9edad27a" data-wf-intellimize-customer-id="117426133" lang="en-GB" data-wf-collection="6509adb7b222a65450bcdab3" data-wf-item-slug="irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens"><head><meta charset="utf-8"/><link href="https://cdn.prod.website-files.com" rel="preconnect" crossorigin="anonymous"/><title>Iran’s oil on water outside the blockade zone hits zero Iran’s oil on water outside the blockade zone hits zero as Tehran’s trilemma sharpens | Kpler - Oct 22, 2026</title><link rel="alternate" hrefLang="x-default" href="https://www.kpler.com/blog/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens"/><link rel="alternate" hrefLang="en-GB" href="https://www.kpler.com/blog/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens"/><meta content="Iranian oil on water outside the blockade zone has hit zero, putting Iran’s oil revenues on course to vanish by mid-December. Escalation before the US midterms looks Tehran’s least bad option as the last Iranian cargoes discharge and the blockade bites.  Oct 22, 2026" name="description"/><meta content="Iran’s oil on water outside the blockade zone hits zero" property="og:title"/><meta content="Iranian oil on water outside the blockade zone has hit zero, putting Iran’s oil revenues on course to vanish by mid-December." property="og:description"/><meta content="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6adfe204908760010a9f4278_small_China_Iran_tankers_4bce3cb74b.png" property="og:image"/><meta content="Iran’s oil on water outside the blockade zone hits zero" name="twitter:title"/><meta content="Iranian oil on water outside the blockade zone has hit zero, putting Iran’s oil revenues on course to vanish by mid-December." name="twitter:description"/><meta content="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6adfe204908760010a9f4278_small_China_Iran_tankers_4bce3cb74b.png" name="twitter:image"/><meta property="og:type" content="website"/><meta content="summary_large_image" name="twitter:card"/><meta content="width=device-width, initial-scale=1" name="viewport"/><link href="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/css/kpler-2023.shared.20d14b1db.min.css" rel="stylesheet" type="text/css" integrity="sha384-INFLHb8BCheUHoLuYZAluc1Ma0OEVwUnUMWqpoh/GUeeopENlY0h60YKZo0FU1vV" crossorigin="anonymous"/><script type="text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script><link href="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65788045b13ae04a9300f002_favicon-32x32.png" rel="shortcut icon" type="image/x-icon"/><link href="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/652d3e8b4d914232d6664d94_Kpler%20Webclip(1).png" rel="apple-touch-icon"/><link href="https://www.kpler.com/blog/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens" rel="canonical"/><style>.anti-flicker, .anti-flicker * {visibility: hidden !important; opacity: 0 !important;}</style><style>[data-wf-hidden-variation], [data-wf-hidden-variation] * {
+        display: none !important;
+      }</style><link href="rss.xml" rel="alternate" title="RSS Feed" type="application/rss+xml"/><!-- Usercentrics CMP - MUST load FIRST, before GTM -->
+<script id="usercentrics-cmp" src="https://web.cmp.usercentrics.eu/ui/loader.js" data-settings-id="_GTnbWYSpXOmsG" async></script>
+
+<script src="https://slater.app/20681/64880.js"></script>
+
+<!-- Google Consent Mode v2 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'analytics_storage': 'denied',
+    'functionality_storage': 'granted',
+    'personalization_storage': 'denied',
+    'security_storage': 'granted',
+    'wait_for_update': 500
+  });
+</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KSWF5PJ');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Global styles -->
+
+<link rel="stylesheet" href="https://slater.app/20681/64886.css">
+
+
+
+
+<style>.letter {display: inline-block; opacity: 0;} .tricksword {white-space: nowrap;}</style>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/animejs/2.0.2/anime.min.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  function loadkplerlive(e){
+    let t=document.createElement("script");
+    t.setAttribute("src",e),
+    t.setAttribute("type","module"),
+    document.body.appendChild(t),
+    t.addEventListener("load",()=>{
+      console.log("Slater loaded Kpler [LIVE].js: https://slater.app/13478.js :call_me_hand:")
+    }),
+    t.addEventListener("error",e=>{
+      console.log("Error loading file",e)
+    })
+  }
+  let src=window.location.host.includes("webflow.io")?"https://slater.app/13478.js":"https://slater.app/13478.js?v=1.0";
+  loadkplerlive(src);
+
+(function () {
+  const productionDomains = [
+    "www.kpler.com",
+    "kpler.com"
+  ];
+
+  const currentHost = window.location.hostname;
+
+  // Run only when NOT production
+  if (productionDomains.includes(currentHost)) {
+    return;
+  }
+
+  const script = document.createElement("script");
+  script.id = "chilipiper-concierge";
+  script.src = "https://kpler.chilipiper.com/concierge-js/cjs/concierge.js";
+  script.crossOrigin = "anonymous";
+  script.type = "text/javascript";
+  script.async = true;
+  script.defer = true;
+  
+  script.onload = function () {
+    ChiliPiper.deploy("kpler", "request-a-demo---may-2026", {
+      formType: "Hubspot",
+      formIds: [
+        "bfe9618e-6723-4b24-877b-68fd3a8224b6"
+      ]
+    });
+  };
+
+  document.body.appendChild(script);
+})();
+
+});
+</script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const el = document.getElementById("footer-copyright");
+    if (!el) return;
+
+    const currentYear = new Date().getFullYear();
+
+    el.textContent = el.textContent.replace(/\b(19|20)\d{2}\b/, String(currentYear));
+  });
+</script>
+
+<!-- Hs banners -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const navbar = document.getElementById("navbar");
+  const hamburger = document.querySelector(".hamburger-menu-wrap");
+  const menu = document.querySelector(".new_nav_reveal");
+  const eventFormContainer = document.querySelector(".event-form-container");
+
+  // Event form settings
+  const notScrolledMargin = "6rem";
+  const scrolledTop = "0";
+  const scrollThreshold = 3;
+
+  // Store original hamburger padding
+  const basePadTop = hamburger instanceof Element
+    ? parseFloat(window.getComputedStyle(hamburger).paddingTop) || 0
+    : 0;
+
+  // Store original menu top
+  const baseMenuTop = menu instanceof Element
+    ? parseFloat(window.getComputedStyle(menu).top) || 0
+    : 0;
+
+  setInterval(() => {
+    const cta = document.querySelector(
+      "#hs-web-interactives-top-anchor .hs-cta-embed__loaded"
+    );
+
+    const reset = () => {
+      if (navbar) {
+        navbar.style.removeProperty("top");
+      }
+
+      if (hamburger) {
+        hamburger.style.paddingTop = basePadTop + "px";
+      }
+
+      if (menu) {
+        menu.style.top = baseMenuTop + "px";
+      }
+
+      if (eventFormContainer) {
+        eventFormContainer.style.removeProperty("margin-top");
+        eventFormContainer.style.removeProperty("top");
+      }
+    };
+
+    // Reset if the banner does not exist
+    if (!cta) {
+      return reset();
+    }
+
+    const cs = window.getComputedStyle(cta);
+
+    // Reset if the banner is hidden
+    if (
+      cs.visibility === "hidden" ||
+      cs.display === "none" ||
+      Number(cs.opacity) === 0
+    ) {
+      return reset();
+    }
+
+    const style = cta.getAttribute("style") || "";
+    const match = style.match(/height:\s*([\d.]+)px/i);
+
+    // Reset if the banner height is unavailable
+    if (!match) {
+      return reset();
+    }
+
+    const bannerHeight = Number(match[1]);
+
+    if (navbar) {
+      navbar.style.top = bannerHeight + "px";
+    }
+
+    if (hamburger) {
+      hamburger.style.paddingTop =
+        (basePadTop + bannerHeight) + "px";
+    }
+
+    if (menu) {
+      menu.style.top =
+        (baseMenuTop + bannerHeight) + "px";
+    }
+
+    if (eventFormContainer) {
+      const hasScrolled = window.scrollY > scrollThreshold;
+
+      if (hasScrolled) {
+        // Remove the initial margin
+        eventFormContainer.style.removeProperty("margin-top");
+
+        // Keep the form below the banner while scrolling
+        eventFormContainer.style.top =
+          `calc(${bannerHeight}px + ${scrolledTop})`;
+      } else {
+        // Remove the scrolling top
+        eventFormContainer.style.removeProperty("top");
+
+        // Apply the initial margin before scrolling
+        eventFormContainer.style.marginTop =
+          notScrolledMargin;
+      }
+    }
+  }, 200);
+});
+</script><style>
+
+li::marker, li:before {
+    color: #ff5349!important; /* or whatever color you prefer */
+}
+
+.form-group-legal {
+	display: flex;
+  grid-column-gap: 12px;
+  grid-row-gap: 12px;
+}
+
+</style>
+
+<!-- [Attributes by Finsweet] Social Share -->
+<script defer src="https://cdn.jsdelivr.net/npm/@finsweet/attributes-socialshare@1/socialshare.js"></script>
+
+
+<script type="application/ld+json">
+
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "BlogPosting",
+            "headline": "Iran’s oil on water outside the blockade zone hits zero as Tehran’s trilemma sharpens",
+            "description": "Escalation before the US midterms looks Tehran’s least bad option as the last Iranian cargoes discharge and the blockade bites.",
+            "datePublished": "Oct 22, 2026",
+            "dateModified": "Oct 28, 2026",
+            "author": {
+                "@type": "Person",
+                "name": ""
+            },
+            "publisher": {
+                "@type": "Organization",
+                "name": "Kpler",
+                "url": "https://www.kpler.com",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65008cae30787876ba6a4968_Kpler%20WordMark%20LightMode.svg"
+                }
+            },
+            "image": "https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6adfe204908760010a9f4278_small_China_Iran_tankers_4bce3cb74b.png",
+            "url": "https://www.kpler.com/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens",
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://www.kpler.com/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens"
+            },
+            "articleBody": "",
+            "keywords": ["Crude Oil"]
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Blog",
+                    "item": "https://www.kpler.com/resources/blog"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Crude Oil",
+                    "item": "https://www.kpler.com/crude-oil"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Iran’s oil on water outside the blockade zone hits zero as Tehran’s trilemma sharpens",
+                    "item": "https://www.kpler.com/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens"
+                }
+            ]
+        }
+    ]
+}
+
+</script>
+
+
+
+<script src="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a%2F6544eda5f000985a163a8687%2F6927323baec74ebbbe605b33%2Ffinsweetcomponentsconfig-1.0.1.js" type="module" async="" siteId="64fc9df6b4daf05c9edad27a" finsweet="components"></script></head><body><div class="page-wrapper overflow-visible"><div data-wf--new-menu-2026--variant="dark" class="nav_reveal new_nav_reveal w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div class="nav_bg w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"></div><div class="navbar_container_wrap new_navbar_container_wrap w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div class="navbar_layout u-hflex-between-center w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><a href="/?r=0" class="navbar_brand w-inline-block"><svg viewBox="0 0 220 72.08" fill="currentColor" class="nav_logo_svg w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><path d="m220,15.22c-3.53-2.04-7.63-3.22-12-3.22s-8.47,1.17-12,3.22v-3.22h-12v48.06h12v-24.03c0-1.45.25-2.83.72-4.12,1.68-4.61,6.09-7.9,11.28-7.9.99,0,1.95.12,2.87.35l9.14-9.15Z" fill-rule="evenodd"></path><path d="m31.98,12.02l-16.29,15.54c-4.92,4.69-4.92,12.3,0,16.99l16.29,15.53h16.02l-20.86-19.89c-2.4-2.29-2.4-5.99,0-8.28l20.86-19.89h-16.02Z"></path><path d="m0,60.08V0h12v60.08H0Z"></path><path d="m55,72.08V12h12v60.08h-12Z"></path><path d="m79,12c-13.26,0-24,10.76-24,24.03s10.75,24.03,24,24.03,24-10.76,24-24.03-10.75-24.03-24-24.03Zm0,12.02c-6.63,0-12,5.38-12,12.02s5.37,12.02,12,12.02,12-5.38,12-12.02-5.37-12.02-12-12.02Z" fill-rule="evenodd"></path><path d="m110,60.08V0h12v60.08h-12Z"></path><path d="m153,12c-13.26,0-24,10.76-24,24.03s10.75,24.03,24,24.03c5.41,0,10.39-1.79,14.41-4.81l-8.27-8.28s0,0,0,0c-1.86,1.11-3.97,1.76-6.14,1.76-5.07,0-9.81-3.55-11.76-8.2h23.51s11.82,0,11.82,0h0c.02-.13.05-.26.07-.39.23-1.34.35-2.72.35-4.12,0-13.27-10.75-24.03-24-24.03Zm0,11.33c-5.07,0-9.81,3.55-11.76,8.2h23.51c-1.94-4.64-6.68-8.2-11.76-8.2Z" fill-rule="evenodd"></path></svg></a><div class="nav_main w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div class="nav w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div data-delay="0" data-hover="true" class="menu_dropdown w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-dropdown"><div class="menu_dropdown_toggle new_menu_dropdown_toggle w-dropdown-toggle"><div class="dropdown_icon w-icon-dropdown-toggle"></div><div>Solutions</div></div><nav class="mega_menu_dropdown w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-dropdown-list"><div class="mega_dropdown new_mega_dropdown w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div data-current="Tab 1" data-easing="ease" data-duration-in="300" data-duration-out="100" class="mega_menu_tabs w-tabs"><div class="menu_tabs_menu w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-tab-menu"><a data-w-tab="Tab 1" class="menu_tab_link w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block w-tab-link w--current"><div>Fundamental Intelligence</div></a><a data-w-tab="Tab 2" class="menu_tab_link w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block w-tab-link"><div>Derived Insights</div></a><a data-w-tab="Tab 3" class="menu_tab_link w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block w-tab-link"><div>Decision Tools</div></a><a data-w-tab="Tab 4" class="menu_tab_link w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block w-tab-link"><div>AI</div></a></div><div class="menu_tabs_content w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 solutions-tabs-content w-tab-content"><div data-w-tab="Tab 1" class="menu_tabs_content w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 tabs-content w-tab-pane w--tab-active"><div class="menu_tabs_inner"><div class="solutions_tab_menu_wrap"><div class="menu_heading_block w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div class="menu_heading"><div class="cta_heading">Fundamental Intelligence</div><div class="menu_subtext">The foundational data layer for global trade. Real-time flows, asset tracking, and connected intelligence across every commodity and market.</div></div><a href="/solutions/fundamental-intelligence" class="button is-icon overview-button w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Overview</div><div class="icon-1x1-small dark-mode-tertiary-2 w-embed"><?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" width="12" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.09 120.71">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: currentColor;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-1" d="m126.32,64.21c1.03-2.47,1.03-5.25,0-7.72-.38-.91-.99-1.67-1.6-2.42-.21-.26-.31-.59-.55-.83L73.87,2.95c-3.93-3.93-10.29-3.93-14.22,0-3.93,3.93-3.93,10.29,0,14.22l33.12,33.12H10.06c-5.55,0-10.06,4.5-10.06,10.06s4.5,10.06,10.06,10.06h82.72l-33.13,33.14c-3.93,3.93-3.93,10.3,0,14.22,1.97,1.97,4.54,2.94,7.11,2.94s5.15-.98,7.11-2.94l50.29-50.3c.25-.25.34-.57.55-.83.61-.75,1.23-1.51,1.6-2.42Z"/>
+  </g>
+</svg></div></a></div><div class="menu_solutions_wrapper w-dyn-list"><div role="list" class="menu_links_layout w-dyn-items"><div role="listitem" class="menu_solutions_item w-dyn-item"><a href="/solutions/fundamental-intelligence/ags-metals-dry" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Ags, Metals &amp; Dry</div></a></div><div role="listitem" class="menu_solutions_item w-dyn-item"><a href="/solutions/fundamental-intelligence/containers" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Containers</div></a></div><div role="listitem" class="menu_solutions_item w-dyn-item"><a href="/solutions/fundamental-intelligence/gas-power" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Gas &amp; Power</div></a></div><div role="listitem" class="menu_solutions_item w-dyn-item"><a href="/solutions/fundamental-intelligence/oils-chemicals" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Oils &amp; Chemicals</div></a></div><div role="listitem" class="menu_solutions_item w-dyn-item"><a href="/solutions/fundamental-intelligence/ship-tracking" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Ship Tracking</div></a></div></div></div></div><div class="menu_cta_column new_menu_menu_cta_column"><div class="mega_cta_bg w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"></div><div class="menu_cta_wrapper w-dyn-list"><div role="list" class="menu_cta_list w-dyn-items"><div role="listitem" class="menu_cta_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 whitepaper-item w-dyn-item"><div class="whitepaper_img_wrap w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 press-img"><img src="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b183feae39af74a25d420bd_medium_oil_storage_at_night_82fe7fd156.jpeg" loading="lazy" alt="" class="blog-cover-press"/></div><div class="whitepaper_details"><div class="cta_category whitepaper-cat">Crude Oil</div><h4 class="menu_cta_heading whitepaper-heading w-variant-01f636c9-a23a-cfd6-9021-126c4918f730">China’s policy-driven stockbuilding
+53ce
+ may borrow demand from 2027</h4><div class="button is-icon menu-cta-button w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 whitepaper-cta-button"><div>Read more</div><div class="icon-1x1-small white-red-text-button w-embed"><?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" width="12" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.09 120.71">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: currentColor;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-1" d="m126.32,64.21c1.03-2.47,1.03-5.25,0-7.72-.38-.91-.99-1.67-1.6-2.42-.21-.26-.31-.59-.55-.83L73.87,2.95c-3.93-3.93-10.29-3.93-14.22,0-3.93,3.93-3.93,10.29,0,14.22l33.12,33.12H10.06c-5.55,0-10.06,4.5-10.06,10.06s4.5,10.06,10.06,10.06h82.72l-33.13,33.14c-3.93,3.93-3.93,10.3,0,14.22,1.97,1.97,4.54,2.94,7.11,2.94s5.15-.98,7.11-2.94l50.29-50.3c.25-.25.34-.57.55-.83.61-.75,1.23-1.51,1.6-2.42Z"/>
+  </g>
+</svg></div></div></div><a href="/blog/chinas-policy-driven-stockbuilding-may-borrow-demand-from-2027" class="blog_cta_link w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"></a></div></div></div></div></div></div><div data-w-tab="Tab 2" class="menu_tabs_content w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 tabs-content w-tab-pane"><div class="menu_tabs_inner"><div class="solutions_tab_menu_wrap"><div class="menu_heading_block w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div class="menu_heading"><div class="cta_heading">Derived Insights</div><div class="menu_subtext">Go beyond the data. Proprietary models and expert analysis converting physical trade signals into actionable market views and supply &amp; demand forecasts.</div></div><a href="/solutions/derived-insights" class="button is-icon overview-button w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Overview</div><div class="icon-1x1-small dark-mode-tertiary-2 w-embed"><?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" width="12" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.09 120.71">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: currentColor;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-1" d="m126.32,64.21c1.03-2.47,1.03-5.25,0-7.72-.38-.91-.99-1.67-1.6-2.42-.21-.26-.31-.59-.55-.83L73.87,2.95c-3.93-3.93-10.29-3.93-14.22,0-3.93,3.93-3.93,10.29,0,14.22l33.12,33.12H10.06c-5.55,0-10.06,4.5-10.06,10.06s4.5,10.06,10.06,10.06h82.72l-33.13,33.14c-3.93,3.93-3.93,10.3,0,14.22,1.97,1.97,4.54,2.94,7.11,2.94s5.15-.98,7.11-2.94l50.29-50.3c.25-.25.34-.57.55-.83.61-.75,1.23-1.51,1.6-2.42Z"/>
+  </g>
+</svg></div></a></div><div class="menu_solutions_wrapper w-dyn-list"><div role="list" class="menu_links_layout w-dyn-items"><div role="listitem" class="menu_solutions_item w-dyn-item"><a href="/solutions/derived-insights/defense-intelligence" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Defense Intelligence</div></a></div><div role="listitem" class="menu_solutions_item w-dyn-item"><a href="/solutions/derived-insights/market-insights" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Market Insights</div></a></div><div role="listitem" class="menu_solutions_item w-dyn-item"><a href="/solutions/derived-insights/risk-compliance" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Risk Intelligence</div></a></div></div></div></div><div class="menu_cta_column new_menu_menu_cta_column"><div class="mega_cta_bg w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"></div><div class="menu_cta_wrapper w-dyn-list"><div role="list" class="menu_cta_list w-dyn-items"><div role="listitem" class="menu_cta_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 whitepaper-item w-dyn-item"><div class="whitepaper_img_wrap w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 press-img"><img src="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1adb7dab82d383c032303d_russia-shadow-fleet-chart_1920x1080.jpg" loading="lazy" alt="" sizes="100vw" srcset="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1adb7dab82d383c032303d_russia-shadow-fleet-chart_1920x1080-p-500.jpg 500w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1adb7dab82d383c032303d_russia-shadow-fleet-chart_1920x1080-p-800.jpg 800w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1adb7dab82d383c032303d_russia-shadow-fleet-chart_1920x1080-p-1080.jpg 1080w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1adb7dab82d383c032303d_russia-shadow-fleet-chart_1920x1080-p-1600.jpg 1600w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1adb7dab82d383c032303d_russia-shadow-fleet-chart_1920x1080.jpg 1920w" class="blog-cover-press"/></div><div class="whitepaper_details"><div class="cta_category whitepaper-cat">Risk &amp; Compliance</div><h4 class="menu_cta_heading whitepaper-heading w-variant-01f636c9-a23a-cfd6-9021-126c4918f730">Europe is targeting Russia’s shadow fleet. One tanker reveals how far the network extends.</h4><div class="button is-icon menu-cta-button w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 whitepaper-cta-button"><div>Read more</div><div class="icon-1x1-small white-red-text-button w-embed"><?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" width="12" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.09 120.71">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: currentColor;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-1" d="m126.32,64.21c1.03-2.47,1.03-5.25,0-7.72-.38-.91-.99-1.67-1.6-2.42-.21-.26-.31-.59-.55-.83L73.87,2.95c-3.93-3.93-10.29-3.93-14.22,0-3.93,3.93-3.93,10.29,0,14.22l33.12,33.12H10.06c-5.55,0-10.06,4.5-10.06,10.06s4.5,10.06,10.06,10.06h82.72l-33.13,33.14c-3.93,3.93-3.93,10.3,0,14.22,1.97,1.97,4.54,2.94,7.11,2.94s5.15-.98,7.11-2.94l50.29-50.3c.25-.25.34-.57.55-.83.61-.75,1.23-1.51,1.6-2.42Z"/>
+  </g>
+</svg></div></div></div><a href="/blog/europe-is-targeting-russias-shadow-fleet-one-tanker-reveals-how-far-the-network-extends" class="blog_cta_link w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"></a></div></div></div></div></div></div><div data-w-tab="Tab 3" class="menu_tabs_content w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 tabs-content w-tab-pane"><div class="menu_tabs_inner"><div class="solutions_tab_menu_wrap"><div class="menu_heading_block w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div class="menu_heading"><div class="cta_heading">Decision Tools</div><div class="menu_subtext">From insight to action. Purpose-built tools for chartering, trading, and operations — powered by real-time intelligence.</div></div><a href="/solutions/decision-tools" class="button is-icon overview-button w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Overview</div><div class="icon-1x1-small dark-mode-tertiary-2 w-embed"><?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" width="12" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.09 120.71">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: currentColor;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-1" d="m126.32,64.21c1.03-2.47,1.03-5.25,0-7.72-.38-.91-.99-1.67-1.6-2.42-.21-.26-.31-.59-.55-.83L73.87,2.95c-3.93-3.93-10.29-3.93-14.22,0-3.93,3.93-3.93,10.29,0,14.22l33.12,33.12H10.06c-5.55,0-10.06,4.5-10.06,10.06s4.5,10.06,10.06,10.06h82.72l-33.13,33.14c-3.93,3.93-3.93,10.3,0,14.22,1.97,1.97,4.54,2.94,7.11,2.94s5.15-.98,7.11-2.94l50.29-50.3c.25-.25.34-.57.55-.83.61-.75,1.23-1.51,1.6-2.42Z"/>
+  </g>
+</svg></div></a></div><div class="menu_solutions_wrapper w-dyn-list"><div role="list" class="menu_links_layout w-dyn-items"><div role="listitem" class="menu_solutions_item w-dyn-item"><a href="/solutions/decision-tools/arbitrage" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Arbitrage</div></a></div><div role="listitem" class="menu_solutions_item w-dyn-item"><a href="/solutions/decision-tools/chartering" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Chartering</div></a></div><div role="listitem" class="menu_solutions_item w-dyn-item"><a href="/solutions/decision-tools/financial-flows" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Financial Flows</div></a></div></div></div></div><div class="menu_cta_column new_menu_menu_cta_column"><div class="mega_cta_bg w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"></div><div class="menu_cta_wrapper w-dyn-list"><div role="list" class="menu_cta_list w-dyn-items"><div role="listitem" class="menu_cta_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 whitepaper-item w-dyn-item"><div class="whitepaper_img_wrap w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 press-img"><img loading="lazy" src="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6afc88e2611ef1f659232ac6_medium_Cover_port_2_rotterdam_abb5ebde8e.jpeg" alt="" class="blog-cover-press"/></div><div class="whitepaper_details"><div class="cta_category whitepaper-cat">Refined Products</div><h4 class="menu_cta_heading whitepaper-heading w-variant-01f636c9-a23a-cfd6-9021-126c4918f730">EBOB cracks recover, but Europe&#x27;s gasoline still lacks a home</h4><div class="button is-icon menu-cta-button w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 whitepaper-cta-button"><div>Read more</div><div class="icon-1x1-small white-red-text-button w-embed"><?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" width="12" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.09 120.71">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: currentColor;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-1" d="m126.32,64.21c1.03-2.47,1.03-5.25,0-7.72-.38-.91-.99-1.67-1.6-2.42-.21-.26-.31-.59-.55-.83L73.87,2.95c-3.93-3.93-10.29-3.93-14.22,0-3.93,3.93-3.93,10.29,0,14.22l33.12,33.12H10.06c-5.55,0-10.06,4.5-10.06,10.06s4.5,10.06,10.06,10.06h82.72l-33.13,33.14c-3.93,3.93-3.93,10.3,0,14.22,1.97,1.97,4.54,2.94,7.11,2.94s5.15-.98,7.11-2.94l50.29-50.3c.25-.25.34-.57.55-.83.61-.75,1.23-1.51,1.6-2.42Z"/>
+  </g>
+</svg></div></div></div><a href="/blog/ebob-cracks-recover-but-europes-gasoline-still-lacks-a-home" class="blog_cta_link w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"></a></div></div></div></div></div></div><div data-w-tab="Tab 4" class="menu_tabs_content w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 tabs-content w-tab-pane"><div class="menu_tabs_inner"><div class="solutions_tab_menu_wrap"><div class="menu_heading_block w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div class="menu_heading"><div class="cta_heading">AI</div><div class="menu_subtext">Proprietary data meets purpose-built AI. Built on 15 years of proprietary data, Kpler&#x27;s models forecast, detect, and decide with unmatched precision.</div></div><a href="/solutions/ai" class="button is-icon overview-button w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Overview</div><div class="icon-1x1-small dark-mode-tertiary-2 w-embed"><?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" width="12" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.09 120.71">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: currentColor;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-1" d="m126.32,64.21c1.03-2.47,1.03-5.25,0-7.72-.38-.91-.99-1.67-1.6-2.42-.21-.26-.31-.59-.55-.83L73.87,2.95c-3.93-3.93-10.29-3.93-14.22,0-3.93,3.93-3.93,10.29,0,14.22l33.12,33.12H10.06c-5.55,0-10.06,4.5-10.06,10.06s4.5,10.06,10.06,10.06h82.72l-33.13,33.14c-3.93,3.93-3.93,10.3,0,14.22,1.97,1.97,4.54,2.94,7.11,2.94s5.15-.98,7.11-2.94l50.29-50.3c.25-.25.34-.57.55-.83.61-.75,1.23-1.51,1.6-2.42Z"/>
+  </g>
+</svg></div></a></div></div><div class="menu_cta_column new_menu_menu_cta_column"><div class="mega_cta_bg w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"></div><div class="column ai-hero-image menu-copilot-ai"><div class="kplercopilot-heading-wrap copilot-heading-wrap"><img src="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/68baee1c8dfe3a4bcfe7f666_KplerAI.svg" loading="lazy" alt="" class="kplerai-icon ai-icon-menu"/><h2 class="copilot-heading menu-copilot-heading">Kpler Copilot</h2></div><div class="copilot-form menu-copilot-form w-form"><form id="email-form" name="email-form" data-name="Email Form" redirect="/early-access/kpler-ai" data-redirect="/early-access/kpler-ai" method="get" class="ai-form" data-wf-page-id="6509adb8b222a65450bcdace" data-wf-element-id="bd01c9a8-253c-edb2-4ea2-644c07a86b39"><div class="thinking-wrap ai-thinking"><label for="field" class="thinking">Thinking</label><div class="thinking-lottie-wrap menu-thinking"><div class="thinking-lottie" data-w-id="bd01c9a8-253c-edb2-4ea2-644c07a86b43" data-animation-type="lottie" data-src="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/68baf85919582380faaa1c67_Insider-loading.json" data-loop="1" data-direction="1" data-autoplay="1" data-is-ix2-target="0" data-renderer="svg" data-default-duration="0" data-duration="3.16" data-loading="eager"></div></div></div><div class="ai-input-wrap"><textarea id="field" name="field" maxlength="5000" data-name="Field" placeholder="Ask anything..." class="ai-input w-input"></textarea><input type="submit" data-wait="" aria-label="Submit AI chat form" data-w-id="bd01c9a8-253c-edb2-4ea2-644c07a86b3e" class="ai-button ai-button-small w-button" value=" "/></div></form><div class="w-form-done"><div>Thank you! Your submission has been received!</div></div><div class="w-form-fail"><div>Oops! Something went wrong while submitting the form.</div></div></div></div></div></div></div></div></div></div></nav></div><div data-delay="0" data-hover="true" class="menu_dropdown w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-dropdown"><div class="menu_dropdown_toggle new_menu_dropdown_toggle w-dropdown-toggle"><div class="dropdown_icon w-icon-dropdown-toggle"></div><div>Industries</div></div><nav class="mega_menu_dropdown w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 industries-menu w-dropdown-list"><div class="mega_dropdown industries-dropdown new_mega_dropdown w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div class="menu_industries_wrapper w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-dyn-list"><div role="list" class="menu_inner_industries w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-dyn-items"><div role="listitem" class="menu_industries_item w-dyn-item"><a href="/industries/energy" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Energy</div><div class="menu_subtext">Energy production, distribution &amp; trading</div></a></div><div role="listitem" class="menu_industries_item w-dyn-item"><a href="/industries/financial" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Financial</div><div class="menu_subtext">Finance, banking, insurance &amp; asset management</div></a></div><div role="listitem" class="menu_industries_item w-dyn-item"><a href="/industries/government" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Government</div><div class="menu_subtext">Government, military &amp; defense, NGOs</div></a></div><div role="listitem" class="menu_industries_item w-dyn-item"><a href="/industries/logistics-transport" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Logistics &amp; Transport</div><div class="menu_subtext">Freight, warehousing &amp; logistics solutions</div></a></div><div role="listitem" class="menu_industries_item w-dyn-item"><a href="/industries/manufacturing-industrial" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Manufacturing &amp; Industrial</div><div class="menu_subtext">Manufacturing industry, recycling, retail sectors</div></a></div><div role="listitem" class="menu_industries_item w-dyn-item"><a href="/industries/maritime" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Maritime</div><div class="menu_subtext">Shipping, ports, shipbuilding &amp; fishing</div></a></div><div role="listitem" class="menu_industries_item w-dyn-item"><a href="/industries/news-research" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>News &amp; Research</div><div class="menu_subtext">Media &amp; research for analysis &amp; reporting</div></a></div><div role="listitem" class="menu_industries_item w-dyn-item"><a href="/industries/service-consulting" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Service &amp; Consulting</div><div class="menu_subtext">Consulting, inspection &amp; professional services</div></a></div><div role="listitem" class="menu_industries_item w-dyn-item"><a href="/industries/software-technology" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Software &amp; Technology</div><div class="menu_subtext">Tech companies, software &amp; data services</div></a></div><div role="listitem" class="menu_industries_item w-dyn-item"><a href="/industries/trading-commodities" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Trading &amp; Commodities</div><div class="menu_subtext">Commodities, metals, agriculture &amp; energy trading</div></a></div></div></div></div></nav></div><div data-delay="0" data-hover="true" class="menu_dropdown w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-dropdown"><div class="menu_dropdown_toggle new_menu_dropdown_toggle w-dropdown-toggle"><div class="dropdown_icon w-icon-dropdown-toggle"></div><div>Resources</div></div><nav class="mega_menu_dropdown w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-dropdown-list"><div class="mega_dropdown new_mega_dropdown w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div class="menu_inner_resources"><div class="menu_heading_block w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div class="menu_heading"><div class="cta_heading">Resource center</div><div class="menu_subtext">Your hub for insights, research, and market intelligence.</div></div><a data-w-id="296ac0af-374d-8b33-e31a-449df1edd7e5" href="/resources" class="button is-icon overview-button w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Overview</div><div class="icon-1x1-small dark-mode-tertiary-2 w-embed"><?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" width="12" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.09 120.71">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: currentColor;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-1" d="m126.32,64.21c1.03-2.47,1.03-5.25,0-7.72-.38-.91-.99-1.67-1.6-2.42-.21-.26-.31-.59-.55-.83L73.87,2.95c-3.93-3.93-10.29-3.93-14.22,0-3.93,3.93-3.93,10.29,0,14.22l33.12,33.12H10.06c-5.55,0-10.06,4.5-10.06,10.06s4.5,10.06,10.06,10.06h82.72l-33.13,33.14c-3.93,3.93-3.93,10.3,0,14.22,1.97,1.97,4.54,2.94,7.11,2.94s5.15-.98,7.11-2.94l50.29-50.3c.25-.25.34-.57.55-.83.61-.75,1.23-1.51,1.6-2.42Z"/>
+  </g>
+</svg></div></a></div><div class="menu_links_layout"><a href="/resources/blog" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Blog</div><div class="menu_subtext">Insights on prices, flows, and global trends</div></a><a href="/resources/case-studies" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Case Studies</div><div class="menu_subtext">How leading teams use data to outperform</div></a><a href="/resources/events" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Events</div><div class="menu_subtext">Share in-depth market analysis and outlooks</div></a><a href="/resources/webinars" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Webinars</div><div class="menu_subtext">Deep dives into markets, flows, and strategy</div></a><a href="/resources/whitepapers" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Whitepapers</div><div class="menu_subtext">In-depth research on supply, demand, and trade</div></a></div></div><div class="menu_cta_column resources-cta-column w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div class="mega_cta_bg w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"></div><div class="menu_cta_wrapper w-dyn-list"><div role="list" class="menu_cta_list w-dyn-items"><div role="listitem" class="menu_cta_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 whitepaper-item w-dyn-item"><div class="whitepaper_img_wrap w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><img src="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6af3312df24bc4c5499c4766_LNG-Whitepaper-Oct-2026---cover.png" loading="lazy" alt="Navigating geopolitical risk in LNG" sizes="100vw" srcset="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6af3312df24bc4c5499c4766_LNG-Whitepaper-Oct-2026---cover-p-500.png 500w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6af3312df24bc4
+ab9f
+c5499c4766_LNG-Whitepaper-Oct-2026---cover.png 769w" class="whitepaper_cover mega-menu-cover"/></div><div class="whitepaper_details"><div class="cta_category whitepaper-cat">Whitepaper</div><h4 class="menu_cta_heading whitepaper-heading w-variant-01f636c9-a23a-cfd6-9021-126c4918f730">Navigating geopolitical risk in LNG</h4><div class="button is-icon menu-cta-button w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 whitepaper-cta-button"><div>Read more</div><div class="icon-1x1-small white-red-text-button w-embed"><?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" width="12" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.09 120.71">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: currentColor;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-1" d="m126.32,64.21c1.03-2.47,1.03-5.25,0-7.72-.38-.91-.99-1.67-1.6-2.42-.21-.26-.31-.59-.55-.83L73.87,2.95c-3.93-3.93-10.29-3.93-14.22,0-3.93,3.93-3.93,10.29,0,14.22l33.12,33.12H10.06c-5.55,0-10.06,4.5-10.06,10.06s4.5,10.06,10.06,10.06h82.72l-33.13,33.14c-3.93,3.93-3.93,10.3,0,14.22,1.97,1.97,4.54,2.94,7.11,2.94s5.15-.98,7.11-2.94l50.29-50.3c.25-.25.34-.57.55-.83.61-.75,1.23-1.51,1.6-2.42Z"/>
+  </g>
+</svg></div></div></div><a href="/whitepapers/navigating-geopolitical-risk-in-lng" class="blog_cta_link w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"></a></div></div></div></div></div></nav></div><div data-delay="100" data-hover="true" class="menu_dropdown w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-dropdown"><div class="menu_dropdown_toggle new_menu_dropdown_toggle w-dropdown-toggle"><div class="dropdown_icon w-icon-dropdown-toggle"></div><div>Company</div></div><nav class="mega_menu_dropdown w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-dropdown-list"><div class="mega_dropdown new_mega_dropdown w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div class="menu_inner_resources"><div class="menu_links_layout"><a href="/company/about-us" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>About Us</div><div class="menu_subtext">Discover what drives us</div></a><a href="/company/careers" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Careers</div><div class="menu_subtext">Build the future of intelligence</div></a><a href="/company/media-room" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Media</div><div class="menu_subtext">News, coverage &amp; announcements</div></a><a href="/company/our-team" class="menu_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div>Our Team</div><div class="menu_subtext">Meet the people behind Kpler</div></a></div></div><div class="menu_cta_column company-cta-column w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div class="mega_cta_bg w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"></div><div class="menu_cta_wrapper w-dyn-list"><div role="list" class="menu_cta_list w-dyn-items"><div role="listitem" class="menu_cta_item w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 whitepaper-item w-dyn-item"><div class="whitepaper_img_wrap w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 press-img"><img src="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b0005c525194b8117432bb0_kpler-sixth-street-thumbnail-1200x675-v20-insight%20(1)%20(1).png" loading="lazy" alt="" sizes="100vw" srcset="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b0005c525194b8117432bb0_kpler-sixth-street-thumbnail-1200x675-v20-insight%20(1)%20(1)-p-500.png 500w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b0005c525194b8117432bb0_kpler-sixth-street-thumbnail-1200x675-v20-insight%20(1)%20(1)-p-800.png 800w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b0005c525194b8117432bb0_kpler-sixth-street-thumbnail-1200x675-v20-insight%20(1)%20(1).png 1020w" class="blog-cover-press"/></div><div class="whitepaper_details"><div class="cta_category whitepaper-cat">Press</div><h4 class="menu_cta_heading whitepaper-heading w-variant-01f636c9-a23a-cfd6-9021-126c4918f730">Kpler completes $1.5bn+ Sixth Street investment and continues accelerating growth</h4><div class="button is-icon menu-cta-button w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 whitepaper-cta-button"><div>Read more</div><div class="icon-1x1-small white-red-text-button w-embed"><?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" width="12" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.09 120.71">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: currentColor;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-1" d="m126.32,64.21c1.03-2.47,1.03-5.25,0-7.72-.38-.91-.99-1.67-1.6-2.42-.21-.26-.31-.59-.55-.83L73.87,2.95c-3.93-3.93-10.29-3.93-14.22,0-3.93,3.93-3.93,10.29,0,14.22l33.12,33.12H10.06c-5.55,0-10.06,4.5-10.06,10.06s4.5,10.06,10.06,10.06h82.72l-33.13,33.14c-3.93,3.93-3.93,10.3,0,14.22,1.97,1.97,4.54,2.94,7.11,2.94s5.15-.98,7.11-2.94l50.29-50.3c.25-.25.34-.57.55-.83.61-.75,1.23-1.51,1.6-2.42Z"/>
+  </g>
+</svg></div></div></div><a href="/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth" class="blog_cta_link w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"></a></div></div></div></div></div></nav></div></div><div class="nav_ctazone w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><a href="https://developers.kpler.com/" target="_blank" class="menu-developers w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-inline-block"><div class="btn_layout_main"><div aria-hidden="true" class="btn_kpler_text w-variant-01f636c9-a23a-cfd6-9021-126c4918f730">Developers</div></div></a><div data-delay="0" data-hover="true" class="menu_dropdown w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 login-dropdown w-dropdown"><div class="menu_dropdown_toggle login-toggle w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-dropdown-toggle"><div class="dropdown_toggle_label w-variant-01f636c9-a23a-cfd6-9021-126c4918f730">Login</div><div class="dropdown_icon_caret w-icon-dropdown-toggle"></div></div><nav class="menu_login_dropdown w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-dropdown-list"><a href="https://terminal.kpler.com/" target="_blank" class="login_link w-dropdown-link">Commodity Terminal</a><a href="https://www.bridgetongroup.com/tfr2/signin.php" target="_blank" class="login_link w-dropdown-link">Financial Flows</a><a href="https://www.marinetraffic.com/" target="_blank" class="login_link w-dropdown-link">MarineTraffic</a><a href="https://inbox.marinetraffic.com/#/login" target="_blank" class="login_link w-dropdown-link">MarineTraffic Inbox</a></nav></div><a href="/demos/request-demo" class="btn_kpler_wrap w-inline-block"><div class="btn_layout_main"><div aria-hidden="true" class="btn_kpler_text w-variant-01f636c9-a23a-cfd6-9021-126c4918f730">Request a demo</div><div class="btn_spacer small-5"></div><div class="btn-icon-slot small-6"><svg viewBox="0 0 8 13" fill="none" width="100%" height="100%" vector-path="non-scaling-stroke" aria-hidden="true" class="g_svg _0-75rem-2"><path d="M0.506958 0.552979L6.50696 6.05298L0.506958 11.553" stroke="currentColor" stroke-width="var(--border-width--main)" vector-effect="non-scaling-stroke"></path></svg></div></div></a><div data-animation="default" data-collapse="medium" data-duration="400" data-easing="ease" data-easing2="ease" data-doc-height="1" role="banner" class="mobile_menu w-nav"><div class="mobile_menu_container w-container"><nav role="navigation" class="mobile_nav w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-nav-menu"><div class="w-layout-grid mobile_menu_grid"><div class="mob-footer_accordion"><div class="mob-footer-head"><input type="checkbox" aria-label="Toggle content visibility" class="accordian_checkbox"/><h6 class="mob-link-text text-weight-normal">Solutions</h6><div class="footer-accordian-icon"><div class="icon-embed-small text-color-lightgrey w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z" fill="currentColor"/>
+</svg></div></div></div><div class="mob-footer_links w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container"><div class="mob-footer_accordion sub-menu-accordian"><div class="mob-footer-head sub-menu-heading"><h6 class="mob-link-text text-weight-normal sub-menu-heading">Fundamental Intelligence</h6></div><div class="mob-footer_links w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 sub-menu-link"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container sub-menu-link-container"><a href="/solutions/fundamental-intelligence" class="footer-link dim-grey">Overview</a><div class="w-dyn-list"><div role="list" class="mob-link-container w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="/solutions/fundamental-intelligence/ags-metals-dry" class="footer-link dim-grey">Ags, Metals &amp; Dry</a></div><div role="listitem" class="w-dyn-item"><a href="/solutions/fundamental-intelligence/containers" class="footer-link dim-grey">Containers</a></div><div role="listitem" class="w-dyn-item"><a href="/solutions/fundamental-intelligence/ship-tracking" class="footer-link dim-grey">Ship Tracking</a></div><div role="listitem" class="w-dyn-item"><a href="/solutions/fundamental-intelligence/oils-chemicals" class="footer-link dim-grey">Oils &amp; Chemicals</a></div><div role="listitem" class="w-dyn-item"><a href="/solutions/fundamental-intelligence/gas-power" class="footer-link dim-grey">Gas &amp; Power</a></div></div></div></div></div></div></div><div class="mob-footer_accordion sub-menu-accordian"><div class="mob-footer-head sub-menu-heading"><h6 class="mob-link-text text-weight-normal sub-menu-heading">Derived Insights</h6></div><div class="mob-footer_links w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 sub-menu-link"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container sub-menu-link-container"><a href="/solutions/derived-insights" class="footer-link dim-grey">Overview</a><div class="w-dyn-list"><div role="list" class="mob-link-container w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="/solutions/derived-insights/defense-intelligence" class="footer-link dim-grey">Defense Intelligence</a></div><div role="listitem" class="w-dyn-item"><a href="/solutions/derived-insights/market-insights" class="footer-link dim-grey">Market Insights</a></div><div role="listitem" class="w-dyn-item"><a href="/solutions/derived-insights/risk-compliance" class="footer-link dim-grey">Risk Intelligence</a></div></div></div></div></div></div></div><div class="mob-footer_accordion sub-menu-accordian"><div class="mob-footer-head sub-menu-heading"><h6 class="mob-link-text text-weight-normal sub-menu-heading">Decision Tools</h6></div><div class="mob-footer_links w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 sub-menu-link"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container sub-menu-link-container"><a href="/solutions/decision-tools" class="footer-link dim-grey">Overview</a><div class="w-dyn-list"><div role="list" class="mob-link-container w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="/solutions/decision-tools/arbitrage" class="footer-link dim-grey">Arbitrage</a></div><div role="listitem" class="w-dyn-item"><a href="/solutions/decision-tools/chartering" class="footer-link dim-grey">Chartering</a></div><div role="listitem" class="w-dyn-item"><a href="/solutions/decision-tools/financial-flows" class="footer-link dim-grey">Financial Flows</a></div></div></div></div></div></div></div><div class="mob-footer_accordion sub-menu-accordian"><div class="mob-footer-head sub-menu-heading"><h6 class="mob-link-text text-weight-normal sub-menu-heading">AI</h6></div><div class="mob-footer_links w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 sub-menu-link"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container sub-menu-link-container"><a href="/solutions/ai" class="footer-link dim-grey">Overview</a></div></div></div></div></div></div></div></div><div id="w-node-d68ed6c0-4023-8942-ef66-64b3fd9e7b20-f1edd714" class="mob-footer_accordion"><div class="mob-footer-head"><input type="checkbox" aria-label="Toggle content visibility" class="accordian_checkbox"/><h6 class="mob-link-text text-weight-normal">Industries</h6><div class="footer-accordian-icon"><div class="icon-embed-small text-color-lightgrey w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z" fill="currentColor"/>
+</svg></div></div></div><div class="mob-footer_links w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container"><div class="w-dyn-list"><div role="list" class="mob-link-container w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="/industries/energy" class="footer-link dim-grey">Energy</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/financial" class="footer-link dim-grey">Financial</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/government" class="footer-link dim-grey">Government</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/logistics-transport" class="footer-link dim-grey">Logistics &amp; Transport</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/manufacturing-industrial" class="footer-link dim-grey">Manufacturing &amp; Industrial</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/maritime" class="footer-link dim-grey">Maritime</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/news-research" class="footer-link dim-grey">News &amp; Research</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/service-consulting" class="footer-link dim-grey">Service &amp; Consulting</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/software-technology" class="footer-link dim-grey">Software &amp; Technology</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/trading-commodities" class="footer-link dim-grey">Trading &amp; Commodities</a></div></div></div></div></div></div></div><div class="mob-footer_accordion"><div class="mob-footer-head"><input type="checkbox" aria-label="Toggle content visibility" class="accordian_checkbox"/><h6 class="mob-link-text text-weight-normal">Resource Center</h6><div class="footer-accordian-icon"><div class="icon-embed-small text-color-lightgrey w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z" fill="currentColor"/>
+</svg></div></div></div><div class="mob-footer_links w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container"><a href="/resources" class="footer-link dim-grey">Overview</a><a href="/resources/blog" class="footer-link dim-grey">Blog</a><a href="/resources/events" class="footer-link dim-grey">Events</a><a href="/resources/webinars" class="footer-link dim-grey">Webinars</a><a href="/resources/case-studies" class="footer-link dim-grey">Case Studies</a><a href="/resources/whitepapers" class="footer-link dim-grey">Whitepapers</a></div></div></div></div><div class="mob-footer_accordion"><div class="mob-footer-head"><input type="checkbox" aria-label="Toggle content visibility" class="accordian_checkbox"/><h6 class="mob-link-text text-weight-normal">Company</h6><div class="footer-accordian-icon"><div class="icon-embed-small text-color-lightgrey w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z" fill="currentColor"/>
+</svg></div></div></div><div class="mob-footer_links w-variant-01f636c9-a23a-cfd6-9021-126c4918f730"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container"><a href="/company/about-us" class="footer-link dim-grey">About us</a><a href="/company/careers" class="footer-link dim-grey">Careers</a><a href="/company/our-team" class="footer-link dim-grey">Our Team</a><a href="/company/media-room" class="footer-link dim-grey">Media</a></div></div></div></div></div></nav><div class="mobile_menu_button w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-nav-button"><div class="w-icon-nav-menu"></div></div></div></div></div></div></div></div><div class="menu_code w-variant-01f636c9-a23a-cfd6-9021-126c4918f730 w-embed w-script"><style>
+/* Only affects the dark transparent navbar variant */
+[data-wf--new-menu-2026--variant="dark-transparent"] .nav_bg {
+  opacity: 0;
+  transition: opacity 220ms ease;
+  pointer-events: none;
+}
+
+[data-wf--new-menu-2026--variant="dark-transparent"].is-nav-solid .nav_bg {
+  opacity: 1;
+}
+
+.nav_reveal.new_nav_reveal.w-variant-091d36df-cdab-2fc5-3b3b-3b2b0a4a6bd4,
+.nav_reveal.new_nav_reveal.w-variant-f3fe6feb-d4d7-e76f-11b5-82e8fc657254
+{
+  position: fixed!important;
+}
+.navbar_brand,
+.menu-developers{
+  z-index:1;
+}
+</style>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const isDesktopHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  if (!isDesktopHover) return;
+
+  document.querySelectorAll(".mega_menu_tabs").forEach((tabsWrap) => {
+    const tabLinks = tabsWrap.querySelectorAll(".menu_tab_link");
+
+    tabLinks.forEach((tabLink) => {
+      tabLink.addEventListener("mouseenter", function () {
+        if (!tabLink.classList.contains("w--current")) {
+          tabLink.click();
+        }
+      });
+
+      // optional: also switch when tab gets keyboard focus
+      tabLink.addEventListener("focus", function () {
+        if (!tabLink.classList.contains("w--current")) {
+          tabLink.click();
+        }
+      });
+    });
+  });
+});
+</script>
+
+
+
+
+
+<script>
+(() => {
+  const NAV_SELECTOR = '[data-wf--new-menu-2026--variant="dark-transparent"]';
+  const TOGGLE_SELECTOR = '.menu_dropdown_toggle.new_menu_dropdown_toggle';
+
+  const navs = document.querySelectorAll(NAV_SELECTOR);
+  if (!navs.length) return;
+
+  navs.forEach((nav) => {
+    const navBg = nav.querySelector('.nav_bg');
+    if (!navBg) return;
+
+    let ticking = false;
+
+    function hasOpenDropdown() {
+      return !!nav.querySelector(`${TOGGLE_SELECTOR}.w--open`);
+    }
+
+    function isScrolled() {
+      return window.scrollY > 0;
+    }
+
+    function updateNavState() {
+      const shouldShowBg = isScrolled() || hasOpenDropdown();
+      nav.classList.toggle('is-nav-solid', shouldShowBg);
+    }
+
+    function requestUpdate() {
+      if (ticking) return;
+      ticking = true;
+
+      requestAnimationFrame(() => {
+        updateNavState();
+        ticking = false;
+      });
+    }
+
+    // Initial state, including refresh halfway down page
+    updateNavState();
+
+    // Scroll handling
+    window.addEventListener('scroll', requestUpdate, { passive: true });
+    window.addEventListener('resize', requestUpdate);
+
+    // Watch Webflow adding/removing w--open on dropdown toggles
+    const observer = new MutationObserver((mutations) => {
+      for (const mutation of mutations) {
+        if (
+          mutation.type === 'attributes' &&
+          mutation.attributeName === 'class' &&
+          mutation.target.matches(TOGGLE_SELECTOR)
+        ) {
+          requestUpdate();
+          break;
+        }
+      }
+    });
+
+    observer.observe(nav, {
+      subtree: true,
+      attributes: true,
+      attributeFilter: ['class']
+    });
+  });
+})();
+</script></div></div><section style="background-image:url(&quot;https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6adfe204908760010a9f4278_small_China_Iran_tankers_4bce3cb74b.png&quot;)" class="section single-blog-hero"></section><section class="section single-blog-section"><div class="container flex single-blog-container"><div class="column sidebar blog-sidebar"><div class="blog-back-wrap"><img src="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/651a4d58b670f7e8d2b70a4b_Back%20Arrow%20Icon.svg" loading="lazy" alt="Back arrow left red icon" class="back-icon"/><a href="/resources/blog" class="blog-link">Back to all posts</a></div><div class="padding-small"></div><div data-wf--global-spacer--variant="2rem" class="spacer w-variant-dca4e3f5-c4c8-1fe6-66c6-1cf1dbd22a58"></div><div class="multi_authors_wrapper w-dyn-list"><div role="list" class="multi_authors_list w-dyn-items"><div role="listitem" class="multi_authors_item w-dyn-item"><div class="author-details-wrap single-blog-author"><img loading="eager" alt="Homayoun Falakshahi" src="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/651b3c9f041eee9d5a87b74f_61b9c6c7c1557cc362233517_607b205d05950259708fb09b_Homayoun-Falaksani-Kpler.webp" class="author-headshot"/><div class="author-details"><div class="text-weight-medium">Homayoun Falakshahi</div><div class="text-weight-light text-size-small text-color-midgrey">Senior Commodity Analyst</div></div></div></div></div></div><div data-wf--global-spacer--variant="2rem" class="spacer w-variant-dca4e3f5-c4c8-1fe6-66c6-1cf1dbd22a58"></div><div class="post-tags-container"><div class="padding-xxsmall"><div class="text-size-small text-color-midgrey">Tags</div></div><div class="tag-wrapper w-dyn-list"><div role="list" class="tag-list w-dyn-items"><div role="listitem" class="tag-item w-dyn-item"><a href="/tags/crude" class="tag-wrap w-inline-block"><div>Crude</div></a></div><div role="listitem" class="tag-item w-dyn-item"><a href="/tags/iran" class="tag-wrap w-inline-block"><div>Iran</div></a></div></div></div></div><div class="blog-share-wrap"><div class="padding-small"></div><div class="text-size-small text-color-midgrey">Share</div><div class="padding-xxsmall"></div><div class="social-icons-wrap share-wrap"><a fs-socialshare-element="facebook" href="#" class="social-icon-link w-inline-block"><div class="w-embed"><svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M20.5688 10.9804C20.5688 5.42428 16.0641 0.919556 10.5081 0.919556C4.95198 0.919556 0.447266 5.42428 0.447266 10.9804C0.447266 16.0023 4.12616 20.1642 8.93606 20.9187V13.8888H6.38145V10.9795H8.93606V8.76448C8.93606 6.24339 10.4384 4.84997 12.7365 4.84997C13.8365 4.84997 14.9884 5.047 14.9884 5.047V7.52279H13.7191C12.4691 7.52279 12.0792 8.29829 12.0792 9.09398V10.9804H14.8694L14.4234 13.8896H12.0792V20.9196C16.8899 20.1642 20.5688 16.0015 20.5688 10.9804Z" fill="currentColor"/>
+</svg></div></a><a fs-socialshare-element="twitter" href="#" class="social-icon-link w-inline-block"><div class="w-embed"><svg width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M14.772 0.794556H17.5298L11.5064 7.67738L18.5923 17.0446H13.0454L8.69777 11.3649L3.72901 17.0446H0.967286L7.40871 9.6813L0.615723 0.794556H6.30324L10.229 5.98597L14.772 0.794556ZM13.8033 15.3962H15.3306L5.4712 2.35706H3.83057L13.8033 15.3962Z" fill="currentColor"/>
+</svg></div></a><a fs-socialshare-element="linkedin" href="#" class="social-icon-link w-inline-block"><div class="w-embed"><svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.6077 17.9629H14.6466V13.3218C14.6466 12.2151 14.6244 10.7907 13.1022 10.7907C11.5588 10.7907 11.3233 11.9951 11.3233 13.2407V17.9629H8.36107V8.41956H11.2055V9.71956H11.2444C11.6422 8.97067 12.6088 8.17844 14.0533 8.17844C17.0533 8.17844 17.6088 10.154 17.6088 12.724V17.9629H17.6077ZM5.01663 7.114C4.79058 7.11429 4.56669 7.06997 4.35781 6.98356C4.14892 6.89716 3.95915 6.77038 3.79936 6.61048C3.63957 6.45059 3.51291 6.26073 3.42664 6.05179C3.34037 5.84285 3.29619 5.61894 3.29663 5.39289C3.29685 5.05271 3.39794 4.72023 3.58712 4.4375C3.77629 4.15477 4.04506 3.93448 4.35944 3.8045C4.67381 3.67452 5.01967 3.64069 5.35327 3.70727C5.68687 3.77385 5.99324 3.93786 6.23363 4.17856C6.47403 4.41926 6.63764 4.72584 6.70379 5.05954C6.76994 5.39323 6.73566 5.73904 6.60527 6.05324C6.47489 6.36745 6.25426 6.63593 5.97128 6.82475C5.68831 7.01356 5.35681 7.11422 5.01663 7.114ZM6.50107 17.9629H3.53107V8.41956H6.50218V17.9629H6.50107ZM19.0911 0.919556H2.04551C1.22774 0.919556 0.568848 1.564 0.568848 2.36067V19.4784C0.568848 20.2751 1.22885 20.9196 2.0444 20.9196H19.0866C19.9022 20.9196 20.5688 20.2751 20.5688 19.4784V2.36067C20.5688 1.564 19.9022 0.919556 19.0866 0.919556H19.0911Z" fill="currentColor"/>
+</svg></div></a><div class="hidden-share-url w-embed"><p fs-copyclip-element="copy-this" fs-socialshare-element="url">https://kpler.com/blog/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens</p></div></div></div><div data-wf--global-spacer--variant="3rem" class="spacer w-variant-6f88c186-2b77-8c66-a70c-95bafce371f5"></div><div class="sidebar-ad-space hide-me"><img src="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/653199b2223aedfb9fd17bda_Kpler%20Signet%20White.svg" loading="lazy" alt="Kpler logo signet icon white" class="blog-sidebar-icon"/><h5 class="text-color-white">Heading</h5><a data-w-id="1eafda9e-e368-0a4e-ef01-6780add81475" href="#" target="_blank" class="button is-icon hero-button align-center vertical-center w-inline-block"><div>Request demo</div><div style="-webkit-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="icon-1x1-small w-embed"><?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" width="12" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.09 120.71">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: currentColor;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-1" d="m126.32,64.21c1.03-2.47,1.03-5.25,0-7.72-.38-.91-.99-1.67-1.6-2.42-.21-.26-.31-.59-.55-.83L73.87,2.95c-3.93-3.93-10.29-3.93-14.22,0-3.93,3.93-3.93,10.29,0,14.22l33.12,33.12H10.06c-5.55,0-10.06,4.5-10.06,10.06s4.5,10.06,10.06,10.06h82.72l-33.13,33.14c-3.93,3.93-3.93,10.3,0,14.22,1.97,1.97,4.54,2.94,7.11,2.94s5.15-.98,7.11-2.94l50.29-50.3c.25-.25.34-.57.55-.83.61-.75,1.23-1.51,1.6-2.42Z"/>
+  </g>
+</svg></div></a></div></div><div class="column single-blog-column"><div class="breadcrumbs-wrap"><a href="/resources/blog" class="blog-link breadcrumb-link">Blog</a><div class="blog-link breadcrumb-divider">/</div><a href="/sub-topics/crude-oil" class="blog-link breadcrumb-link">Crude Oil</a><div class="blog-link breadcrumb-divider">/</div><a href="/blog/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens" aria-current="page" class="blog-link breadcrumb-link w--current">Current post</a></div><div data-wf--global-spacer--variant="2rem" class="spacer w-variant-dca4e3f5-c4c8-1fe6-66c6-1cf1dbd22a58"></div><div class="single-blog-date">October 22, 2026</div><div class="padding-small"></div><h1 class="single-blog-heading">Iran’s oil on water outside the blockade zone hits zero as Tehran’s trilemma sharpens</h1><div class="padding-small"></div><div class="single-blog-rich-text w-richtext"><p>Iranian oil on water outside the blockade zone has hit zero as the last cargoes discharged in China earlier this month. Consequently, Iran’s oil revenues could drop to zero by mid-December. With its back against the wall, Tehran’s trilemma sharpens, and escalation remains its least bad option in the short term.</p></div><div class="single-blog-rich-text w-richtext"><h5>Market &amp; trading calls</h5><ul><li><strong>Neutral Dubai structure.</strong> With Iranian barrels gone, Asian refiners are competing for prompt Middle Eastern crude. This would normally be bullish Dubai structure unless Hormuz transits stay elevated, in which case there is potential for more bearishness in the structure.</li><li><strong>Slightly bullish Brent near term.</strong> Iran is incentivised to keep tensions high before the November 3rd US midterms, raising the risk to Persian Gulf flows.</li></ul><h5>Key takeaways</h5><ul><li>Iranian oil on water outside the blockade zone fell to zero in mid-October, from a peak of 88.8 Mbbl on 14 July. Around 43 Mbbl remain stranded inside the blockade area.</li><li>Payments lag discharges by around two months, so Iran’s crude and condensate revenues should dry up by mid-December, if Tehran is able to repatriate the associated revenues.</li><li>Tehran faces the trilemma we outlined in August: endure, negotiate or escalate. The first-choice option points towards escalation before the midterms, before a potential strategy change.</li><li>That path carries high risks: a forceful US response, as in July, and a hardening of regional positions against Tehran.</li></ul><h5>The last barrels have landed</h5><p>As indicated in our latest Crude Oil Barrel report (see Chart of the Month section), <strong>our data shows that Iranian crude and condensate on water outside the blockade zone fell to zero in mid-October</strong>. <i>This analyst assessment differs from the figure currently shown on the Kpler platform, which does not yet reflect these discharges and is being updated.</i> At the start of the war, Iran held around 136 Mbbl of oil outside the region, much of it floating off Malaysia and Singapore. That pool allowed it to keep supplying China through two rounds of blockade. It rebuilt to almost 89 Mbbl during the June MoU but has been steadily discharged since the blockade returned in mid-July. Iran has not loaded a crude or condensate cargo since 25 August, and tankers that loaded since mid-July haven’t been able to pass through the blockade line. This has forced NIOC to reduce output to internal needs threshold, decreasing to even under 2 mbd this fall as domestic demand seasonally drops.</p><p><strong>Iranian crude and condensate on water (mbbls)</strong></p><figure class="image"><img src="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6adfe206908760010a9f4281_image_432f979ffc.png" alt="Iranian crude and condensate on water (mbbls)"></figure><p><i>Source: Kpler analyst estimates</i></p><p><i><strong>Note:</strong> This chart reflects our analysts’ assessment of Iranian oil-on-water. It incorporates recent discharges that are still being processed into the oil-on-water data shown on the Kpler platform, so the two may differ for Iranian volumes outside the blockade zone. The platform will be updated to reflect these changes.</i></p><p><strong>Iran crude and condensate loadings by origin port (kbd)</strong></p><figure class="image"><img src="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6adfe206908760010a9f4284_image_5ad2539e1d.png" alt="Iran crude and condensate loadings by origin port (kbd)"></figure><p><i>Source: Kpler</i></p><p><strong>Iran oil production (kbd)</strong></p><figure class="image"><img src="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6adfe206908760010a9f427e_image_a374f3224a.png" alt="Iran oil production (kbd)"></figure><p><i>Source: Kpler</i></p><p><strong>The financial hit is yet to come</strong>. Chinese buyers typically pay one to two months after discharge, so we expect Iran’s crude and condensate revenues to reach zero by mid-December, for the first time in its history. Oil sales account for around 30–40% of government revenues and are Iran’s largest source of foreign currency. Meanwhile, the currency market is already pricing in their loss. <strong>On 22 October, the US dollar hit a record of around 272,000 tomans </strong>on the open market, up from 157,000 in mid-June when the MoU was being implemented. The toman has lost about 42% of its value over that period, pushing up the cost of imports and feeding inflation just as the blockade constrains them further.</p><h5>Endure, negotiate, or escalate</h5><p>In August, we argued that escalation was likely to become Tehran’s least bad option in the short term, as the blockade made the status quo increasingly costly while its neighbours’ exports recovered. With the oil-on-water cushion now gone, the past week supports that view:</p><p>That leaves escalation, and the past week suggests Tehran is leaning that way: only today, the IRGC has claimed to have struck four US-linked tankers in the northern Persian Gulf, and says three more vessels hit mines in the western Strait of Hormuz. UKMTO separately confirmed projectile strikes on tankers near Al Faw and Bukha. The IRGC Navy has warned that US military bases could become targets. Houthi attacks on Saudi Arabia have intensified, prompting Aramco to evacuate its Dhahran headquarters.</p><p>Despite this, the volume of crude (excluding Iranian volumes) leaving the region remains above pre-war levels on a 7-DMA basis. However, the increasing number of attacks may reduce transit and loadings in the Gulf over the coming days, although total flows are expected to remain relatively elevated. <strong>With US midterms on 3 November, Tehran has every incentive to raise the cost of the war now</strong>.</p><h5>A high-risk bet</h5><p>July showed the danger. Iranian pressure on shipping triggered a forceful US response that weakened Tehran’s grip on the Strait, and Washington and Israel are reportedly preparing new strikes. Regional positions could also harden further depending on Iranian or Iranian proxy attacks: the UAE halted trade with Iran in August, the UK and France are stepping up defensive support for Saudi Arabia, Egypt has said it would defend Saudi territory if asked. Yesterday, Iraq closed one of its major borders with Iran (Sheeb/Chazabeh border). <strong>If Gulf states move from cautious neutrality to open opposition, Tehran could end up more isolated, deepening the economic pressure it is trying to escape.</strong></p><h5>Market Insights you can trust</h5><p>Kpler delivers unbiased, expert-driven intelligence that helps you stay ahead of supply, demand, and market shifts.</p><p>Trade smarter. <a href="https://www.kpler.com/demos/request-insight-demo">Request access to Kpler today.</a></p></div><div><div class="w-condition-invisible"><section data-wf--blog-newsletter-signup--variant="maritime" class="section above-footer-cta kpler-newsletter w-variant-7d6bc6ab-148f-813c-1734-2bb57fcdc583"><div class="container flex kpler-newsletter-2"><div class="column kpler-newsletter-5"><h3 class="nr_heading footer-cta-heading-2 kpler-newsletter-4">Join our newsletter for updates!</h3></div><div class="column kpler-newsletter-5"><p class="text-color-white newsletter-subheading kpler-subheading kpler-newsletter-6 w-variant-7d6bc6ab-148f-813c-1734-2bb57fcdc583">Stay in the loop! Subscribe to our newsletter for the latest commodities research, market insights and more.</p><p class="text-color-white newsletter-subheading mt-newsletter kpler-newsletter-7 w-variant-7d6bc6ab-148f-813c-1734-2bb57fcdc583">Subscribe to our newsletter for the latest in maritime intelligence, market trends, and expert analysis.</p><div data-wf--global-spacer--variant="1rem" class="spacer"></div><div class="kpler-signup kpler-newsletter-8 w-variant-7d6bc6ab-148f-813c-1734-2bb57fcdc583 w-embed w-script"><!-- ==================== HUBSPOT EMBED + STYLING ==================== -->
+<style>
+/* Root wrapper for HubSpot embedded forms */
+.hbspt-form form {
+  position: relative;
+  max-width: 460px;
+  margin: 0 auto!important;
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* Remove default gaps */
+.hbspt-form .hs-form-field,
+.hbspt-form fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  text-align: center;
+}
+
+/* Hide default labels */
+.hbspt-form .hs-form-field label {
+  display: none;
+}
+
+/* Wrap for email field */
+.hbspt-form .hs_email .input {
+  position: relative;
+  margin: 0 auto;
+}
+
+/* Email input style */
+.hbspt-form .hs-input[type="email"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.9rem 7.5rem 0.9rem 1.2rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.95rem;
+  outline: none;
+  margin: 0 auto;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.hbspt-form .hs-input[type="email"]:focus {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: #fff;
+}
+
+.hbspt-form .hs-input[type="email"]::placeholder {
+  color: #fff;
+}
+
+/* Submit button inside input */
+.hbspt-form .hs_submit {
+  margin: 0 auto;
+}
+
+.hbspt-form .hs_submit .actions input[type="submit"] {
+  position: absolute;
+  top: 49px;
+  right: 0.4rem;
+  transform: translateY(-50%);
+  padding: 0.55rem 1.4rem;
+  height: auto;
+  border: none;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 400;
+  font-family: inherit;
+  cursor: pointer;
+  background-color: rgba(255,255,255,0.25)!important;
+  color: #ffffff!important;
+  margin: 0 auto;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.hbspt-form .hs_submit .actions input[type="submit"]:hover {
+  background-color: #ffffff!important;
+  color: #111111!important;
+}
+
+.hbspt-form .hs_submit .actions input[type="submit"]:active {
+  transform: translateY(-50%) scale(0.98);
+}
+
+/* Success / error messages */
+.hbspt-form .hs-error-msgs,
+.hbspt-form .submitted-message {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  text-align: center;
+  color: #fff;
+	margin: 0 auto;
+}
+
+/* Consent text */
+.hbspt-form .hs-richtext,
+.hbspt-form .legal-consent-container {
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  text-align: center;
+  margin: 0 auto;
+  color: rgba(255,255,255,0.5);
+}
+
+.hbspt-form .hs-richtext a {
+  color: rgba(255,255,255,1);
+    text-align: center;
+}
+
+ul.no-list.hs-error-msgs.inputs-list {
+	list-style-type: none;
+  margin-top: 0.75rem;
+  padding-left: 0px;
+    text-align: center;
+}
+
+.no-list.hs-error-msgs.inputs-list li {
+	color: #fff;
+    text-align: center;
+}
+
+.hs-field-desc {
+	color: rgba(255,255,255,0.5);
+  font-size: 0.75rem;
+  margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+form .hs-form-stacked {
+	margin: 0 auto;
+}
+
+</style>
+
+<!-- ==================== HUBSPOT FORM EMBED ==================== -->
+<script src="//js-eu1.hsforms.net/forms/embed/v2.js" charset="utf-8"></script>
+<script>
+hbspt.forms.create({
+  portalId: "145818603",
+  formId: "8cd52196-5adc-4a28-990d-ded35bed1970",
+  region: "eu1",
+  sfdcCampaignId: "701Sa00001ZmERCIA3"
+});
+</script>
+
+<!-- ==================== CUSTOM FUNCTIONALITY ==================== -->
+<script>
+// === Hide Honeypot Field ===
+function hideBusinessField() {
+  const businessInput = document.querySelector('input[name*="business" i]');
+  if (businessInput) {
+    const parentDiv =
+      businessInput.closest('.hs-form-field') ||
+      businessInput.closest('.hsfc-TextField') ||
+      businessInput.closest('div[class*="field"]');
+    if (parentDiv) {
+      parentDiv.style.display = 'none';
+      console.log('🚫 Honeypot field hidden');
+      return true;
+    }
+  }
+  return false;
+}
+
+// Run immediately and observe for async form render
+hideBusinessField();
+const observer = new MutationObserver(() => {
+  if (hideBusinessField()) observer.disconnect();
+});
+observer.observe(document.body, { childList: true, subtree: true });
+setTimeout(hideBusinessField, 300);
+setTimeout(hideBusinessField, 1000);
+
+
+// === GTM: HubSpot Form Submission Tracking ===
+window.addEventListener('hs-form-event:on-submission:success', (event) => {
+  console.log('✅ HubSpot form submitted successfully', event);
+  const { formId, instanceId } = event.detail;
+  let utm = {};
+  try { utm = JSON.parse(sessionStorage.getItem('utm_params') || '{}'); } 
+  catch (e) { console.error('Invalid UTM data:', e); }
+
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: 'hubspot-form-success',
+    'hs-form-guid': formId,
+    'hs-form-instance-id': instanceId,
+    utm_source: utm.utm_source__c || '',
+    utm_medium: utm.utm_medium__c || '',
+    utm_campaign: utm.utm_campaign__c || '',
+    gclid: utm.gclid__c || ''
+  });
+  console.log('📊 dataLayer push complete');
+});
+
+
+// === UTM + GCLID CAPTURE AND FIELD INJECTION ===
+(function() {
+  function getQueryParams() {
+    const params = {};
+    window.location.search.substring(1).split('&').forEach(pair => {
+      const [k, v] = pair.split('=');
+      if (k) params[decodeURIComponent(k)] = decodeURIComponent(v || '');
+    });
+    return params;
+  }
+
+  function getAllParams() {
+    const params = getQueryParams();
+    const std = ['utm_source', 'utm_medium', 'utm_campaign', 'gclid'];
+    const cst = ['utm_source__c', 'utm_medium__c', 'utm_campaign__c', 'gclid__c'];
+    const standard = {}, custom = {};
+    std.forEach(k => { if (params[k]) standard[k] = params[k]; });
+    cst.forEach(k => { if (params[k]) custom[k] = params[k]; });
+    return { standard, custom };
+  }
+
+  function addHiddenFieldsToForm(formId, utmParams) {
+    const form = document.querySelector(`form[data-form-id="${formId}"], #hsForm_${formId}`);
+    if (!form) return;
+    for (const [key, val] of Object.entries(utmParams)) {
+      if (!val) continue;
+      const input = document.createElement('input');
+      input.type = 'hidden';
+      input.name = key;
+      input.value = val;
+      form.appendChild(input);
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const { standard, custom } = getAllParams();
+    let utmParams = {};
+    if (Object.keys(standard).length > 0) {
+      utmParams = {
+        utm_source__c: standard.utm_source,
+        utm_medium__c: standard.utm_medium,
+        utm_campaign__c: standard.utm_campaign,
+        gclid__c: standard.gclid
+      };
+      sessionStorage.setItem('utm_params', JSON.stringify(utmParams));
+    } else if (Object.keys(custom).length > 0) {
+      utmParams = custom;
+      sessionStorage.setItem('utm_para
+16f8b
+ms', JSON.stringify(utmParams));
+    } else {
+      try { utmParams = JSON.parse(sessionStorage.getItem('utm_params') || '{}'); }
+      catch { utmParams = {}; }
+    }
+
+    const hubspotFormId = '8cd52196-5adc-4a28-990d-ded35bed1970';
+    if (Object.keys(utmParams).length > 0) addHiddenFieldsToForm(hubspotFormId, utmParams);
+  });
+})();
+
+
+// === Persist UTM Across Navigation ===
+(function persistUtmAcrossNavigation() {
+  const STORAGE_KEY = 'utm_params';
+  function getStoredUtm() {
+    try {
+      const data = JSON.parse(sessionStorage.getItem(STORAGE_KEY) || '{}');
+      return data && typeof data === 'object' ? data : {};
+    } catch { return {}; }
+  }
+  function mergeUrlWithUtm(urlLike) {
+    const utm = getStoredUtm();
+    if (!utm || Object.keys(utm).length === 0) return String(urlLike);
+    let u;
+    try { u = new URL(String(urlLike), window.location.origin); }
+    catch { return String(urlLike); }
+    if (u.origin !== window.location.origin || (u.protocol !== 'http:' && u.protocol !== 'https:')) return u.toString();
+    Object.entries(utm).forEach(([k, v]) => { if (v) u.searchParams.set(k, v); });
+    return u.toString();
+  }
+  ['pushState', 'replaceState'].forEach(fn => {
+    const orig = history[fn];
+    history[fn] = function (...args) {
+      if (typeof args[2] === 'string') args[2] = mergeUrlWithUtm(args[2]);
+      return orig.apply(history, args);
+    };
+  });
+  const _assign = window.location.assign.bind(window.location);
+  window.location.assign = url => _assign(mergeUrlWithUtm(url));
+  const _replace = window.location.replace.bind(window.location);
+  window.location.replace = url => _replace(mergeUrlWithUtm(url));
+})();
+</script></div><div class="mt-signup kpler-newsletter-9 w-variant-7d6bc6ab-148f-813c-1734-2bb57fcdc583 w-embed w-script"><!-- ==================== HUBSPOT EMBED + STYLING ==================== -->
+<style>
+/* Root wrapper for HubSpot embedded forms */
+.hbspt-form form {
+  position: relative;
+  max-width: 460px;
+  margin: 0 auto!important;
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* Remove default gaps */
+.hbspt-form .hs-form-field,
+.hbspt-form fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  text-align: center;
+}
+
+/* Hide default labels */
+.hbspt-form .hs-form-field label {
+  display: none;
+}
+
+/* Wrap for email field */
+.hbspt-form .hs_email .input {
+  position: relative;
+  margin: 0 auto;
+}
+
+/* Email input style */
+.hbspt-form .hs-input[type="email"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.9rem 7.5rem 0.9rem 1.2rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.95rem;
+  outline: none;
+  margin: 0 auto;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.hbspt-form .hs-input[type="email"]:focus {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: #fff;
+}
+
+.hbspt-form .hs-input[type="email"]::placeholder {
+  color: #fff;
+}
+
+/* Submit button inside input */
+.hbspt-form .hs_submit {
+  margin: 0 auto;
+}
+
+.hbspt-form .hs_submit .actions input[type="submit"] {
+  position: absolute;
+  top: 25px!important;
+  right: 0.4rem;
+  transform: translateY(-50%);
+  padding: 0.55rem 1.4rem;
+  height: auto;
+  border: none;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 400;
+  font-family: inherit;
+  cursor: pointer;
+  background-color: rgba(255,255,255,0.25)!important;
+  color: #ffffff!important;
+  margin: 0 auto;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.hbspt-form .hs_submit .actions input[type="submit"]:hover {
+  background-color: #ffffff!important;
+  color: #111111!important;
+}
+
+.hbspt-form .hs_submit .actions input[type="submit"]:active {
+  transform: translateY(-50%) scale(0.98);
+}
+
+/* Success / error messages */
+.hbspt-form .hs-error-msgs,
+.hbspt-form .submitted-message {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  text-align: center;
+  color: #fff;
+	margin: 0 auto;
+}
+
+/* Consent text */
+.hbspt-form .hs-richtext,
+.hbspt-form .legal-consent-container {
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  text-align: center;
+  margin: 0 auto;
+  color: rgba(255,255,255,0.5);
+}
+
+.hbspt-form .hs-richtext a {
+  color: rgba(255,255,255,1);
+    text-align: center;
+}
+
+ul.no-list.hs-error-msgs.inputs-list {
+	list-style-type: none;
+  margin-top: 0.75rem;
+  padding-left: 0px;
+    text-align: center;
+}
+
+.no-list.hs-error-msgs.inputs-list li {
+	color: #fff;
+    text-align: center;
+}
+
+.hs-field-desc {
+	color: rgba(255,255,255,0.5);
+  font-size: 0.75rem;
+  margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+form .hs-form-stacked {
+	margin: 0 auto;
+}
+
+</style>
+
+<!-- ==================== HUBSPOT FORM EMBED ==================== -->
+<script src="//js-eu1.hsforms.net/forms/embed/v2.js" charset="utf-8"></script>
+<script>
+hbspt.forms.create({
+  portalId: "145818603",
+  formId: "97dcc1c1-0010-4fa5-a42b-c5c9f3eb0bd1",
+  region: "eu1",
+  sfdcCampaignId: "701Sa000008tyrlIAA"
+});
+</script>
+
+<!-- ==================== CUSTOM FUNCTIONALITY ==================== -->
+<script>
+// === Hide Honeypot Field ===
+function hideBusinessField() {
+  const businessInput = document.querySelector('input[name*="business" i]');
+  if (businessInput) {
+    const parentDiv =
+      businessInput.closest('.hs-form-field') ||
+      businessInput.closest('.hsfc-TextField') ||
+      businessInput.closest('div[class*="field"]');
+    if (parentDiv) {
+      parentDiv.style.display = 'none';
+      console.log('🚫 Honeypot field hidden');
+      return true;
+    }
+  }
+  return false;
+}
+
+// Run immediately and observe for async form render
+hideBusinessField();
+const observer = new MutationObserver(() => {
+  if (hideBusinessField()) observer.disconnect();
+});
+observer.observe(document.body, { childList: true, subtree: true });
+setTimeout(hideBusinessField, 300);
+setTimeout(hideBusinessField, 1000);
+
+
+// === GTM: HubSpot Form Submission Tracking ===
+window.addEventListener('hs-form-event:on-submission:success', (event) => {
+  console.log('✅ HubSpot form submitted successfully', event);
+  const { formId, instanceId } = event.detail;
+  let utm = {};
+  try { utm = JSON.parse(sessionStorage.getItem('utm_params') || '{}'); } 
+  catch (e) { console.error('Invalid UTM data:', e); }
+
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: 'hubspot-form-success',
+    'hs-form-guid': formId,
+    'hs-form-instance-id': instanceId,
+    utm_source: utm.utm_source__c || '',
+    utm_medium: utm.utm_medium__c || '',
+    utm_campaign: utm.utm_campaign__c || '',
+    gclid: utm.gclid__c || ''
+  });
+  console.log('📊 dataLayer push complete');
+});
+
+
+// === UTM + GCLID CAPTURE AND FIELD INJECTION ===
+(function() {
+  function getQueryParams() {
+    const params = {};
+    window.location.search.substring(1).split('&').forEach(pair => {
+      const [k, v] = pair.split('=');
+      if (k) params[decodeURIComponent(k)] = decodeURIComponent(v || '');
+    });
+    return params;
+  }
+
+  function getAllParams() {
+    const params = getQueryParams();
+    const std = ['utm_source', 'utm_medium', 'utm_campaign', 'gclid'];
+    const cst = ['utm_source__c', 'utm_medium__c', 'utm_campaign__c', 'gclid__c'];
+    const standard = {}, custom = {};
+    std.forEach(k => { if (params[k]) standard[k] = params[k]; });
+    cst.forEach(k => { if (params[k]) custom[k] = params[k]; });
+    return { standard, custom };
+  }
+
+  function addHiddenFieldsToForm(formId, utmParams) {
+    const form = document.querySelector(`form[data-form-id="${formId}"], #hsForm_${formId}`);
+    if (!form) return;
+    for (const [key, val] of Object.entries(utmParams)) {
+      if (!val) continue;
+      const input = document.createElement('input');
+      input.type = 'hidden';
+      input.name = key;
+      input.value = val;
+      form.appendChild(input);
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const { standard, custom } = getAllParams();
+    let utmParams = {};
+    if (Object.keys(standard).length > 0) {
+      utmParams = {
+        utm_source__c: standard.utm_source,
+        utm_medium__c: standard.utm_medium,
+        utm_campaign__c: standard.utm_campaign,
+        gclid__c: standard.gclid
+      };
+      sessionStorage.setItem('utm_params', JSON.stringify(utmParams));
+    } else if (Object.keys(custom).length > 0) {
+      utmParams = custom;
+      sessionStorage.setItem('utm_params', JSON.stringify(utmParams));
+    } else {
+      try { utmParams = JSON.parse(sessionStorage.getItem('utm_params') || '{}'); }
+      catch { utmParams = {}; }
+    }
+
+    const hubspotFormId = '97dcc1c1-0010-4fa5-a42b-c5c9f3eb0bd1';
+    if (Object.keys(utmParams).length > 0) addHiddenFieldsToForm(hubspotFormId, utmParams);
+  });
+})();
+
+
+// === Persist UTM Across Navigation ===
+(function persistUtmAcrossNavigation() {
+  const STORAGE_KEY = 'utm_params';
+  function getStoredUtm() {
+    try {
+      const data = JSON.parse(sessionStorage.getItem(STORAGE_KEY) || '{}');
+      return data && typeof data === 'object' ? data : {};
+    } catch { return {}; }
+  }
+  function mergeUrlWithUtm(urlLike) {
+    const utm = getStoredUtm();
+    if (!utm || Object.keys(utm).length === 0) return String(urlLike);
+    let u;
+    try { u = new URL(String(urlLike), window.location.origin); }
+    catch { return String(urlLike); }
+    if (u.origin !== window.location.origin || (u.protocol !== 'http:' && u.protocol !== 'https:')) return u.toString();
+    Object.entries(utm).forEach(([k, v]) => { if (v) u.searchParams.set(k, v); });
+    return u.toString();
+  }
+  ['pushState', 'replaceState'].forEach(fn => {
+    const orig = history[fn];
+    history[fn] = function (...args) {
+      if (typeof args[2] === 'string') args[2] = mergeUrlWithUtm(args[2]);
+      return orig.apply(history, args);
+    };
+  });
+  const _assign = window.location.assign.bind(window.location);
+  window.location.assign = url => _assign(mergeUrlWithUtm(url));
+  const _replace = window.location.replace.bind(window.location);
+  window.location.replace = url => _replace(mergeUrlWithUtm(url));
+})();
+</script></div></div></div></section></div></div><div class="single-blog-rich-text w-dyn-bind-empty w-richtext"></div><div data-wf--global-spacer--variant="1rem" class="spacer"></div><div class="bottom-blog-cta"><div class="blog-bottom-bottom-wrap"><div class="blog-bottom-cta-image-wrap"><img src="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining.webp" loading="lazy" sizes="(max-width: 3292px) 100vw, 3292px" srcset="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining-p-500.webp 500w, https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining-p-800.webp 800w, https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining-p-1080.webp 1080w, https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining-p-1600.webp 1600w, https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining-p-2000.webp 2000w, https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining-p-2600.webp 2600w, https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining-p-3200.webp 3200w, https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining.webp 3292w" alt="Cargo ship docked at industrial port with red-covered containers and red ore piles, city skyline in the background." class="blog-bottom-cta-image"/></div><div class="bottom-blog-cta-details"><h4>See why the most successful traders and shipping experts use Kpler</h4><div class="padding-small"></div><a data-w-id="c65f827a-09e8-3928-facd-2a4dd0cff4c5" href="/demos/request-demo" target="_blank" class="button is-icon blog-bottom-button w-inline-block"><div>Request a demo</div><div style="-webkit-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="icon-1x1-small w-embed"><?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" width="12" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.09 120.71">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: currentColor;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-1" d="m126.32,64.21c1.03-2.47,1.03-5.25,0-7.72-.38-.91-.99-1.67-1.6-2.42-.21-.26-.31-.59-.55-.83L73.87,2.95c-3.93-3.93-10.29-3.93-14.22,0-3.93,3.93-3.93,10.29,0,14.22l33.12,33.12H10.06c-5.55,0-10.06,4.5-10.06,10.06s4.5,10.06,10.06,10.06h82.72l-33.13,33.14c-3.93,3.93-3.93,10.3,0,14.22,1.97,1.97,4.54,2.94,7.11,2.94s5.15-.98,7.11-2.94l50.29-50.3c.25-.25.34-.57.55-.83.61-.75,1.23-1.51,1.6-2.42Z"/>
+  </g>
+</svg></div></a></div></div></div><div class="bottom-blog-cta w-condition-invisible"><div class="blog-bottom-bottom-wrap"><div class="blog-bottom-cta-image-wrap"><img src="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining.webp" loading="lazy" alt="Iran’s oil on water outside the blockade zone hits zero as Tehran’s trilemma sharpens" class="blog-bottom-cta-image w-dyn-bind-empty"/><img src="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining.webp" loading="lazy" sizes="100vw" srcset="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining-p-500.webp 500w, https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining-p-800.webp 800w, https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining-p-1080.webp 1080w, https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining-p-1600.webp 1600w, https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining-p-2000.webp 2000w, https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining-p-2600.webp 2600w, https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining-p-3200.webp 3200w, https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/65a077b032fcbfcfdc7cabd8_Hero_physical-market-Metals%20and%20Mining.webp 3292w" alt="Cargo ship docked at industrial port with red-covered containers and red ore piles, city skyline in the background." class="blog-bottom-cta-image"/></div><div class="bottom-blog-cta-details"><h4 class="w-dyn-bind-empty"></h4><div class="padding-small"></div><a data-w-id="36a21e1b-efa8-02cd-45bf-81398514c7cd" href="#" class="button is-icon blog-bottom-button w-inline-block"><div class="w-dyn-bind-empty"></div><div style="-webkit-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="icon-1x1-small w-embed"><?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" width="12" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.09 120.71">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: currentColor;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-1" d="m126.32,64.21c1.03-2.47,1.03-5.25,0-7.72-.38-.91-.99-1.67-1.6-2.42-.21-.26-.31-.59-.55-.83L73.87,2.95c-3.93-3.93-10.29-3.93-14.22,0-3.93,3.93-3.93,10.29,0,14.22l33.12,33.12H10.06c-5.55,0-10.06,4.5-10.06,10.06s4.5,10.06,10.06,10.06h82.72l-33.13,33.14c-3.93,3.93-3.93,10.3,0,14.22,1.97,1.97,4.54,2.94,7.11,2.94s5.15-.98,7.11-2.94l50.29-50.3c.25-.25.34-.57.55-.83.61-.75,1.23-1.51,1.6-2.42Z"/>
+  </g>
+</svg></div></a></div></div></div></div></div><div class="container"><div data-hide-empty="" class="column related-posts"><div class="horizontal-rule"></div><div class="padding-medium"></div><h4 class="text-align-center">Related posts</h4><div class="padding-medium"></div><div class="blog-grid-wrapper w-dyn-list"><div fs-cmsfilter-element="list" role="list" class="blog-grid-list recommended w-dyn-items"><div role="listitem" class="resource_item w-dyn-item"><a href="/blog/vlgc-sts-transfer-resurfaces-near-panama-canal-as-congestion-grows" class="resource_link_block w-inline-block"><div class="blog-grid-image-wrap"><img loading="lazy" alt="VLGC STS transfer resurfaces near Panama Canal as congestion grows" src="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1c27a200c26b862b554e23_panama_canal_locks_1920x1080_under400kb.jpg" sizes="100vw" srcset="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1c27a200c26b862b554e23_panama_canal_locks_1920x1080_under400kb-p-500.jpg 500w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1c27a200c26b862b554e23_panama_canal_locks_1920x1080_under400kb-p-800.jpg 800w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1c27a200c26b862b554e23_panama_canal_locks_1920x1080_under400kb-p-1080.jpg 1080w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1c27a200c26b862b554e23_panama_canal_locks_1920x1080_under400kb-p-1600.jpg 1600w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1c27a200c26b862b554e23_panama_canal_locks_1920x1080_under400kb.jpg 1920w" class="resource_grid_image"/></div><div class="blog-item-details"><div class="blog-grid-meta"><div class="resource_grid_date">December 11, 2026</div><div fs-cmsfilter-field="category" class="blog-cat-label">Crude Oil</div></div><h5 fs-cmsfilter-field="title">VLGC STS transfer resurfaces near Panama Canal as congestion grows</h5><div class="padding-xsmall"></div><div data-w-id="193d6141-b8b0-0cc9-6c36-e8a4097f6aaf" class="button is-icon is-text remove-padding blog-grid-button"><div>read more</div><div style="-webkit-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="icon-1x1-small w-embed"><?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" width="12" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.09 120.71">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: currentColor;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-1" d="m126.32,64.21c1.03-2.47,1.03-5.25,0-7.72-.38-.91-.99-1.67-1.6-2.42-.21-.26-.31-.59-.55-.83L73.87,2.95c-3.93-3.93-10.29-3.93-14.22,0-3.93,3.93-3.93,10.29,0,14.22l33.12,33.12H10.06c-5.55,0-10.06,4.5-10.06,10.06s4.5,10.06,10.06,10.06h82.72l-33.13,33.14c-3.93,3.93-3.93,10.3,0,14.22,1.97,1.97,4.54,2.94,7.11,2.94s5.15-.98,7.11-2.94l50.29-50.3c.25-.25.34-.57.55-.83.61-.75,1.23-1.51,1.6-2.42Z"/>
+  </g>
+</svg></div></div></div></a></div><div role="listitem" class="resource_item w-dyn-item"><a href="/blog/midsize-rates-gain-ground-as-vlccs-retreat" class="resource_link_block w-inline-block"><div class="blog-grid-image-wrap"><img loading="lazy" alt="Midsize rates gain ground as VLCCs retreat" src="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1ad9876728ab689466fb5f_midsize-rates-vlccs-retreat_1920x1080.jpg" sizes="100vw" srcset="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1ad9876728ab689466fb5f_midsize-rates-vlccs-retreat_1920x1080-p-500.jpg 500w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1ad9876728ab689466fb5f_midsize-rates-vlccs-retreat_1920x1080-p-800.jpg 800w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1ad9876728ab689466fb5f_midsize-rates-vlccs-retreat_1920x1080-p-1080.jpg 1080w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1ad9876728ab689466fb5f_midsize-rates-vlccs-retreat_1920x1080-p-1600.jpg 1600w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1ad9876728ab689466fb5f_midsize-rates-vlccs-retreat_1920x1080.jpg 1920w" class="resource_grid_image"/></div><div class="blog-item-details"><div class="blog-grid-meta"><div class="resource_grid_date">December 10, 2026</div><div fs-cmsfilter-field="category" class="blog-cat-label">Freight</div></div><h5 fs-cmsfilter-field="title">Midsize rates gain ground as VLCCs retreat</h5><div class="padding-xsmall"></div><div data-w-id="193d6141-b8b0-0cc9-6c36-e8a4097f6aaf" class="button is-icon is-text remove-padding blog-grid-button"><div>read more</div><div style="-webkit-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="icon-1x1-small w-embed"><?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" width="12" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.09 120.71">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: currentColor;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-1" d="m126.32,64.21c1.03-2.47,1.03-5.25,0-7.72-.38-.91-.99-1.67-1.6-2.42-.21-.26-.31-.59-.55-.83L73.87,2.95c-3.93-3.93-10.29-3.93-14.22,0-3.93,3.93-3.93,10.29,0,14.22l33.12,33.12H10.06c-5.55,0-10.06,4.5-10.06,10.06s4.5,10.06,10.06,10.06h82.72l-33.13,33.14c-3.93,3.93-3.93,10.3,0,14.22,1.97,1.97,4.54,2.94,7.11,2.94s5.15-.98,7.11-2.94l50.29-50.3c.25-.25.34-.57.55-.83.61-.75,1.23-1.51,1.6-2.42Z"/>
+  </g>
+</svg></div></div></div></a></div><div role="listitem" class="resource_item w-dyn-item"><a href="/blog/early-crude-flows-from-middle-east-flows-dashboard-track-around-7-light" class="resource_link_block w-inline-block"><div class="blog-grid-image-wrap"><img loading="lazy" alt="Early crude flows from Middle East flows dashboard track around 7% light" src="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1abd8bb66685384ba14ab3_distant_tanker_seascape_1920x1080_under400kb.jpg" sizes="100vw" srcset="https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1abd8bb66685384ba14ab3_distant_tanker_seascape_1920x1080_under400kb-p-500.jpg 500w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1abd8bb66685384ba14ab3_distant_tanker_seascape_1920x1080_under400kb-p-800.jpg 800w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1abd8bb66685384ba14ab3_distant_tanker_seascape_1920x1080_under400kb-p-1080.jpg 1080w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1abd8bb66685384ba14ab3_distant_tanker_seascape_1920x1080_under400kb-p-1600.jpg 1600w, https://cdn.prod.website-files.com/65059ad784ac02253c62356c/6b1abd8bb66685384ba14ab3_distant_tanker_seascape_1920x1080_under400kb.jpg 1920w" class="resource_grid_image"/></div><div class="blog-item-details"><div class="blog-grid-meta"><div class="resource_grid_date">December 10, 2026</div><div fs-cmsfilter-field="category" class="blog-cat-label">Crude Oil</div></div><h5 fs-cmsfilter-field="title">Early crude flows from Middle East flows dashboard track around 7% light</h5><div class="padding-xsmall"></div><div data-w-id="193d6141-b8b0-0cc9-6c36-e8a4097f6aaf" class="button is-icon is-text remove-padding blog-grid-button"><div>read more</div><div style="-webkit-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0px, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="icon-1x1-small w-embed"><?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" width="12" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.09 120.71">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: currentColor;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-1" d="m126.32,64.21c1.03-2.47,1.03-5.25,0-7.72-.38-.91-.99-1.67-1.6-2.42-.21-.26-.31-.59-.55-.83L73.87,2.95c-3.93-3.93-10.29-3.93-14.22,0-3.93,3.93-3.93,10.29,0,14.22l33.12,33.12H10.06c-5.55,0-10.06,4.5-10.06,10.06s4.5,10.06,10.06,10.06h82.72l-33.13,33.14c-3.93,3.93-3.93,10.3,0,14.22,1.97,1.97,4.54,2.94,7.11,2.94s5.15-.98,7.11-2.94l50.29-50.3c.25-.25.34-.57.55-.83.61-.75,1.23-1.51,1.6-2.42Z"/>
+  </g>
+</svg></div></div></div></a></div></div></div></div></div></section><section data-wf--footer-subscribe-cta--variant="base" class="section above-footer-cta"><div class="container flex"><div class="column"><h3 class="nr_heading footer-cta-heading-2">Sign up for Kpler’s weekly newsletter</h3></div><div class="column"><p class="text-color-white newsletter-subheading kpler-subheading">The week&#x27;s most significant commodity market developments — straight to your inbox.</p><p class="text-color-white newsletter-subheading mt-newsletter">Subscribe to our newsletter for the latest in maritime intelligence, market trends, and expert analysis.</p><div data-wf--global-spacer--variant="1rem" class="spacer"></div><div class="kpler-signup w-embed w-script"><!-- ==================== HUBSPOT EMBED + STYLING ==================== -->
+<style>
+/* Root wrapper for HubSpot embedded forms */
+.hbspt-form form {
+  position: relative;
+  max-width: 420px;
+  margin: 0;
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+/* Remove default gaps */
+.hbspt-form .hs-form-field,
+.hbspt-form fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+/* Hide default labels */
+.hbspt-form .hs-form-field label {
+  display: none;
+}
+
+/* Wrap for email field */
+.hbspt-form .hs_email .input {
+  position: relative;
+}
+
+/* Email input style */
+.hbspt-form .hs-input[type="email"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.9rem 7.5rem 0.9rem 1.2rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.95rem;
+  outline: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.hbspt-form .hs-input[type="email"]:focus {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: #fff;
+}
+
+.hbspt-form .hs-input[type="email"]::placeholder {
+  color: #fff;
+}
+
+/* Submit button inside input */
+.hbspt-form .hs_submit {
+  margin: 0;
+}
+
+.hbspt-form .hs_submit .actions input[type="submit"] {
+  position: absolute;
+  top: 49px;
+  right: 0.4rem;
+  transform: translateY(-50%);
+  padding: 0.55rem 1.4rem;
+  height: auto;
+  border: none;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  background-color: rgba(255,255,255,0.25)!important;
+  color: #ffffff!important;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.hbspt-form .hs_submit .actions input[type="submit"]:hover {
+  background-color: #ffffff!important;
+  color: #111111!important;
+}
+
+.hbspt-form .hs_submit .actions input[type="submit"]:active {
+  transform: translateY(-50%) scale(0.98);
+}
+
+/* Success / error messages */
+.hbspt-form .hs-error-msgs,
+.hbspt-form .submitted-message {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: #fff;
+}
+
+/* Consent text */
+.hbspt-form .hs-richtext,
+.hbspt-form .legal-consent-container {
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: rgba(255,255,255,0.5);
+}
+
+.hbspt-form .hs-richtext a {
+  color: rgba(255,255,255,1);
+}
+
+ul.no-list.hs-error-msgs.inputs-list {
+	list-style-type: none;
+  margin-top: 0.75rem;
+  padding-left: 0px;
+}
+
+.no-list.hs-error-msgs.inputs-list li {
+	color: #fff;
+}
+
+.hs-field-desc {
+	color: rgba(255,255,255,0.5);
+  font-size: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+</style>
+
+<!-- ==================== HUBSPOT FORM EMBED ==================== -->
+<script>
+  function loadKplerHubSpotForm() {
+    if (!window.hbspt || !window.hbspt.forms) return;
+
+    hbspt.forms.create({
+      portalId: "145818603",
+      formId: "8cd52196-5adc-4a28-990d-ded35bed1970",
+      region: "eu1",
+      sfdcCampaignId: "701Sa00001ZmERCIA3"
+    });
+  }
+</script>
+
+<script
+  defer
+  src="https://js-eu1.hsforms.net/forms/embed/v2.js"
+  charset="utf-8"
+  onload="loadKplerHubSpotForm()">
+</script>
+
+<!-- ==================== CUSTOM FUNCTIONALITY ==================== -->
+<script>
+// === Hide Honeypot Field ===
+function hideBusinessField() {
+  const businessInput = document.querySelector('input[name*="business" i]');
+  if (businessInput) {
+    const parentDiv =
+      businessInput.closest('.hs-form-field') ||
+      businessInput.closest('.hsfc-TextField') ||
+      businessInput.closest('div[class*="field"]');
+    if (parentDiv) {
+      parentDiv.style.display = 'none';
+      console.log('🚫 Honeypot field hidden');
+      return true;
+    }
+  }
+  return false;
+}
+
+// Run immediately and observe for async form render
+hideBusinessField();
+const observer = new MutationObserver(() => {
+  if (hideBusinessField()) observer.disconnect();
+});
+observer.observe(document.body, { childList: true, subtree: true });
+setTimeout(hideBusinessField, 300);
+setTimeout(hideBusinessField, 1000);
+
+
+// === GTM: HubSpot Form Submission Tracking ===
+window.addEventListener('hs-form-event:on-submission:success', (event) => {
+  console.log('✅ HubSpot form submitted successfully', event);
+  const { formId, instanceId } = event.detail;
+  let utm = {};
+  try { utm = JSON.parse(sessionStorage.getItem('utm_params') || '{}'); } 
+  catch (e) { console.error('Invalid UTM data:', e); }
+
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: 'hubspot-form-success',
+    'hs-form-guid': formId,
+    'hs-form-instance-id': instanceId,
+    utm_source: utm.utm_source__c || '',
+    utm_medium: utm.utm_medium__c || '',
+    utm_campaign: utm.utm_campaign__c || '',
+    gclid: utm.gclid__c || ''
+  });
+  console.log('📊 dataLayer push complete');
+});
+
+
+// === UTM + GCLID CAPTURE AND FIELD INJECTION ===
+(function() {
+  function getQueryParams() {
+    const params = {};
+    window.location.search.substring(1).split('&').forEach(pair => {
+      const [k, v] = pair.split('=');
+      if (k) params[decodeURIComponent(k)] = decodeURIComponent(v || '');
+    });
+    return params;
+  }
+
+  function getAllParams() {
+    const params = getQueryParams();
+    const std = ['utm_source', 'utm_medium', 'utm_campaign', 'gclid'];
+    const cst = ['utm_source__c', 'utm_medium__c', 'utm_campaign__c', 'gclid__c'];
+    const standard = {}, custom = {};
+    std.forEach(k => { if (params[k]) standard[k] = params[k]; });
+    cst.forEach(k => { if (params[k]) custom[k] = params[k]; });
+    return { standard, custom };
+  }
+
+  function addHiddenFieldsToForm(formId, utmParams) {
+    const form = document.querySelector(`form[data-form-id="${formId}"], #hsForm_${formId}`);
+    if (!form) return;
+    for (const [key, val] of Object.entries(utmParams)) {
+      if (!val) continue;
+      const input = document.createElement('input');
+      input.type = 'hidden';
+      input.name = key;
+      input.value = val;
+      form.appendChild(input);
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const { standard, custom } = getAllParams();
+    let utmParams = {};
+    if (Object.keys(standard).length > 0) {
+      utmParams = {
+        utm_source__c: standard.utm_source,
+        utm_medium__c: standard.utm_medium,
+        utm_campaign__c: standard.utm_campaign,
+        gclid__c: standard.gclid
+      };
+      sessionStorage.setItem('utm_params', JSON.stringify(utmParams));
+    } else if (Object.keys(custom).length > 0) {
+      utmParams = custom;
+      sessionStorage.setItem('utm_params', JSON.stringify(utmParams));
+    } else {
+      try { utmParams = JSON.parse(sessionStorage.getItem('utm_params') || '{}'); }
+      catch { utmParams = {}; }
+    }
+
+    const hubspotFormId = '8cd52196-5adc-4a28-990d-ded35bed1970';
+    if (Object.keys(utmParams).length > 0) addHiddenFieldsToForm(hubspotFormId, utmParams);
+  });
+})();
+
+
+// === Persist UTM Across Navigation ===
+(function persistUtmAcrossNavigation() {
+  const STORAGE_KEY = 'utm_params';
+  function getStoredUtm() {
+    try {
+      const data = JSON.parse(sessionStorage.getItem(STORAGE_KEY) || '{}');
+      return data && typeof data === 'object' ? data : {};
+    } catch { return {}; }
+  }
+  function mergeUrlWithUtm(urlLike) {
+    const utm = getStoredUtm();
+    if (!utm || Object.keys(utm).length === 0) return String(urlLike);
+    let u;
+    try { u = new URL(String(urlLike), window.location.origin); }
+    catch { return String(urlLike); }
+    if (u.origin !== window.location.origin || (u.protocol !== 'http:' && u.protocol !== 'https:')) return u.toString();
+    Object.entries(utm).forEach(([k, v]) => { if (v) u.searchParams.set(k, v); });
+    return u.toString();
+  }
+  ['pushState', 'replaceState'].forEach(fn => {
+    const orig = history[fn];
+    history[fn] = function (...args) {
+      if (typeof args[2] === 'string') args[2] = mergeUrlWithUtm(args[2]);
+      return orig.apply(history, args);
+    };
+  });
+  const _assign = window.location.assign.bind(window.location);
+  window.location.assign = url => _assign(mergeUrlWithUtm(url));
+  const _replace = window.location.replace.bind(window.location);
+  window.location.replace = url => _replace(mergeUrlWithUtm(url));
+})();
+</script></div><div class="mt-signup w-embed w-script"><!-- ==================== HUBSPOT EMBED + STYLING ==================== -->
+<style>
+/* Root wrapper for HubSpot embedded forms */
+.hbspt-form form {
+  position: relative;
+  max-width: 420px;
+  margin: 0;
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+/* Remove default gaps */
+.hbspt-form .hs-form-field,
+.hbspt-form fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+/* Hide default labels */
+.hbspt-form .hs-form-field label {
+  display: none;
+}
+
+/* Wrap for email field */
+.hbspt-form .hs_email .input {
+  position: relative;
+}
+
+/* Email input style */
+.hbspt-form .hs-input[type="email"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.9rem 7.5rem 0.9rem 1.2rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.95rem;
+  outline: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.hbspt-form .hs-input[type="email"]:focus {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: #fff;
+}
+
+.hbspt-form .hs-input[type="email"]::placeholder {
+  color: #fff;
+}
+
+/* Submit button inside input */
+.hbspt-form .hs_submit {
+  margin: 0;
+}
+
+.hbspt-form .hs_submit .actions input[type="submit"] {
+  position: absolute;
+  top: 49px;
+  right: 0.4rem;
+  transform: translateY(-50%);
+  padding: 0.55rem 1.4rem;
+  height: auto;
+  border: none;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  background-color: #ffffff;
+  color: #111111;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.hbspt-form .hs_submit .actions input[type="submit"]:hover {
+  background-color: #111111;
+  color: #ffffff;
+}
+
+.hbspt-form .hs_submit .actions input[type="submit"]:active {
+  transform: translateY(-50%) scale(0.98);
+}
+
+/* Success / error messages */
+.hbspt-form .hs-error-msgs,
+.hbspt-form .submitted-message {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: #fff;
+}
+
+/* Consent text */
+.hbspt-form .hs-richtext,
+.hbspt-form .legal-consent-container {
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: rgba(255,255,255,0.5);
+}
+
+.hbspt-form .hs-richtext a {
+  color: rgba(255,255,255,1);
+}
+
+ul.no-list.hs-error-msgs.inputs-list {
+	list-style-type: none;
+  margin-top: 0.75rem;
+  padding-left: 0px;
+}
+
+.no-list.hs-error-msgs.inputs-list li {
+	color: #fff;
+}
+
+.hs-field-desc {
+	color: rgba(255,255,255,0.5);
+  font-size: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+</style>
+
+<!-- ==================== HUBSPOT FORM EMBED ==================== -->
+<script>
+  function loadKplerHubSpotForm97dcc1c1() {
+    if (!window.hbspt || !window.hbspt.forms) return;
+
+    hbspt.forms.create({
+      portalId: "145818603",
+      formId: "97dcc1c1-0010-4fa5-a42b-c5c9f3eb0bd1",
+      region: "eu1",
+      sfdcCampaignId: "701Sa000008tyrlIAA"
+    });
+  }
+</script>
+
+<script
+  defer
+  src="https://js-eu1.hsforms.net/forms/embed/v2.js"
+  charset="utf-8"
+  onload="loadKplerHubSpotForm97dcc1c1()">
+</script>
+
+<!-- ==================== CUSTOM FUNCTIONALITY ==================== -->
+<script>
+// === Hide Honeypot Field ===
+function hideBusinessField() {
+  const businessInput = document.querySelector('input[name*="business" i]');
+  if (businessInput) {
+    const parentDiv =
+      businessInput.closest('.hs-form-field') ||
+      businessInput.closest('.hsfc-TextField') ||
+      businessInput.closest('div[class*="field"]');
+    if (parentDiv) {
+      parentDiv.style.display = 'none';
+      console.log('🚫 Honeypot field hidden');
+      return true;
+    }
+  }
+  return false;
+}
+
+// Run immediately and observe for async form render
+hideBusinessField();
+const observer = new MutationObserver(() => {
+  if (hideBusinessField()) observer.disconnect();
+});
+observer.observe(document.body, { childList: true, subtree: true });
+setTimeout(hideBusinessField, 300);
+setTimeout(hideBusinessField, 1000);
+
+
+// === GTM: HubSpot Form Submission Tracking ===
+window.addEventListener('hs-form-event:on-submission:success', (event) => {
+  console.log('✅ HubSpot form submitted successfully', event);
+  const { formId, instanceId } = event.detail;
+  let utm = {};
+  try { utm = JSON.parse(sessionStorage.getItem('utm_params') || '{}'); } 
+  catch (e) { console.error('Invalid UTM data:', e); }
+
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: 'hubspot-form-success',
+    'hs-form-guid': formId,
+    'hs-form-instance-id': instanceId,
+    utm_source: utm.utm_source__c || '',
+    utm_medium: utm.utm_medium__c || '',
+    utm_campaign: utm.utm_campaign__c || '',
+    gclid: utm.gclid__c || ''
+  });
+  console.log('📊 dataLayer push complete');
+});
+
+
+// === UTM + GCLID CAPTURE AND FIELD INJECTION ===
+(function() {
+  function getQueryParams() {
+    const params = {};
+    window.location.search.substring(1).split('&').forEach(pair => {
+      const [k, v] = pair.split('=');
+      if (k) params[decodeURIComponent(k)] = decodeURIComponent(v || '');
+    });
+    return params;
+  }
+
+  function getAllParams() {
+    const params = getQueryParams();
+    const std = ['utm_source', 'utm_medium', 'utm_campaign', 'gclid'];
+    const cst = ['utm_source__c', 'utm_medium__c', 'utm_campaign__c', 'gclid__c'];
+    const standard = {}, custom = {};
+    std.forEach(k => { if (params[k]) standard[k] = params[k]; });
+    cst.forEach(k => { if (params[k]) custom[k] = params[k]; });
+    return { standard, custom };
+  }
+
+  function addHiddenFieldsToForm(formId, utmParams) {
+    const form = document.querySelector(`form[data-form-id="${formId}"], #hsForm_${formId}`);
+    if (!form) return;
+    for (const [key, val] of Object.entries(utmParams)) {
+      if (!val) continue;
+      const input = document.createElement('input');
+      input.type = 'hidden';
+      input.name = key;
+      input.value = val;
+      form.appendChild(input);
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const { standard, custom } = getAllParams();
+    let utmParams = {};
+    if (Object.keys(standard).length > 0) {
+      utmParams = {
+        utm_source__c: standard.utm_source,
+        utm_medium__c: standard.utm_medium,
+        utm_campaign__c: standard.utm_campaign,
+        gclid__c: standard.gclid
+      };
+      sessionStorage.setItem('utm_params', JSON.stringify(utmParams));
+    } else if (Object.keys(custom).length > 0) {
+      utmParams = custom;
+      sessionStorage.setItem('utm_params', JSON.stringify(utmParams));
+    } else {
+      try { utmParams = JSON.parse(sessionStorage.getItem('utm_params') || '{}'); }
+      catch { utmParams = {}; }
+    }
+
+    const hubspotFormId = '97dcc1c1-0010-4fa5-a42b-c5c9f3eb0bd1';
+    if (Object.keys(utmParams).length > 0) addHiddenFieldsToForm(hubspotFormId, utmParams);
+  });
+})();
+
+
+// === Persist UTM Across Navigation ===
+(function persistUtmAcrossNavigation() {
+  const STORAGE_KEY = 'utm_params';
+  function getStoredUtm() {
+    try {
+      const data = JSON.parse(sessionStorage.getItem(STORAGE_KEY) || '{}');
+      return data && typeof data === 'object' ? data : {};
+    } catch { return {}; }
+  }
+  function mergeUrlWithUtm(urlLike) {
+    const utm = getStoredUtm();
+    if (!utm || Object.keys(utm).length === 0) return String(urlLike);
+    let u;
+    try { u = new URL(String(urlLike), window.location.origin); }
+    catch { return String(urlLike); }
+    if (u.origin !== window.location.origin || (u.protocol !== 'http:' && u.protocol !== 'https:')) return u.toString();
+    Object.entries(utm).forEach(([k, v]) => { if (v) u.searchParams.set(k, v); });
+    return u.toString();
+  }
+  ['pushState', 'replaceState'].forEach(fn => {
+    const orig = history[fn];
+    history[fn] = function (...args) {
+      if (typeof args[2] === 'string') args[2] = mergeUrlWithUtm(args[2]);
+      return orig.apply(history, args);
+    };
+  });
+  const _assign = window.location.assign.bind(window.location);
+  window.location.assign = url => _assign(mergeUrlWithUtm(url));
+  const _replace = window.location.replace.bind(window.location);
+  window.location.replace = url => _replace(mergeUrlWithUtm(url));
+})();
+</script></div></div></div></section><section data-wf--footer--variant="base" class="footer _2015"><div class="footer-link-container"><div id="w-node-d3a59d8b-f193-f87f-6d13-dd2706fe3474-59b96694" class="hide-footer-column"><a aria-label="Visit homepage" href="/?r=0" class="w-inline-block"><div class="icon-embed-small text-color-white w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 32 26" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0.396661 11.6113C-0.132221 12.4666 -0.13222 13.5334 0.396662 14.3887L6.76044 24.6803C7.26652 25.4988 8.18085 26 9.16787 26H22.0622C23.0492 26 23.9636 25.4988 24.4697 24.6803L30.833 14.3886C31.3619 13.5333 31.3619 12.4667 30.833 11.6114L24.4697 1.31972C23.9636 0.501227 23.0493 0 22.0622 0H9.16787C8.18086 0 7.26652 0.5012 6.76044 1.31966L0.396661 11.6113ZM20.0992 22.75H13.3965C11.5197 22.75 10.1726 21.0037 10.7097 19.2667L15.0639 5.18339C15.4186 4.03615 16.5112 3.25 17.7508 3.25H20.0992C21.0862 3.25 22.0006 3.75123 22.5067 4.56972L26.8605 11.6114C27.3894 12.4667 27.3894 13.5333 26.8605 14.3886L22.5067 21.4303C22.0006 22.2488 21.0862 22.75 20.0992 22.75Z" fill="currentColor"/>
+</svg></div></a></div><div id="w-node-d3a59d8b-f193-f87f-6d13-dd2706fe3477-59b96694" class="footer_column"><h6 class="footer-title-menu">Solutions</h6><a href="/solutions/fundamental-intelligence" class="footer-link dim-grey">Fundamental Intelligence</a><a href="/solutions/derived-insights" class="footer-link dim-grey">Derived Insights</a><a href="/solutions/decision-tools" class="footer-link dim-grey">Decision Tools</a><a href="/solutions/ai" class="footer-link dim-grey">AI</a></div><div id="w-node-d3a59d8b-f193-f87f-6d13-dd2706fe3480-59b96694" class="footer_column"><h6 class="footer-title-menu">Fundamental Intelligence</h6><a href="/solutions/fundamental-intelligence/ags-metals-dry" class="footer-link dim-grey">Ags, Metals, Dry</a><a href="/solutions/fundamental-intelligence/containers" class="footer-link dim-grey">Containers</a><a href="/solutions/fundamental-intelligence/gas-power" class="footer-link dim-grey">Gas &amp; Power</a><a href="/solutions/fundamental-intelligence/oils-chemicals" class="footer-link dim-grey">Oils &amp; Chemicals</a><a href="/solutions/fundamental-intelligence/ship-tracking" class="footer-link dim-grey">Ship Tracking</a></div><div class="footer_column"><h6 class="footer-title-menu">Derived Insights</h6><a href="/solutions/derived-insights/defense-intelligence" class="footer-link dim-grey">Defense Intelligence</a><a href="/solutions/derived-insights/market-insights" class="footer-link dim-grey">Market Insights</a><a href="/solutions/derived-insights/risk-compliance" class="footer-link dim-grey">Risk &amp; Compliance</a></div><div id="w-node-d3a59d8b-f193-f87f-6d13-dd2706fe349e-59b96694" class="footer_column"><h6 class="footer-title-menu">Decision Tools</h6><a href="/solutions/decision-tools/chartering" class="footer-link dim-grey">Chartering</a><a href="/solutions/decision-tools/trader-tools" class="footer-link dim-grey">Trader Tools</a></div><div class="hide-footer-column hide-tablet-down"><div class="column footer-column"></div></div><div id="w-node-d3a59d8b-f193-f87f-6d13-dd2706fe34ab-59b96694" class="footer_column"><h6 class="footer-title-menu">Industries</h6><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="/industries/energy" class="footer-link dim-grey">Energy</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/financial" class="footer-link dim-grey">Financial</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/government" class="footer-link dim-grey">Government</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/logistics-transport" class="footer-link dim-grey">Logistics &amp; Transport</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/manufacturing-industrial" class="footer-link dim-grey">Manufacturing &amp; Industrial</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/maritime" class="footer-link dim-grey">Maritime</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/news-research" class="footer-link dim-grey">News &amp; Research</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/service-consulting" class="footer-link dim-grey">Service &amp; Consulting</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/software-technology" class="footer-link dim-grey">Software &amp; Technology</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/trading-commodities" class="footer-link dim-grey">Trading &amp; Commodities</a></div></div></div></div><div id="w-node-d3a59d8b-f193-f87f-6d13-dd2706fe34b8-59b96694" class="footer_column"><h6 class="footer-title-menu">Resource Center</h6><a href="/resources/blog" class="footer-link dim-grey">Blog</a><a href="/resources/case-studies" class="footer-link dim-grey">Case Studies</a><a href="/resources/events" class="footer-link dim-grey">Events</a><a href="/resources/webinars" class="footer-link dim-grey">Webinars</a><a href="/resources/whitepapers" class="footer-link dim-grey">Whitepapers</a></div><div id="w-node-d3a59d8b-f193-f87f-6d13-dd2706fe34d2-59b96694" class="footer_column"><h6 class="footer-title-menu">Company</h6><a href="/company/about-us" class="footer-link dim-grey">About us</a><a href="/company/careers" class="footer-link dim-grey">Careers</a><a href="/company/contact-us" class="footer-link dim-grey">Contact us</a><a href="/company/our-team" class="footer-link dim-grey">Our Team</a><a href="/company/media-room" class="footer-link dim-grey">Press</a></div><div id="w-node-d3a59d8b-f193-f87f-6d13-dd2706fe34c3-59b96694" class="footer_column"><h6 class="footer-title-menu">R&amp;D</h6><a href="/research/research-development" class="footer-link dim-grey">About R&amp;D</a><a href="/research/publications" class="footer-link dim-grey">Publications</a><a href="/research/projects" class="footer-link dim-grey">Projects</a><a href="/research/partnerships" class="footer-link dim-grey">Partnerships</a></div><div class="hide-footer-column hide-tablet-down"><div class="column footer-column"></div></div><div id="w-node-_8713a499-3a59-1aaa-f8d3-a822afebcf4d-59b96694" class="footer_column"><h6 class="footer-title-menu">Careers</h6><a href="/company/careers" class="footer-link dim-grey">Careers at Kpler</a><a href="/company/careers" class="footer-link dim-grey">Open Positions</a><a href="/company/contact-us" class="footer-link dim-grey">Contact</a></div><div id="w-node-c83a4365-b9a0-5808-0d2f-808b565a193d-59b96694" class="footer_column"><h6 class="footer-title-menu">Developers</h6><a href="https://servicedocs-sm.kpler.com/" target="_blank" class="footer-link dim-grey">Kpler AIS Developer Portal</a><a href="https://developers.kpler.com/" target="_blank" class="footer-link dim-grey">Developer Portal</a><a href="https://developers.kpler.com/api/overview" target="_blank" class="footer-link dim-grey">API Solutions</a><a href="https://developers.kpler.com/ecosystem/cloud-solutions" target="_blank" class="footer-link dim-grey">Cloud DB</a><a href="https://developers.kpler.com/ecosystem/mcp" target="_blank" class="footer-link dim-grey">MCP</a><a href="https://www.kpler.com/research-projects/deds-data-engineering-for-data-science" target="_blank" class="footer-link dim-grey">DEDS</a></div><div class="footer_column"><h6 class="footer-title-menu">Legal</h6><a href="/company/anti-bribery-corruption-abc-policy" class="footer-link dim-grey">Anti-Bribery &amp; Corruption Policy</a><a href="/company/compliance" class="footer-link dim-grey">Certifications</a><a href="/company/code-of-conduct" class="footer-link dim-grey">Code of Conduct</a><a href="/company/consumer-terms-conditions" class="footer-link dim-grey">Consumer Terms &amp; Conditions</a><a href="/company/master-agreement" class="footer-link dim-grey">Master Agreement</a><a href="/company/modern-slavery-act-statement" class="footer-link dim-grey">Modern Slavery Act Statement</a><a href="/company/terms-of-use" class="footer-link dim-grey">Terms of Use</a><a href="/company/trial-terms-conditions" class="footer-link dim-grey">Trial Terms &amp; Conditions</a><a href="/company/whistleblower-speak-up-policy" class="footer-link dim-grey">Whistleblower Policy</a></div><div id="w-node-d3a59d8b-f193-f87f-6d13-dd2706fe34f0-59b96694" class="footer_column"><h6 class="footer-title-menu">Follow us</h6><div class="footer-social"><div class="footer-icon x-icon dim-grey w-embed"><svg width="13" height="12" viewBox="0 0 13 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.4478 0.391602H10.749L0.154297 11.7016H1.80833L12.4478 0.391602Z" fill="currentColor" stroke="none" stroke-width="0.089407"/>
+<path d="M4.04379 1.68799H2.61328L8.87177 10.4499H10.4364L4.04379 1.68799Z" fill="none"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0.154297 0.391602H4.71405L12.8054 11.7017H8.29033L0.154297 0.391602ZM2.61299 1.68799H4.0435L10.4361 10.4498H8.87148L2.61299 1.68799Z" fill="currentColor"/>
+</svg></div><a href="https://twitter.com/kpler" target="_blank" class="footer-link dim-grey">x</a></div><div class="footer-social"><div class="footer-icon dim-grey w-embed"><svg width="17" height="18" viewBox="0 0 17 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.9566 13.5261H11.0734V10.5744C11.0734 9.87056 11.0592 8.96464 10.0911 8.96464C9.10958 8.96464 8.95977 9.73064 8.95977 10.5228V13.5261H7.07585V7.45665H8.88487V8.28343H8.9096C9.16258 7.80715 9.77737 7.30331 10.696 7.30331C12.604 7.30331 12.9573 8.55973 12.9573 10.1942V13.5261H12.9566ZM4.94883 6.62634C4.80507 6.62652 4.66268 6.59833 4.52983 6.54338C4.39699 6.48843 4.27629 6.4078 4.17467 6.30611C4.07305 6.20442 3.99249 6.08367 3.93763 5.95079C3.88276 5.81791 3.85466 5.6755 3.85494 5.53174C3.85508 5.31539 3.91937 5.10393 4.03969 4.92412C4.16 4.74431 4.33094 4.60421 4.53087 4.52155C4.73081 4.43888 4.95077 4.41736 5.16293 4.45971C5.3751 4.50205 5.56995 4.60636 5.72283 4.75944C5.87572 4.91253 5.97977 5.10751 6.02184 5.31973C6.06392 5.53195 6.04211 5.75188 5.95919 5.95171C5.87626 6.15154 5.73595 6.32229 5.55598 6.44237C5.37601 6.56246 5.16518 6.62648 4.94883 6.62634ZM5.89292 13.5261H4.00404V7.45665H5.89362V13.5261H5.89292ZM13.9 2.68677H3.05925C2.53916 2.68677 2.12012 3.09662 2.12012 3.60329V14.4899C2.12012 14.9966 2.53987 15.4064 3.05855 15.4064H13.8971C14.4158 15.4064 14.8398 14.9966 14.8398 14.4899V3.60329C14.8398 3.09662 14.4158 2.68677 13.8971 2.68677H13.9Z" fill="currentColor"/>
+</svg></div><a href="https://www.linkedin.com/company/kpler" target="_blank" class="footer-link dim-grey">Linkedin</a></div><div class="footer-social"><div class="footer-icon dim-grey w-embed"><svg width="17" height="18" viewBox="0 0 17 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.8543 5.75997C13.8006 5.54939 13.648 5.39039 13.4735 5.34163C13.1647 5.25471 11.6595 5.05685 8.47958 5.05685C5.29966 5.05685 3.79591 5.25471 3.48427 5.34163C3.31185 5.38968 3.15922 5.54868 3.1048 5.75997C3.02778 6.05959 2.82638 7.3153 2.82638 9.29675C2.82638 11.2782 3.02778 12.5332 3.1048 12.8342C3.15851 13.0441 3.31115 13.2031 3.48498 13.2512C3.79591 13.3388 5.29966 13.5366 8.47958 13.5366C11.6595 13.5366 13.164 13.3388 13.4749 13.2519C13.6473 13.2038 13.7999 13.0448 13.8543 12.8335C13.9314 12.5339 14.1328 11.2754 14.1328 9.29675C14.1328 7.31813 13.9314 6.06029 13.8543 5.75997ZM15.2231 5.40876C15.5461 6.66801 15.5461 9.29675 15.5461 9.29675C15.5461 9.29675 15.5461 11.9255 15.2231 13.1847C15.0436 13.8808 14.5186 14.4284 13.8536 14.6136C12.646 14.9499 8.47958 14.9499 8.47958 14.9499C8.47958 14.9499 4.31529 14.9499 3.10551 14.6136C2.43773 14.4256 1.91339 13.8787 1.73602 13.1847C1.41309 11.9255 1.41309 9.29675 1.41309 9.29675C1.41309 9.29675 1.41309 6.66801 1.73602 5.40876C1.91551 4.71271 2.44055 4.16506 3.10551 3.97992C4.31529 3.64355 8.47958 3.64355 8.47958 3.64355C8.47958 3.64355 12.646 3.64355 13.8536 3.97992C14.5214 4.16789 15.0458 4.71483 15.2231 5.40876ZM7.06628 11.77V6.82347L11.3062 9.29675L7.06628 11.77Z" fill="currentColor"/>
+</svg></div><a href="https://www.youtube.com/channel/UCeBw6L1wtV8RYAYisA6ANyw" target="_blank" class="footer-link dim-grey">Youtube</a></div><div class="footer-social"><div class="footer-icon whatsapp w-embed"><svg xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 509 511.514"><path fill="currentColor" d="M434.762 74.334C387.553 26.81 323.245 0 256.236 0h-.768C115.795.001 2.121 113.696 2.121 253.456l.001.015a253.516 253.516 0 0033.942 126.671L0 511.514l134.373-35.269a253.416 253.416 0 00121.052 30.9h.003.053C395.472 507.145 509 393.616 509 253.626c0-67.225-26.742-131.727-74.252-179.237l.014-.055zM255.555 464.453c-37.753 0-74.861-10.22-107.293-29.479l-7.72-4.602-79.741 20.889 21.207-77.726-4.984-7.975c-21.147-33.606-32.415-72.584-32.415-112.308 0-116.371 94.372-210.743 210.741-210.743 56.011 0 109.758 22.307 149.277 61.98a210.93 210.93 0 0161.744 149.095c0 116.44-94.403 210.869-210.844 210.869h.028zm115.583-157.914c-6.363-3.202-37.474-18.472-43.243-20.593-5.769-2.121-10.01-3.202-14.315 3.203-4.305 6.404-16.373 20.593-20.063 24.855-3.69 4.263-7.401 4.815-13.679 1.612-6.278-3.202-26.786-9.883-50.899-31.472a192.748 192.748 0 01-35.411-43.867c-3.712-6.363-.404-9.777 2.82-12.873 3.224-3.096 6.363-7.381 9.48-11.092a41.58 41.58 0 006.357-10.597 11.678 11.678 0 00-.508-11.09c-1.718-3.18-14.444-34.357-19.534-47.06-5.09-12.703-10.37-10.603-14.272-10.901-3.902-.297-7.911-.19-12.089-.19a23.322 23.322 0 00-16.964 7.911c-5.707 6.298-22.1 21.673-22.1 52.849s22.671 61.249 25.852 65.532c3.182 4.284 44.663 68.227 108.288 95.649 15.099 6.489 26.891 10.392 36.053 13.403a87.504 87.504 0 0025.216 3.718c4.905 0 9.82-.416 14.65-1.237 12.174-1.782 37.453-15.291 42.776-30.073s5.303-27.57 3.711-30.093c-1.591-2.524-5.704-4.369-12.088-7.615l-.038.021z"/></svg></div><a href="https://whatsapp.com/channel/0029Vb7XcGG1CYoX7SXBjR17" target="_blank" class="footer-link dim-grey">WhatsApp</a></div><div class="footer-social"><div class="footer-icon dim-grey w-embed"><svg width="17" height="18" viewBox="0 0 696 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M483.257 197.227C418.689 200.601 362.542 220.174 316.958 264.395C270.902 309.073 249.878 363.819 255.625 431.686C230.387 428.561 207.401 425.121 184.283 423.174C176.299 422.502 166.825 423.457 160.062 427.273C137.614 439.939 116.094 454.241 90.5875 470.185C95.2675 449.017 98.2968 430.481 103.659 412.651C107.603 399.547 105.777 392.254 93.7048 383.721C16.1955 328.998 -16.4765 247.102 7.97415 162.787C30.5955 84.7873 86.1475 37.4833 161.63 12.8247C264.657 -20.8287 380.441 13.4993 443.089 95.2967C465.716 124.843 479.59 158.006 483.257 197.227ZM186.091 170.955C186.686 155.534 173.323 141.641 157.451 141.177C141.201 140.699 127.835 153.118 127.361 169.131C126.881 185.361 139.294 198.366 155.662 198.782C171.889 199.193 185.491 186.758 186.091 170.955ZM341.134 141.166C325.203 141.459 311.742 155.027 312.025 170.51C312.315 186.558 325.521 199.113 341.902 198.915C358.326 198.718 370.782 186.03 370.627 169.643C370.491 153.558 357.345 140.87 341.134 141.166Z" fill="currentColor"/>
+<path d="M628.318 599.761C607.873 590.657 589.118 576.998 569.15 574.913C549.26 572.835 528.35 584.31 507.54 586.438C444.15 592.923 387.361 575.257 340.534 531.953C251.476 449.579 264.201 323.275 367.238 255.771C458.814 195.777 593.116 215.777 657.681 299.022C714.025 371.662 707.404 468.089 638.62 529.113C618.716 546.774 611.553 561.307 624.324 584.59C626.681 588.889 626.95 594.331 628.318 599.761ZM395.588 374.43C408.604 374.443 419.321 364.257 419.814 351.401C420.334 337.79 409.388 326.374 395.758 326.318C382.265 326.257 370.961 337.833 371.43 351.241C371.873 364.051 382.665 374.414 395.588 374.43ZM545.617 326.371C532.988 326.283 522.257 336.622 521.742 349.382C521.196 363.027 531.801 374.233 545.305 374.267C558.366 374.31 568.686 364.433 569.161 351.435C569.668 337.758 559.057 326.465 545.617 326.371Z" fill="currentColor"/>
+</svg></div><a href="https://www.kpler.com/zh/wechat" target="_blank" class="footer-link dim-grey">WeChat</a></div></div></div><section class="mob-footer-link-container"><div class="footer_mob_component"><div class="w-layout-grid footer_mob-list"><div class="mob-footer_accordion"><div class="mob-footer-head"><h6 class="mob-link-text text-weight-normal">Solutions</h6><div class="footer-accordian-icon"><div class="icon-embed-small text-color-lightgrey w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z" fill="currentColor"/>
+</svg></div></div></div><div class="mob-footer_links"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container"><a href="/solutions/fundamental-intelligence" class="footer-link dim-grey">Fundamental Intelligence</a><a href="/solutions/derived-insights" class="footer-link dim-grey">Derived Insights</a><a href="/solutions/decision-tools" class="footer-link dim-grey">Decision Tools</a><a href="/solutions/ai" class="footer-link dim-grey">AI</a></div></div></div><input type="checkbox" aria-label="Toggle content visibility" class="accordian_checkbox"/></div><div class="mob-footer_accordion"><div class="mob-footer-head"><h6 class="mob-link-text text-weight-normal">Fundamental Intelligence</h6><div class="footer-accordian-icon"><div class="icon-embed-small text-color-lightgrey w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z" fill="currentColor"/>
+</svg></div></div></div><div class="mob-footer_links"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container"><div class="w-dyn-list"><div role="list" class="mob-link-container w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="/solutions/fundamental-intelligence/ags-metals-dry" class="footer-link dim-grey">Ags, Metals &amp; Dry</a></div><div role="listitem" class="w-dyn-item"><a href="/solutions/fundamental-intelligence/containers" class="footer-link dim-grey">Containers</a></div><div role="listitem" class="w-dyn-item"><a href="/solutions/fundamental-intelligence/ship-tracking" class="footer-link dim-grey">Ship Tracking</a></div><div role="listitem" class="w-dyn-item"><a href="/solutions/fundamental-intelligence/oils-chemicals" class="footer-link dim-grey">Oils &amp; Chemicals</a></div><div role="listitem" class="w-dyn-item"><a href="/solutions/fundamental-intelligence/gas-power" class="footer-link dim-grey">Gas &amp; Power</a></div></div></div></div></div></div><input type="checkbox" aria-label="Toggle content visibility" class="accordian_checkbox"/></div><div class="mob-footer_accordion"><div class="mob-footer-head"><h6 class="mob-link-text text-weight-normal">Derived Insights</h6><div class="footer-accordian-icon"><div class="icon-embed-small text-color-lightgrey w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z" fill="currentColor"/>
+</svg></div></div></div><div class="mob-footer_links"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container"><div class="w-dyn-list"><div role="list" class="mob-link-container w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="/solutions/derived-insights/defense-intelligence" class="footer-link dim-grey">Defense Intelligence</a></div><div role="listitem" class="w-dyn-item"><a href="/solutions/derived-insights/market-insights" class="footer-link dim-grey">Market Insights</a></div><div role="listitem" class="w-dyn-item"><a href="/solutions/derived-insights/risk-compliance" class="footer-link dim-grey">Risk Intelligence</a></div></div></div></div></div></div><input type="checkbox" aria-label="Toggle content visibility" class="accordian_checkbox"/></div><div class="mob-footer_accordion"><div class="mob-footer-head"><h6 class="mob-link-text text-weight-normal">Decision Tools</h6><div class="footer-accordian-icon"><div class="icon-embed-small text-color-lightgrey w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z" fill="currentColor"/>
+</svg></div></div></div><div class="mob-footer_links"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container"><div class="w-dyn-list"><div role="list" class="mob-link-container w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="/solutions/decision-tools/trader-tools" class="footer-link dim-grey">Trader Tools</a></div><div role="listitem" class="w-dyn-item"><a href="/solutions/decision-tools/chartering" class="footer-link dim-grey">Chartering</a></div></div></div></div></div></div><input type="checkbox" aria-label="Toggle content visibility" class="accordian_checkbox"/></div><div class="mob-footer_accordion"><div class="mob-footer-head"><h6 class="mob-link-text text-weight-normal">Industries</h6><div class="footer-accordian-icon"><div class="icon-embed-small text-color-lightgrey w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z" fill="currentColor"/>
+</svg></div></div></div><div class="mob-footer_links"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container"><div class="w-dyn-list"><div role="list" class="mob-link-container w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="/industries/energy" class="footer-link dim-grey">Energy</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/financial" class="footer-link dim-grey">Financial</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/government" class="footer-link dim-grey">Government</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/logistics-transport" class="footer-link dim-grey">Logistics &amp; Transport</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/manufacturing-industrial" class="footer-link dim-grey">Manufacturing &amp; Industrial</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/maritime" class="footer-link dim-grey">Maritime</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/news-research" class="footer-link dim-grey">News &amp; Research</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/service-consulting" class="footer-link dim-grey">Service &amp; Consulting</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/software-technology" class="footer-link dim-grey">Software &amp; Technology</a></div><div role="listitem" class="w-dyn-item"><a href="/industries/trading-commodities" class="footer-link dim-grey">Trading &amp; Commodities</a></div></div></div></div></div></div><input type="checkbox" aria-label="Toggle content visibility" class="accordian_checkbox"/></div><div class="mob-footer_accordion"><div class="mob-footer-head"><h6 class="mob-link-text text-weight-normal">Resource Center</h6><div class="footer-accordian-icon"><div class="icon-embed-small text-color-lightgrey w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z" fill="currentColor"/>
+</svg></div></div></div><div class="mob-footer_links"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container"><a href="/resources/blog" class="footer-link dim-grey">Blog</a><a href="/resources/case-studies" class="footer-link dim-grey">Case Studies</a><a href="/resources/events" class="footer-link dim-grey">Events</a><a href="/resources/webinars" class="footer-link dim-grey">Webinars</a><a href="/resources/whitepapers" class="footer-link dim-grey">Whitepapers</a></div></div></div><input type="checkbox" aria-label="Toggle content visibility" class="accordian_checkbox"/></div><div class="mob-footer_accordion"><div class="mob-footer-head"><h6 class="mob-link-text text-weight-normal">Company</h6><div class="footer-accordian-icon"><div class="icon-embed-small text-color-lightgrey w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z" fill="currentColor"/>
+</svg></div></div></div><div class="mob-footer_links"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container"><a href="/company/about-us" class="footer-link dim-grey">About us</a><a href="/company/careers" class="footer-link dim-grey">Careers</a><a href="/company/contact-us" class="footer-link dim-grey">Contact us</a><a href="/company/our-team" class="footer-link dim-grey">Our Team</a><a href="/company/media-room" class="footer-link dim-grey">Press</a></div></div></div><input type="checkbox" aria-label="Toggle content visibility" class="accordian_checkbox"/></div><div class="mob-footer_accordion"><div class="mob-footer-head"><h6 class="mob-link-text text-weight-normal">R&amp;D</h6><div class="footer-accordian-icon"><div class="icon-embed-small text-color-lightgrey w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z" fill="currentColor"/>
+</svg></div></div></div><div class="mob-footer_links"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container"><a href="/research/research-development" class="footer-link dim-grey">About R&amp;D</a><a href="/research/publications" class="footer-link dim-grey">Publications</a><a href="/research/projects" class="footer-link dim-grey">Projects</a><a href="/research/partnerships" class="footer-link dim-grey">Partnerships</a></div></div></div><input type="checkbox" aria-label="Toggle content visibility" class="accordian_checkbox"/></div><div class="mob-footer_accordion"><div class="mob-footer-head"><h6 class="mob-link-text text-weight-normal">Careers</h6><div class="footer-accordian-icon"><div class="icon-embed-small text-color-lightgrey w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z" fill="currentColor"/>
+</svg></div></div></div><div class="mob-footer_links"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container"><a href="/company/careers" class="footer-link dim-grey">Careers at Kpler</a><a href="/company/careers" class="footer-link dim-grey">Open Positions</a><a href="/company/contact-us" class="footer-link dim-grey">Contact</a></div></div></div><input type="checkbox" aria-label="Toggle content visibility" class="accordian_checkbox"/></div><div class="mob-footer_accordion"><div class="mob-footer-head"><h6 class="mob-link-text text-weight-normal">Developers</h6><div class="footer-accordian-icon"><div class="icon-embed-small text-color-lightgrey w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z" fill="currentColor"/>
+</svg></div></div></div><div class="mob-footer_links"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container"><a href="https://servicedocs-sm.kpler.com/" target="_blank" class="footer-link dim-grey">Kpler AIS Developer Portal</a><a href="https://developers.kpler.com/" target="_blank" class="footer-link dim-grey">Developer Portal</a><a href="https://developers.kpler.com/api/overview" target="_blank" class="footer-link dim-grey">API Solutions</a><a href="https://developers.kpler.com/ecosystem/cloud-solutions" target="_blank" class="footer-link dim-grey">Cloud DB</a><a href="https://developers.kpler.com/ecosystem/mcp" target="_blank" class="footer-link dim-grey">MCP</a><a href="https://www.kpler.com/research-projects/deds-data-engineering-for-data-science" target="_blank" class="footer-link dim-grey">DEDS</a></div></div></div><input type="checkbox" aria-label="Toggle content visibility" class="accordian_checkbox"/></div><div class="mob-footer_accordion"><div class="mob-footer-head"><h6 class="mob-link-text text-weight-normal">Legal</h6><div class="footer-accordian-icon"><div class="icon-embed-small text-color-lightgrey w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z" fill="currentColor"/>
+</svg></div></div></div><div class="mob-footer_links"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container"><a href="/company/anti-bribery-corruption-abc-policy" class="footer-link dim-grey">Anti-Bribery &amp; Corruption Policy</a><a href="/company/compliance" class="footer-link dim-grey">Certifications</a><a href="/company/code-of-conduct" class="footer-link dim-grey">Code of Conduct</a><a href="/company/consumer-terms-conditions" class="footer-link dim-grey">Consumer Terms &amp; Conditions</a><a href="/company/master-agreement" class="footer-link dim-grey">Master Agreement</a><a href="/company/modern-slavery-act-statement" class="footer-link dim-grey">Modern Slavery Act Statement</a><a href="/company/terms-of-use" class="footer-link dim-grey">Terms of Use</a><a href="/company/whistleblower-speak-up-policy" class="footer-link dim-grey">Whistleblower Policy</a></div></div></div><input type="checkbox" aria-label="Toggle content visibility" class="accordian_checkbox"/></div><div class="mob-footer_accordion"><div class="mob-footer-head"><h6 class="mob-link-text text-weight-normal">Follow us</h6><div class="footer-accordian-icon"><div class="icon-embed-small text-color-lightgrey w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z" fill="currentColor"/>
+</svg></div></div></div><div class="mob-footer_links"><div class="margin-bottom margin-small content-clip"><div class="mob-link-container"><div class="footer-social"><div class="footer-icon x-icon dim-grey w-embed"><svg width="13" height="12" viewBox="0 0 13 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.4478 0.391602H10.749L0.154297 11.7016H1.80833L12.4478 0.391602Z" fill="currentColor" stroke="none" stroke-width="0.089407"/>
+<path d="M4.04379 1.68799H2.61328L8.87177 10.4499H10.4364L4.04379 1.68799Z" fill="none"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0.154297 0.391602H4.71405L12.8054 11.7017H8.29033L0.154297 0.391602ZM2.61299 1.68799H4.0435L10.4361 10.4498H8.87148L2.61299 1.68799Z" fill="currentColor"/>
+</svg></div><a href="https://twitter.com/kpler" target="_blank" class="footer-link dim-grey">x</a></div><div class="footer-social"><div class="footer-icon dim-grey w-embed"><svg width="17" height="18" viewBox="0 0 17 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.9566 13.5261H11.0734V10.5744C11.0734 9.87056 11.0592 8.96464 10.0911 8.96464C9.10958 8.96464 8.95977 9.73064 8.95977 10.5228V13.5261H7.07585V7.45665H8.88487V8.28343H8.9096C9.16258 7.80715 9.77737 7.30331 10.696 7.30331C12.604 7.30331 12.9573 8.55973 12.9573 10.1942V13.5261H12.9566ZM4.94883 6.62634C4.80507 6.62652 4.66268 6.59833 4.52983 6.54338C4.39699 6.48843 4.27629 6.4078 4.17467 6.30611C4.07305 6.20442 3.99249 6.08367 3.93763 5.95079C3.88276 5.81791 3.85466 5.6755 3.85494 5.53174C3.85508 5.31539 3.91937 5.10393 4.03969 4.92412C4.16 4.74431 4.33094 4.60421 4.53087 4.52155C4.73081 4.43888 4.95077 4.41736 5.16293 4.45971C5.3751 4.50205 5.56995 4.60636 5.72283 4.75944C5.87572 4.91253 5.97977 5.10751 6.02184 5.31973C6.06392 5.53195 6.04211 5.75188 5.95919 5.95171C5.87626 6.15154 5.73595 6.32229 5.55598 6.44237C5.37601 6.56246 5.16518 6.62648 4.94883 6.62634ZM5.89292 13.5261H4.00404V7.45665H5.89362V13.5261H5.89292ZM13.9 2.68677H3.05925C2.53916 2.68677 2.12012 3.09662 2.12012 3.60329V14.4899C2.12012 14.9966 2.53987 15.4064 3.05855 15.4064H13.8971C14.4158 15.4064 14.8398 14.9966 14.8398 14.4899V3.60329C14.8398 3.09662 14.4158 2.68677 13.8971 2.68677H13.9Z" fill="currentColor"/>
+</svg></div><a href="https://www.linkedin.com/company/kpler" target="_blank" class="footer-link dim-grey">Linkedin</a></div><div class="footer-social"><div class="footer-icon dim-grey w-embed"><svg width="17" height="18" viewBox="0 0 17 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.8543 5.75997C13.8006 5.54939 13.648 5.39039 13.4735 5.34163C13.1647 5.25471 11.6595 5.05685 8.47958 5.05685C5.29966 5.05685 3.79591 5.25471 3.48427 5.34163C3.31185 5.38968 3.15922 5.54868 3.1048 5.75997C3.02778 6.05959 2.82638 7.3153 2.82638 9.29675C2.82638 11.2782 3.02778 12.5332 3.1048 12.8342C3.15851 13.0441 3.31115 13.2031 3.48498 13.2512C3.79591 13.3388 5.29966 13.5366 8.47958 13.5366C11.6595 13.5366 13.164 13.3388 13.4749 13.2519C13.6473 13.2038 13.7999 13.0448 13.8543 12.8335C13.9314 12.5339 14.1328 11.2754 14.1328 9.29675C14.1328 7.31813 13.9314 6.06029 13.8543 5.75997ZM15.2231 5.40876C15.5461 6.66801 15.5461 9.29675 15.5461 9.29675C15.5461 9.29675 15.5461 11.9255 15.2231 13.1847C15.0436 13.8808 14.5186 14.4284 13.8536 14.6136C12.646 14.9499 8.47958 14.9499 8.47958 14.9499C8.47958 14.9499 4.31529 14.9499 3.10551 14.6136C2.43773 14.4256 1.91339 13.8787 1.73602 13.1847C1.41309 11.9255 1.41309 9.29675 1.41309 9.29675C1.41309 9.29675 1.41309 6.66801 1.73602 5.40876C1.91551 4.71271 2.44055 4.16506 3.10551 3.97992C4.31529 3.64355 8.47958 3.64355 8.47958 3.64355C8.47958 3.64355 12.646 3.64355 13.8536 3.97992C14.5214 4.16789 15.0458 4.71483 15.2231 5.40876ZM7.06628 11.77V6.82347L11.3062 9.29675L7.06628 11.77Z" fill="currentColor"/>
+</svg></div><a href="https://www.youtube.com/channel/UCeBw6L1wtV8RYAYisA6ANyw" target="_blank" class="footer-link dim-grey">Youtube</a></div><div class="footer-social"><div class="footer-icon whatsapp w-embed"><svg xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 509 511.514"><path fill="currentColor" d="M434.762 74.334C387.553 26.81 323.245 0 256.236 0h-.768C115.795.001 2.121 113.696 2.121 253.456l.001.015a253.516 253.516 0 0033.942 126.671L0 511.514l134.373-35.269a253.416 253.416 0 00121.052 30.9h.003.053C395.472 507.145 509 393.616 509 253.626c0-67.225-26.742-131.727-74.252-179.237l.014-.055zM255.555 464.453c-37.753 0-74.861-10.22-107.293-29.479l-7.72-4.602-79.741 20.889 21.207-77.726-4.984-7.975c-21.147-33.606-32.415-72.584-32.415-112.308 0-116.371 94.372-210.743 210.741-210.743 56.011 0 109.758 22.307 149.277 61.98a210.93 210.93 0 0161.744 149.095c0 116.44-94.403 210.869-210.844 210.869h.028zm115.583-157.914c-6.363-3.202-37.474-18.472-43.243-20.593-5.769-2.121-10.01-3.202-14.315 3.203-4.305 6.404-16.373 20.593-20.063 24.855-3.69 4.263-7.401 4.815-13.679 1.612-6.278-3.202-26.786-9.883-50.899-31.472a192.748 192.748 0 01-35.411-43.867c-3.712-6.363-.404-9.777 2.82-12.873 3.224-3.096 6.363-7.381 9.48-11.092a41.58 41.58 0 006.357-10.597 11.678 11.678 0 00-.508-11.09c-1.718-3.18-14.444-34.357-19.534-47.06-5.09-12.703-10.37-10.603-14.272-10.901-3.902-.297-7.911-.19-12.089-.19a23.322 23.322 0 00-16.964 7.911c-5.707 6.298-22.1 21.673-22.1 52.849s22.671 61.249 25.852 65.532c3.182 4.284 44.663 68.227 108.288 95.649 15.099 6.489 26.891 10.392 36.053 13.403a87.504 87.504 0 0025.216 3.718c4.905 0 9.82-.416 14.65-1.237 12.174-1.782 37.453-15.291 42.776-30.073s5.303-27.57 3.711-30.093c-1.591-2.524-5.704-4.369-12.088-7.615l-.038.021z"/></svg></div><a href="https://whatsapp.com/channel/0029Vb7XcGG1CYoX7SXBjR17" target="_blank" class="footer-link dim-grey">WhatsApp</a></div><div class="footer-social"><div class="footer-icon dim-grey w-embed"><svg width="17" height="18" viewBox="0 0 696 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M483.257 197.227C418.689 200.601 362.542 220.174 316.958 264.395C270.902 309.073 249.878 363.819 255.625 431.686C230.387 428.561 207.401 425.121 184.283 423.174C176.299 422.502 166.825 423.457 160.062 427.273C137.614 439.939 116.094 454.241 90.5875 470.185C95.2675 449.017 98.2968 430.481 103.659 412.651C107.603 399.547 105.777 392.254 93.7048 383.721C16.1955 328.998 -16.4765 247.102 7.97415 162.787C30.5955 84.7873 86.1475 37.4833 161.63 12.8247C264.657 -20.8287 380.441 13.4993 443.089 95.2967C465.716 124.843 479.59 158.006 483.257 197.227ZM186.091 170.955C186.686 155.534 173.323 141.641 157.451 141.177C141.201 140.699 127.835 153.118 127.361 169.131C126.881 185.361 139.294 198.366 155.662 198.782C171.889 199.193 185.491 186.758 186.091 170.955ZM341.134 141.166C325.203 141.459 311.742 155.027 312.025 170.51C312.315 186.558 325.521 199.113 341.902 198.915C358.326 198.718 370.782 186.03 370.627 169.643C370.491 153.558 357.345 140.87 341.134 141.166Z" fill="currentColor"/>
+<path d="M628.318 599.761C607.873 590.657 589.118 576.998 569.15 574.913C549.26 572.835 528.35 584.31 507.54 586.438C444.15 592.923 387.361 575.257 340.534 531.953C251.476 449.579 264.201 323.275 367.238 255.771C458.814 195.777 593.116 215.777 657.681 299.022C714.025 371.662 707.404 468.089 638.62 529.113C618.716 546.774 611.553 561.307 624.324 584.59C626.681 588.889 626.95 594.331 628.318 599.761ZM395.588 374.43C408.604 374.443 419.321 364.257 419.814 351.401C420.334 337.79 409.388 326.374 395.758 326.318C382.265 326.257 370.961 337.833 371.43 351.241C371.873 364.051 382.665 374.414 395.588 374.43ZM545.617 326.371C532.988 326.283 522.257 336.622 521.742 349.382C521.196 363.027 531.801 374.233 545.305 374.267C558.366 374.31 568.686 364.433 569.161 351.435C569.668 337.758 559.057 326.465 545.617 326.371Z" fill="currentColor"/>
+</svg></div><a href="https://www.kpler.com/zh/wechat" target="_blank" class="footer-link dim-grey">WeChat</a></div></div></div></div><input type="checkbox" aria-label="Toggle content visibility" class="accordian_checkbox"/></div></div></div></section><div class="container footer-container"><div class="footer-trust-logos"><div class="footer-trust-left"><img src="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/6924c2c10906aabde09a8c42_1d7588495edfc5d21bb73f52afa97940_rating.svg" loading="lazy" width="143" alt="G2 Rating 5 of 5"/><div class="compliance-block"><div class="certifications-block"><img src="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/68e44e4d898202dadec795db_AICPA-SOC2-Type2-logo-375px.png" loading="lazy" alt="Blue circular badge with text AICPA SOC and website aicpa.org/soc4so, indicating SOC for Service Organizations certification." class="compliance-icon footer-compliance-icon"/></div><div class="certifications-block"><img src="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/694564b86a01b47ab7772a78_823bce0f3703bb6480bd7fbf99ce9c4da7e0d105.avif" loading="lazy" alt="Insight Assurance SOC 2 Type 1 Compliant 2024 badge with a hexagonal design." class="compliance-icon footer-compliance-icon"/></div><div class="certifications-block"><img src="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/69454e29e1ab0b138bf78ebc_SOC%202%20Type%202.avif" loading="lazy" alt="Insight Assurance badge stating SOC 2 Type 2 compliant for 2025 with a hexagonal design and logo." class="compliance-icon footer-compliance-icon"/></div><div class="certifications-block"><img src="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/6850342605759dfe64e1667a_Iso%20IEC%20cert.png" loading="lazy" alt="Insight Assurance ISO/IEC 27001:2022 certified badge with hexagonal border and orange accents." class="compliance-icon footer-compliance-icon"/></div></div></div><div class="footer-trust-left"><a href="https://apps.apple.com/app/kpler-commodities-market-data/id1614853888" target="_blank" class="w-inline-block"><img src="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/6924c4328e5279e6d9f2604f_App%20Link-Apple.svg" loading="lazy" width="120" alt="Download on the App Store"/></a><a href="https://play.google.com/store/apps/details?id=com.kpler2022.mobile&amp;hl" target="_blank" class="w-inline-block"><img src="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/6924c432cfa014295237d5ad_App%20Link-Google.svg" loading="lazy" width="120" alt="Get it on Google Play"/></a></div></div></div><div class="container legal-footer-container"><div class="column disclaimer"><div id="footer-copyright" class="text-color-white text-size-small legal-footer-disclaimer">© 2025 Kpler. All rights reserved.</div></div><div class="column footer-legal-links legal"><a href="/company/lindex-egalite-femmes-hommes" class="footer-link legal-footer-link dim-grey">L&#x27;index Égalité femmes-hommes Kpler SAS</a><a href="/company/do-not-sell-or-share-my-personal-data" class="footer-link legal-footer-link dim-grey">Do Not Sell or Share My Personal Data</a><a href="/company/privacy" class="footer-link legal-footer-link dim-grey">Privacy</a><a href="/company/cookies-policy" class="footer-link legal-footer-link dim-grey">Cookies Policy</a><a href="/company/publications-disclaimer" class="footer-link legal-footer-link dim-grey">Publications Disclaimer</a></div></div></section></div><script src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=64fc9df6b4daf05c9edad27a" type="text/javascript" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/js/kpler-2023.schunk.f2efb3c5440a81cf.js" type="text/javascript" integrity="sha384-VK02VJvMib7ytrF5M2joPWNtDQs366FZgEQ5B+Iwnjx0WBnwQXfootyziSYxdrmS" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/64fc9df6b4daf05c9edad27a/js/kpler-2023.b980ba76.224c28f985c89496.js" type="text/javascript" integrity="sha384-lDktHAbScaTyED4w70VHnQRZSUVL1wGxaCMWArjOfNfVVJI8hZ/+dmOI5lyllRmP" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js" type="text/javascript"></script><!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSWF5PJ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('.faq_card_wrap').forEach((item) => {
+    const toggle = item.querySelector('.faq_card_toggle');
+    const radio = item.querySelector('.faq_card_radio');
+
+    if (!toggle) return;
+
+    toggle.addEventListener('click', () => {
+      const isOpen = item.classList.contains('is-open');
+
+      document.querySelectorAll('.faq_card_wrap').forEach(el => {
+        el.classList.remove('is-open');
+        const r = el.querySelector('.faq_card_radio');
+        if (r) r.checked = false;
+      });
+
+      if (!isOpen) {
+        item.classList.add('is-open');
+        if (radio) radio.checked = true;
+      }
+    });
+  });
+});
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const form   = document.querySelector('.ai-form');
+  if (!form) return;
+
+  const input  = form.querySelector('.ai-input');     // textarea
+  const button = form.querySelector('.ai-button');    // submit button
+  const wrap   = form.querySelector('.thinking-wrap'); // the animated bar
+
+  // Guard rails
+  if (!input) return;
+
+  // Track IME composition so we don't hijack enter mid-composition
+  let composing = false;
+  input.addEventListener('compositionstart', () => composing = true);
+  input.addEventListener('compositionend',   () => composing = false);
+
+  // Show the thinking state. Works with OR without Webflow interactions.
+  const triggerThinking = () => {
+    // CSS-driven animation
+    form.classList.add('is-thinking');
+
+    // If you kept a Webflow IX2 click animation on the button, this will trigger it
+    // (harmless if there’s no interaction).
+    if (button) {
+      try { button.click(); } catch(_) {}
+    }
+  };
+
+  // Prevent double submit
+  const markSubmitting = () => { form.dataset.submitting = '1'; };
+  const isSubmitting   = () => form.dataset.submitting === '1';
+
+  // Submit the form the "native" way so Webflow’s success/redirect still works
+  const submitForm = () => {
+    if (isSubmitting()) return;
+    const val = (input.value || '').trim();
+    if (!val) { input.focus(); return; }
+
+    markSubmitting();
+    triggerThinking();
+
+    // Lock controls while waiting for redirect/success
+    input.setAttribute('readonly', 'readonly');
+    if (button) button.setAttribute('disabled', 'disabled');
+
+    // Native submit (requestSubmit keeps validations/events intact where supported)
+    if (form.requestSubmit) form.requestSubmit();
+    else form.submit();
+  };
+
+  // 1) ENTER submits, SHIFT+ENTER inserts newline
+  input.addEventListener('keydown', (e) => {
+    if (composing) return;
+    if (e.key === 'Enter' && !e.shiftKey && !e.altKey && !e.ctrlKey && !e.metaKey) {
+      e.preventDefault();   // stop newline
+      submitForm();
+    }
+  });
+
+  // 2) Clicking the button still works and guarantees the thinking state
+  if (button) {
+    button.addEventListener('click', () => {
+      // ensure we always show the thinking wrap on click too
+      form.classList.add('is-thinking');
+      // Let the native submit proceed; guard against double
+      if (isSubmitting()) return false;
+      markSubmitting();
+    }, { capture: true });
+  }
+
+  // 3) As an extra safety net, if the form is submitted by any means,
+  //    force the thinking state.
+  form.addEventListener('submit', () => {
+    form.classList.add('is-thinking');
+    if (!isSubmitting()) markSubmitting();
+  });
+});
+</script></body></html>
+0
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:35dcb3ec-93db-48ba-8edd-1c349f225e26>
+WARC-Warcinfo-ID: <urn:uuid:69f06814-3488-4e14-996d-328ad30a079f>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-13T21:01:09Z
+WARC-Block-Digest: sha1:MLWTGI2EQFPPNUOVYKBLBW2RQFGZU72V
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:69f06814-3488-4e14-996d-328ad30a079f>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:58843287-aa77-4741-959b-88d847a234b8>
+WARC-Warcinfo-ID: <urn:uuid:69f06814-3488-4e14-996d-328ad30a079f>
+WARC-Concurrent-To: <urn:uuid:35dcb3ec-93db-48ba-8edd-1c349f225e26>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-13T21:01:09Z
+WARC-Block-Digest: sha1:TQPZOROD4WK3TEHUPPRAGJKM4IOCPZCI
+Content-Type: text/plain
+Content-Length: 308
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.kpler.com/blog/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens" 
+
+
