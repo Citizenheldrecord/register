@@ -1,0 +1,15 @@
+{
+  "url": "https://www.canada.ca/en/employment-social-development/news/2026/12/government-of-canada-announces-employment-insurance-benefit-for-parents-welcoming-children-through-adoption-or-surrogacy.html",
+  "row_id": "ESDC-EI-ADOPT-COUNT-20280630",
+  "read_time_cst": "2026-12-14 12:06 CST",
+  "read_time_utc": "2026-12-14T18:06:00Z",
+  "http_status": "200",
+  "tools": {
+    "wget": "GNU Wget 1.25.0 built on linux-gnu.",
+    "chrome": "Google Chrome 157.0.8103.78",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "screenshot": "1280 px wide, top 6000 px of the page",
+  "notes": [],
+  "made_by": "tools/archive_self.py, Citizen Held Record desk (AS-347, Barry go t4571u)"
+}
