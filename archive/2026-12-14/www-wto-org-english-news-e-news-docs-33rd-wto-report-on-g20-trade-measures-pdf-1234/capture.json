@@ -1,0 +1,17 @@
+{
+  "url": "https://www.wto.org/english/news_e/news_docs/33rd_WTO_Report_on_G20_Trade_Measures.pdf",
+  "row_id": "G20-TRADE-STOCK-20271231",
+  "read_time_cst": "2026-12-14 12:34 CST",
+  "read_time_utc": "2026-12-14T18:34:43Z",
+  "http_status": "200",
+  "tools": {
+    "wget": "GNU Wget 1.25.0 built on linux-gnu.",
+    "chrome": "Google Chrome 157.0.8103.78",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "screenshot": "1280 px wide, top 6000 px of the page",
+  "notes": [
+    "source is a PDF: page.pdf is the document as served"
+  ],
+  "made_by": "tools/archive_self.py, Citizen Held Record desk (AS-347, Barry go t4571u)"
+}

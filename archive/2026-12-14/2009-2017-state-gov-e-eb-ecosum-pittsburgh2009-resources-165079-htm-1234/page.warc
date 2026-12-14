@@ -1,0 +1,630 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-14T18:34:35Z
+WARC-Record-ID: <urn:uuid:f04639bb-3f65-49c5-afb3-6577c97465c6>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:DHPIT3RNQSJILSFSZDI73DPZVBIIQ277
+Content-Length: 453
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://2009-2017.state.gov/e/eb/ecosum/pittsburgh2009/resources/165079.htm" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://2009-2017.state.gov/e/eb/ecosum/pittsburgh2009/resources/165079.htm>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-14T18:34:35Z
+WARC-Record-ID: <urn:uuid:94a24da8-6870-46b8-ae14-46032e5cdcf9>
+WARC-IP-Address: 198.18.128.231
+WARC-Warcinfo-ID: <urn:uuid:f04639bb-3f65-49c5-afb3-6577c97465c6>
+WARC-Block-Digest: sha1:3TX5AHPX523ADNPPMTQ6DVL55CG6XDEY
+Content-Length: 243
+
+GET /e/eb/ecosum/pittsburgh2009/resources/165079.htm HTTP/1.1
+Host: 2009-2017.state.gov
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:e0e87e3c-409e-4de4-9308-1fbef35fdb50>
+WARC-Warcinfo-ID: <urn:uuid:f04639bb-3f65-49c5-afb3-6577c97465c6>
+WARC-Concurrent-To: <urn:uuid:94a24da8-6870-46b8-ae14-46032e5cdcf9>
+WARC-Target-URI: <https://2009-2017.state.gov/e/eb/ecosum/pittsburgh2009/resources/165079.htm>
+WARC-Date: 2026-12-14T18:34:35Z
+WARC-IP-Address: 198.18.128.231
+WARC-Block-Digest: sha1:RDYGLXYN6FGH544J3XAS2IIB57ORGVKB
+WARC-Payload-Digest: sha1:SCKKFTH7NBXHCLLPULHQRQONQQNLKXZX
+Content-Type: application/http;msgtype=response
+Content-Length: 58259
+
+HTTP/1.1 200 OK
+Content-Type: text/html
+Content-Length: 42076
+Connection: keep-alive
+Accept-Ranges: bytes
+Date: Mon, 14 Dec 2026 18:34:33 GMT
+Server: AmazonS3
+Last-Modified: Mon, 26 Jun 2023 01:28:39 GMT
+Etag: "a4604b833e737c2dac574e269fc28498"
+X-Amz-Version-Id: ze4rxQJToWWHY1FGcK6wRxmLjxZMawFa
+X-Amz-Server-Side-Encryption: AES256
+Via: 1.1 4933e7d07c6eef02b92cebcb1b158426.cloudfront.net (CloudFront)
+Vary: Origin
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.gstatic.com https://ajax.googleapis.com https://www.ssa.gov https://player.vimeo.com https://www.googletagmanager.com https://www.google-analytics.com https://code.jquery.com https://findit.state.gov https://search.usa.gov https://cdn-3.convertexperiments.com https://sadmin.brightcove.com https://players.brightcove.net https://www.youtube.com https://googleads.g.doubleclick.net https://*.google.com https://*.google.ad https://*.google.ae https://*.google.com.af https://*.google.com.ag https://*.google.al https://*.google.am https://*.google.co.ao https://*.google.com.ar https://*.google.as https://*.google.at https://*.google.com.au https://*.google.az https://*.google.ba https://*.google.com.bd https://*.google.be https://*.google.bf https://*.google.bg https://*.google.com.bh https://*.google.bi https://*.google.bj https://*.google.com.bn https://*.google.com.bo https://*.google.com.br https://*.google.bs https://*.google.bt https://*.google.co.bw https://*.google.by https://*.google.com.bz https://*.google.ca https://*.google.cd https://*.google.cf https://*.google.cg https://*.google.ch https://*.google.ci https://*.google.co.ck https://*.google.cl https://*.google.cm https://*.google.cn https://*.google.com.co https://*.google.co.cr https://*.google.com.cu https://*.google.cv https://*.google.com.cy https://*.google.cz https://*.google.de https://*.google.dj https://*.google.dk https://*.google.dm https://*.google.com.do https://*.google.dz https://*.google.com.ec https://*.google.ee https://*.google.com.eg https://*.google.es https://*.google.com.et https://*.google.fi https://*.google.com.fj https://*.google.fm https://*.google.fr https://*.google.ga https://*.google.ge https://*.google.gg https://*.google.com.gh https://*.google.com.gi https://*.google.gl https://*.google.gm https://*.google.gr https://*.google.com.gt https://*.google.gy https://*.google.com.hk https://*.google.hn https://*.google.hr https://*.google.ht https://*.google.hu https://*.google.co.id https://*.google.ie https://*.google.co.il https://*.google.im https://*.google.co.in https://*.google.iq https://*.google.is https://*.google.it https://*.google.je https://*.google.com.jm https://*.google.jo https://*.google.co.jp https://*.google.co.ke https://*.google.com.kh https://*.google.ki https://*.google.kg https://*.google.co.kr https://*.google.com.kw https://*.google.kz https://*.google.la https://*.google.com.lb https://*.google.li https://*.google.lk https://*.google.co.ls https://*.google.lt https://*.google.lu https://*.google.lv https://*.google.com.ly https://*.google.co.ma https://*.google.md https://*.google.me https://*.google.mg https://*.google.mk https://*.google.ml https://*.google.com.mm https://*.google.mn https://*.google.com.mt https://*.google.mu https://*.google.mv https://*.google.mw https://*.google.com.mx https://*.google.com.my https://*.google.co.mz https://*.google.com.na https://*.google.com.ng https://*.google.com.ni https://*.google.ne https://*.google.nl https://*.google.no https://*.google.com.np https://*.google.nr https://*.google.nu https://*.google.co.nz https://*.google.com.om https://*.google.com.pa https://*.google.com.pe https://*.google.com.pg https://*.google.com.ph https://*.google.com.pk https://*.google.pl https://*.google.pn https://*.google.com.pr https://*.google.ps https://*.google.pt https://*.google.com.py https://*.google.com.qa https://*.google.ro https://*.google.ru https://*.google.rw https://*.google.com.sa https://*.google.com.sb https://*.google.sc https://*.google.se https://*.google.com.sg https://*.google.sh https://*.google.si https://*.google.sk https://*.google.com.sl https://*.google.sn https://*.google.so https://*.google.sm https://*.google.sr https://*.google.st https://*.google.com.sv https://*.google.td https://*.google.tg https://*.google.co.th https://*.google.com.tj https://*.google.tl https://*.google.tm https://*.google.tn https://*.google.to https://*.google.com.tr https://*.google.tt https://*.google.com.tw https://*.google.co.tz https://*.google.com.ua https://*.google.co.ug https://*.google.co.uk https://*.google.com.uy https://*.google.co.uz https://*.google.com.vc https://*.google.co.ve https://*.google.co.vi https://*.google.com.vn https://*.google.vu https://*.google.ws https://*.google.rs https://*.google.co.za https://*.google.co.zm https://*.google.co.zw https://*.google.cat; style-src 'self' 'unsafe-inline' https://www.ssa.gov https://code.jquery.com https://fonts.googleapis.com https://use.fontawesome.com https://players.brightcove.net https://search.usa.gov https://2017-2021.state.gov https://usun.state.gov https://usun.usmission.gov; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com https://*.google.com https://www.ssa.gov https://*.state.gov https://googlead2.googlesyndication.com https://secure.gravatar.com https://www.google.com https://*.g.doubleclick.net https://i.ytimg.com https://api.flickr.com https://live.staticflickr.com https://www.googletagmanager.com https://s.w.org https://cf-images.us-east-1.prod.boltdns.net https://metrics.brightcove.com https://img.youtube.com https://d15vqlr7iz6e8x.cloudfront.net https://www.admincolumns.com https://connect.advancedcustomfields.com https://complianz.io https://ps.w.org https://www.joomunited.com https://syndication.twitter.com https://*.govdelivery.com https://*.google.com https://*.google.ad https://*.google.ae https://*.google.com.af https://*.google.com.ag https://*.google.al https://*.google.am https://*.google.co.ao https://*.google.com.ar https://*.google.as https://*.google.at https://*.google.com.au https://*.google.az https://*.google.ba https://*.google.com.bd https://*.google.be https://*.google.bf https://*.google.bg https://*.google.com.bh https://*.google.bi https://*.google.bj https://*.google.com.bn https://*.google.com.bo https://*.google.com.br https://*.google.bs https://*.google.bt https://*.google.co.bw https://*.google.by https://*.google.com.bz https://*.google.ca https://*.google.cd https://*.google.cf https://*.google.cg https://*.google.ch https://*.google.ci https://*.google.co.ck https://*.google.cl https://*.google.cm https://*.google.cn https://*.google.com.co https://*.google.co.cr https://*.google.com.cu https://*.google.cv https://*.google.com.cy https://*.google.cz https://*.google.de https://*.google.dj https://*.google.dk https://*.google.dm https://*.google.com.do https://*.google.dz https://*.google.com.ec https://*.google.ee https://*.google.com.eg https://*.google.es https://*.google.com.et https://*.google.fi https://*.google.com.fj https://*.google.fm https://*.google.fr https://*.google.ga https://*.google.ge https://*.google.gg https://*.google.com.gh https://*.google.com.gi https://*.google.gl https://*.google.gm https://*.google.gr https://*.google.com.gt https://*.google.gy https://*.google.com.hk https://*.google.hn https://*.google.hr https://*.google.ht https://*.google.hu https://*.google.co.id https://*.google.ie https://*.google.co.il https://*.google.im https://*.google.co.in https://*.google.iq https://*.google.is https://*.google.it https://*.google.je https://*.google.com.jm https://*.google.jo https://*.google.co.jp https://*.google.co.ke https://*.google.com.kh https://*.google.ki https://*.google.kg https://*.google.co.kr https://*.google.com.kw https://*.google.kz https://*.google.la https://*.google.com.lb https://*.google.li https://*.google.lk https://*.google.co.ls https://*.google.lt https://*.google.lu https://*.google.lv https://*.google.com.ly https://*.google.co.ma https://*.google.md https://*.google.me https://*.google.mg https://*.google.mk https://*.google.ml https://*.google.com.mm https://*.google.mn https://*.google.com.mt https://*.google.mu https://*.google.mv https://*.google.mw https://*.google.com.mx https://*.google.com.my https://*.google.co.mz https://*.google.com.na https://*.google.com.ng https://*.google.com.ni https://*.google.ne https://*.google.nl https://*.google.no https://*.google.com.np https://*.google.nr https://*.google.nu https://*.google.co.nz https://*.google.com.om https://*.google.com.pa https://*.google.com.pe https://*.google.com.pg https://*.google.com.ph https://*.google.com.pk https://*.google.pl https://*.google.pn https://*.google.com.pr https://*.google.ps https://*.google.pt https://*.google.com.py https://*.google.com.qa https://*.google.ro https://*.google.ru https://*.google.rw https://*.google.com.sa https://*.google.com.sb https://*.google.sc https://*.google.se https://*.google.com.sg https://*.google.sh https://*.google.si https://*.google.sk https://*.google.com.sl https://*.google.sn https://*.google.so https://*.google.sm https://*.google.sr https://*.google.st https://*.google.com.sv https://*.google.td https://*.google.tg https://*.google.co.th https://*.google.com.tj https://*.google.tl https://*.google.tm https://*.google.tn https://*.google.to https://*.google.com.tr https://*.google.tt https://*.google.com.tw https://*.google.co.tz https://*.google.com.ua https://*.google.co.ug https://*.google.co.uk https://*.google.com.uy https://*.google.co.uz https://*.google.com.vc https://*.google.co.ve https://*.google.co.vi https://*.google.com.vn https://*.google.vu https://*.google.ws https://*.google.rs https://*.google.co.za https://*.google.co.zm https://*.google.co.zw https://*.google.cat; font-src 'self' data: https://fonts.gstatic.com https://use.fontawesome.com https://2017-2021.state.gov; connect-src 'self' https://www.google.com https://www.googletagmanager.com https://*.g.doubleclick.net https://api.redirect.li https://dap.digitalgov.gov https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://pagead2.googlesyndication.com https://*.googletagmanager.com https://gateway.foresee.com https://*.google.com https://www.googleadservices.com https://api.flickr.com https://stats.g.doubleclick.net https://yoast.com https://edge.api.brightcove.com https://public.govdelivery.com https://2017-2021.state.gov https://api-js.mixpanel.com https://*.google.com https://*.google.ad https://*.google.ae https://*.google.com.af https://*.google.com.ag https://*.google.al https://*.google.am https://*.google.co.ao https://*.google.com.ar https://*.google.as https://*.google.at https://*.google.com.au https://*.google.az https://*.google.ba https://*.google.com.bd https://*.google.be https://*.google.bf https://*.google.bg https://*.google.com.bh https://*.google.bi https://*.google.bj https://*.google.com.bn https://*.google.com.bo https://*.google.com.br https://*.google.bs https://*.google.bt https://*.google.co.bw https://*.google.by https://*.google.com.bz https://*.google.ca https://*.google.cd https://*.google.cf https://*.google.cg https://*.google.ch https://*.google.ci https://*.google.co.ck https://*.google.cl https://*.google.cm https://*.google.cn https://*.google.com.co https://*.google.co.cr https://*.google.com.cu https://*.google.cv https://*.google.com.cy https://*.google.cz https://*.google.de https://*.google.dj https://*.google.dk https://*.google.dm https://*.google.com.do https://*.google.dz https://*.google.com.ec https://*.google.ee https://*.google.com.eg https://*.google.es https://*.google.com.et https://*.google.fi https://*.google.com.fj https://*.google.fm https://*.google.fr https://*.google.ga https://*.google.ge https://*.google.gg https://*.google.com.gh https://*.google.com.gi https://*.google.gl https://*.google.gm https://*.google.gr https://*.google.com.gt https://*.google.gy https://*.google.com.hk https://*.google.hn https://*.google.hr https://*.google.ht https://*.google.hu https://*.google.co.id https://*.google.ie https://*.google.co.il https://*.google.im https://*.google.co.in https://*.google.iq https://*.google.is https://*.google.it https://*.google.je https://*.google.com.jm https://*.google.jo https://*.google.co.jp https://*.google.co.ke https://*.google.com.kh https://*.google.ki https://*.google.kg https://*.google.co.kr https://*.google.com.kw https://*.google.kz https://*.google.la https://*.google.com.lb https://*.google.li https://*.google.lk https://*.google.co.ls https://*.google.lt https://*.google.lu https://*.google.lv https://*.google.com.ly https://*.google.co.ma https://*.google.md https://*.google.me https://*.google.mg https://*.google.mk https://*.google.ml https://*.google.com.mm https://*.google.mn https://*.google.com.mt https://*.google.mu https://*.google.mv https://*.google.mw https://*.google.com.mx https://*.google.com.my https://*.google.co.mz https://*.google.com.na https://*.google.com.ng https://*.google.com.ni https://*.google.ne https://*.google.nl https://*.google.no https://*.google.com.np https://*.google.nr https://*.google.nu https://*.google.co.nz https://*.google.com.om https://*.google.com.pa https://*.google.com.pe https://*.google.com.pg https://*.google.com.ph https://*.google.com.pk https://*.google.pl https://*.google.pn https://*.google.com.pr https://*.google.ps https://*.google.pt https://*.google.com.py https://*.google.com.qa https://*.google.ro https://*.google.ru https://*.google.rw https://*.google.com.sa https://*.google.com.sb https://*.google.sc https://*.google.se https://*.google.com.sg https://*.google.sh https://*.google.si https://*.google.sk https://*.google.com.sl https://*.google.sn https://*.google.so https://*.google.sm https://*.google.sr https://*.google.st https://*.google.com.sv https://*.google.td https://*.google.tg https://*.google.co.th https://*.google.com.tj https://*.google.tl https://*.google.tm https://*.google.tn https://*.google.to https://*.google.com.tr https://*.google.tt https://*.google.com.tw https://*.google.co.tz https://*.google.com.ua https://*.google.co.ug https://*.google.co.uk https://*.google.com.uy https://*.google.co.uz https://*.google.com.vc https://*.google.co.ve https://*.google.co.vi https://*.google.com.vn https://*.google.vu https://*.google.ws https://*.google.rs https://*.google.co.za https://*.google.co.zm https://*.google.co.zw https://*.google.cat; frame-src 'self' blob: https://www.google.com https://www.googletagmanager.com https://www.youtube.com https://players.brightcove.net https://public.govdelivery.com https://2017-2021.state.gov https://platform.twitter.com https://syndication.twitter.com https://static.addtoany.com; media-src 'self' blob:; script-src-elem 'self' 'unsafe-inline' data: https://www.ssa.gov https://cdn.carbonads.com https://www.gstatic.com https://www.google.com https://dap.digitalgov.gov https://googleads.g.doubleclick.net https://www.youtube.com https://sadmin.brightcove.com https://www.googletagmanager.com https://findit.state.gov https://code.jquery.com https://ajax.googleapis.com https://www.google-analytics.com https://cdn-3.convertexperiments.com https://pagead2.googlesyndication.com https://search.usa.gov https://public.govdelivery.com https://2017-2021.state.gov https://s7.addthis.com https://platform.twitter.com https://static.addtoany.com https://static.addtoany.com https://cdn.mxpnl.com; object-src 'none'; base-uri 'self'; form-action 'self' https://findit.state.gov; frame-ancestors 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests;
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Cache: Miss from cloudfront
+X-Amz-Cf-Pop: IAD55-P10
+X-Amz-Cf-Id: tDbR9KcutwwOrfylMErOeABDQXmm3IWVpvlbRn0ibJZSezZOt9DPxA==
+
+<!DOCTYPE html><html xmlns:esi="http://www.edge-delivery.org/esi/1.0" class="no-js">
+<head>
+<META http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="/state-responsive/images/favicons/apple-touch-icon-57x57.png" sizes="57x57" rel="apple-touch-icon">
+<link href="/state-responsive/images/favicons/apple-touch-icon-60x60.png" sizes="60x60" rel="apple-touch-icon">
+<link href="/state-responsive/images/favicons/apple-touch-icon-72x72.png" sizes="72x72" rel="apple-touch-icon">
+<link href="/state-responsive/images/favicons/apple-touch-icon-76x76.png" sizes="76x76" rel="apple-touch-icon">
+<link href="/state-responsive/images/favicons/apple-touch-icon-114x114.png" sizes="114x114" rel="apple-touch-icon">
+<link href="/state-responsive/images/favicons/apple-touch-icon-120x120.png" sizes="120x120" rel="apple-touch-icon">
+<link href="/state-responsive/images/favicons/apple-touch-icon-144x144.png" sizes="144x144" rel="apple-touch-icon">
+<link href="/state-responsive/images/favicons/apple-touch-icon-152x152.png" sizes="152x152" rel="apple-touch-icon">
+<link href="/state-responsive/images/favicons/apple-touch-icon-180x180.png" sizes="180x180" rel="apple-touch-icon">
+<link sizes="32x32" href="/state-responsive/images/favicons/favicon-32x32.png" type="image/png" rel="icon">
+<link sizes="192x192" href="/state-responsive/images/favicons/android-chrome-192x192.png" type="image/png" rel="icon">
+<link sizes="96x96" href="/state-responsive/images/favicons/favicon-96x96.png" type="image/png" rel="icon">
+<link sizes="16x16" href="/state-responsive/images/favicons/favicon-16x16.png" type="image/png" rel="icon">
+<link href="/state-responsive/images/favicons/manifest.json" rel="manifest">
+<meta content="#da532c" name="msapplication-TileColor">
+<meta content="/state-responsive/images/favicons/mstile-144x144.png" name="msapplication-TileImage">
+<meta content="#ffffff" name="theme-color">
+<meta content="Washington Declaration" property="og:title">
+
+<meta content="" property="og:description">
+
+<meta content="article" property="og:type">
+
+<meta content="//2009-2017.state.gov/e/eb/ecosum/pittsburgh2009/resources/165079.htm" property="og:url">
+
+<meta content="//2009-2017.state.gov/images/2014/dos-seal-256x256.png" property="og:image">
+
+<meta content="U.S. Department of State" property="og:site_name">
+
+<title>Washington Declaration</title>
+<link rel="stylesheet" href="/state-responsive/css/archive.css" />
+<link href="/state-responsive/css/subpage.css" rel="stylesheet">
+<link href="/state-responsive/css/webfonts.css" rel="stylesheet">
+<script src="/state-responsive/js/vendor/jquery.js"></script><script src="/state-responsive/js/vendor/modernizr.min.js"></script><script src="/state-responsive/js/foundation.min.js"></script><script src="/state-responsive/js/vendor/slick.min.js"></script><script src="/state-responsive/js/vendor/responsive-nav.min.js"></script><script src="/state-responsive/js/vendor/jquery.doubleScroll.js"></script><script src="/state-responsive/js/scripts.js"></script><script src="/state-responsive/js/vendor/jquery.doubleScroll.js"></script>
+<script id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DOS" type="text/javascript" async="async"></script>
+<script language="javascript">
+                var item_type = 'd';
+                var item_id = '165079';
+                var embedded_plugin_status=new Array();
+                var embedded_plugin_Q = new Array();
+            </script><script>
+    $( document ).ready(function() {
+        $(".l-quick-links").load("/quicklinks_subpage.htm");
+    });
+    </script>
+
+</head>
+<body>
+<a id="top"></a><a tabindex="1" class="element-invisible element-focusable skip show-on-focus" href="#main-content">Skip to Main Content</a>
+<div class="container">
+<!--Archive Header-->
+<header role="banner" class="l-archive-header">
+<div class="row large-collapse"> <div class="small-12 medium-6 columns l-left-side"> <p class="you-are-viewing">You are viewing:</p> <div class="l-inner"> <img src="/state-responsive/images/archive/iconmonstr-archive-10-96.png" alt="Archive Icon" /> <h1 role="heading" aria-level="1"><span>Archived</span>Content</h1> </div> <p><span>Information released online from January 20, 2009 to January 20, 2017.</span><br /> <span class="hide-for-small-only"><strong>Note:</strong> Content in this archive site is <strong>not updated</strong>, and links may not function. External links to other Internet sites should not be construed as an endorsement of the views contained therein.</span></p> </div> <div class="small-12 medium-6 columns l-right-side"> <div class="l-inner"> <h2 role="heading" aria-level="2"><a href="http://www.state.gov/" target="_self">Go to the current State.gov website for up-to-date information.</a></h2> </div> </div> </div>
+</header>
+<!--/Archive Header-->
+
+<!--googleoff: all-->
+<header class="l-header" role="banner">
+<div class="row">
+<div class="small-12 columns">
+<div class="l-logo left">
+<a tabindex="2" class="i-dos-seal" href="/"><span class="hide">DOS Seal</span></a>
+<div class="left">
+<h1 class="i-dos-text" aria-level="1" role="heading">U.S. Department of State</h1>
+<h2 aria-level="2" role="heading">Diplomacy in Action</h2>
+</div>
+</div>
+<nav class="l-social" role="navigation">
+<ul class="inline-list">
+<li>
+<a tabindex="3" target="_self" title="Video" href="http://video.state.gov/"><span class="fa icon-video-camera fa-lg"><span class="hide">Video</span></span></a>
+</li>
+<li>
+<a tabindex="4" target="_self" title="Twitter" href="https://twitter.com/StateDept"><span class="fa icon-twitter fa-lg"><span class="hide">Twitter</span></span></a>
+</li>
+<li>
+<a tabindex="5" target="_self" title="Facebook" href="https://www.facebook.com/usdos"><span class="fa icon-facebook fa-lg"><span class="hide">Facebook</span></span></a>
+</li>
+<li>
+<a tabindex="6" aria-expanded="false" aria-controls="d-more-drop" data-options="is_hover:false;" data-dropdown="d-more-drop" class="d-more" target="_self" href="#">More</a>
+<ul tabindex="-1" aria-hidden="true" data-dropdown-content="drop" class="f-dropdown tiny" id="d-more-drop">
+<li>
+<a target="_self" href="http://www.flickr.com/photos/statephotos"><span class="fa icon-flickr fa-lg fa-fw"></span>Flickr</a>
+</li>
+<li>
+<a target="_self" href="http://www.youtube.com/user/statevideo"><span class="fa icon-youtube fa-lg fa-fw"></span>YouTube</a>
+</li>
+<li>
+<a target="_self" href="http://instagram.com/statedept"><span class="fa icon-instagram fa-lg fa-fw"></span>Instagram</a>
+</li>
+<li>
+<a target="_self" href="https://plus.google.com/u/0/102630068213960289352#102630068213960289352/posts"><span class="fa icon-google-plus-square fa-lg fa-fw"></span>Google+</a>
+</li>
+<li>
+<a target="_self" href="http://statedept.tumblr.com/"><span class="fa icon-tumblr fa-lg fa-fw"></span>Tumblr</a>
+</li>
+<li>
+<a target="_self" href="http://blogs.state.gov/"><span class="fa icon-comments-o fa-lg fa-fw"></span>DipNote Blog</a>
+</li>
+<li>
+<a target="_self" href="/misc/echannels/66791.htm"><span class="fa icon-rss fa-lg fa-fw"></span>RSS</a>
+</li>
+<li>
+<a target="_self" href="https://service.govdelivery.com/service/multi_subscribe.html?code=USSTATEBPA"><span class="fa icon-check fa-lg fa-fw"></span>Subscribe</a>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+<a class="customTopbarToggle show-for-small-only" href="#"><span class="hide">Toggle Topbar</span></a>
+</div>
+</div>
+</header>
+<div class="l-topbar">
+<div class="">
+<nav data-options="mobile_show_parent_link:true;back_text:&laquo; Back" data-topbar="topbar" class="top-bar" role="navigation">
+<ul class="title-area show-for-medium-up">
+<li class="name"></li>
+<li class="toggle-topbar menu-icon" id="customToggle">
+<a href="#"><span><span class="hide">Menu</span></span></a>
+</li>
+</ul>
+<section class="top-bar-section">
+  <ul id="main-menu" class="main-nav left">
+    <li class="expanded has-dropdown not-click"><a href="/secretary">Secretary Kerry</a>
+      <ul class="dropdown">
+        <li class="leaf"><a href="//2009-2017.state.gov/secretary/remarks/index.htm">Remarks</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/secretary/travel/index.htm">Travel</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/secretary/photos/index.htm">Photos</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/r/pa/ei/biog/203657.htm">Biography</a></li>
+      </ul>
+    </li>
+    <li class="expanded has-dropdown not-click"><a href="/aboutstate">About</a>
+      <ul class="dropdown">
+        <li class="leaf"><a href="//2009-2017.state.gov/s/d/rm/index.htm#mission">Mission Statement</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/s/dmr/qddr/index.htm">QDDR</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/r/pa/ei/rls/dos/99484.htm">Organization Chart</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/s/d/rm/c6112.htm">Budget</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/r/pa/map/index.htm">Department of State by State</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/m/a/dir/rulemaking/index.htm">Rules and Info Collection</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/s/partnerships/partner/index.htm">Partner With State</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/misc/19232.htm">Senior Officials</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/r/pa/ei/rls/dos/1718.htm">Alphabetical List of Bureaus and Offices</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/r/pa/ei/rls/dos/160060.htm">Advisory Groups</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/r/pa/ei/biog/index.htm">Biographies</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/s/d/rm/c6113.htm">Plans, Performance, Budgets</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/s/d/rm/rls/perfrpt/index.htm">Agency Financial Reports</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/open/index.htm">Open Government Initiative</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/s/ocr/c11528.htm">No FEAR Act</a></li>
+        <li class="leaf"><a href="http://oig.state.gov/hotline/">Inspector General Hotline</a></li>
+        <li class="leaf"><a href="http://www.usembassy.gov/">U.S. Embassies and Other Posts</a></li>
+        <li class="leaf"><a href="http://www.afsa.org/">American Foreign Service Association</a></li>
+      </ul>
+    </li>
+    <li class="expanded has-dropdown not-click"><a href="/whatwedo">What We Do</a>
+      <ul class="dropdown">
+        <li class="leaf"><a href="//2009-2017.state.gov/t/index.htm">Arms Control and International Security</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/j/index.htm">Civilian Security, Democracy, and Human Rights</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/e/index.htm">Economic Growth, Energy, and the Environment</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/m/index.htm">Management</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/p/index.htm">Political Affairs</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/r/index.htm">Public Diplomacy and Public Affairs</a></li>
+      </ul>
+    </li>
+    <li class="expanded has-dropdown not-click"><a href="/policy">Policy Issues</a>
+      <ul class="dropdown">
+        <li class="leaf"><a href="//2009-2017.state.gov/anticorruption/index.htm">Anti-Corruption</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/e/oes/index.htm">Climate & Environment</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/j/ct/index.htm">Counterterrorism & Countering Violent Extremism</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/s/cyberissues/index.htm">Cyber Issues</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/s/seci/index.htm">Defeating ISIL</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/j/drl/index.htm">Democracy & Human Rights</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/e/eb/index.htm">Economic Affairs & Trade Policy</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/e/enr/index.htm">Energy</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/s/globalfoodsecurity/index.htm">Food Security</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/s/gac/index.htm">Health Diplomacy</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/t/isn/index.htm">Nonproliferation</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/e/oes/ocns/opa/index.htm">Oceans & Arctic</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/j/prm/index.htm">Refugees</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/j/tip/index.htm">Trafficking in Persons</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/s/gwi/index.htm">Women's Issues</a></li>
+      </ul>
+    </li>
+    <li class="expanded has-dropdown not-click"><a href="/p">Countries & Regions</a>
+      <ul class="dropdown">
+        <li class="leaf"><a href="//2009-2017.state.gov/misc/list/index.htm">A-Z List of Countries and Other Areas</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/p/af/index.htm">Africa (Sub-Sahara)</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/p/eap/index.htm">East Asia and the Pacific</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/p/eur/index.htm">Europe and Eurasia</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/p/nea/index.htm">Near East (northern Africa, Middle East)</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/p/sca/index.htm">South and Central Asia</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/p/wha/index.htm">Western Hemisphere (Latin America, the Caribbean, Canada)</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/p/io/index.htm">UN & Other International Organizations</a></li>
+      </ul>
+    </li>
+    <li class="expanded has-dropdown not-click"><a href="/media">Press</a>
+      <ul class="dropdown">
+        <li class="leaf"><a href="//2009-2017.state.gov/r/pa/prs/dpb/index.htm">Daily Press Briefings</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/r/pa/prs/ps/index.htm">Press Releases</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/r/pa/prs/appt/index.htm">Public Schedule</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/secretary/remarks/index.htm">Secretary Kerry's Releases</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/r/pa/ime/index.htm">International Media Engagement</a></li>
+        <li class="leaf"><a href="//2009-2017.state.gov/misc/echannels/66791.htm">RSS News Feeds</a></li>
+        <li class="leaf"><a href="https://service.govdelivery.com/accounts/USSTATEBPA/subscriber/new">Email Subscriptions</a></li>
+        <li class="leaf"><a href="//2009-2017-fpc.state.gov">Foreign Press Center</a></li>
+      </ul>
+    </li>
+  </ul>
+</section>
+
+</nav>
+</div>
+</div>
+<!--googleon: all-->
+<main class="l-main subpage" id="main-content" role="main">
+<div class="row small-uncollapse medium-collapse">
+<div class="small-12 columns">
+<div class="l-browse">
+<div class="row collapse">
+<div class="small-12 medium-4 medium-offset-8 columns">
+<div class="l-search-wrapper">
+<form method="get" action="//findit.state.gov/search" name="gs">
+<label class="hide" for="l-search-input">Search Input</label><input placeholder="Search Site..." id="l-search-input" name="query" type="text"><input type="hidden" name="affiliate" value="dos_2009_2017_stategov"><button title="Search" name="search" type="submit" onclick="if($('#l-search-input').val()=='Search Site...')$('#l-search-input').val('');"><span class="fa icon-search"></span></button>
+</form>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row show-for-small-only">
+<div class="small-12 text-center columns">
+<a class="button b-subnav-jump" href="#subnav-anchor" role="button">Jump to In This Section</a>
+</div>
+</div>
+<div class="row large-collapse">
+<div class="small-12 medium-9 medium-push-3 large-9 large-push-3 l-padding-left columns">
+<a id="main-content"></a>
+<!-- BEGIN BREADCRUMB --><ul class="breadcrumbs"><li><a href="/">Home</a></li><li><a href='//2009-2017.state.gov/e/index.htm'>Under Secretary for Economic Growth, Energy, and the Environment</a></li><li><a href='//2009-2017.state.gov/e/eb/index.htm'>Bureau of Economic and Business Affairs</a></li><li><a href='//2009-2017.state.gov/e/eb/ecosum/index.htm'>Economic Summits</a></li><li><a href='//2009-2017.state.gov/e/eb/ecosum/pittsburgh2009/index.htm'>2009 Pittsburgh Summit</a></li><li><a href='//2009-2017.state.gov/e/eb/ecosum/pittsburgh2009/resources/index.htm'>Resources</a></li></ul><!-- END BREADCRUMB --><div class="l-page-title clearfix">
+<h2 class="title left" id="page-title" aria-level="2" role="heading">Washington Declaration</h2>
+<div class="right">
+<div class="l-addthis-container right">
+<div class="addthis_toolbox addthis_default_style addthis_24x24_style">
+<a class="addthis_button_facebook"></a><a class="addthis_button_twitter"></a>
+		      
+                      <a class="addthis_button_google_plusone" g:plusone:annotation="none" g:plusone:size="small"></a>
+		      
+                      <a class="addthis_button_compact">Share</a>
+</div>
+</div>
+</div>
+</div>
+<div class="l-outer-line gradient">
+<div class="l-inner-background clearfix">
+<div class="l-wrap">
+<div id="middlecolumn">
+<div id="top-meta">
+<!-- TOP-META START -->
+<div id="date_long">November 15, 2008</div>
+<br>
+<!-- TOP-META END -->
+</div>
+<hr class="separator">
+<p></p>
+<!-- CENTERBLOCK START -->
+<div id="centerblock"><p><b>G-20&nbsp;Summit on Financial Markets and the World Economy<br />Washington, DC<br />November 15, 2008</b></p><p>1. We, the Leaders of the Group of Twenty, held an initial meeting in Washington on November 15, 2008, amid serious challenges to the world economy and financial markets. We are determined to enhance our cooperation and work together to restore global growth and achieve needed reforms in the world&rsquo;s financial systems.</p><p>2. Over the past months our countries have taken urgent and exceptional measures to support the global economy and stabilize financial markets. These efforts must continue. At the same time, we must lay the foundation for reform to help to ensure that a global crisis, such as this one, does not happen again. Our work will be guided by a shared belief that market principles, open trade and investment regimes, and effectively regulated financial markets foster the dynamism, innovation, and entrepreneurship that are essential for economic growth, employment, and poverty reduction.</p><p><b>Root causes of the current crisis</b></p><p>3. During a period of strong global growth, growing capital flows, and prolonged stability earlier this decade, market participants sought higher yields without an adequate appreciation of the risks and failed to exercise proper due diligence. At the same time, weak underwriting standards, unsound risk management practices, increasingly complex and opaque financial products, and consequent excessive leverage combined to create vulnerabilities in the system. Policy-makers, regulators and supervisors, in some advanced countries, did not adequately appreciate and address the risks building up in financial markets, keep pace with financial innovation, or take into account the systemic ramifications of domestic regulatory actions.</p><p>4. Major underlying factors to the current situation were, among others, inconsistent and insufficiently coordinated macroeconomic policies, inadequate structural reforms, which led to unsustainable global macroeconomic outcomes. These developments, together, contributed to excesses and ultimately resulted in severe market disruption.</p><p><b>Actions taken and to be taken</b></p><p>5. We have taken strong and significant actions to date to stimulate our economies, provide liquidity, strengthen the capital of financial institutions, protect savings and deposits, address regulatory deficiencies, unfreeze credit markets, and are working to ensure that international financial institutions (IFIs) can provide critical support for the global economy.</p><p>6. But more needs to be done to stabilize financial markets and support economic growth. Economic momentum is slowing substantially in major economies and the global outlook has weakened. Many emerging market economies, which helped sustain the world economy this decade, are still experiencing good growth but increasingly are being adversely impacted by the worldwide slowdown.</p><p>7. Against this background of deteriorating economic conditions worldwide, we agreed that a broader policy response is needed, based on closer macroeconomic cooperation, to restore growth, avoid negative spillovers and support emerging market economies and developing countries. As immediate steps to achieve these objectives, as well as to address longer-term challenges, we will:</p><ul><li>Continue our vigorous efforts and take whatever further actions are necessary to stabilize the financial system.</li><li>Recognize the importance of monetary policy support, as deemed appropriate to domestic conditions.<br />Use fiscal measures to stimulate domestic demand to rapid effect, as appropriate, while maintaining a policy framework conducive to fiscal sustainability.</li><li>Help emerging and developing economies gain access to finance in current difficult financial conditions, including through liquidity facilities and program support. We stress the International Monetary Fund&rsquo;s (IMF) important role in crisis response, welcome its new short-term liquidity facility, and urge the ongoing review of its instruments and facilities to ensure flexibility.</li><li>Encourage the World Bank and other multilateral development banks (MDBs) to use their full capacity in support of their development agenda, and we welcome the recent introduction of new facilities by the World Bank in the areas of infrastructure and trade finance.</li><li>Ensure that the IMF, World Bank and other MDBs have sufficient resources to continue playing their role in overcoming the crisis.</li></ul><p><b>Common principles for reform of financial markets</b></p><p>8. In addition to the actions taken above, we will implement reforms that will strengthen financial markets and regulatory regimes so as to avoid future crises. Regulation is first and foremost the responsibility of national regulators who constitute the first line of defense against market instability. However, our financial markets are global in scope, therefore, intensified international cooperation among regulators and strengthening of international standards, where necessary, and their consistent implementation is necessary to protect against adverse cross-border, regional and global developments affecting international financial stability. Regulators must ensure that their actions support market discipline, avoid potentially adverse impacts on other countries, including regulatory arbitrage, and support competition, dynamism and innovation in the marketplace. Financial institutions must also bear their responsibility for the turmoil and should do their part to overcome it including by recognizing losses, improving disclosure and strengthening their governance and risk management practices.</p><p>9. We commit to implementing policies consistent with the following common principles for reform.</p><ul><li><strong>Strengthening transparency and accountability:</strong> We will strengthen financial market transparency, including by enhancing required disclosure on complex financial products and ensuring complete and accurate disclosure by firms of their financial conditions. Incentives should be aligned to avoid excessive risk-taking.</li></ul><ul><li><strong>Enhancing sound regulation:</strong> We pledge to strengthen our regulatory regimes, prudential oversight, and risk management, and ensure that all financial markets, products and participants are regulated or subject to oversight, as appropriate to their circumstances. We will exercise strong oversight over credit rating agencies, consistent with the agreed and strengthened international code of conduct. We will also make regulatory regimes more effective over the economic cycle, while ensuring that regulation is efficient, does not stifle innovation, and encourages expanded trade in financial products and services. We commit to transparent assessments of our national regulatory systems.</li></ul><ul><li><strong>Promoting integrity in financial markets:</strong> We commit to protect the integrity of the world&rsquo;s financial markets by bolstering investor and consumer protection, avoiding conflicts of interest, preventing illegal market manipulation, fraudulent activities and abuse, and protecting against illicit finance risks arising from non-cooperative jurisdictions. We will also promote information sharing, including with respect to jurisdictions that have yet to commit to international standards with respect to bank secrecy and transparency.</li></ul><ul><li><strong>Reinforcing international cooperation:</strong> We call upon our national and regional regulators to formulate their regulations and other measures in a consistent manner. Regulators should enhance their coordination and cooperation across all segments of financial markets, including with respect to cross-border capital flows. Regulators and other relevant authorities as a matter of priority should strengthen cooperation on crisis prevention, management, and resolution.</li></ul><ul><li><strong>Reforming International Financial Institutions:</strong> We are committed to advancing the reform of the Bretton Woods Institutions so that they can more adequately reflect changing economic weights in the world economy in order to increase their legitimacy and effectiveness. In this respect, emerging and developing economies, including the poorest countries, should have greater voice and representation. The Financial Stability Forum (FSF) must expand urgently to a broader membership of emerging economies, and other major standard setting bodies should promptly review their membership. The IMF, in collaboration with the expanded FSF and other bodies, should work to better identify vulnerabilities, anticipate potential stresses, and act swiftly to play a key role in crisis response.</li></ul><p><b>Tasking of ministers and experts</b></p><p>10. We are committed to taking rapid action to implement these principles. We instruct our Finance Ministers, as coordinated by their 2009 G-20 leadership (Brazil, UK, Republic of Korea), to initiate processes and a timeline to do so. An initial list of specific measures is set forth in the attached Action Plan, including high priority actions to be completed prior to March 31, 2009.</p><p>In consultation with other economies and existing bodies, drawing upon the recommendations of such eminent independent experts as they may appoint, we request our Finance Ministers to formulate additional recommendations, including in the following specific areas:</p><ul><li>Mitigating against pro-cyclicality in regulatory policy;</li></ul><ul><li>Reviewing and aligning global accounting standards, particularly for complex securities in times of stress;</li></ul><ul><li>Strengthening the resilience and transparency of credit derivatives markets and reducing their systemic risks, including by improving the infrastructure of over-the-counter markets;</li></ul><ul><li>Reviewing compensation practices as they relate to incentives for risk taking and innovation;</li></ul><ul><li>Reviewing the mandates, governance, and resource requirements of the IFIs; and</li></ul><ul><li>Defining the scope of systemically important institutions and determining their appropriate regulation or oversight.</li></ul><p>11. In view of the role of the G-20 in financial systems reform, we will meet again by April 30, 2009, to review the implementation of the principles and decisions agreed today.</p><p><b>Commitment to an Open Global Economy</b></p><p>12. We recognize that these reforms will only be successful if grounded in a commitment to free market principles, including the rule of law, respect for private property, open trade and investment, competitive markets, and efficient, effectively regulated financial systems. These principles are essential to economic growth and prosperity and have lifted millions out of poverty, and have significantly raised the global standard of living.</p><p>Recognizing the necessity to improve financial sector regulation, we must avoid over-regulation that would hamper economic growth and exacerbate the contraction of capital flows, including to developing countries.</p><p>13. We underscore the critical importance of rejecting protectionism and not turning inward in times of financial uncertainty. In this regard, within the next 12 months, we will refrain from raising new barriers to investment or to trade in goods and services, imposing new export restrictions, or implementing World Trade Organization (WTO) inconsistent measures to stimulate exports. Further, we shall strive to reach agreement this year on modalities that leads to a successful conclusion to the WTO&rsquo;s Doha Development Agenda with an ambitious and balanced outcome. We instruct our Trade Ministers to achieve this objective and stand ready to assist directly, as necessary. We also agree that our countries have the largest stake in the global trading system and therefore each must make the positive contributions necessary to achieve such an outcome.</p><p>14. We are mindful of the impact of the current crisis on developing countries, particularly the most vulnerable. We reaffirm the importance of the Millennium Development Goals, the development assistance commitments we have made, and urge both developed and emerging economies to undertake commitments consistent with their capacities and roles in the global economy. In this regard, we reaffirm the development principles agreed at the 2002 United Nations Conference on Financing for Development in Monterrey, Mexico, which emphasized country ownership and mobilizing all sources of financing for development.</p><p>15. We remain committed to addressing other critical challenges such as energy security and climate change, food security, the rule of law, and the fight against terrorism, poverty and disease.</p><p>16. As we move forward, we are confident that through continued partnership, cooperation, and multilateralism, we will overcome the challenges before us and restore stability and prosperity to the world economy.</p>
+
+</div>
+<p></p>
+<!-- CENTERBLOCK END -->
+<!-- PRN START -->
+<!-- PRN END -->
+</div>
+</div>
+</div>
+</div>
+</div>
+<aside class="small-12 medium-3 medium-pull-9 large-3 large-pull-9 l-padding-right columns sidebar-first columns sidebar" role="complementary">
+<a id="subnav-anchor"></a>
+<div class="l-more-info hide-for-print">
+<section class="block-menu-block">
+<h3 aria-level="3" role="heading">In This Section:</h3>
+<div class="menu-block-wrapper">
+<ul class="menu">
+<li>
+<a href="javascript:history.back();"><span class="fa icon-angle-double-left"></span><i>Go Back</i></a>
+</li>
+</ul>
+</div>
+</section>
+</div>
+<div class="l-highlights">
+<h3 style="display:none;" aria-level="3" class="highlights-headline" role="heading">Highlights</h3>
+<div id="high1"></div>
+<div id="high2"></div>
+<div id="high3"></div>
+<div id="high4"></div>
+<div id="high5"></div>
+<div id="high6"></div>
+<div id="high7"></div>
+<div id="high8"></div>
+<div id="high9"></div>
+<div id="high10"></div>
+<h3 style="display:none;" class="learnmore-headline" role="heading">Learn More</h3>
+<div id="learn1"></div>
+<div id="learn2"></div>
+<div id="learn3"></div>
+<div id="learn4"></div>
+<div id="learn5"></div>
+</div>
+<div class="l-quick-links"></div>
+</aside>
+</div>
+</main>
+<!--googleoff: all-->
+<div class="l-squiggle"></div>
+<div class="row collapse">
+<div class="small-12 columns">
+<footer class="l-footer" role="contentinfo">
+<div class="row collapse">
+<div class="small-12 columns">
+<div class="l-dos-divider text-center">
+<img src="/state-responsive/images/dos_divider.png" data-uuid="interchange-ir2e1a470" data-interchange="[/state-responsive/images/dos_divider.png, (default)], [/state-responsive/images/dos_divider@2x.png, (retina)]" alt="Image - DOS Divider"><noscript>
+<img alt="Image - DOS Divider" src="/state-responsive/images/dos_divider.png"></noscript>
+</div>
+</div>
+</div>
+<div class="l-footer-menu clearfix">
+  <div class="nav-collapse">
+    <section>
+      <div class="row">
+        <div class="small-12 medium-3 columns">
+          <dl>
+            <dt><h3 role="heading" aria-level="3"><a href="/business" class="active">Business</a></h3></dt>
+            <div class="row">
+              <dd><a href="//2009-2017.state.gov/e/eb/cba/faq/index.htm">Business Support: Frequently Asked Questions (FAQ)</a></dd>
+              <dd><a href="//2009-2017.state.gov/s/partnerships/">Office of Global Partnerships</a></dd>
+              <dd><a href="//2009-2017.state.gov/e/eb/cba/index.htm">Commercial and Business Affairs Office</a></dd>
+              <dd><a href="//2009-2017.state.gov/documents/organization/111812.pdf">Key Officers of Foreign Service Posts</a></dd>
+              <dd><a href="//2009-2017.state.gov/e/eb/tpp/index.htm">Trade Policy and Programs</a></dd>
+              <dd><a href="http://www.pmddtc.state.gov/">Defense Trade Controls</a></dd>
+              <dd><a href="//2009-2017.state.gov/s/dmr/sdbu/index.htm">Small and Disadvantaged Business Utilization</a></dd>
+              <dd><a href="//2009-2017.state.gov/recovery/index.htm">Recovery and Reinvestment Act</a></dd>
+              <dd><a href="http://csm.state.gov/content.asp?content_id=135&menu_id=71">Service Contract Inventory</a></dd>
+            </div>
+          </dl>
+        </div>
+        <div class="small-12 medium-3 columns">
+          <dl>
+            <dt><h3 role="heading" aria-level="3"><a href="/careers" class="active">Careers</a></h3></dt>
+            <div class="row">
+              <dd><a href="https://careers.state.gov/work/foreign-service/consular-fellows">Consular Fellows Program</a></dd>
+              <dd><a href="http://careers.state.gov/officer/index.html">Foreign Service Officer</a></dd>
+              <dd><a href="http://careers.state.gov/civil-service/index.html">Civil Service Officer</a></dd>
+              <dd><a href="http://careers.state.gov/specialist/index.html">Foreign Service Specialist</a></dd>
+              <dd><a href="http://iocareers.state.gov/Main/Home">International Organizations</a></dd>
+              <dd><a href="http://careers.state.gov/students/">Student Programs</a></dd>
+              <dd><a href="http://www.usajobs.gov/">USAJobs: Working for America</a></dd>
+            </div>
+          </dl>
+        </div>
+        <div class="small-12 medium-3 columns">
+          <dl>
+            <dt><h3 role="heading" aria-level="3"><a href="/youthandeducation" class="active">Education & Exchanges</a></h3></dt>
+            <div class="row">
+              <dd><a href="http://diplomacy.state.gov/discoverdiplomacy/">Discover Diplomacy</a></dd>
+              <dd><a href="//2009-2017.state.gov/r/ppr/gyi/index.htm">Global Youth Issues</a></dd>
+              <dd><a href="http://history.state.gov/">Diplomatic History</a></dd>
+              <dd><a href="//2009-2017.state.gov/m/a/os/">Office of Overseas Schools</a></dd>
+              <dd><a href="http://j1visa.state.gov">Exchange Visitor Program</a></dd>
+              <dd><a href="http://eca.state.gov/fulbright">Fulbright Program</a></dd>
+              <dd><a href="http://careers.state.gov/students/">Student Career Programs</a></dd>
+              <dd><a href="http://eca.state.gov/programs-initiatives/youth-programs">Youth Exchange Programs</a></dd>
+              <dd><a href="http://diplomacy.state.gov/">U.S. Diplomacy Center</a></dd>
+              <dd><a href="http://www.adoption.state.gov/">Intercountry Adoption</a></dd>
+              <dd><a href="http://travel.state.gov/content/childabduction/en.html">Parental Child Abduction</a></dd>
+            </div>
+          </dl>
+        </div>
+        <div class="small-12 medium-3 columns">
+          <dl>
+            <dt><h3 role="heading" aria-level="3"><a href="/travel" class="active">Travel</a></h3></dt>
+            <div class="row">
+              <dd><a href="http://travel.state.gov/content/passports/english/passports.html">Passports</a></dd>
+              <dd><a href="https://travel.state.gov/content/visas/en.html">Visas</a></dd>
+              <dd><a href="http://travel.state.gov/content/passports/english/go.html">Travel Information</a></dd>
+              <dd><a href="http://travel.state.gov/content/passports/english/emergencies.html">Emergency Services</a></dd>
+              <dd><a href="http://adoption.state.gov/">Intercountry Adoption</a></dd>
+              <dd><a href="http://travel.state.gov/content/childabduction/english.html">Parental Child Abduction</a></dd>
+              <dd><a href="http://aoprals.state.gov/content.asp?content_id=184&menu_id=78">Foreign Per Diem Rates</a></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<div class="row">
+<div class="small-12 columns">
+<div class="l-footer-links">
+<ul class="no-bullet">
+<li>
+<a target="_self" href="/misc/112234.htm">Archive</a>
+</li>
+<li>
+<a target="_self" href="https://register.state.gov/contactus/">Contact Us</a>
+</li>
+<li>
+<a target="_self" href="http://contact-us.state.gov/cgi-bin/state.cfg/php/enduser/std_alp.php">FAQ</a>
+</li>
+<li>
+<a target="_self" href="//findit.state.gov/search?affiliate=dos_stategov">Search</a>
+</li>
+<li>
+<a class="addthis_button" id="bookmark" target="_self" href="http://www.addthis.com/bookmark.php">Share</a><script type="text/javascript" src="/js/addthis.js"></script><script async="async" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-4eaec24f65984103" type="text/javascript"></script>
+</li>
+<li>
+<a target="_self" href="/r/pa/ei/subject">Subject Index</a>
+</li>
+</ul>
+<ul class="no-bullet">
+<li>
+<a target="_self" href="/misc/207091.htm">Accessibility Statement</a>
+</li>
+<li>
+<a target="_self" href="/misc/87529.htm#copyright">Copyright Information</a>
+</li>
+<li>
+<a target="_self" href="/misc/152386.htm">External Link Policy</a>
+</li>
+<li>
+<a target="_self" href="https://foia.state.gov/">FOIA</a>
+</li>
+<li>
+<a target="_self" href="/s/ocr/c11528.htm">No Fear Act</a>
+</li>
+<li>
+<a target="_self" href="/misc/415.htm">Privacy Policy</a>
+</li>
+</ul>
+<ul class="no-bullet">
+<li>
+<a target="_self" href="https://oig.state.gov/">Office of Inspector General </a>
+</li>
+<li>
+<a target="_self" href="http://business.usa.gov/">BusinessUSA</a>
+</li>
+<li>
+<a target="_self" href="https://www.whitehouse.gov/">White House</a>
+</li>
+<li>
+<a target="_self" href="https://www.usa.gov/">USA.gov</a>
+</li>
+<li>
+<a target="_self" href="https://www.usembassy.gov/">U.S. Embassies</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="l-footer-text">
+<hr>
+<div class="row">
+<div class="small-12 columns">
+<p>
+<span>The Office of Website Management, Bureau of Public Affairs, manages this site as a portal for information from the U.S. State Department.</span><span>External links to other Internet sites should not be construed as an endorsement of the views or privacy policies contained therein.</span><span>Note: documents in Portable Document Format (PDF) require Adobe Acrobat Reader 5.0 or higher to view, <a target="_blank" href="http://get.adobe.com/reader/">download Adobe Acrobat Reader</a>.</span>
+</p>
+</div>
+</div>
+</div>
+</footer>
+<a class="button b-back-to-top" href="#top" role="button">Top</a>
+</div>
+</div>
+<script type="text/javascript">
+	      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+	      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+	      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+	      })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+	    
+	      ga('create', 'UA-62925817-1', 'auto');
+	      ga('send', 'pageview');
+      </script><script>
+      // Adding this here vs. "scripts.js" since this causes the IMCE buttons to disappear when added to scripts.js.
+      // This is needed to keep the day cells in the DPB calendar the same height when buttons appear inside them.
+      //(function ($, Drupal, window, document, undefined) {
+      $(document).ready(function(){
+        $(document).foundation({
+          equalizer: {
+            // Specify if Equalizer should make elements equal height once they become stacked.
+            equalize_on_stack: true
+          }
+        });
+      });
+      //})(jQuery, Drupal, this, this.document);
+    </script>
+<noscript>Javascript is disabled in your browser. For the best experience on this web site, please enable Javascript.</noscript>
+<!--googleon: all-->
+</div>
+<div id="archive-modal" class="reveal-modal medium" data-reveal>
+<div class="row">
+<div class="medium-6 columns">
+<img src="/images/dos_seal.svg" alt="DOS Seal" />
+</div>
+<div class="medium-6 columns">
+<h1 role="heading" aria-level="1">You are entering the 2009-2017 Archive for the U.S. Department of State.</h1>
+<h2 role="heading" aria-level="2">If you are looking for current information, visit <a href="//www.state.gov">www.state.gov</a>.</h2>
+</div>
+</div>
+<a class="close-reveal-modal">&#215;</a> </div>
+<script>
+$(document).ready(function(){
+if (document.cookie.indexOf("visited") >= 0) { 
+// revisited site within 30 mins. do not show popup 
+} 
+else { 
+document.cookie = "visited=true; path=/; max-age=" + 60 * 30  ; // 60 secs to a minute * 30 mins 
+$("#archive-modal").foundation("reveal", "open"); 
+} 
+});
+</script>
+</body>
+</html>
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:8e04d23c-4941-41a5-8f7a-fa61ca32218e>
+WARC-Warcinfo-ID: <urn:uuid:f04639bb-3f65-49c5-afb3-6577c97465c6>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-14T18:34:35Z
+WARC-Block-Digest: sha1:UWN3VLIIZERTT2HMPI6B36OTF4MLHHGF
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:f04639bb-3f65-49c5-afb3-6577c97465c6>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:760c59d6-65c8-4b3c-8068-60e74a99167e>
+WARC-Warcinfo-ID: <urn:uuid:f04639bb-3f65-49c5-afb3-6577c97465c6>
+WARC-Concurrent-To: <urn:uuid:8e04d23c-4941-41a5-8f7a-fa61ca32218e>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-14T18:34:35Z
+WARC-Block-Digest: sha1:CQHRW5QNENMG3XOQLC6JXPCXP2G5VF63
+Content-Type: text/plain
+Content-Length: 273
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://2009-2017.state.gov/e/eb/ecosum/pittsburgh2009/resources/165079.htm" 
+
+

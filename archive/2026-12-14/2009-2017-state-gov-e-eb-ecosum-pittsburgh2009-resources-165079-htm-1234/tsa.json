@@ -1,0 +1,15 @@
+{
+  "manifest": "SHA256SUMS.txt",
+  "manifest_sha256": "8c7872b3cae14805961abda0762529a0f3e3813078c0d400f27fd6bc5ef60a59",
+  "tokens": [
+    {
+      "tsa": "sectigo",
+      "url": "https://timestamp.sectigo.com",
+      "token": "SHA256SUMS.txt.sectigo.tsr",
+      "cafile": "tsa-certs/usertrust-rsa-root.pem",
+      "untrusted": "",
+      "gen_time_utc": "Dec 14 18:34:39 2026 GMT"
+    }
+  ],
+  "notes": []
+}
