@@ -1,0 +1,1531 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-14T08:48:12Z
+WARC-Record-ID: <urn:uuid:25433638-77fd-471a-bed8-6ad5772fb99c>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:ERALEM7NMOAEUUKNPAFA6CZSTMWKW3B4
+Content-Length: 463
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/leaves.html" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/leaves.html>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-14T08:48:12Z
+WARC-Record-ID: <urn:uuid:05e62c73-8136-4bd6-aa3c-2c0d5def161d>
+WARC-IP-Address: 198.18.128.5
+WARC-Warcinfo-ID: <urn:uuid:25433638-77fd-471a-bed8-6ad5772fb99c>
+WARC-Block-Digest: sha1:BFGC3YSHZAJPGEEUWAQ24TU5FCC5RRV4
+Content-Length: 253
+
+GET /en/services/jobs/workplace/federal-labour-standards/leaves.html HTTP/1.1
+Host: www.canada.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:b38743a2-8de2-4252-bc91-ea5bbc334aa7>
+WARC-Warcinfo-ID: <urn:uuid:25433638-77fd-471a-bed8-6ad5772fb99c>
+WARC-Concurrent-To: <urn:uuid:05e62c73-8136-4bd6-aa3c-2c0d5def161d>
+WARC-Target-URI: <https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/leaves.html>
+WARC-Date: 2026-12-14T08:48:12Z
+WARC-IP-Address: 198.18.128.5
+WARC-Block-Digest: sha1:5V4UTMWXQEF6XUHTMXSWO7WPWYZKHFR3
+WARC-Payload-Digest: sha1:5VC3WRUXCDZZEPRIKVCD5LYZ2KRZDVK7
+Content-Type: application/http;msgtype=response
+Content-Length: 96828
+
+HTTP/1.1 200 OK
+Content-Type: text/html;charset=utf-8
+Server: Apache
+X-Dispatcher: dispatcher2cacentral1-29950164
+X-Vhost: publish
+X-Content-Type-Options: nosniff
+X-Akamai-Transformed: 9 21702 0 pmb=mRUM,1
+Vary: Accept-Encoding
+Date: Mon, 14 Dec 2026 08:48:12 GMT
+Transfer-Encoding:  chunked
+Connection: keep-alive
+Connection: Transfer-Encoding
+Set-Cookie: aka-ca-site-token=6f0f3417f1841f004cad1f6bff020000a3d50600; path=/; secure
+Server-Timing: cdn-cache; desc=HIT
+Server-Timing: edge; dur=50
+Alt-Svc: h3=":443"; ma=93600
+Access-Control-Allow-Origin: *
+X-Frame-Options: DENY
+Strict-Transport-Security: max-age=31536000
+Akamai-GRN: 0.6f0f3417.1797238092.b62f0c77
+Set-Cookie: ak_bmsc=D7A6506ED2F0A67F049324A52696DEFF~000000000000000000000000000000~YAAQbw80F+/HXEuiAQAA3/O8cwJOjhIeZQmAG25IB/2FNZZLoeoBL9Vnl5DOz5PV59m6C64Pyf5svLuPgbyRP+T+FNQC5H9/lh5wdr6V4xIcSOW7W3mK7SHIX0SWtS3ptOXhHSzYIoMH327+W6S9Y+YZRKqqfIGtVSNOxixZVTwmZcayX8XeFcSTRz9FX6Y4XrxsixCi4IxW5pNlm/YqKPv65haJsHG7MQ8dz6xcZcVE2J+ON+OebcpZOzwKLla5sXlIyv8bq3k3lX5It0DFdoQuZNyDfawiWKeXHJ2NgJBuN3XDPAxDOCpwe1npZJi/+wZhxap/HD3Z0BEp2ro/gtnDVkaUbsemJCRyBJSAK4gorOEYK7F0Xdg=; Domain=.canada.ca; Path=/; Expires=Mon, 14 Dec 2026 10:48:12 GMT; Max-Age=7200; HttpOnly
+Server-Timing: ak_p; desc="1797238092608_389287791_3056536695_6561_10599_3_61_-";dur=1
+
+0000C000
+<!doctype html>
+
+
+<html class="no-js" dir="ltr" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+
+<head prefix="og: http://ogp.me/ns#">
+    
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta charset="utf-8"/>
+<title>Types of leaves you can receive as an employee working in federally regulated industries and workplaces - Canada.ca</title>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+
+
+	<meta name="content-page-ref" content="qDXvbDLVz6dqE3VkUsNuO65xr39Mpi4VBMD7LpfhOpTntVLsZnIJF_zpbdsK-26pwQy6aSoxjur56NRCfVEQ3BE6kTLlX8vDoBK04jzCC6SN1Xxme4Z9Ujmqaq2bx_IgTVZHOSG-4cf70PWyJZufKg">
+<link rel="schema.dcterms" href="http://purl.org/dc/terms/"/>
+	<link rel="canonical" href="https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/leaves.html"/>
+    <link rel="alternate" hreflang="en" href="https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/leaves.html"/>
+	
+        <link rel="alternate" hreflang="fr" href="https://www.canada.ca/fr/services/emplois/milieu-travail/normes-travail-federales/conges.html"/>
+	
+	
+		<meta name="description" content="The Canada Labour Code provides federally regulated employees with a number of leaves as listed below. The Code establishes minimum requirements. If a collective agreement or arrangement exists providing better protections, the most favorable provisions applied."/>
+	
+	
+		<meta name="keywords" content="Leaves, paid, unpaid, leaves, medical, maternity, parental, compassionate care, critical illness, bereavement, death, Labour standards, Canada"/>
+	
+	
+		<meta name="author" content="Employment and Social Development Canada"/>
+	
+	
+		<meta name="dcterms.title" content="Types of leaves you can receive as an employee working in federally regulated industries and workplaces"/>
+	
+	
+		<meta name="dcterms.description" content="The Canada Labour Code provides federally regulated employees with a number of leaves as listed below. The Code establishes minimum requirements. If a collective agreement or arrangement exists providing better protections, the most favorable provisions applied."/>
+	
+	
+		<meta name="dcterms.creator" content="Employment and Social Development Canada"/>
+	
+	
+	
+		<meta name="dcterms.language" title="ISO639-2/T" content="eng"/>
+	
+	
+		<meta name="dcterms.subject" title="gccore" content="Processes;Standards,Labour standards,"/>
+	
+	
+		<meta name="dcterms.issued" title="W3CDTF" content="2020-10-02"/>
+	
+	
+		<meta name="dcterms.modified" title="W3CDTF" content="2026-12-10"/>
+	
+	
+	
+		<meta name="dcterms.spatial" content="Canada"/>
+	
+	
+		<meta name="dcterms.type" content="regulations"/>
+	
+	
+	
+	
+	
+		<meta name="dcterms.identifier" content="Employment_and_Social_Development_Canada"/>
+	
+	
+	
+    
+        <meta property="https://vocab.canada.ca/web/mws#program" content="esdc/labour/labour-standards"/>
+        
+
+
+
+	<meta prefix="fb: https://www.facebook.com/2008/fbml" property="fb:pages" content="378967748836213, 160339344047502, 184605778338568, 237796269600506, 10860597051, 14498271095, 209857686718, 160504807323251, 111156792247197, 113429762015861, 502566449790031, 312292485564363, 1471831713076413, 22724568071, 17294463927, 1442463402719857, 247990812241506, 730097607131117, 1142481292546228, 1765602380419601, 131514060764735, 307780276294187, 427238637642566, 525934210910141, 1016214671785090, 192657607776229, 586856208161152, 1146080748799944, 408143085978521, 490290084411688, 163828286987751, 565688503775086, 460123390028, 318424514044, 632493333805962, 370233926766473, 173004244677, 1562729973959056, 362400293941960, 769857139754987, 167891083224996, 466882737009651, 126404198009505, 135409166525475, 664638680273646, 169011506491295, 217171551640146, 182842831756930, 1464645710444681, 218822426028, 218740415905, 123326971154939, 125058490980757, 1062292210514762, 1768389106741505, 310939332270090, 285960408117397, 985916134909087, 655533774808209, 1522633664630497, 686814348097821, 230798677012118, 320520588000085, 103201203106202, 273375356172196, 61263506236, 353102841161, 1061339807224729, 1090791104267764, 395867780593657, 1597876400459657, 388427768185631, 937815283021844, 207409132619743, 1952090675003143, 206529629372368, 218566908564369, 175257766291975, 118472908172897, 767088219985590, 478573952173735, 465264530180856, 317418191615817, 428040827230778, 222493134493922, 196833853688656, 194633827256676, 252002641498535, 398018420213195, 265626156847421, 202442683196210, 384350631577399, 385499078129720, 178433945604162, 398240836869162, 326182960762584, 354672164565195, 375081249171867, 333050716732105, 118996871563050, 240349086055056, 119579301504003, 185184131584797, 333647780005544, 306255172770146, 369589566399283, 117461228379000, 349774478396157, 201995959908210, 307017162692056, 145928592172074, 122656527842056">
+
+
+	
+
+
+    
+
+
+	<script src="//assets.adobedtm.com/be5dfd287373/abb618326704/launch-3eac5e076135.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" integrity="sha256-mUZM63G8m73Mcidfrv5E+Y61y7a12O5mW4ezU3bxqW4=" crossorigin="anonymous"/>
+<script blocking="render" src="/etc/designs/canada/wet-boew/js/gcdsloader.min.js"></script>
+<link rel="stylesheet" href="/etc/designs/canada/wet-boew/css/theme.min.css"/>
+<link href="/etc/designs/canada/wet-boew/assets/favicon.ico" rel="icon" type="image/x-icon"/>
+<noscript><link rel="stylesheet" href="/etc/designs/canada/wet-boew/css/noscript.min.css"/></noscript>
+
+
+
+
+
+
+
+                                <script>!function(a){var e="https://s.go-mpulse.net/boomerang/",t="addEventListener";if("False"=="True")a.BOOMR_config=a.BOOMR_config||{},a.BOOMR_config.PageParams=a.BOOMR_config.PageParams||{},a.BOOMR_config.PageParams.pci=!0,e="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="KBFUZ-C9D7G-RB8SX-GRGEN-HGMC9",function(){function n(e){a.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!a.BOOMR||!a.BOOMR.version&&!a.BOOMR.snippetExecuted){a.BOOMR=a.BOOMR||{},a.BOOMR.snippetExecuted=!0;var i,_,o,r=document.createElement("iframe");if(a[t])a[t]("load",n,!1);else if(a.attachEvent)a.attachEvent("onload",n);r.src="javascript:void(0)",r.title="",r.role="presentation",(r.frameElement||r).style.cssText="width:0;height:0;border:0;display:none;",o=document.getElementsByTagName("script")[0],o.parentNode.insertBefore(r,o);try{_=r.contentWindow.document}catch(O){i=document.domain,r.src="javascript:var d=document.open();d.domain='"+i+"';void(0);",_=r.contentWindow.document}_.open()._l=function(){var a=this.createElement("script");if(i)this.domain=i;a.id="boomr-if-as",a.src=e+"KBFUZ-C9D7G-RB8SX-GRGEN-HGMC9",BOOMR_lstart=(new Date).getTime(),this.body.appendChild(a)},_.write("<bo"+'dy onload="document._l();">'),_.close()}}(),"".length>0)if(a&&"performance"in a&&a.performance&&"function"==typeof a.performance.setResourceTimingBufferSize)a.performance.setResourceTimingBufferSize();!function(){if(BOOMR=a.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var e=""=="true"?1:0,t="",n="fie3vrirfilzcjqacqeoyaaqr5vr7lkm-f-c774051ef-clienttons-s.akamaihd.net",i="false"=="true"?2:1,_={"ak.v":"41","ak.cp":"368225","ak.ai":parseInt("231651",10),"ak.ol":"0","ak.cr":3,"ak.ipv":6,"ak.proto":"http/1.1","ak.rid":"b62f0c77","ak.r":47935,"ak.a2":e,"ak.m":"dscb","ak.n":"essl","ak.cport":63154,"ak.gh":"23.52.15.111","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1797238092","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==rEm+kT0/OpKtVRDCWDYtiRkh5wFAcLqX1s8UUmKdUPEBCJKJlN1BjtkLo32LHUrRMKrdf+KAHoKtmV4CwjdWI33wuHOoFhdUeTaC1r86zkniwVzRVXmU3491e2wxC3pvkromhxA1wVPymMLczhtKNYSgi6NVFD5VMUdN+RJM3rHW+7Pgd3R/n2b1uzcUC5cn7IrUZalcT2OqQ8KI5jap6z37kP3dvWfx3l21as2ioWkzCWnhD7NYSs7CtiPVuqVI/NE7jmQmadXxyIdYXcjRzv8imEl2kzjPvfqnOaPujEWhyACQZtFCkToUnmis14RbUzvNJSeItmiwQn0xU/LAwUkxAY6r/jLqrggEGTWARY+d1mJ6V/VS9olKHJwc5scPPU+dmNz5BZSqxqkqWXliH6BJZF7LD5Eo/lm1t2Zq0eE=","ak.pv":"851","ak.dpoabenc":"","ak.tf":i};if(""!==t)_["ak.ruds"]=t;var o={i:!1,av:function(e){var t="http.initiator";if(e&&(!e[t]||"spa_hard"===e[t]))_["ak.feo"]=void 0!==a.aFeoApplied?1:0,BOOMR.addVar(_)},rv:function(){var a=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(a)}};BOOMR.plugins.AK={akVars:_,akDNSPreFetchDomain:n,init:function(){if(!o.i){var a=BOOMR.subscribe;a("before_beacon",o.av,null,null),a("onbeacon",o.rv,null,null),o.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+
+<body vocab="http://schema.org/" typeof="WebPage" resource="#wb-webpage" class="">
+
+    
+
+
+
+
+    
+        
+        
+        <div class="newpar new section">
+
+</div>
+
+    
+        
+        
+        <div class="par iparys_inherited">
+
+    
+    
+    
+    
+        
+        
+        <div class="global-header"><nav><ul id="wb-tphp">
+	<li class="wb-slc"><a class="wb-sl" href="#wb-cont">Skip to main content</a></li>
+	<li class="wb-slc"><a class="wb-sl" href="#wb-info">Skip to &#34;About government&#34;</a></li>
+	
+</ul></nav>
+
+<header>
+	<div id="wb-bnr" class="container">
+		<div class="row">
+			
+			<section id="wb-lng" class="col-xs-3 col-sm-12 pull-right text-right">
+    <h2 class="wb-inv">Language selection</h2>
+    <div class="row">
+        <div class="col-md-12">
+            <ul class="list-inline mrgn-bttm-0">
+                <li>
+                    <a lang="fr" href="/fr/services/emplois/milieu-travail/normes-travail-federales/conges.html">
+                        
+                            <span class="hidden-xs" translate="no">Fran&ccedil;ais</span>
+                            <abbr title="Fran&ccedil;ais" class="visible-xs h3 mrgn-tp-sm mrgn-bttm-0 text-uppercase" translate="no">fr</abbr>
+                        
+                        
+                    </a>
+                </li>
+                
+                
+            </ul>
+        </div>
+    </div>
+</section>
+				<div class="brand col-xs-9 col-sm-5 col-md-4" property="publisher" resource="#wb-publisher" typeof="GovernmentOrganization">
+					
+                    
+					
+						
+						<a href="/en.html" property="url">
+							<img src="/etc/designs/canada/wet-boew/assets/sig-blk-en.svg" alt="Government of Canada" property="logo"/>
+							<span class="wb-inv"> /
+								
+								<span lang="fr">Gouvernement du Canada</span>
+							</span>
+						</a>
+					
+					<meta property="name" content="Government of Canada"/>
+					<meta property="areaServed" typeof="Country" content="Canada"/>
+					<link property="logo" href="/etc/designs/canada/wet-boew/assets/wmms-blk.svg"/>
+				</div>
+				<section id="wb-srch" class="col-lg-offset-4 col-md-offset-4 col-sm-offset-2 col-xs-12 col-sm-5 col-md-4">
+					<h2>Search</h2>
+					
+<form action="/en/sr/srb.html" method="get" name="cse-search-box" role="search">
+	<div class="form-group wb-srch-qry">
+		
+		    <label for="wb-srch-q" class="wb-inv">Search Canada.ca</label>
+			<input id="wb-srch-q" list="wb-srch-q-ac" class="wb-srch-q form-control" name="q" type="search" value="" size="34" maxlength="170" placeholder="Search Canada.ca"/>
+		    
+		
+
+		<datalist id="wb-srch-q-ac">
+		</datalist>
+	</div>
+	<div class="form-group submit">
+	<button type="submit" id="wb-srch-sub" class="btn btn-primary btn-small" name="wb-srch-sub"><span class="glyphicon-search glyphicon"></span><span class="wb-inv">Search</span></button>
+	</div>
+</form>
+
+				</section>
+		</div>
+	</div>
+	<hr/>
+	
+	<div class="container"><div class="row">
+		
+        <div class="col-md-8">
+        <nav class="gcweb-menu" typeof="SiteNavigationElement">
+		<h2 class="wb-inv">Menu</h2>
+		<button type="button" aria-haspopup="true" aria-expanded="false"><span class="wb-inv">Main </span>Menu <span class="expicon glyphicon glyphicon-chevron-down"></span></button>
+<ul role="menu" aria-orientation="vertical" data-ajax-replace="/content/dam/canada/sitemenu/sitemenu-v2-en.html">
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/jobs.html">Jobs and the workplace</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/immigration-citizenship.html">Immigration and citizenship</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://travel.gc.ca/">Travel and tourism</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/business.html">Business and industry</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/benefits.html">Benefits</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/health.html">Health</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/taxes.html">Taxes</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/environment.html">Environment and natural resources</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/defence.html">National security and defence</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/culture.html">Culture, history and sport</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/policing.html">Policing, justice and emergencies</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/transport.html">Transport and infrastructure</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.international.gc.ca/world-monde/index.aspx?lang=eng">Canada and the world</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/finance.html">Money and finances</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/science.html">Science and innovation</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/life-events.html">Manage life events</a></li>
+</ul>
+
+		
+        </nav>   
+        </div>
+		
+		
+		
+    </div></div>
+	
+		<nav id="wb-bc" property="breadcrumb"><h2 class="wb-inv">You are here:</h2><div class="container"><ol class="breadcrumb">
+<li><a href='/en.html'>Canada.ca</a></li>
+<li><a href='/en/services/jobs.html'>Jobs</a></li>
+<li><a href='/en/services/jobs/workplace.html'>Workplace standards</a></li>
+<li><a href='/en/services/jobs/workplace/federal-labour-standards.html'>Federal labour standards</a></li>
+</ol></div></nav>
+
+
+	
+
+  
+</header>
+</div>
+
+    
+
+</div>
+
+    
+
+
+
+
+	
+
+
+
+    
+    
+
+    
+    
+        <main property="mainContentOfPage" resource="#wb-main" typeof="WebPageElement" class="container">
+            
+            <div class="mwstitle section">
+
+    <h1 property="name" id="wb-cont" dir="ltr">Types of leaves you can receive as an employee working in federally regulated industries and workplaces</h1>
+	</div>
+<div class="mwsgeneric-base-html parbase section">
+
+
+
+    <h2>On this page</h2>
+<ul>
+  <li><a href="#h2.1">Maternity-related reassignment and leave (paid and unpaid)</a></li>
+  <li><a href="#h2.2">Maternity leave and parental leave (unpaid)</a></li>
+  <li><a href="#h2.21">Leave for placement of a child (unpaid)</a></li>
+  <li><a href="#h2.3">Compassionate care leave (unpaid)</a></li>
+  <li><a href="#h2.4">Leave related to critical illness (unpaid)</a></li>
+  <li><a href="#h2.5">Leave related to death or disappearance of a child (unpaid)</a></li>
+  <li><a href="#h2.20">Leave related to pregnancy loss (paid and unpaid)</a></li>
+  <li><a href="#h2.6">Personal leave (paid and unpaid)</a></li>
+  <li><a href="#h2.7">Leave for victims of family violence (paid and unpaid)</a></li>
+  <li><a href="#h2.8">Leave for traditional Aboriginal practices (unpaid)</a></li>
+  <li><a href="#h2.9">Leave for court or jury duty (unpaid)</a></li>
+  <li><a href="#h2.10">Bereavement leave (paid and unpaid)</a></li>
+  <li><a href="#h2.11">Medical leave (paid and unpaid) and leave for work-related illness and injury (unpaid)</a></li>
+  <li><a href="#h2.13">Leave of absence for members of the reserve force (unpaid)</a></li>
+</ul>
+<p>The <em><a rel="external" href="http://laws-lois.justice.gc.ca/eng/acts/L-2/index.html">Canada Labour Code</a></em> (Code) provides employees in <a href="/en/services/jobs/workplace/federally-regulated-industries.html">federally regulated workplaces</a> with the following unpaid and paid leaves:</p>
+<p>Unpaid leaves:</p>
+<ul>
+  <li>Maternity-related reassignment and leave</li>
+  <li>Maternity leave and parental leave</li>
+  <li>Leave for placement of a child</li>
+  <li>Compassionate care leave</li>
+  <li>Leave related to critical illness </li>
+  <li>Leave related to death or disappearance of a child</li>
+  <li>Leave related to pregnancy loss</li>
+  <li>Personal leave</li>
+  <li>Leave for victims of family violence</li>
+  <li>Leave for traditional Aboriginal practices </li>
+  <li>Leave for court or jury duty</li>
+  <li>Bereavement leave</li>
+  <li>Medical leave</li>
+  <li>Leave of absence for members of the reserve force</li>
+</ul>
+<p>Paid leaves: </p>
+<ul>
+  <li>Maternity-related reassignment and leave (paid leave while your employer is examining the request)</li>
+  <li>Leave related to pregnancy loss (the first 3 days of leave are paid when you have 3 consecutive months of continuous employment with the same employer)</li>
+  <li>Personal leave (the first 3 days of leave are paid when you have 3 consecutive months of continuous employment with the same employer)</li>
+  <li>Leave for victims of family violence (the first 5 days of leave are paid when you have 3 consecutive months of continuous employment with the same employer)</li>
+  <li>Bereavement leave (the first 3 days of leave are paid when you have 3 consecutive months of continuous employment with the same employer)</li>
+  <li>Medical leave with pay (up to 10 days of medical leave with pay per year)</li>
+</ul>
+<p>The Code establishes minimum requirements. If a collective agreement or arrangement exists providing better protections, the most favorable provisions apply.</p>
+<p>If you:</p>
+<ul>
+  <li>you have applied to take a leave</li>
+  <li>you are on a leave, or </li>
+  <li>you have taken a leave, no employer shall penalize or take any of the following actions against you:
+    <ul>
+      <li>dismiss</li>
+      <li>suspend</li>
+      <li>lay off</li>
+      <li>demote, or</li>
+      <li>discipline</li>
+    </ul>
+  </li>
+</ul>
+<p>Pension, health and disability benefits continue during most leave periods, provided you pay any contributions you would normally pay. Your employer must also pay at least the same share of contributions as if you were not on leave. However, this does not apply if you do not pay your contributions. Non-payment of contributions for the leave period has no impact on your employment status, which is considered unchanged for purposes of calculating future benefits when returning to work.</p>
+<div class="alert alert-info">
+  <h3>Note:</h3>
+  <p>Pension, health and disability benefits do not apply to all leaves. See specific leave sections for more information.</p>
+</div>
+<p>On your written request, your employers must inform you of every employment and training opportunity or promotion that arise while you are away on leave. You also continue to accumulate seniority during your absence. </p>
+<div class="alert alert-info">
+  <h3>Note:</h3>
+  <p>For the purpose of this web page, reference to "employee(s)" also includes persons that are often referred to as "<strong>interns</strong>". It excludes "<strong>student interns</strong>" who are undertaking internships to fulfill the requirements of their educational program. For more information, see <a href="/en/services/jobs/workplace/federal-labour-standards/interns.html">Federal labour standards for interns and student interns</a>.</p>
+</div>
+<section>
+  <h2 id="h2.1">Maternity-related reassignment and leave (paid and unpaid)</h2>
+  <p>The Code provides for maternity-related reassignment and leave.</p>
+  <p>If you are an employee who is pregnant or nursing, you can ask your employer to:</p>
+  <ul>
+    <li>modify your job, or </li>
+    <li>reassign you to another job if continuing to do your present work poses a risk to the following:
+      <ul>
+        <li>your health</li>
+        <li>the health of your unborn child, or</li>
+        <li>the health of your child</li>
+      </ul>
+    </li>
+  </ul>
+  <p>This request must include a certificate from a healthcare practitioner. The certificate must indicate:</p>
+  <ul>
+    <li>how long the risk will likely last, and</li>
+    <li>what activities/conditions you should avoid</li>
+  </ul>
+  <p>Your employer must consult with you when examining your request. Where reasonably practicable, your employer must modify your job functions or reassign you to another position. While your job functions are modified or during a reassignment to another position, you will continue to hold the job that you had when you made the request. Your employer must provide you with the same wages and benefits attached to that job.</p>
+  <details>
+    <summary>
+      <h3>Maternity-related reassignment and leave (paid)</h3>
+    </summary>
+    <p>You are entitled to leave with pay at your regular rate of wages while your employer is examining your request for:</p>
+    <ul>
+      <li>reassignment, or </li>
+      <li>job modification </li>
+    </ul>
+    <p>This leave will end once the employer either: </p>
+    <ul>
+      <li>modifies your job function</li>
+      <li>reassigns you to another job, or</li>
+      <li>informs you that it is not reasonably practicable to modify your functions or reassign you</li>
+    </ul>
+    <p>For the purposes of calculating and determining your regular hourly rate of wages if you are paid on any basis of time other than hourly, your employer shall divide the wages paid for work performed by the number of hours required to perform the work.</p>
+    <p>Your regular hourly rate of wages may be the rate agreed on under a collective agreement.</p>
+    <p>The wages paid for work performed do not include:</p>
+    <ul>
+      <li>vacation pay</li>
+      <li>general holiday pay</li>
+      <li>other holiday pay </li>
+      <li>bereavement leave pay, and </li>
+      <li>wages paid for any hours of overtime</li>
+    </ul>
+    <p>The number of hours required to perform the work does not include hours for which an overtime rate of wages has been paid.</p>
+  </details>
+  <details>
+    <summary>
+      <h3>Maternity-related reassignment and leave (unpaid)</h3>
+    </summary>
+    <p>Where a reassignment or a job modification is not reasonably practicable, you may take an unpaid leave of absence for the duration of the risks as indicated in the medical certificate. </p>
+    <p>As an employee who is pregnant or nursing, you are entitled to an unpaid maternity-related leave of absence during the period from the beginning of the pregnancy to the end of the 24th week following the birth. To take this leave, you must provide your employer with a certificate from a health care practitioner. This certificate must indicate that you are unable to work by reason of the pregnancy or nursing, and the duration of the inability. </p>
+    <p>Part II of the Code (Occupational Health and Safety) allows you, a pregnant or nursing employee, to stop performing your job if you feel there is a risk to your health or that of your fetus or child until you can obtain a medical certificate. For further details, please consult <a href="/en/employment-social-development/services/health-safety/reports/pregnant.html">Pregnant and Nursing Employees (Publication 5- Health and Safety)</a>.</p>
+  </details>
+</section>
+<section>
+  <h2 id="h2.2">Maternity leave and parental leave (unpaid)</h2>
+  <section>
+    <h3>Maternity leave (unpaid)</h3>
+    <p>As a pregnant employee, you are entitled to up to 17 weeks of maternity leave. You can take this leave any time during the period that:</p>
+    <ul>
+      <li>begins 13 weeks before the expected date of birth, and</li>
+      <li>ends 17 weeks after the actual birth date</li>
+    </ul>
+    <p>You must provide your employer with a certificate from a health care practitioner confirming that you are pregnant. You must also give your employer written notice at least 4 weeks before starting your leave. This notice must advise your employer of the length of the leave.</p>
+    <p>If your child was not born during the 17 weeks of your maternity leave, the maternity leave is extended until the date of the birth.</p>
+    <p>As a pregnant employee, you are not obligated to take maternity leave unless your employer can show that you are unable to perform an essential function of your job. The Code does not provide for paid maternity leave. For technical guidance, please consult <a href="/en/employment-social-development/programs/laws-regulations/labour/interpretations-policies/maternity-leave.html">Maternity leave (IPG-017)</a>.</p>
+  </section>
+  <section>
+    <h3 id="parental">Parental leave (unpaid)</h3>
+    <p>As a natural or adoptive parent, you are also eligible for up to 63 weeks of parental leave. Parents, who both work for federally regulated employers, may share parental leave in order to access an additional 8 weeks of leave. Parents who share the parental leave have access to 71 weeks of parental leave. You can take this leave any time during the following:</p>
+    <ul>
+      <li>the 78-week period starting the day your child is born, or</li>
+      <li>the day your child comes into your care</li>
+    </ul>
+    <p>You must also give your employer written notice at least 4 weeks before starting your leave. This notice must advise your employer of the length of the leave.</p>
+    <p>The Code does not provide for paid parental leave.</p>
+    <p>You may be entitled to a greater amount of parental leave due to employer policy or under your collective agreements or employment contracts.</p>
+    <details>
+      <summary>
+        <h3>Combining maternity leave and parental leave</h3>
+      </summary>
+      <p>If you are an employee who has given birth, you can take both maternity and parental leave. If you choose to take parental leave, you must do so in one continuous period without interrupting the leave with periods of work. However, you may interrupt your parental leave in order to take:</p>
+      <ul>
+        <li>compassionate care leave</li>
+        <li>leave for court or jury duty </li>
+        <li>leave related to critical illness</li>
+        <li>leave related to death or disappearance of a child</li>
+        <li>medical leave </li>
+        <li>work-related illness and injury leave, or</li>
+        <li>leave of absence for members of the reserve force (except for the purposes of Canadian Armed Forces military skills training)</li>
+      </ul>
+      <p>Parental leave is to resume immediately after the other leave ends. It cannot extend beyond 104 weeks after the day on which the child is born or comes into your care. If you intend to interrupt the parental leave, you must give your employer a written notice of the interruption before or as soon as possible after it begins. You must also give the employer a written notice of the day on which you intend to resume the parental leave.</p>
+      <p>The combined maternity and parental leaves for 1 parent cannot exceed 78 weeks.</p>
+      <p>Parents who share the parental leave have access to a combined 86 weeks of maternity and parental leave. You can only share parental leave.</p>
+      <table class="table table-bordered table-responsive">
+        <caption>
+        Comparison between maternity and parental leave available under Part III of the <em>Canada Labour Code</em> (Code) and maternity and parental benefits under the <em>Employment Insurance Act</em> (EI)
+        </caption>
+        <thead>
+          <tr>
+            <th class="active text-center" id="tbl5">Scenario</th>
+            <th class="active text-center" id="tbl6">Part III Code leave </th>
+            <th class="active text-center" id="tbl7">EI benefits </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td headers="tbl5"><strong>Only maternity leave taken.</strong></td>
+            <td headers="tbl6">17 weeks of maternity leave*.</td>
+            <td headers="tbl7">A 1-week non-payable waiting period plus 15 weeks of maternity benefits for 16 weeks in total time. </td>
+          </tr>
+          <tr>
+            <td headers="tbl5"><strong>Only parental leave taken.</strong> <br>
+              (for example, in cases of adoption or where mother does not take maternity leave) </td>
+            <td headers="tbl6">63 weeks maximum if 1 employee takes parental leave and 71 weeks maximum if 2 employees share the parental leave*.</td>
+            <td headers="tbl7">A 1-week non-payable waiting period** plus either up to 35 or 61 weeks of parental benefits for 1 employee. Employees sharing parental benefits may access 40 or 69 weeks of shared parental benefits. </td>
+          </tr>
+          <tr>
+            <td headers="tbl5"><strong>Both maternity and parental leave taken</strong></td>
+            <td headers="tbl6">Up to 17 weeks of maternity leave and up to 63 weeks of parental leave for the eligible parent who chooses to take the combined maternity and parental leave, for a maximum of 78 weeks. If the parental leave is shared by both parents, the leave increases to 86 weeks**.</td>
+            <td headers="tbl7">A 1-week non-payable waiting period* plus 15 weeks of maternity benefits plus either a potential 35 or 61 weeks of parental benefits for 1 employee. Employees sharing parental benefits may access 40 or 69 weeks of shared parental benefits. </td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="small">* You do not have to collect EI maternity and/or parental benefits to be eligible to take maternity and/or parental leave provided under Part III of the Code. </p>
+      <p class="small">** If both parents share the parental benefits, only 1, 1-week waiting period applies. </p>
+    </details>
+    <details>
+      <summary>
+        <h3>You can interrupt maternity or parental leave if your child is hospitalized</h3>
+      </summary>
+      <p>If your child is hospitalized shortly after birth or adoption, you can interrupt maternity or parental leave and temporarily return to work with consent from your employer. </p>
+      <p>When interrupting maternity or parental leave to return to work, as a result of the hospitalization of your child, you must give your employer written notice, as soon as possible. Your employer must advise you in writing, within a week of receiving the notice, of their decision to accept or refuse your request to return to work. </p>
+      <p>If your employer accepts the request to interrupt the leave, they may ask you to provide a medical certificate within 15 days of your return to work. This certificate must confirm that your child is hospitalized. If you have temporarily returned to work, you must also provide your employer with a written notice, as soon as possible, of the date on which the leave will resume. </p>
+      <p>If your employer refuses your request to return to work or does not advise you within a week, you may extend your leave by the number of weeks during which your child is hospitalized.</p>
+      <p>Regardless of how long your child is hospitalized:</p>
+      <ul>
+        <li>maternity leave must end no more than 52 weeks after the date of birth, and</li>
+        <li>parental leave must end no later than 104 weeks after the day on which your child is born or comes into your actual care </li>
+      </ul>
+    </details>
+    <details>
+      <summary>
+        <h3>When you return to work, your employer must reinstate you</h3>
+      </summary>
+      <p>Upon returning from maternity or parental leave, your employer must reinstate you in your former position or give you a comparable position. This position should be in the same location and with the same wages and benefits. </p>
+      <p>However, if you interrupt your parental leave to take another leave, you are subject to the reinstatement conditions that apply to the leaves stated in the section above. For example, if you resume parental leave after taking medical leave and are no longer able to perform the work performed prior to taking the leave, the employer may reinstate you to a different position with different terms and conditions of employment.</p>
+      <p>If, during a leave period, your employer reduces the wages and benefits of a group of employees as part of a reorganization plan, you will receive the same wages and benefits as if you had been at work during the reorganization if you are reinstated in that group. Likewise, if an employer increases the wages and benefits for your group during the leave, you would be entitled to the increases upon your return to work. </p>
+    </details>
+  </section>
+</section>
+<section>
+  <h2 id="h2.21">Leave for placement of a child (unpaid) </h2>
+  <p>Placement means:</p>
+  <ul>
+    <li>the placement of a child into the actual care of an employee for the purposes of adoption under the laws governing adoption in the province in which the employee resides;</li>
+    <li>the arrival of a new-born child of an employee into the employee’s actual care, in the case where the person who gave birth to the child is not, or is not intended to be, a parent of the child; or</li>
+    <li>any other case prescribed by regulation. </li>
+  </ul>
+  <p>As an employee, you can take up to 16 weeks for carrying out responsibilities related to a placement of a child. </p>
+  <p>The leave can start: </p>
+  <ul>
+    <li>Up to 6 weeks before the expected placement date, or </li>
+    <li>If the child is placed earlier than expected, during the week of the actual placement. </li>
+  </ul>
+  <p>The leave ends: </p>
+  <ul>
+    <li>No later than 17 weeks after the week of the actual placement. </li>
+  </ul>
+  <p>If the placement is delayed: </p>
+  <ul>
+    <li>The leave period cannot extend beyond 52 weeks after the expected placement date (unless a hospital-related extension applies). </li>
+  </ul>
+  <p>If the child is hospitalized after placement: </p>
+  <ul>
+    <li>The leave period can be extended by the number of weeks the child is hospitalized. </li>
+  </ul>
+  <p>However, even with a hospitalization extension: </p>
+  <ul>
+    <li>The leave period cannot end more than 52 weeks after the actual placement date. </li>
+  </ul>
+  <p>If more than one employee is taking leave for the same placement: </p>
+  <ul>
+    <li>The combined total leave available to all employees is 16 weeks. </li>
+  </ul>
+  <p>If the employee learns that the placement will not occur: </p>
+  <ul>
+    <li>The leave can continue until the end of the week following the week in which they were informed. </li>
+  </ul>
+</section>
+<section>
+  <h2 id="h2.3">Compassionate care leave (unpaid)</h2>
+  <p>As an employee, you can take up to 28 weeks of compassionate care leave within a 52-week period to look after a <a href="https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-332/page-1.html#h-982608" rel="external">family member</a> who has a serious medical condition with a significant risk of death. </p>
+  <p>The leave begins during one of the following weeks, whichever occurs first: </p>
+  <ul>
+    <li>the week the health care practitioner signs the certificate</li>
+    <li>the week the health care practitioner examines the gravely ill family member, or</li>
+    <li>the week the family member becomes gravely ill, if the health care practitioner can determine that date (for example, the date of the test results) </li>
+  </ul>
+  <p>The leave ends when:</p>
+  <ul>
+    <li>the 28 weeks of compassionate care are complete</li>
+    <li>the gravely ill family member dies or no longer requires care or support, or </li>
+    <li>the 52-week period expires</li>
+  </ul>
+  <p>Two or more employees can share compassionate care leave when looking after the same family member. However, the total amount of leave taken by all cannot be more than 28 weeks within the 52-week period.</p>
+  <p>You can consecutively take the leave related to critical illness to care for the same person if you are eligible. However, you cannot take compassionate care leave if 1 or more employees are taking the leave related to critical illness in respect of the same person.</p>
+  <p>The Code does not provide for paid compassionate care leave.</p>
+  <p>For guidance on the application of the compassionate care leave, please consult <a href="/en/employment-social-development/programs/laws-regulations/labour/interpretations-policies/compassionate-care.html">Compassionate Care leave – 808-1-IPG-063</a>.</p>
+  <details>
+    <summary>
+      <h3>Written notice and documentation required</h3>
+    </summary>
+    <p>You must also give your employer written notice, as soon as possible, advising of the reason(s) for the leave and the intended length of the leave. If the leave taken is more than 4 weeks and you want to change the length of the leave, you must provide the employer with 4 weeks’ notice, unless there is a valid reason why this is not possible. </p>
+    <p>If requested by your employer in writing, you must provide a certificate from a health care practitioner within 15 days of your return to work. This certificate must state that your family member has a serious medical condition and as a result, there was significant risk of death within 26 weeks.</p>
+  </details>
+  <details>
+    <summary>
+      <h3>You can interrupt this leave for other leaves</h3>
+    </summary>
+    <p>It is possible for you to interrupt your compassionate care leave in order to take:</p>
+    <ul>
+      <li>medical leave, or</li>
+      <li>work-related illness and injury leave</li>
+    </ul>
+    <p>Compassionate care leave is to resume immediately after the other leave ends. However, it cannot extend beyond 52 weeks after the day on which the leave started.</p>
+    <p>You must give your employer a written notice of the interruption before or as soon as you are able after it begins. You must provide your employer with a written notice of the day on which you intend to resume the compassionate care leave before or as soon as you are able after that day.</p>
+  </details>
+  <details>
+    <summary>
+      <h3>Renewing or separating compassionate care leave</h3>
+    </summary>
+    <p>It is possible for you to renew compassionate care leave. However, the initial 52 weeks must expire before you can take another 28 weeks of leave. If you do not take all of the 28 weeks of leave within the 52-week period, you will lose the remaining weeks.</p>
+    <p>You can take separate, non-consecutive shorter periods of leaves (not to exceed the 28-week maximum) within the 52-week period if your family member has several episodes of a serious medical condition. To do this, you must provide your employer with a medical certificate issued from a health care practitioner for each period of leave. You can take a leave of absence for compassionate care in 1 or more periods of a minimum of 1 week in duration.</p>
+  </details>
+  <details>
+    <summary>
+      <h3>When you return to work, your employer must reinstate you</h3>
+    </summary>
+    <p>Upon your return to work, your employer must reinstate you in your former position or give you a comparable position in the same location and with the same wages and benefits. </p>
+    <p>If, during a leave period, your employer reduces the wages and benefits of a group of employees as part of a reorganization plan and if you are reinstated in that group, you will receive the same wages and benefits that you would have received if you were working during the reorganization. If your employer increases the wages and benefits for your group during leave, you would be entitled to the increases upon your return to work. </p>
+  </details>
+</section>
+<section>
+  <h2 id="h2.4">Leave related to critical illness (unpaid)</h2>
+  <p>If you are an employee who is a <a href="https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-332/page-1.html#h-982608" rel="external">family member</a> of a critically ill child or adult, you are eligible to take:</p>
+  <ul>
+    <li>up to 37 weeks of leave in a 52-week period to provide care or support to the child under 18 years of age, and </li>
+    <li>up to 17 weeks of leave in a 52-week period to provide care or support to the adult</li>
+  </ul>
+  <p>The leave can start on the first day of the week the certificate is issued or the day from which the health care practitioner certifies that the child or adult is critically ill. If the child or adult dies while you are on leave, the leave ends on the last day of that week.</p>
+  <p>If 2 or more children are critically ill, you are eligible for separate leaves of 37 weeks with respect to each affected child.</p>
+  <p>The Code does not provide for paid leave related to critical illness.</p>
+  <details>
+    <summary>
+      <h3>Written notice and documentation required</h3>
+    </summary>
+    <p>To take this leave, you must provide your employer with a written notice, as soon as possible. This notice must advise your employer of the reason(s) for the leave and the intended length of the leave. If you take more than 4 weeks of leave and you want to change the length of the leave, you must provide your employer with 4 weeks’ notice, unless there is a valid reason not to do so. </p>
+    <p>You must also provide your employer with a certificate from a health care practitioner. The certificate must state that the child or adult is critically ill or injured and requires the care or support of 1 or more of their family members. </p>
+  </details>
+  <details>
+    <summary>
+      <h3>Combining or changing length of leave</h3>
+    </summary>
+    <p>Two or more family members can take leave at the same time, or one after the other. However, the combined length of the leave cannot exceed 37 weeks within a 52-week period for a child and 17 weeks within a 52-week period for an adult.</p>
+    <p>You can take separate, non-consecutive shorter periods of leave (not to exceed the 37-week maximum for a child and the 17-week maximum for an adult) within the 52-week period if the child has several episodes of critical illness. To do this, you must provide your employer with a certificate issued from a health care practitioner for each period of leave. You can take a leave of absence for critical illness in 1 or more periods of a minimum of 1-week duration. </p>
+    <p>You may not take leave due to critical illness for a child or an adult while 1 or more employees are taking compassionate care leave for the same person and vice versa. However, you may take this leave consecutively.</p>
+    <p>You can also change the length of leave by notifying your employer in writing as soon as possible. </p>
+  </details>
+  <details>
+    <summary>
+      <h3>You can interrupt this leave for other leaves</h3>
+    </summary>
+    <p>It is possible for you to interrupt your leave related to critical illness in order to take:</p>
+    <ul>
+      <li>medical leave, or</li>
+      <li>work-related illness and injury leave</li>
+    </ul>
+    <p>Leave related to critical illness is to resume immediately after the other leave ends, but cannot extend beyond 52 weeks after the leave commenced.</p>
+    <p>If you intend to interrupt the leave related to critical illness, you must give your employer a written notice of the interruption before or as soon as possible after it begins. You must also give your employer a written notice of the day on which leave related to critical illness will resume, before or as soon as possible after that day. </p>
+  </details>
+  <details>
+    <summary>
+      <h3>When you return to work, your employer must reinstate you</h3>
+    </summary>
+    <p>Upon your return to work, your employer must reinstate you in your former position or give you a comparable position in the same location and with the same wages and benefits. </p>
+    <p>However, if you take a leave of more than 4 weeks but request to end the leave earlier without giving at least 4 weeks’ written notice, your employer may postpone your return to work. Your employer may postpone your return to work up to 4 weeks after the day on which you inform them of the new date. In that case, your employer must inform you of this decision and the period of postponement is considered to be part of the leave.</p>
+    <p>If, during a leave period, your employer reduces the wages and benefits of a group of employees as part of a reorganization plan and if you are reinstated in that group, you will receive the same wages and benefits that you would have received if you were at work during the reorganization. If your employer increases the wages and benefits for your group during their leave, you are entitled to the increases upon your return to work. </p>
+  </details>
+</section>
+<section>
+  <h2 id="h2.5">Leave related to death or disappearance of a child (unpaid)</h2>
+  <p>If you are an employee whose child is under 25 years of age and has disappeared or died as a result of a probable crime under the <a href="https://laws-lois.justice.gc.ca/eng/acts/C-46/index.html"><em>Criminal Code</em></a>, you are eligible to take up to:</p>
+  <ul>
+    <li>156 weeks of leave if the child has died, starting on the day the death occurs, and </li>
+    <li>156 weeks of leave in the case of a missing child, starting on the day the disappearance occurs</li>
+  </ul>
+  <p>To take this leave, you must be a person who, in law:</p>
+  <ul>
+    <li>is a parent of the child</li>
+    <li>has custody of the child or, in Quebec, parental authority over the child</li>
+    <li>is the guardian of the child or, in Quebec, the tutor or curator to the person of the child</li>
+    <li>is a person who has <em>decision-making responsibility</em>, as defined in the <a href="https://laws-lois.justice.gc.ca/eng/acts/d-3.4/page-1.html#h-172988"><em>Divorce Act</em></a>, in respect of the child, or</li>
+    <li>is the person with whom the child is placed for the purposes of adoption under the laws governing adoption in the province in which the person resides</li>
+  </ul>
+  <p>You are not eligible for this leave if you are charged with the crime.</p>
+  <p>The Code does not provide for paid leave related to death or disappearance of a child.</p>
+  <p>You may however, be entitled to financial assistance from the Federal Income Support for Parents of Murdered of Missing Children grant. Get informed about the <a href="/en/employment-social-development/services/parents-young-victims-crime.html">Benefit for Parents of Young Victims of Crime</a>.</p>
+  <section>
+    <h3>Access to the leave – Death of a child</h3>
+    <p>In order for you to qualify for this 156-week leave, it will be necessary to establish that the child has died, and that death was the result of a probable crime. Although this normally requires finding the child’s body, there may be cases where the child’s death and the criminal nature of that death are clear, despite the inability to find or identify the child’s remains.</p>
+  </section>
+  <section>
+    <h3>Period when leave may be taken</h3>
+    <section>
+      <h4>Death of a child</h4>
+      <p>This leave starts on the day the child is found deceased and ends 156 weeks after that day (assuming that the death was the result of a probable crime). If a child is found to have died as a result of a probable crime more than 156 weeks after the child’s disappearance (after the employee’s entitlement to the leave, related to the disappearance, has ended), you are entitled to the 156 weeks leave relating to the death of a child.</p>
+      <p>However, if the child’s body is found after they already establish the death and you have taken a leave related to the death of a child, you are not entitled to a new leave.</p>
+    </section>
+    <section>
+      <h4>Disappearance of child</h4>
+      <p>If a child who disappeared is found, then the leave of absence ends 14 days after the day on which the child is found. However, if the child is found during the 156-week period, the leave must end no later than the end of the 156-week period.</p>
+      <details>
+        <sum
+000035F9
+mary>
+          <h3>Written notice and documentation required</h3>
+        </summary>
+        <p>To obtain this leave, you must advise your employer in writing as soon as possible of the reason(s) for the leave. You must also notify your employer of the planned length of the leave. You must notify your employer in writing of any changes in the length of the leave as soon as possible.</p>
+        <p>If the length of the leave is longer than 4 weeks, you must give your employer at least 4 week’s notice of any change in length of leave, unless there is a valid reason why this is not possible. If the leave is for a disappeared child who is then found dead, you can change the type of leave by notifying your employer in writing as soon as possible. </p>
+        <p>If requested by your employer, you must provide a proof of entitlement to the leave, such as a police report. </p>
+      </details>
+      <details>
+        <summary>
+          <h3>Changing and combining the length of the leave</h3>
+        </summary>
+        <p>You can change the length of your leave by notifying your employer in writing as soon as possible. The leave will end on the day on which the circumstances are such that it is no longer probable that the death or disappearance was the result of a crime.</p>
+        <p>You may take this leave in shorter, non-consecutive periods. However, you cannot extend the period within which you take the leave. For example, you could take 80 weeks of leave where your child was murdered. You may then decide to return to work for 60 weeks, and then resume leave for the remaining 16 weeks to attend a criminal trial related to the child’s murder.</p>
+        <p>Both parents can take leave at the same time, or one after the other. However, if both parents worked for federally regulated employers, the combined length of the leave cannot exceed 156 weeks for a child who has disappeared or died. For example, you could each take 78 weeks of leave at the same time or any other combination (example: parent A, 70 weeks and parent B, 86 weeks) so long as the leave that does not exceed a total of 156 weeks.</p>
+      </details>
+      <details>
+        <summary>
+          <h3>When 2 or more children are missing or murdered</h3>
+        </summary>
+        <p>If you are an employee who has 2 or more children under 25 years of age, who have disappeared or are murdered as a result of the same event, you are eligible for:</p>
+        <ul>
+          <li>only 1 leave of 156 weeks, if they have disappeared, and</li>
+          <li>only 1 leave of 156 weeks, if they are murdered</li>
+        </ul>
+        <p>If you are an employee who has 2 or more children under 25 years of age who have disappeared or are murdered as a result of different events, you are eligible to take up to:</p>
+        <ul>
+          <li>156 weeks of leave for each of the affected child, if they have disappeared, and</li>
+          <li>156 weeks of leave for each of the affected child, if they are murdered</li>
+        </ul>
+      </details>
+      <details>
+        <summary>
+          <h3>You can interrupt this leave for other leaves</h3>
+        </summary>
+        <p>It is possible for you to interrupt your leave related to death or disappearance in order to:</p>
+        <ul>
+          <li>take medical leave, or</li>
+          <li>work-related illness and injury leave</li>
+        </ul>
+        <p>Leave related to death or disappearance is to resume immediately after the other leave ends. However, it cannot extend beyond 156 weeks after the day on which the death or disappearance occurs.</p>
+        <p>If you intend to interrupt leave related to death or disappearance, you must give your employer a written notice of the interruption before or as soon as possible after it begins. You must also give your employer a written notice of the day on which leave related to death or disappearance will resume, before or as soon as possible after that day. </p>
+      </details>
+      <details>
+        <summary>
+          <h3>When you return to work, your employer must reinstate you</h3>
+        </summary>
+        <p>Upon your return to work, your employer must reinstate you in your former position or give you a comparable position in the same location and with the same wages and benefits. </p>
+        <p>If you take a leave of more than 4 weeks but request to end the leave earlier without giving at least 4 weeks’ written notice, you employer may postpone your return to work. Your employer can postpone your return to work for a period of up to 4 weeks after the day on which you inform them of the new date. In that case, your employer must inform you of this decision and the period of postponement is considered as part of the leave. </p>
+        <p>If, during a leave period, your employer reduces the wages and benefits of a group of employees as part of a reorganization plan and if you are reinstated in that group, you will receive no more than the wages and benefits that you would have received if you were working during the reorganization. If your employer increases the wages and benefits for your group during the leave, you are entitled to the increases upon your return to work. </p>
+      </details>
+    </section>
+  </section>
+</section>
+<h2 id="h2.20">Leave related to pregnancy loss (paid and unpaid)</h2>
+<p>As an employee, you are entitled to a leave of absence of up to:</p>
+<ul>
+  <li>8 weeks, if the pregnancy results in a <a href="#stillbirth">stillbirth</a>, or</li>
+  <li>3 days, in any other case of pregnancy loss</li>
+</ul>
+<h3>Eligible employees</h3>
+<p>You can take a leave of absence in the following situations:</p>
+<ul>
+  <li>if your pregnancy does not result in a live birth</li>
+  <li>if your spouse or <a href="#clp">common-law partner's</a> pregnancy does not result in a live birth, or</li>
+  <li>if you intended to be the legal parent of the child that would have been born had another person's pregnancy resulted in a live birth</li>
+</ul>
+<h3>Paid leave for pregnancy loss</h3>
+<p>If you have completed 3 consecutive months of continuous employment with the employer, you will receive pay for the first 3 days of leave.</p>
+<p>If your salary varies from one day to another or you receive pay on a basis other than an hourly rate, you must receive the average of your daily earnings, exclusive of overtime hours, for the 20 days you have worked immediately before the first day of leave.</p>
+<details>
+  <summary>
+    <h3>Definitions</h3>
+  </summary>
+  <ul class="list-unstyled">
+    <li>
+      <details>
+        <summary>
+          <h4 id="clp">Common-law partner</h4>
+        </summary>
+        <p>In relation to an individual, means a person who is cohabiting with the individual in a conjugal relationship, having so cohabited for a period of at least one year.</p>
+      </details>
+      <details>
+        <summary>
+          <h4 id="stillbirth">Stillbirth</h4>
+        </summary>
+        <p>Means the complete expulsion or extraction of a foetus from a person on or after the 20th week of pregnancy or after the foetus has attained at least 500 g, without any breathing, beating of the heart, pulsation of the umbilical cord or movement of voluntary muscle from the foetus after the expulsion or extraction.</p>
+      </details>
+    </li>
+  </ul>
+</details>
+<details>
+  <summary>
+    <h3>Pregnancy with multiples</h3>
+  </summary>
+  <p>If you are pregnant with more than 1 foetus, you can take a leave of absence only once for that pregnancy, even if you experience another loss at a different stage of the pregnancy. </p>
+</details>
+<details>
+  <summary>
+    <h3>Period when leave may be taken</h3>
+  </summary>
+  <p>The period during which you may take a leave of absence begins on the day on which the pregnancy does not result in a live birth and ends 26 weeks after that day.</p>
+</details>
+<details>
+  <summary>
+    <h3>Division of leave&nbsp;</h3>
+  </summary>
+  <p>The leave of absence may be taken in 1 or 2 periods. Your employer may require that each period of leave be not less than 1 day's duration.</p>
+</details>
+<details>
+  <summary>
+    <h3>Written notice to employer</h3>
+  </summary>
+  <p>If you intend to take a leave related to pregnancy loss you must provide your employer as soon as possible with a written notice of the reasons and the length of the leave.</p>
+  <p>To access this leave, you are not required to provide any documentation other than the written notice.</p>
+  <p>If you intend to take a leave of absence of more than 4 weeks and you want to change the length of the leave, you must provide your employer with 4 weeks' notice in writing unless there is a valid reason why that cannot be done.</p>
+</details>
+<details>
+  <summary>
+    <h3>Return to work postponed</h3>
+  </summary>
+  <p>If you take a leave of more than 4 weeks but request to end or shorten the leave earlier without giving at least 4 weeks' written notice, your employer may postpone your return to work. Your employer can postpone your return to work for a period of up to 4 weeks after the day on which you inform them of the new date.</p>
+  <p>If your employer informs you that your return to work is postponed, you are not entitled to return to work until the day that is indicated by your employer.</p>
+</details>
+<section>
+  <h2 id="h2.6">Personal leave (paid and unpaid)</h2>
+  <p>As an employee, you are entitled to up to 5 days of personal leave per calendar year to: </p>
+  <ul>
+    <li>take care of health obligations for any <a href="/en/employment-social-development/programs/laws-regulations/labour/interpretations-policies/family-member.html">member of your family</a> or care for them </li>
+    <li>take care of obligations related to the education of any family member under age 18</li>
+    <li>manage any urgent situation that concerns you or a family member</li>
+    <li>attend your citizenship ceremony under the <em>Citizenship Act</em>, or </li>
+    <li>manage any other situation prescribed by regulation </li>
+  </ul>
+  <p>You can take this leave over more than 1 period, however your employer may require that each period be at least 1 day. </p>
+  <p>Your employer may request that you provide supporting documents concerning the reasons for the leave. Your employer may request this up to 15 days after your return to work. You must provide supporting documents if it is possible to obtain and provide them.</p>
+  <details>
+    <summary>
+      <h3>Paid personal leave</h3>
+    </summary>
+    <p>If you have 3 consecutive months of continuous employment with the same employer, the first 3 days of leave are paid. If your salary varies from one day to another or you receive pay on a basis other than an hourly rate, you must receive the average of your daily earnings, exclusive of overtime hours, for the 20 days you have worked immediately before the first day of leave. </p>
+  </details>
+</section>
+<section>
+  <h2 id="h2.7">Leave for victims of family violence (paid and unpaid)</h2>
+  <p> As an employee, you are entitled to up to 10 days of leave per calendar year if you are:</p>
+  <ul>
+    <li>victim of family violence, or</li>
+    <li>the parent of a child who is a victim of family violence</li>
+  </ul>
+  <p>This leave allows you to take up to 10 days of leave to engage in activities, such as:</p>
+  <ul>
+    <li>to seek medical attention for yourself or your child in respect of a physical or psychological injury or disability</li>
+    <li>to obtain services from an organization which provides services to victims of family violence</li>
+    <li>to obtain psychological or other professional counselling</li>
+    <li>to relocate temporarily or permanently</li>
+    <li>to seek legal or law enforcement assistance or to prepare for or participate in any civil or criminal legal proceeding, or</li>
+    <li>to take any measure prescribed by regulation</li>
+  </ul>
+  <p>You can take this leave in more than 1 period, however, your employer may require that each period be at least 1 day.</p>
+  <p>To take this leave, you shall provide your employer with written notice indicating the duration of your leave as soon as possible. If there is a change in the length of the leave, you must provide your employer with written notice. The employer may request, within 15 days of your return to work, that you provide supporting documents concerning the reasons for the leave. You must provide supporting documents if it is possible to obtain and provide them.</p>
+  <p>You are not eligible for this leave if you are accused of an infraction related to the act of family violence. You are also not eligible for this leave if the circumstances allow one to believe it is probable that you committed the act of violence. </p>
+  <details>
+    <summary>
+      <h3>Paid leave for victims of family violence</h3>
+    </summary>
+    <p>If you have 3 consecutive months of continuous employment with the same employer, you will receive pay for the first 5 days of leave.</p>
+    <p>If your salary varies from one day to another or you receive pay on a basis other than an hourly rate, you must receive the average of your daily earnings, exclusive of overtime hours, for the 20 days you have worked immediately before the first day of leave. </p>
+  </details>
+  <details>
+    <summary>
+      <h3>Meaning of “child” and “parent”</h3>
+    </summary>
+    <p>A “child” means a person who is under 18 years of age. A “parent” means, with respect to a child: </p>
+    <ul>
+      <li>a person who, in law, is a parent of the child </li>
+      <li>has custody of the child or, in Quebec, parental authority over the child</li>
+    
+00004000
+  <li>is the guardian of the child or, in Quebec, the tutor or curator to the person of the child</li>
+      <li>is a person who has <em>decision-making responsibility</em>, as defined in the <a href="https://laws-lois.justice.gc.ca/eng/acts/d-3.4/page-1.html#h-172988"><em>Divorce Act</em></a>, in respect of the child, or</li>
+      <li>is the person with whom the child is placed for the purposes of adoption under the laws governing adoption in the province in which the person resides</li>
+    </ul>
+  </details>
+</section>
+<section>
+  <h2 id="h2.8">Leave for traditional Aboriginal practices (unpaid)</h2>
+  <p>In this section, Aboriginal means Indian, Inuit or Métis. If you are an Aboriginal employee with at least 3 months of continuous employment, you are entitled to take up to 5 days of leave per calendar year. You may take this leave in order to take part in traditional Aboriginal practices including:</p>
+  <ul>
+    <li>fishing</li>
+    <li>hunting</li>
+    <li>harvesting</li>
+    <li>all practices prescribed by regulation</li>
+  </ul>
+  <p>You can take your leave over more than 1 period, however, your employer may require that each period be a least 1 day. Your employer may request that you provide documentation demonstrating that you are Aboriginal. Your employer may request this up to 15 days after your return to work. You must provide supporting documents if it is possible to obtain and provide them. </p>
+  <p>The Code does not provide for paid leave for traditional Aboriginal practices.</p>
+</section>
+<section>
+  <h2 id="h2.9">Leave for court or jury duty (unpaid)</h2>
+  <p>As an employee, you are entitled to unpaid leave for the time necessary to participate in a judicial proceeding as a:</p>
+  <ul>
+    <li>witness</li>
+    <li>juror, or</li>
+    <li>candidate in a jury selection process</li>
+  </ul>
+  <p>You must provide your employer with a written notice. In addition, your employer may require supporting documents.</p>
+</section>
+<section>
+  <h2 id="h2.10">Bereavement leave (paid and unpaid)</h2>
+  <h3>Leave for the death of a member of your immediate family</h3>
+  <p>As an employee, you are entitled to up to 10 days of bereavement leave in the event of the death of a member of your&nbsp;<a href="https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._986/page-4.html#h-603180">immediate family</a>.</p>
+  <p>If you are on&nbsp;<a href="/en/services/jobs/workplace/federal-labour-standards/leaves.html#h2.3">compassionate care leave</a>&nbsp;or&nbsp;<a href="/en/services/jobs/workplace/federal-labour-standards/leaves.html#h2.4">leave related to critical illness</a>&nbsp;for a&nbsp;<a href="https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-332/page-1.html#h-982608:~:text=of%20the%20Act.-,family%20member,-%2C%20in%20relation%20to">family member</a>, and the family member for which you are caring for dies, you are entitled to take bereavement leave.</p>
+  <p>You can take bereavement leave in 1 or 2 periods starting the day on which the death occurs and ending 6 weeks after the date (the latest of the days) of the:</p>
+  <ul>
+    <li>funeral</li>
+    <li>burial, or</li>
+    <li>memorial service</li>
+  </ul>
+  <h3>Bereavement leave - Death of a child</h3>
+  <p>If your child, or your spouse's or common-law partner's <a href="#child">child</a>, passes away, you are entitled to take up to 8 weeks of bereavement leave.</p>
+  <p>You can take bereavement leave starting the day on which the death occurs and ending 12 weeks after the date (the latest of the days) of the:</p>
+  <ul>
+    <li>funeral</li>
+    <li>burial, or</li>
+    <li>memorial service</li>
+  </ul>
+  <details>
+    <summary>
+      <h3>Definition</h3>
+    </summary>
+    <ul class="list-unstyled">
+      <li>
+        <details>
+          <summary>
+            <h4 id="child">Child means</h4>
+          </summary>
+          <ol>
+            <li>a person who is under 18 years of age, or</li>
+            <li>a person in respect of whom the employee or their spouse or common-law partner is entitled to the Canada caregiver credit under <a rel="external" href="https://laws-lois.justice.gc.ca/eng/acts/I-3.3/page-86.html#h-297759">paragraph 118(1)(d) of the Income Tax Act</a> </li>
+          </ol>
+        </details>
+      </li>
+    </ul>
+  </details>
+  <details>
+    <summary>
+      <h3>Paid bereavement leave</h3>
+    </summary>
+    <p>If you have 3 consecutive months of continuous employment with your employer, you will receive pay for the first 3 days of bereavement leave.</p>
+    <p>If your salary varies from one day to another or you receive pay on a basis other than an hourly rate, you must receive the average of your daily earnings, exclusive of overtime hours, for the 20 days you have worked immediately before the first day of bereavement leave.</p>
+  </details>
+  <details>
+    <summary>
+      <h3>Extension</h3>
+    </summary>
+    <p>You can ask your employer to extend the period during which the leave can be taken. This means that your employer can allow you to take the leave later than originally planned if you make the request.</p>
+  </details>
+  <details>
+    <summary>
+      <h3>Notice to employer</h3>
+    </summary>
+    <p>To take bereavement leave, you must let your employer know in writing as soon as possible, indicating:</p>
+    <ul>
+      <li>the start date</li>
+      <li>the reason(s), and</li>
+      <li>length of the leave</li>
+    </ul>
+    <p>To access this leave, you are not required to provide any documentation other than the written notice with the above noted information. </p>
+  </details>
+  <details>
+    <summary>
+      <h3>Notice – change the length of the leave</h3>
+    </summary>
+    <p>If you want to change how long your leave will be, you need to let your employer know in writing as soon as you can.</p>
+  </details>
+  <details>
+    <summary>
+      <h3>Notice –  leave of more than 4 weeks </h3>
+    </summary>
+    <p>If your leave is longer than 4 weeks and you want to change how long you'll be on leave, you need to let your employer know in writing at least 4 weeks ahead of time, unless you have a good reason not to.</p>
+  </details>
+  <details>
+    <summary>
+      <h3>Return to work postponed</h3>
+    </summary>
+    <p>If you take a leave of more than 4 weeks but request to end or shorten the leave earlier without giving at least 4 weeks' written notice, your employer may postpone your return to work. Your employer can postpone your return to work for a period of up to 4 weeks after the day on which you inform them of the new date.</p>
+    <p>If your employer informs you that your return to work is postponed, you are not entitled to return to work until the day that is indicated by your employer.</p>
+  </details>
+  <details>
+    <summary>
+      <h3>Resume employment in the same position</h3>
+    </summary>
+    <p>Upon your return to work, your employer must reinstate you in your former position or give you a comparable position in the same location and with the same wages and benefits.</p>
+  </details>
+</section>
+<section>
+  <h2 id="h2.11">Medical leave (paid and unpaid) and leave for work-related illness and injury (unpaid)</h2>
+  <h3 id="h2.11-H3">Medical leave (unpaid)</h3>
+  <p>As an employee, you are entitled to medical leave protection of up to:</p>
+  <ul>
+    <li>27 weeks for:
+      <ul>
+        <li>illness or injury</li>
+        <li>organ or tissue donation</li>
+        <li>attending medical appointments, or</li>
+        <li> quarantine</li>
+      </ul>
+    </li>
+  </ul>
+  <p>On your return to work, the employer may reassign you to another position if you are unable to perform any of your previous job functions. </p>
+  <h3>Medical leave with pay (new as of December 1, 2022)</h3>
+  <p>As an employee, you are entitled to up to 10 days of medical leave with pay per <a href="#h2.11-H4.3">year</a> for:</p>
+  <ul>
+    <li>illness or injury</li>
+    <li>organ or tissue donation</li>
+    <li>attending medical appointments, or</li>
+    <li>quarantine</li>
+  </ul>
+  <p>You are entitled to take medical leave with pay when your employer:</p>
+  <ul>
+    <li>schedules you to work, or</li>
+    <li>expects you to be available for work</li>
+  </ul>
+  <p>You cannot take medical leave with pay on a day your employer does not schedule or expect you to be available for work.</p>
+  <p>Your employer must pay you for each day of medical leave with pay that you take at your regular rate of wages for your normal hours of work. That pay is for all purposes considered to be wages.</p>
+  <p>You may take medical leave with pay in 1 or more periods. However, your employer may require that each period of leave be not less than 1 day’s duration.</p>
+  <h4>Earning your medical leave with pay</h4>
+  <p>You will earn medical leave with pay after you complete an initial 30-day qualifying period of continuous employment with your employer.</p>
+  <p>After completing your initial 30-day qualifying period, you will earn your first 3 days of medical leave with pay.</p>
+  <p>After receiving your first 3 days, you will earn 1 further day at the start of each month <strong>after</strong> completing 1 month of continuous employment, up to a maximum of 10 days per <a href="#h2.11-H4.3">year</a>.</p>
+  <p>Any days of medical leave with pay that you do not take in a year will be carried over to the beginning of the new year up to a maximum of 10 days. In other words, any unused days will count toward the maximum of 10 days that you can earn during the year.</p>
+  <p>Below are 2 examples of when you will have access to your medical leave with pay.</p>
+  <h5>Example 1: If you are an employee as of December 1, 2022 </h5>
+  <p>After completing 30 days of continuous employment, you will receive 3 days of medical leave with pay.</p>
+  <p>This means that you will have access to your first 3 days of medical leave with pay as of December 31, 2022.</p>
+  <p>Afterwards, you will earn 1 day of medical leave with pay at the beginning of each month <strong>following</strong> a completed month of employment, up to a maximum of 10 days per year.</p>
+  <p>This means you will have access to your 4th day of medical leave with pay on February 1, 2023, your 5th day on March 1, 2023, etc.</p>
+  <h5>Example 2: If you start working as an employee on January 25, 2023</h5>
+  <p>After completing 30 days of continuous employment, you will receive 3 days of medical leave with pay.</p>
+  <p>This means that you will have access to your first 3 days of medical leave with pay as of February 24, 2023.</p>
+  <p>Afterwards, you will earn 1 day of medical leave with pay at the beginning of each month <strong>following</strong> a completed month of employment, up to a maximum of 10 days per year.</p>
+  <p>This means you will have access to your 4th day of medical leave with pay on April 1, 2023, your 5th day on May 1, 2023, etc.</p>
+  <details>
+    <summary>
+      <h4>Certificate issued by a health care practitioner</h4>
+    </summary>
+    <p>If a medical leave of absence (paid or unpaid) is 5 days or longer, your employer may require that you provide a certificate issued by a <a rel="external" href="https://laws-lois.justice.gc.ca/eng/acts/L-2/page-22.html#h-342149">health care practitioner</a>.</p>
+    <p>You must provide one in writing if requested by your employer within 15 days of your return to work. The certificate must certify that you were unable to work for the time you were absent from work.</p>
+  </details>
+  <details>
+    <summary>
+      <h4>Notice to employer </h4>
+    </summary>
+    <p>If you intend to take a medical leave of absence, you must give written notice to your employer. It must detail the day on which the leave is to begin and the expected duration. </p>
+    <p>You must provide written notice at least 4 weeks before that day, unless there is a valid reason why it cannot be given, in which case you must provide it as soon as possible.</p>
+  </details>
+  <details>
+    <summary>
+      <h4 id="h2.11-H4.3">Defining a year</h4>
+    </summary>
+    <p>Your employer may choose to establish a year for the purpose of medical leave with pay as follows:</p>
+    <ul>
+      <li>as a calendar year, or</li>
+      <li>an alternate year period used by the employer that exists for the purposes of calculating annual vacation entitlement</li>
+    </ul>
+  </details>
+  <details>
+    <summary>
+      <h4>Annual carryover</h4>
+    </summary>
+    <p>Your employer will carry over any unused days of medical leave with pay in a year to you at the beginning of the new year up to a maximum of 10 days.</p>
+    <p>The unused leave from the previous year will count towards the maximum of 10 days that you can earn during the current year.</p>
+  </details>
+  <details>
+    <summary>
+      <h4>Calculating medical leave with pay for employees whose hours of work vary or who are paid on a basis other than time</h4>
+    </summary>
+    <p>If your work hours differ from day to day or your pay is calculated on a basis other than time, your employer must calculate your pay for the day of leave by taking the average of your daily earnings, not including overtime hours, for the 20 days you have worked immediately preceding the first day of your period of paid leave.</p>
+    <p>Your employer will count any medical leave with pay that you take as time worked for the purposes of hours of work averaging.</p>
+    <p>If you are covered by a collective agreement, it can specify a different calculation method. The calculation method contained in the collective agreement must:</p>
+    <ul>
+      <li>relate specifically to medical leave with pay, or</li>
+      <li>provide for a calculation method that encompasses all paid leaves</li>
+    </ul>
+  </details>
+  <details>
+    <summary>
+      <h4>Collective agreements and employment contracts</h4>
+    </summary>
+    <p>For some employees, their collective agreement or employment contract provides for 10 or more days of paid medical leave. In this case, you are not entitled to additional medical leave with pay under the <em>Canada Labour Code</em> (Code), if:</p>
+    <ul>
+      <li>you can take the leave in the collective agreement or contract of employment for any of the following reasons:
+        <ul>
+          <li>illness or injury</li>
+          <li>organ or tissue donation</li>
+          <li>attending medical appointments, or</li>
+          <li>quarantine</li>
+        </ul>
+      </li>
+      <li>you can divide the leave in one or more periods. Your employer may require that each period of leave be not less than 1 day’s duration</li>
+      <li>each day of medical leave with pay that you do not take in an established year can be carried forward up to a maximum of 10 days</li>
+      <li>the following are at least as beneficial to you as those under the Code:
+        <ul>
+          <li>conditions for taking the leave</li>
+          <li>the amount of pay for the leave</li>
+          <li>accrual and carry-forward of the leave</li>
+          <li>the accrual and maintenance of insurance</li>
+          <li>pension and other benefits during the leave, and</li>
+          <li>the right to be reinstated in the same or a comparable position after the end of the leave</li>
+        </ul>
+      </li>
+    </ul>
+  </details>
+  <details>
+    <summary>
+      <h4>Record keeping</h4>
+    </summary>
+    <p>The <a rel="external" href="https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._986/page-3.html#h-603062"><em>Canada Labour Standards Regulations</em></a> require employers to keep the following records related to each period of medical leave with pay that you take:</p>
+    <ul>
+      <li>the dates of commencement and termination of the leave</li>
+      <li>the year of employment in respect of which the leave was earned</li>
+      <li>the number of days of leave carried over from the previous year</li>
+      <li>a copy of any written request for a medical certificate made by your employer, and</li>
+      <li>a copy of any medical certificate submitted by you</li>
+    </ul>
+  </details>
+  <details>
+    <summary>
+      <h4>Longshoring sector</h4>
+    </summary>
+    <p>The <em><a rel="external" href="https://la
+00003ED9
+ws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._986/page-2.html#h-603018">Canada Labour Standards Regulations</a></em> (Regulations) clarify that employees in the longshoring sector who are engaged in <strong>multi-employer employment</strong> (for example, casual daily dispatch workers on the West Coast, casual workers on the East Coast) are considered to be engaged in continuous work for the purposes of eligibility for medical leave with pay.</p>
+  </details>
+  <details>
+    <summary>
+      <h4>Student interns</h4>
+    </summary>
+    <p>Although student interns are entitled to <a href="#h2.11-H3">medical leave</a> (unpaid), they are not entitled to medical leave with pay.</p>
+    <p>For more information, please consult the employer’s <a href="/en/services/jobs/workplace/federal-labour-standards/employer-obligations-interns.html#h2.2">obligations towards student interns web page</a>.</p>
+  </details>
+  <details>
+    <summary>
+      <h4>Leave for work-related illness and injury (unpaid)</h4>
+    </summary>
+    <p>If you are an employee who suffers from a work-related illness or injury, you are entitled to leave. </p>
+    <p>Employers must subscribe to a plan that will replace the wages for this kind of leave. The rate will be a rate equivalent to the one provided by the provincial or territorial workers’ compensation in your province of permanent residence. </p>
+    <p>Where reasonably practicable, your employer shall return you to work after a work-related illness or injury. Your employer may reassign you to a different position, with different terms and conditions of employment, if you are unable to perform your work due to a work-related illness or injury. </p>
+  </details>
+  <details>
+    <summary>
+      <h4>You can interrupt other leaves to take medical leave (paid or unpaid) and work-related illness and injury leave</h4>
+    </summary>
+    <p>It is possible for you to interrupt other leaves in order to take:</p>
+    <ul>
+      <li>medical leave (paid or unpaid), or</li>
+      <li>work-related illness and injury leave</li>
+    </ul>
+    <p>The other leaves are:</p>
+    <ul>
+      <li>parental leave</li>
+      <li>compassionate care leave</li>
+      <li>leave related to critical illness</li>
+      <li>leave related to death or disappearance, and </li>
+      <li>annual vacation</li>
+    </ul>
+    <p>In such a case, the other leave resumes immediately after the medical leave ends.</p>
+    <p>For technical guidance on medical leave with pay, please consult <a href="/en/employment-social-development/programs/laws-regulations/labour/interpretations-policies/medical-leave-pay.html">IPG-118</a> and <a href="/en/employment-social-development/programs/laws-regulations/labour/interpretations-policies/stacking-medical-leave-pay.html">IPG-119</a>.</p>
+  </details>
+  <details>
+    <summary>
+      <h4 id="long-term-disability-plan">An employer can offer you long-term disability plans</h4>
+    </summary>
+    <p>An employer can offer you long-term disability (LTD) benefits to protect you against the possibility of income loss, due to a medical event that would make you unable to work for an extended period.</p>
+    <p>As of July 1, 2014, employers who offer LTD plans must insure them. This guarantees that you continue to receive benefits in the event your employer is unable to pay debts owed or files for bankruptcy. However, insurance is not required if you started receiving LTD benefits or have applied to receive benefits prior to this date. </p>
+    <p>An employer will need to contact their licensed insurance provider to insure their LTD plan under the laws of a province. An employer may be required to provide proof to the Labour Program demonstrating that they insured their LTD plan. Employers who are guilty and convicted of not insuring their LTD plan may be subject to a fine of up to $250,000 for the first and any following offence.</p>
+  </details>
+</section>
+<section>
+  <h2 id="h2.13">Leave of absence for members of the reserve force (unpaid)</h2>
+  <p>If you have 3 consecutive months  of continuous employment with the same employer, you are entitled to a leave of absence from your civilian employment to take part in:</p>
+  <ul>
+    <li>an operation in Canada or abroad that is designated by the Minister of National Defence</li>
+    <li>an activity set out in the regulations</li>
+    <li>Canadian Armed Forces military skills training</li>
+    <li>training that you are ordered to take under the <em>National Defence Act</em></li>
+    <li>duties that you are called out on service to perform (any lawful duty other than training) under the <em>National Defence Act</em></li>
+    <li>service in aid of a civil power for which you are called out under the <em>National Defence Act</em></li>
+    <li>treatment, recovery or rehabilitation in respect of a physical or mental health problem that results from service in an operation or activity listed in the Code </li>
+  </ul>
+  <p>As a reservist, you are entitled to 24 months of leave in a 60-month period, except in the event of a national emergency, within the meaning of the <em>Emergencies Act</em>.</p>
+  <p>The Labour Program may decide that you are not entitled to <a href="https://laws-lois.justice.gc.ca/eng/acts/L-2/page-34.html#h-343278" rel="external">a leave of absence for members of the reserve force</a> if taking such leave would cause undue hardship to your employer or have an adverse effect on public health or safety. </p>
+  <p>The Code does not provide for paid leave of absence for members of the reserve force.</p>
+  <p>For general information, please consult the <a href="/en/department-national-defence/services/canada-reserve-force/about-canadian-forces-liaison-council.html" rel="external">Canadian Forces Liaison Council</a>.</p>
+  <details>
+    <summary>
+      <h3>Written notice and documentation required</h3>
+    </summary>
+    <p>To take this leave, you must provide a 4 weeks’ written notice to your employer indicating:</p>
+    <ul>
+      <li>the length of the leave, unless you gave a valid reason not to do so, and</li>
+      <li>your intention to extend or shorten the leave, unless you have a valid reason not to do so</li>
+    </ul>
+    <p>Your employer can request within 3 weeks after the start date of the leave, proof that you qualify for this leave. In this case, you must provide documentation approved by the Chief of the Defence Staff or their Commander, unless there is a valid reason not to do so.</p>
+    <p>If you did not specify the length of the leave before it started and you give the employer less than 4 weeks’ notice of the end date, your employer may delay your return to work by up to 4 weeks after receiving notice. Any waiting period before returning to work is considered as part of the leave. </p>
+  </details>
+  <details>
+    <summary>
+      <h3>You may extend or shorten this leave</h3>
+    </summary>
+    <p>You may extend or shorten your leave period once it has started. As a reservist, you may extend your leave if you need to receive treatments or undergo a rehabilitation program to recover from a physical or mental problem resulting from your service while on leave. </p>
+    <p>If you shorten your leave: </p>
+    <ul>
+      <li>you must give at least 4 weeks’ notice before the new date on which it would end, unless you have a valid reason not to do so</li>
+    </ul>
+    <p>If you extend your leave: </p>
+    <ul>
+      <li>you must give at least 4 weeks’ notice before the date on which the leave was previously scheduled to end, unless you have a valid reason no to do so</li>
+    </ul>
+  </details>
+  <details>
+    <summary>
+      <h3>When you return to work, your employer must reinstate you</h3>
+    </summary>
+    <p>Upon your return to work, your employer must reinstate you in your former position or give you a comparable position in the same location and with the same wages and benefits. If you are no longer able to perform the function of the original position, or those of a comparable position, your employer may assign you to a different position with different terms and conditions of employment. </p>
+    <p>If, during a leave period, your employer reduces the wages and benefits of a group of employees as part of a reorganization plan and if you are reinstated in that group you will receive no more than the wages and benefits that you would have received if you had been at work during the reorganization. If your employer increases the wages and benefits for your group during the leave, you would be entitled to the increases upon your return to work. Your employer must inform you of any change to wages and benefits resulting from a reorganization by sending you a notice to your last known address.</p>
+    <p>If you encounter difficulties upon returning to your civilian position, it is suggested that you discuss the situation with your employer and include the information in this web page. If problems persist, <a href="/en/employment-social-development/services/labour-contact.html#offices">contact a regional Labour Program Officer</a>, who will be able to answer any questions and give advice to both parties on the requirements of this legislation. </p>
+    <p>If a collective agreement is in place but is silent on the <a href="https://laws-lois.justice.gc.ca/eng/acts/L-2/page-34.html#h-343278" rel="external">leave of absence for members of the reserve force</a>, your employer must still grant you the leave, because the collective agreement must include provisions that are at least equal to those of the Code. </p>
+  </details>
+  <details>
+    <summary>
+      <h3>Your employer is not required to contribute to pension plans or other employee benefits</h3>
+    </summary>
+    <p>Your employer is not required to contribute to the following while you are on this leave: </p>
+    <ul>
+      <li>pension plans</li>
+      <li>health insurance</li>
+      <li>disability insurance, or</li>
+      <li>other employee benefits</li>
+    </ul>
+  </details>
+</section>
+<section>
+  <h3>Contact us for questions</h3>
+  <p>If you have any questions regarding any of the topics mentioned above, please use the <a href="https://contact-esdc-edsc.service.canada.ca/en/contact/index.html?id=labour_empl_standard">Contact: Employment Standards - Canada.ca form</a>.</p>
+  <h2>Related links</h2>
+  <ul>
+    <li><a href="/en/services/jobs/workplace/federally-regulated-industries.html">Federally regulated industries and workplaces</a></li>
+    <li><a href="/en/services/jobs/workplace/federal-labour-standards.html">Federal labour standards</a></li>
+    <li><a href="/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html">Annual vacations and general holidays</a></li>
+  </ul>
+</section>
+
+
+
+</div>
+
+
+            <section class="pagedetails">
+    <h2 class="wb-inv">Page details</h2>
+
+    
+        
+	
+		<section class="gc-contributors">
+				<h3>From:</h3>
+				<ul>
+					<li><a class="cmp-list__item-link" href="/en/employment-social-development.html">Employment and Social Development Canada</a></li>
+				</ul>
+		</section>
+	
+	
+    
+
+
+
+    
+
+    <div class="row">
+        <div class="col-sm-8 col-md-9 col-lg-9">
+            <div class="wb-disable-allow" data-ajax-replace="/etc/designs/canada/wet-boew/assets/feedback/page-feedback-en.html" data-feedback-section="Workplace standards">
+            </div>
+        </div>
+	</div>
+    
+<gcds-date-modified>
+	2026-12-10
+</gcds-date-modified>
+
+
+</section>
+        </main>
+    
+
+
+
+    
+
+
+
+
+    
+        
+        
+        <div class="newpar new section">
+
+</div>
+
+    
+        
+        
+        <div class="par iparys_inherited">
+
+    
+    
+    
+    
+
+</div>
+
+    
+
+
+
+
+    
+
+
+
+
+    
+        
+        
+        <div class="newpar new section">
+
+</div>
+
+    
+        
+        
+        <div class="par iparys_inherited">
+
+    
+    
+    
+    
+        
+        
+        <div class="global-footer">
+    <footer id="wb-info">
+	    <h2 class="wb-inv">About this site</h2>
+    	<div class="gc-contextual"><div class="container">
+    <nav>
+        <h3>Jobs</h3>
+        <ul class="list-col-xs-1 list-col-sm-2 list-col-md-3">
+            <li><a href="https://www.jobbank.gc.ca/support/contactform?mtid=2">Contact Job Bank</a></li>
+        
+            <li><a href="/en/public-service-commission/corporate/about-us/contact-us.html">Contact Public Service Commission</a></li>
+        </ul>
+    </nav>
+</div></div>	
+        <div class="gc-main-footer">
+			<div class="container">
+	<nav>
+	<h3 class="toc-ignore">Government of Canada</h3>
+	<ul class="list-col-xs-1 list-col-sm-2 list-col-md-3">
+		<li><a href="/en/contact.html">All contacts</a></li>
+		<li><a href="/en/government/dept.html">Departments and agencies</a></li>
+		<li><a href="/en/government/system.html">About government</a></li>
+	</ul>
+	<h4 class="toc-ignore"><span class="wb-inv">Themes and topics</span></h4>
+	<ul class="list-unstyled colcount-sm-2 colcount-md-3">			
+		<li><a href="/en/services/jobs.html">Jobs</a></li>
+		<li><a href="/en/services/immigration-citizenship.html">Immigration and citizenship</a></li>
+		<li><a href="https://travel.gc.ca/">Travel and tourism</a></li>
+		<li><a href="/en/services/business.html">Business</a></li>
+		<li><a href="/en/services/benefits.html">Benefits</a></li>
+		<li><a href="/en/services/health.html">Health</a></li>
+		<li><a href="/en/services/taxes.html">Taxes</a></li>
+		<li><a href="/en/services/environment.html">Environment and natural resources</a></li>
+		<li><a href="/en/services/defence.html">National security and defence</a></li>
+		<li><a href="/en/services/culture.html">Culture, history and sport</a></li>
+		<li><a href="/en/services/policing.html">Policing, justice and emergencies</a></li>
+		<li><a href="/en/services/transport.html">Transport and infrastructure</a></li>
+		<li><a href="https://www.international.gc.ca/world-monde/index.aspx?lang=eng">Canada and the world</a></li>
+		<li><a href="/en/services/finance.html">Money and finances</a></li>
+		<li><a href="/en/services/science.html">Science and innovation</a></li>
+		<li><a href="/en/services/indigenous-peoples.html">Indigenous Peoples</a></li>
+		<li><a href="/en/services/veterans-military.html">Veterans and military</a></li>
+		<li><a href="/en/services/youth.html">Youth</a></li>
+		<li><a href="/en/services/life-events.html">Manage life events</a></li>		
+	</ul>
+	</nav>
+</div>
+	
+        </div>
+        <div class="gc-sub-footer">
+            <div class="container d-flex align-items-center">
+            <nav>
+                <h3 class="wb-inv">Government of Canada Corporate</h3>
+                <ul>
+                
+                    		<li><a href="https://www.canada.ca/en/social.html">Social media</a></li>
+		<li><a href="https://www.canada.ca/en/mobile.html">Mobile applications</a></li>
+		<li><a href="https://www.canada.ca/en/government/about-canada-ca.html">About Canada.ca</a></li>
+                
+                <li><a href="/en/transparency/terms.html">Terms and conditions</a></li>
+                <li><a href="/en/transparency/privacy.html">Privacy</a></li>
+                </ul>
+            </nav>
+                <div class="wtrmrk align-self-end">
+                    <img src="/etc/designs/canada/wet-boew/assets/wmms-blk.svg" alt="Symbol of the Government of Canada"/>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</div>
+
+    
+
+</div>
+
+    
+
+
+
+
+    
+
+
+
+
+
+
+
+    <script type="text/javascript">_satellite.pageBottom();</script>
+
+
+
+
+
+
+<script src="//ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js" integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44=" crossorigin="anonymous"></script>
+<script src="/etc/designs/canada/wet-boew/js/ep-pp.min.js"></script>
+<script src="/etc/designs/canada/wet-boew/js/wet-boew.min.js"></script>
+<script src="/etc/designs/canada/wet-boew/js/theme.min.js"></script>
+
+
+
+
+</body>
+</html>
+
+00000000
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:5e831309-6cac-4284-ac3d-12b60ac50b2d>
+WARC-Warcinfo-ID: <urn:uuid:25433638-77fd-471a-bed8-6ad5772fb99c>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-14T08:48:12Z
+WARC-Block-Digest: sha1:SEWX3FPJJJ45GEG4EREQJXTQMV32ZCAL
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:25433638-77fd-471a-bed8-6ad5772fb99c>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:51184b39-cb50-44b9-a66c-b7b00d2381b4>
+WARC-Warcinfo-ID: <urn:uuid:25433638-77fd-471a-bed8-6ad5772fb99c>
+WARC-Concurrent-To: <urn:uuid:5e831309-6cac-4284-ac3d-12b60ac50b2d>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-14T08:48:12Z
+WARC-Block-Digest: sha1:IOSYSYRPWIMIW3HBM273S6LXG3KIA6G4
+Content-Type: text/plain
+Content-Length: 283
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/leaves.html" 
+
+

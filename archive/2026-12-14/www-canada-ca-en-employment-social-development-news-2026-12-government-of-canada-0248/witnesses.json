@@ -1,0 +1,19 @@
+{
+  "tried_at_cst": "2026-12-14 02:48 CST",
+  "witnesses": [
+    {
+      "witness": "wayback",
+      "held": false,
+      "status": "FAILED",
+      "url": "",
+      "note": "no capture (curl rc=28) curl: (28) Operation timed out after 45000 milliseconds with 0 bytes received"
+    },
+    {
+      "witness": "archive.today",
+      "held": false,
+      "status": "FAILED",
+      "url": "",
+      "note": "no capture (curl rc=35) curl: (35) Send failure: Broken pipe"
+    }
+  ]
+}
