@@ -1,0 +1,19 @@
+{
+  "tried_at_cst": "2026-12-14 10:15 CST",
+  "witnesses": [
+    {
+      "witness": "wayback",
+      "held": true,
+      "status": "CONFIRMED",
+      "url": "https://web.archive.org/web/20261214161535/https://www.canada.ca/en/employment-social-development/news/2026/11/5000-team-canada-strong-red-seal-completion-bonus-payments-to-start-landing-in-bank-accounts-of-approved-applicants-in-early-december.html",
+      "note": "saved and OPENED, same capture"
+    },
+    {
+      "witness": "archive.today",
+      "held": false,
+      "status": "FAILED",
+      "url": "",
+      "note": "no capture (curl rc=35) curl: (35) Send failure: Broken pipe"
+    }
+  ]
+}

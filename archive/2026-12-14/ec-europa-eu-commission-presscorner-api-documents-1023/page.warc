@@ -1,0 +1,107 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-14T16:23:36Z
+WARC-Record-ID: <urn:uuid:4494f206-ee5b-420c-8bd2-89e868adc392>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:UXGNHN3WRUJF4JK7BZBJX7N24P27CC37
+Content-Length: 468
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://ec.europa.eu/commission/presscorner/api/documents?reference=IP/26/2712&language=en" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://ec.europa.eu/commission/presscorner/api/documents?reference=IP/26/2712&language=en>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-14T16:23:36Z
+WARC-Record-ID: <urn:uuid:c195e51b-2666-4b10-a35d-026720b52ae8>
+WARC-IP-Address: 198.18.128.41
+WARC-Warcinfo-ID: <urn:uuid:4494f206-ee5b-420c-8bd2-89e868adc392>
+WARC-Block-Digest: sha1:2NQV6QHBQ6VDZNFB2ZMJXYOP6HUII4OR
+Content-Length: 258
+
+GET /commission/presscorner/api/documents?reference=IP/26/2712&language=en HTTP/1.1
+Host: ec.europa.eu
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:d7392737-00a3-400a-a033-d2b7495e6c71>
+WARC-Warcinfo-ID: <urn:uuid:4494f206-ee5b-420c-8bd2-89e868adc392>
+WARC-Concurrent-To: <urn:uuid:c195e51b-2666-4b10-a35d-026720b52ae8>
+WARC-Target-URI: <https://ec.europa.eu/commission/presscorner/api/documents?reference=IP/26/2712&language=en>
+WARC-Date: 2026-12-14T16:23:36Z
+WARC-IP-Address: 198.18.128.41
+WARC-Block-Digest: sha1:BKVGHWCD2DCLVQWVW2UMV6XVDIUZIWYH
+WARC-Payload-Digest: sha1:4RFM73SFRSUMMUCOU3YEGDY2GZRWY34B
+Content-Type: application/http;msgtype=response
+Content-Length: 10175
+
+HTTP/1.1 200 OK
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Content-Type: application/json
+Date: Mon, 14 Dec 2026 16:23:35 GMT
+Expires: 0
+Pragma: no-cache
+Server: rps
+Set-Cookie: X-Target-Serv=rps-28;path=/; Secure; HttpOnly; SameSite=Strict;
+Strict-Transport-Security: max-age=31536000 ; includeSubDomains
+Vary: Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+X-Balanced-By: v3.8.0-0
+X-Cache-Status: MISS
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Generated-At: 2026-12-14T16:19:19.368Z
+X-Powered-By: v5.14.0
+X-Protected-By: v1.13.2
+X-Rewrited-By: v1.29.8
+X-Xss-Protection: 1; mode=block
+Transfer-Encoding: chunked
+Set-Cookie: rps=!TEj7t0ePCNf1VbkWYVk/OHljjZOQHMrF0iF2Lvrqy37Y9kFzfbiGGgYv8T9hsry+DZophhvO+zmRJTmSnLb5wR8Mh2fLo1/ZbPN2vgV/; path=/; Httponly; Secure
+
+fe8
+{"ky":213695,"docuLanguageResource":{"ky":709663,"title":"Commission advances supply diversification through 19 new strategic projects for strategic raw materials in third countries and Overseas Countries and Territories","subtitle":"Commission advances supply diversification","htmlContent":"<p>The EU's critical raw materials policy reached a new milestone today, with the European Commission selecting <a href=\"https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials/strategic-projects-under-crma/selected-projects_en\" target=\"_blank\" rel=\"noopener\">19 strategic projects in third countries and overseas countries and territories (OCTs)</a>.</p>\n<p>The Commission assessed 68 complete applications with the support of external experts, against the criteria set out in the <a href=\"https://eur-lex.europa.eu/eli/reg/2024/1252/oj/eng\">Critical Raw Materials Act</a> (CRMA), including environmental, social and governance standards, technical feasibility, contribution to EU supply security and mutual benefits for the EU and partner countries or OCTs. All 19 selected projects received a positive opinion from the Critical Raw Materials Board and the explicit approval of their host countries. They are expected to integrate with EU value chains and to benefit from coordinated support from the Commission, Member States and financial institutions, including facilitated access to financing and support in identifying potential offtakers.</p>\n<p>In line with the <a href=\"https://international-partnerships.ec.europa.eu/policies/global-gateway_en\">Global Gateway Strategy</a>, this support follows a <a href=\"https://international-partnerships.ec.europa.eu/policies/team-europe-initiatives_en\">Team Europe</a> approach, bringing together Member States, partner countries, the European Investment Bank and other financial institutions, and the private sector. The EIB has signed a Framework Agreement with Canada, establishing the basis for EIB investment in Canada and a declaration of intent with Australia to deepen cooperation on critical raw materials.</p>\n<p>The new 19 strategic projects add to the list of 60 strategic projects designated in <a href=\"https://ec.europa.eu/commission/presscorner/detail/en/ip_25_864\">March</a> and <a href=\"https://ec.europa.eu/commission/presscorner/detail/en/ip_25_1419\">June 2025</a>, and the list of 46 strategic projects in the EU, published on <a href=\"https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2113\">9 October 2026</a>. These projects benefit both the EU and partner countries by fostering sustainable and lasting local industries while advancing the EU's diversification objective.</p>\n<p><strong>Overview of the selected projects</strong></p>\n<p><span xml:lang=\"EN-US\" data-contrast=\"auto\">Of the 19 newly designated strategic projects, 15 are located in countries with which the EU has established </span><a href=\"https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/raw-materials-diplomacy_en\" target=\"_blank\" rel=\"noreferrer noopener\"><span data-ccp-charstyle=\"Hyperlink\">strategic partnerships</span></a> <span xml:lang=\"EN-US\" data-contrast=\"auto\">on critical raw materials: Argentina (copper, lithium), Australia (rare earth elements), Canada (lithium, cobalt, graphite, tungsten, rare earth elements), Namibia (lithium), Norway (rare earth elements, graphite) and South Africa (manganese)</span>. The remaining four are in Albania (cobalt, nickel), Tanzania (graphite) and the United Kingdom (rare earth elements, platinum group metals). The projects cover nine of the 17 strategic raw materials identified under the CRMA, and different stages of the value chain (seven focus on extraction, four on processing, one on recycling and seven are integrated projects combining extraction and processing or recycling).</p>\n<p>12 of the projects concern strategic raw materials essential to electric mobility and energy storage technologies, including lithium, nickel, coba
+147d
+lt, manganese and graphite. Four projects focus on the extraction of rare earth elements, which are essential to produce high-performance magnets used in industrial automation, advanced defence equipment, consumer electronics and digital technologies. One project covers the extraction and processing of copper, a material essential to electrical equipment, power grids, construction, and clean energy and transport technologies. Finally, another project focuses on the recycling and processing of platinum group metals, helping to secure supplies for clean energy and transport systems, electronics and industrial manufacturing.</p>\n<p><strong>Achievements towards the 2030 targets of the Critical Raw Materials Act</strong></p>\n<p>The CRMA aims to diversify EU supplies of strategic raw materials, setting a 2030 benchmark that no more than 65% of the annual consumption of any strategic raw material should come from a single third country.</p>\n<p>With 32 strategic projects designated in partner countries and OCTs (13 in 2025 and 19 in 2026), the EU is making progress towards this objective. These projects are expected to meet the diversification benchmark for graphite, lithium and rare earth extraction, as well as rare earth processing, contributing at least 35% of the projected EU consumption in 2030.</p>\n<p><strong>For more information</strong></p>\n<p><a href=\"https://ec.europa.eu/commission/presscorner/detail/en/FS_26_2713\" target=\"_blank\" rel=\"noopener\">Factsheet</a></p>\n<p><a href=\"https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials/strategic-projects-under-crma/selected-projects_en\" target=\"_blank\" rel=\"noopener\">List of strategic projects</a></p>\n<p><a href=\"https://eur-lex.europa.eu/eli/reg/2024/1252/oj/eng\">Critical Raw Materials Act</a></p>","pdfContent":null,"hasPdf":true,"pdfContentSize":84234,"language":"EN","dolaAvResources":[],"dolaQuoteResources":[{"ky":118651,"author":{"ky":5768,"authorName":"Stéphane Séjourné, Executive Vice-President for Prosperity and Industrial Strategy","language":{"langCd":"EN"},"pictureUri":"https://ec.europa.eu/commission/presscorner/api/image/content/stephane-sejourne-cards-author-nms-120x120.png"},"extract":"Strengthening Europe’s economic security and strategic sovereignty means diversifying our supply and thus to build strong, lasting partnerships with trusted partners around the world. We need reliable partners around the world, and we must be ready to invest in those partnerships. These 19 strategic projects are another evidence that our critical raw material strategy is being implemented in full speed with the 2030 objectives of the Critical Raw Material Act in mind.","orderNb":1,"type":"TEXTEXTREA"},{"ky":118652,"author":{"ky":5779,"authorName":"Jozef Síkela, Commissioner for International Partnerships","language":{"langCd":"EN"},"pictureUri":"https://ec.europa.eu/commission/presscorner/api/image/content/jozef-sikela-cards-author-nms-120x120.png"},"extract":"The clean and digital transitions are reshaping the global economy, and critical raw materials are at the heart of this transformation. Through Global Gateway, we are working together with our partner countries to mobilise investments, develop sustainable raw materials value chains, create opportunities for local industries and communities and strengthen Europe’s economic security. This is how we build strategic partnerships that serve the interests of both Europe and our partners.","orderNb":2,"type":"TEXTEXTREA"}],"attachmentResources":[],"linkResources":[],"dolaRLinkResources":[],"etranslated":false,"original":true},"languages":["BG","CS","DA","DE","EL","ES","ET","FI","FR","GA","HR","HU","IT","LT","LV","MT","NL","PL","PT","RO","SK","SL","SV"],"eTranslatedlanguages":["BG","CS","DA","DE","EL","ES","ET","FI","FR","GA","HR","HU","IT","LT","LV","MT","NL","PL","PT","RO","SK","SL","SV"],"refCd":"IP/26/2712","isSpeechWarning":false,"docutypeResource":{"ky":1,"code":"IP","description":"Press release","order":1},"contactsResource":[{"ky":23460,"firstName":"Siobhan","lastName":"MCGARRY","phone":"+32 2 296 47 98","mail":"siobhan.mcgarry@ec.europa.eu","order":1,"title":"Spokesperson","pictureUri":"https://commission.europa.eu/sites/default/files/styles/oe_theme_medium_no_crop/public/2025-12/siobhan-mcgarry.jpg"},{"ky":23299,"firstName":"Rüya","lastName":"PERINCEK","phone":"+32 2 299 49 03","mail":"ruya.perincek@ec.europa.eu","order":2,"title":"Press Officer","pictureUri":"https://commission.europa.eu/sites/default/files/styles/oe_theme_medium_no_crop/public/2025-03/ruya-perincek.jpg"}],"placeResource":{"ky":1,"code":null,"description":"Brussels","order":null,"parentPlace":null},"eventDate":"2026-12-08","publishDate":"2026-12-08T11:52:24.000+01:00","countriesResource":[],"policiesResource":[{"ky":1005,"code":"BUSINDUS","description":"Business and industry","children":[],"detCode":["2469","2507","1439","3299"]}],"commissionerResource":[{"ky":2102,"code":"SIKELA","shortDescription":"Jozef Síkela","longDescription":null,"orderNumber":321,"alternateCode":null}],"isPriority":false,"isEmbargo":false,"isNoAlert":true,"originalLanguage":"EN","estimatedTimeReading":3,"globalImg":null}
+0
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:612352bc-4172-4e27-bb9d-740bf8c7cbcd>
+WARC-Warcinfo-ID: <urn:uuid:4494f206-ee5b-420c-8bd2-89e868adc392>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-14T16:23:36Z
+WARC-Block-Digest: sha1:UNTJ5GQ45XP6FELUBBFHII7ANXJNPOJZ
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:4494f206-ee5b-420c-8bd2-89e868adc392>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:2f87dfe7-af4d-4e92-bb2f-6c2967226160>
+WARC-Warcinfo-ID: <urn:uuid:4494f206-ee5b-420c-8bd2-89e868adc392>
+WARC-Concurrent-To: <urn:uuid:612352bc-4172-4e27-bb9d-740bf8c7cbcd>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-14T16:23:36Z
+WARC-Block-Digest: sha1:DLAS6ORE4X3MP4UCGHKL34YKYR5MIR5L
+Content-Type: text/plain
+Content-Length: 288
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://ec.europa.eu/commission/presscorner/api/documents?reference=IP/26/2712&language=en" 
+
+

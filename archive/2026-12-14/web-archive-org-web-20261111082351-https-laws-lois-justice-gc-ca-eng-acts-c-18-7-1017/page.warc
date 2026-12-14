@@ -1,0 +1,392 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-14T16:17:37Z
+WARC-Record-ID: <urn:uuid:4b0c406f-ac1b-48dd-8996-56efbd421bd8>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:5FOJ5LRYL5REBV5URMXX3HZMEPBQRZXW
+Content-Length: 480
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://web.archive.org/web/20261111082351/https://laws-lois.justice.gc.ca/eng/acts/C-18.7/page-1.html" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://web.archive.org/web/20261111082351/https://laws-lois.justice.gc.ca/eng/acts/C-18.7/page-1.html>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-14T16:17:37Z
+WARC-Record-ID: <urn:uuid:d348cc3e-2027-4837-b884-1030d1173304>
+WARC-IP-Address: 198.18.128.45
+WARC-Warcinfo-ID: <urn:uuid:4b0c406f-ac1b-48dd-8996-56efbd421bd8>
+WARC-Block-Digest: sha1:PXFXTNMDPV6XJBNBJ7JGGPGA4WIMNM75
+Content-Length: 270
+
+GET /web/20261111082351/https://laws-lois.justice.gc.ca/eng/acts/C-18.7/page-1.html HTTP/1.1
+Host: web.archive.org
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:e7f94a79-b31e-43e7-b194-4b2ebe224421>
+WARC-Warcinfo-ID: <urn:uuid:4b0c406f-ac1b-48dd-8996-56efbd421bd8>
+WARC-Concurrent-To: <urn:uuid:d348cc3e-2027-4837-b884-1030d1173304>
+WARC-Target-URI: <https://web.archive.org/web/20261111082351/https://laws-lois.justice.gc.ca/eng/acts/C-18.7/page-1.html>
+WARC-Date: 2026-12-14T16:17:37Z
+WARC-IP-Address: 198.18.128.45
+WARC-Block-Digest: sha1:C4JKJZJTZIW2AS64IOHJJXIY24GLSD57
+WARC-Payload-Digest: sha1:2TTMEO5PPBL3Q76U4LG5CE44TGHFZFML
+Content-Type: application/http;msgtype=response
+Content-Length: 42212
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 14 Dec 2026 16:17:44 GMT
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: keep-alive
+x-archive-orig-server: Microsoft-IIS/10.0
+x-archive-orig-x-powered-by: ASP.NET
+x-archive-orig-x-ua-compatible: IE=Edge
+x-archive-orig-access-control-allow-origin: *
+x-archive-orig-strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-archive-orig-x-frame-options: SAMEORIGIN
+x-archive-orig-content-security-policy: frame-src 'self'; frame-ancestors 'self'
+x-archive-orig-date: Wed, 11 Nov 2026 08:23:45 GMT
+x-archive-orig-connection: close
+x-archive-orig-content-length: 34783
+x-archive-guessed-content-type: text/html
+x-archive-guessed-charset: utf-8
+memento-datetime: Wed, 11 Nov 2026 08:23:51 GMT
+link: <https://laws-lois.justice.gc.ca/eng/acts/C-18.7/page-1.html>; rel="original", <https://web.archive.org/web/timemap/link/https://laws-lois.justice.gc.ca/eng/acts/C-18.7/page-1.html>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://laws-lois.justice.gc.ca/eng/acts/C-18.7/page-1.html>; rel="timegate"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: SPNOUTLINKS-20261111061531335-00118-zeno-k8s-spn-outlinks-38/SPNOUTLINKS-20261111080928709-00125-zeno-k8s-spn-outlinks-crawl.warc.gz
+server-timing: captures_list;dur=0.442658, exclusion.robots;dur=0.036091, exclusion.robots.policy;dur=0.026608, esindex;dur=0.007763, cdx.remote;dur=8.340835, LoadShardBlock;dur=1679.276158, Locations.resolve;dur=1431.856184, PetaboxLoader3.datanode;dur=637.698883, load_resource;dur=569.447325
+x-app-server: wwwb-app204-dc6
+x-ts: 200
+x-tr: 2330
+server-timing: TR;dur=0,Tw;dur=4956,Tc;dur=5
+set-cookie: wb-p-SERVER=wwwb-app204; path=/
+X-location: All
+X-AS: 13335
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Cloudflare, Inc.
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0
+
+8000
+<!DOCTYPE html>
+<html class="no-js" lang="en" dir="ltr">
+<head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay": "on", "showSwfDownload": true, "unmuteOverlay": "hidden"};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js"></script><script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("https://laws-lois.justice.gc.ca/eng/acts/C-18.7/page-1.html","20261111082351","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1794385431");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+
+<meta charset="utf-8">
+<meta property="dcterms:accessRights" content="2"/>
+<meta property="dcterms:service" content="JUS-Laws_Lois"/>
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<meta name="dcterms.language" title="ISO639-2" content="eng">
+<link href="/web/20261111082351im_/https://laws-lois.justice.gc.ca/canada/themes-dist/GCWeb/assets/favicon.ico" rel="icon" type="image/x-icon">
+<link rel="stylesheet" href="/web/20261111082351cs_/https://laws-lois.justice.gc.ca/canada/themes-dist/GCWeb/css/theme.min.css">
+<link rel="stylesheet" type="text/css" href="/web/20261111082351cs_/https://laws-lois.justice.gc.ca/css/browse.css">
+<link rel="stylesheet" type="text/css" href="/web/20261111082351cs_/https://laws-lois.justice.gc.ca/css/lawContent.css">
+<link rel="stylesheet" type="text/css" href="/web/20261111082351cs_/https://laws-lois.justice.gc.ca/css/commonView.css">
+<script src="//web.archive.org/web/20261111082351js_/https://assets.adobedtm.com/be5dfd287373/bb72b7edd313/launch-e34f760eaec8.min.js"></script>
+<link rel="stylesheet" href="/web/20261111082351cs_/https://laws-lois.justice.gc.ca/js/jquery-ui.css"/>
+<title>Canadian Multiculturalism Act</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<!-- Meta data -->
+<meta name="description" content="Federal laws of Canada"/>
+<meta name="dcterms.title" content="Consolidated federal laws of Canada, Canadian Multiculturalism Act"/>
+<meta name="dcterms.creator" title="Department of Justice" content="Legislative Services Branch"/>
+<meta name="dcterms.issued" title="W3CDTF" content="2014-04-01"/>
+<meta name="dcterms.modified" title="W3CDTF" content="2014-04-01"/>
+<meta name="dcterms.subject" title="scheme" content="Consolidated federal laws of Canada, Canadian Multiculturalism Act"/>
+<meta name="dcterms.language" title="ISO639-2" content="eng"/>
+<link href="https://web.archive.org/web/20261111082351cs_/https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
+</head>
+<body vocab="http://schema.org/" typeof="webPage">
+<nav>
+	<ul id="wb-tphp" class="wb-init wb-disable-inited">
+		<li class="wb-slc"><a class="wb-sl" href="#wb-cont">Skip to main content</a></li>
+		<li class="wb-slc"><a class="wb-sl" href="#wb-info">Skip to "About government"</a></li>
+		<li class="wb-slc"><a class="wb-sl" rel="alternate" href="?wbdisable=true">Switch to basic HTML version</a></li>
+	</ul>
+</nav>
+
+<header> 
+	<div id="wb-bnr" class="container">
+		<section id="wb-lng" class="text-right">
+			<h2 class="wb-inv">Language selection</h2>
+			<ul class="list-inline margin-bottom-none">
+				<li><a href="/web/20261111082351/https://laws-lois.justice.gc.ca/scripts/changelanguage.asp" lang="fr">Fran&ccedil;ais</a></li>
+			</ul>
+		</section>
+		<div class="row">
+			<div class="brand col-xs-5 col-md-4">
+				<a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en.html" rel="external"><img src="/web/20261111082351im_/https://laws-lois.justice.gc.ca/canada/themes-dist/GCWeb/assets/sig-blk-en.svg" alt="Government of Canada" property="logo"></a>
+			</div>
+			<section id="wb-srch" class="col-lg-8 text-right">
+				<h2>Search</h2>
+				<form action="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/sr/srb.html" method="get" name="cse-search-box" role="search" class="form-inline ng-pristine ng-valid">
+					<div class="form-group">
+						<label for="wb-srch-q" class="wb-inv">Search Canada.ca</label>
+						<input name="cdn" value="canada" type="hidden">
+						<input name="st" value="s" type="hidden">
+						<input name="num" value="10" type="hidden">
+						<input name="langs" value="en" type="hidden">
+						<input name="st1rt" value="1" type="hidden">
+						<input name="s5bm3ts21rch" value="x" type="hidden">
+						<input id="wb-srch-q" list="wb-srch-q-ac" class="wb-srch-q form-control" name="q" type="search" value="" size="34" maxlength="170" placeholder="Search Canada.ca">
+						<input type="hidden" name="_charset_" value="UTF-8">
+						<datalist id="wb-srch-q-ac"> </datalist>
+					</div>
+					<div class="form-group submit">
+						<button type="submit" id="wb-srch-sub" class="btn btn-primary btn-small" name="wb-srch-sub"><span class="glyphicon-search glyphicon"></span><span class="wb-inv">Search</span></button>
+					</div>
+				</form>
+			</section>
+		</div>
+	</div>
+<nav id="wb-cont-menu" class="gcweb-v2 gcweb-menu" typeof="SiteNavigationElement">
+	<div class="container">
+		<h2 class="wb-inv">Menu</h2>
+		<button type="button" aria-haspopup="true" aria-expanded="false"><span class="wb-inv">Main </span>Menu <span class="expicon glyphicon glyphicon-chevron-down"></span></button>
+		<ul role="menu" aria-orientation="vertical" data-ajax-replace="https://www.canada.ca/content/dam/canada/sitemenu/sitemenu-v2-en.html">
+			<li role="presentation"><a role="menuitem" tabindex="-1" href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/jobs.html">Jobs and the workplace</a></li>
+			<li role="presentation"><a role="menuitem" tabindex="-1" href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/immigration-citizenship.html">Immigration and citizenship</a></li>
+			<li role="presentation"><a role="menuitem" tabindex="-1" href="https://web.archive.org/web/20261111082351/https://travel.gc.ca/">Travel and tourism</a></li>
+			<li role="presentation"><a role="menuitem" tabindex="-1" href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/business.html">Business and industry</a></li>
+			<li role="presentation"><a role="menuitem" tabindex="-1" href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/benefits.html">Benefits</a></li>
+			<li role="presentation"><a role="menuitem" tabindex="-1" href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/health.html">Health</a></li>
+			<li role="presentation"><a role="menuitem" tabindex="-1" href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/taxes.html">Taxes</a></li>
+			<li role="presentation"><a role="menuitem" tabindex="-1" href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/environment.html">Environment and natural resources</a></li>
+			<li role="presentation"><a role="menuitem" tabindex="-1" href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/defence.html">National security and defence</a></li>
+			<li role="presentation"><a role="menuitem" tabindex="-1" href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/culture.html">Culture, history and sport</a></li>
+			<li role="presentation"><a role="menuitem" tabindex="-1" href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/policing.html">Policing, justice and emergencies</a></li>
+			<li role="presentation"><a role="menuitem" tabindex="-1" href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/transport.html">Transport and infrastructure</a></li>
+			<li role="presentation"><a role="menuitem" tabindex="-1" href="https://web.archive.org/web/20261111082351/http://international.gc.ca/world-monde/index.aspx?lang=eng">Canada and the world</a></li>
+			<li role="presentation"><a role="menuitem" tabindex="-1" href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/finance.html">Money and finances</a></li>
+			<li role="presentation"><a role="menuitem" tabindex="-1" href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/science.html">Science and innovation</a></li>
+		</ul>
+	</div>
+</nav>
+<nav id="wb-bc" property="breadcrumb"><h2>You are here:</h2><div class="container"><ol class="breadcrumb"><li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en.html">Canada.ca</a></li><li><a href="https://web.archive.org/web/20261111082351/https://www.justice.gc.ca/eng/index.html">Department of Justice</a></li><li><a href="/web/20261111082351/https://laws-lois.justice.gc.ca/eng">Laws Home</a></li><li><a href="/web/20261111082351/https://laws-lois.justice.gc.ca/eng/laws-index.html">Legislation</a></li><li><a href="/web/20261111082351/https://laws-lois.justice.gc.ca/eng/acts/">Consolidated Acts</a></li><li><a href="/web/20261111082351/https://laws-lois.justice.gc.ca/eng/acts/C-18.7/index.html"><abbr title="Revised Statutes of Canada">R.S.C.</abbr>, 1985, c. 24 (4th Supp.) - &#x00A0;Table of Contents</a></li></ol></div></nav>
+</header>
+<main property="mainContentOfPage" typeof="WebPageElement">
+<div class="container">
+<!-- MAIN CONT DIV START --><div class="legisHeader"><header><h1 id="wb-cont" class="HeadTitle">Canadian Multiculturalism Act&#x00A0;(<abbr title="Revised Statutes of Canada">R.S.C.</abbr>, 1985, c. 24 (4th Supp.))</h1><div id="printAll"><p id="FullDoc">Full Document: &nbsp;</p><ul><li><a href="FullText.html">HTML<span class="wb-invisible">Full Document: Canadian Multiculturalism Act</span></a>&nbsp;(Accessibility Buttons available) |&nbsp;</li><li><a href="/web/20261111082351/https://laws-lois.justice.gc.ca/eng/XML/C-18.7.xml">XML<span class="wb-invisible">Full Document: Canadian Multiculturalism Act</span></a> <span class="fileSize">[23 KB]</span>&nbsp;|&nbsp;</li> <li><a href="/web/20261111082351/https://laws-lois.justice.gc.ca/PDF/C-18.7.pdf">PDF<span class="wb-invisible">Full Document: Canadian Multiculturalism Act</span></a> <span class="fileSize">[134 KB]</span></li></ul></div><div class="info"><p id="assentedDate">Act current to 2026-10-19 and last amended on 2014-04-01. <a href="PITIndex.html">Previous Versions</a></p></div></header><div class="lineSeparator goldLineTop"></div></div><div class="docContents" id="docCont">
+<div class="wb-txthl">
+<section class="intro"><header><hgroup><h2 class="Title-of-Act">Canadian Multiculturalism Act</h2><p class="ChapterNumber"><abbr title="Revised Statutes of Canada">R.S.C.</abbr>, 1985, c. 24 (4th Supp.)</p></hgroup></header><p class="LongTitle" id="id-lt">An Act for the preservation and enhancement of multiculturalism in Canada</p><div class="ReaderNote">[1988, c. 31, assented to 21st July, 1988]</div></section>
+<section>
+<section class="order"><h6 id="preamble" class="MarginalNote">Preamble</h6><p class="indent-0-0" id="73103">WHEREAS the Constitution of Canada provides that every individual is equal before and under the law and has the right to the equal protection and benefit of the law without discrimination and that everyone has the freedom of conscience, religion, thought, belief, opinion, expression, peaceful assembly and association and guarantees those rights and freedoms equally to male and female persons;</p><p class="indent-0-0" id="73105">AND WHEREAS the Constitution of Canada recognizes the importance of preserving and enhancing the multicultural heritage of Canadians;</p><p class="indent-0-0" id="73106">AND WHEREAS the Constitution of Canada recognizes rights of the aboriginal peoples of Canada;</p><p class="indent-0-0" id="73107">AND WHEREAS the Constitution of Canada and the <cite class="XRefExternalAct"><a href="/web/20261111082351/https://laws-lois.justice.gc.ca/eng/acts/O-3.01">Official Languages Act</a></cite> provide that English and French are the official languages of Canada and neither abrogates nor derogates from any rights or privileges acquired or enjoyed with respect to any other language;</p><p class="indent-0-0" id="73108">AND WHEREAS the <cite class="XRefExternalAct"><a href="/web/20261111082351/https://laws-lois.justice.gc.ca/eng/acts/C-29">Citizenship Act</a></cite> provides that all Canadians, whether by birth or by choice, enjoy equal status, are entitled to the same rights, powers and privileges and are subject to the same obligations, duties and liabilities;</p><p class="indent-0-0" id="73109">AND WHEREAS the <cite class="XRefExternalAct"><a href="/web/20261111082351/https://laws-lois.justice.gc.ca/eng/acts/H-6">Canadian Human Rights Act</a></cite> provides that every individual should have an equal opportunity with other individuals to make the life that the individual is able and wishes to have, consistent with the duties and obligations of that individual as a member of society, and, in order to secure that opportunity, establishes the Canadian Human Rights Commission to redress any proscribed discrimination, including discrimination on the basis of race, national or ethnic origin or colour;</p><p class="indent-0-0" id="73110">AND WHEREAS Canada is a party to the <cite class="XRefExternal">International Convention on the Elimination of All Forms of Racial Discrimination</cite>, which Convention recognizes that all human beings are equal before the law and are entitled to equal protection of the law against any discrimination and against any incitement to discrimination, and to the <cite class="XRefExternal">International Covenant on Civil and Political Rights</cite>, which Covenant provides that persons belonging to ethnic, religious or linguistic minorities shall not be denied the right to enjoy their own culture, to profess and practise their own religion or to use their own language;</p><p class="indent-0-0" id="73111">AND WHEREAS the Government of Canada recognizes the diversity of Canadians as regards race, national or ethnic origin, colour and religion as a fundamental characteristic of Canadian society and is committed to a policy of multiculturalism designed to preserve and enhance the multicultural heritage of Canadians while working to achieve the equality of all Canadians in the economic, social, cultural and political life of Canada;</p></section><div class="Enacts"><p class="indent-0-0" id="73113">NOW, THEREFORE, Her Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:</p></div><h2 class="Part" id="h-73115"><span class="HTitleText1">Short Title</span></h2><p class="MarginalNote"><span class="wb-invisible">Marginal note:</span>Short title</p><p class="Section" id="73116"><strong><a class="sectionLabel" id="s-1"><span class="sectionLabel">1</span></a></strong> This Act may be cited as the <cite class="XRefExternalAct"><a href="/web/20261111082351/https://laws-lois.justice.gc.ca/eng/acts/C-18.7">Canadian Multiculturalism Act</a></cite>.</p>
+<h2 class="Part" id="h-73118"><span class="HTitleText1">Interpretation</span></h2><p class="MarginalNote"><span class="wb-invisible">Marginal note:</span>Definitions</p><p class="Section" id="73119"><strong><a class="sectionLabel" id="s-2"><span class="sectionLabel">2</span></a></strong> In this Act,</p><dl class="Definition"><dt id="73121"><span class="DefinedTerm"><dfn>federal institution</dfn></span></dt><dd><p class="Definition"><span class="DefinedTerm"><dfn>federal institution</dfn></span> means any of the following institutions of the Government of Canada:</p><ul class="ProvisionList"><li><p class="Paragraph" id="73122"><span class="lawlabel">(a)</span> a department, board, commission or council, or other body or office, established to perform a governmental function by or pursuant to an Act of Parliament or by or under the authority of the Governor in Council, and</p></li><li><p class="Paragraph" id="73123"><span class="lawlabel">(b)</span> a departmental corporation or Crown corporation as defined in section 2 of the <cite class="XRefExternalAct"><a href="/web/20261111082351/https://laws-lois.justice.gc.ca/eng/acts/F-11">Financial Administration Act</a></cite>,</p></li></ul><p class="ContinuedDefinition" id="73124">but does not include</p><ul class="ProvisionList"><li><p class="Paragraph" id="73125"><span class="lawlabel">(c)</span> any institution of the Legislative Assembly or government of Yukon, the Northwest Territories or Nunavut, as the case may be, or</p></li><li><p class="Paragraph" id="73126"><span class="lawlabel">(d)</span> any Indian band, band council or other body established to perform a governmental function in relation to an Indian band or other group of aboriginal people; (<span class="DefinedTermLink" lang="fr">institutions fédérales</span>)</p></li></ul></dd><dt id="73127"><span class="DefinedTerm"><dfn>Minister</dfn></span></dt><dd><p class="Definition"><span class="DefinedTerm"><dfn>Minister</dfn></span> means such member of the Queen’s Privy Council for Canada as is designated by the Governor in Council as the Minister for the purposes of this Act. (<span class="DefinedTermLink" lang="fr">ministre</span>)</p></dd></dl><div class="HistoricalNote"><ul class="HistoricalNote"><li class="HistoricalNoteSubItem">R.S., 1985, c. 24 (4th Supp.), s. 2</li><li class="HistoricalNoteSubItem"> 1993, c. 28, s. 78</li><li class="HistoricalNoteSubItem"> 2002, c. 7, s. 129</li><li class="HistoricalNoteSubItem"> 2014, c. 2, s. 38</li></ul></div>
+<div class="PITLink"><a class="PITLink" href="section-2-20030401.html" title="Link to previous version of section 2">Previous Version</a></div>
+<h2 class="Part" id="h-73130"><span class="HTitleText1">Multiculturalism Policy of Canada</span></h2><p class="MarginalNote"><span class="wb-invisible">Marginal note:</span>Multiculturalism policy</p><ul class="Section ProvisionList" id="73131"><li><p class="Subsection" id="73133"><strong><a class="sectionLabel" id="s-3"><span class="sectionLabel">3</span></a></strong> <span class="lawlabel">(1)</span> It is hereby declared to be the policy of the Government of Canada to</p><ul class="ProvisionList"><li><p class="Paragraph" id="73134"><span class="lawlabel">(a)</span> recognize and promote the understanding that multiculturalism reflects the cultural and racial diversity of Canadian society and acknowledges the freedom of all members of Canadian society to preserve, enhance and share their cultural heritage;</p></li><li><p class="Paragraph" id="73135"><span class="lawlabel">(b)</span> recognize and promote the understanding that multiculturalism is a fundamental characteristic of the Canadian heritage and identity and that it provides an invaluable resource in the shaping of Canada’s future;</p></li><li><p class="Paragraph" id="73136"><span class="lawlabel">(c)</span> promote the full and equitable participation of individuals and communities of all origins in the continuing evolution and shaping of all aspects of Canadian society and assist them in the elimination of any barrier to that participation;</p></li><li><p class="Paragraph" id="73137"><span class="lawlabel">(d)</span> recognize the existence of communities whose members share a common origin and their historic contribution to Canadian society, and enhance their development;</p></li><li><p class="Paragraph" id="73138"><span class="lawlabel">(e)</span> ensure that all individuals receive equal treatment and equal protection under the law, while respecting and valuing their diversity;</p></li><li><p class="Paragraph" id="73139"><span class="lawlabel">(f)</span> encourage and assist the social, cultural, economic and political institutions of Canada to be both respectful and inclusive of Canada’s multicultural character;</p></li><li><p class="Paragraph" id="73140"><span class="lawlabel">(g)</span> promote the understanding and creativity that arise from the interaction between individuals and communities of different origins;</p></li><li><p class="Paragraph" id="73141"><span class="lawlabel">(h)</span> foster the recognition and appreciation of the diverse cultures of Canadian society and promote the reflection and the evolving expressions of those cultures;</p></li><li><p class="Paragraph" id="73142"><span class="lawlabel">(i)</span> preserve and enhance the use of languages other than English and French, while strengthening the status and use of the official languages of Canada; and</p></li><li><p class="Paragraph" id="73143"><span class="lawlabel">(j)</span> advance multiculturalism throughout Canada in harmony with the national commitment to the official languages of Canada.</p></li></ul></li><li><p class="MarginalNote"><span class="wb-invisible">Marginal note:</span>Federal institutions</p><p class="Subsection" id="73144"><span class="lawlabel">(2)</span> It is further declared to be the policy of the Government of Canada that all federal institutions shall</p><ul class="ProvisionList"><li><p class="Paragraph" id="73146"><span class="lawlabel">(a)</span> ensure that Canadians of all origins have an equal opportunity to obtain employment and advancement in those institutions;</p></li><li><p class="Paragraph" id="73147"><span class="lawlabel">(b)</span> promote policies, programs and practices that enhance the ability of individuals and communities of all origins to contribute to the continuing evolution of Canada;</p></li><li><p class="Paragraph" id="73148"><span class="lawlabel">(c)</span> promote policies, programs and practices that enhance the understanding of and respect for the diversity of the members of Canadian society;</p></li><li><p class="Paragraph" id="73149"><span class="lawlabel">(d)</span> collect statistical data in order to enable the development of policies, programs and practices that are sensitive and responsive to the multicultural reality of Canada;</p></li><li><p class="Paragraph" id="73150"><span class="lawlabel">(e)</span> make use, as appropriate, of the language skills and cultural understanding of individuals of all origins; and</p></li><li><p class="Paragraph" id="73151"><span class="lawlabel">(f)</span> generally, carry on their activities in a manner that is sensitive and responsive to the multicultural reality of Canada.</p></li></ul></li></ul>
+<h2 class="Part" id="h-73152"><span class="HTitleText1">Implementation of the Multiculturalism Policy of Canada</span></h2><p class="MarginalNote"><span class="wb-invisible">Marginal note:</span>General responsibility for coordination</p><p class="Section" id="73153"><strong><a class="sectionLabel" id="s-4"><span class="sectionLabel">4</span></a></strong> The Minister, in consultation with other ministers of the Crown, shall encourage and promote a coordinated approach to the implementation of the multiculturalism policy of Canada and may provide advice and assistance in the development and implementation of programs and practices in support of the policy.</p>
+<p class="MarginalNote"><span class="wb-invisible">Marginal note:</span>Specific mandate</p><ul class="Section ProvisionList" id="73155"><li><p class="Subsection" id="73157"><strong><a class="sectionLabel" id="s-5"><span class="sectionLabel">5</span></a></strong> <span class="lawlabel">(1)</span> The Minister shall take such measures as the Minister considers appropriate to implement the multiculturalism policy of Canada and, without limiting the generality of the foregoing, may</p><ul class="ProvisionList"><li><p class="Paragraph" id="73158"><span class="lawlabel">(a)</span> encourage and assist individuals, organizations and institutions to project the multicultural reality of Canada in their activities in Canada and abroad;</p></li><li><p class="Paragraph" id="73159"><span class="lawlabel">(b)</span> undertake and assist research relating to Canadian multiculturalism and foster scholarship in the field;</p></li><li><p class="Paragraph" id="73160"><span class="lawlabel">(c)</span> encourage and promote exchanges and cooperation among the diverse communities of Canada;</p></li><li><p class="Paragraph" id="73161"><span class="lawlabel">(d)</span> encourage and assist the business community, labour organizations, voluntary and other private organizations, as well as public institutions, in ensuring full participation in Canadian society, including the social and economic aspects, of individuals of all origins and their communities, and in promoting respect and appreciation for the multicultural reality of Canada;</p></li><li><p class="Paragraph" id="73162"><span class="lawlabel">(e)</span> encourage the preservation, enhancement, sharing and evolving expression of the multicultural heritage of Canada;</p></li><li><p class="Paragraph" id="73163"><span class="lawlabel">(f)</span> facilitate the acquisition, retention and use of all languages that contribute to the multicultural heritage of Canada;</p></li><li><p class="Paragraph" id="73164"><span class="lawlabel">(g)</span> assist ethno-cultural minority communities to conduct activities with a view to overcoming any discriminatory barrier and, in particular, discrimination based on race or national or ethnic origin;</p></li><li><p class="Paragraph" id="73165"><span class="lawlabel">(h)</span> provide support to individuals, groups or organizations for the purpose of preserving, enhancing and promoting multiculturalism in Canada; and</p></li><li><p class="Paragraph" id="73166"><span class="lawlabel">(i)</span> undertake such other projects or programs in respect of multiculturalism, not by law assigned to any other federal institution, as are designed to promote the multiculturalism policy of Canada.</p></li></ul></li><li><p class="MarginalNote"><span class="wb-invisible">Marginal note:</span>Provincial agreements</p><p class="Subsection" id="73167"><span class="lawlabel">(2)</span> The Minister may enter into an agreement or arrangement with any province respecting the implementation of the multiculturalism policy of Canada.</p></li><li><p class="MarginalNote"><span class="wb-invisible">Marginal note:</span>International agreements</p><p class="Subsection" id="73169"><span class="lawlabel">(3)</span> The Minister may, with the approval of the Governor in Council, enter into an agreement or arrangement with the government of any foreign state in order to foster the multicultural character of Canada.</p></li></ul>
+<p class="MarginalNote"><span class="wb-invisible">Marginal note:</span>Responsibilities of other Ministers</p><ul class="Section ProvisionList" id="73171"><li><p class="Subsection" id="73173"><strong><a class="sectionLabel" id="s-6"><span class="sectionLabel">6</span></a></strong> <span class="lawlabel">(1)</span> The ministers of the Crown, other than the Minister, shall, in the execution of their respective mandates, take such measures as they consider appropriate to implement the multiculturalism policy of Canada.</p></li><li><p class="MarginalNote"><span class="wb-invisible">Marginal note:</span>Provincial agreements</p><p class="Subsection" id="73174"><span class="lawlabel">(2)</span> A minister of the Crown, other than the Minister, may enter into an agreement or arrangement with any province respecting the implementation of the multiculturalism policy of Canada.</p></li></ul>
+<p class="MarginalNote"><span class="wb-invisible">Marginal note:</span>Canadian multiculturalism advisory committee</p><ul class="Section ProvisionList" id="73176"><li><p class="Subsection" id="73178"><strong><a class="sectionLabel" id="s-7"><span class="sectionLabel">7</span></a></strong> <span class="lawlabel">(1)</span> The Minister may establish an advisory committee to advise and assist the Minister on the implementation of this Act and any other matter relating to multiculturalism and, in consultation with such organizations representing multicultural interests as the Minister deems appropriate, may appoint the members and designate the chairman and other officers of the committee.</p></li><li><p class="MarginalNote"><span class="wb-invisible">Marginal note:</span>Remuneration and expenses</p><p class="Subsection" id="73179"><span class="lawlabel">(2)</span> Each member of the advisory committee shall be paid such remuneration for the member’s services as may be fixed by the Minister and is entitled to be paid the reasonable travel and living expenses incurred by the member while absent from the member’s ordinary place of residence in connection with the work of the committee.</p></li><li><p class="MarginalNote"><span class="wb-invisible">Marginal note:</span>Annual report</p><p class="Subsection" id="73181"><span class="lawlabel">(3)</span> The chairman of the advisory committee shall, within four months after the end of each fiscal year, submit to the Minister a report on the activities of the committee for that year and on any other matter relating to the implementation of the multiculturalism policy of Canada that the chairman considers appropriate.</p></li></ul>
+<h2 class="Part" id="h-73183"><span class="HTitleText1">General</span></h2><p class="MarginalNote"><span class="wb-invisible">Marginal note:</span>Annual report</p><p class="Section" id="73184"><strong><a class="sectionLabel" id="s-8"><span class="sectionLabel">8</span></a></strong> The Minister shall cause to be laid before each House of Parliament, not later than the fifth sitting day of that House after January 31 next following the end of each fiscal year, a report on the operation of this Act for that fiscal year.</p>
+<p class="MarginalNote"><span class="wb-invisible">Marginal note:</span>Permanent review by a Parliamentary committee</p><p class="Section" id="73186"><strong><a class="sectionLabel" id="s-9"><span class="sectionLabel">9</span></a></strong> The operation of this Act and any report made pursuant to section 8 shall be reviewed on a permanent basis by such committee of the House, of the Senate or of both Houses of Parliament as may be designated or established for the purpose.</p>
+</section></div>
+</div> <!--END OF DocContents -->
+<section id="right-panel" class="wb-overlay modal-content overlay-def wb-panel-l"><header class="modal-header"><h2 class="modal-title">Table of Contents</h2></header><div class="modal-body"><nav>
+<ul class="TocIndent">
+<li><a title="Page 1" href="page-1.html">
+Canadian Multiculturalism Act</a><ul class="TocIndent"><li><span class="sectionRange">1 - </span><a href="page-1.html#h-73115"><span class="HTitleText1">Short Title</span></a>
+</li>
+<li><span class="sectionRange">2 - </span><a href="page-1.html#h-73118"><span class="HTitleText1">Interpretation</span></a>
+</li>
+<li><span class="sectionRange">3 - </span><a href="page-1.html#h-73130"><span class="HTitleText1">Multiculturalism Policy of Canada</span></a>
+</li>
+<li><span class="sectionRange">4 - </span><a href="page-1.html#h-73152"><span class="HTitleText1">Implementation of the Multiculturalism Policy of Canada</span></a>
+</li>
+<li><span class="sectionRange">8 - </span><a href="page-1.html#h-73183"><span class="HTitleText1">General</span></a>
+</li></ul>
+</li></ul>
+
+</nav>
+
+</div></section>
+<div class="lineSeparator">&nbsp;</div><!-- MAIN CONT DIV END --></div>
+<section class="pagedetails container">
+    <h2 class="wb-inv">Page Details</h2>   
+        <dl id="wb-dtmd">
+    <dt>Date modified: </dt>
+    <dd><time property="dateModified">﻿2026-11-02</time></dd>
+</dl>
+</section>
+<script src="https://web.archive.org/web/20261111082351js_/https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.js"></script>
+<script src="/web/20261111082351js_/https://laws-lois.justice.gc.ca/canada/themes-dist/wet-boew/js/wet-boew.min.js"></script>
+<script src="/web/20261111082351js_/https://laws-lois.justice.gc.ca/canada/themes-dist/GCWeb/js/theme.min.js"></script>
+</main>
+<footer id="wb-info">
+	<div class="gc-contextual" style="background: #f5f5f5 !important; color: #222222ff">
+		<div class="container">
+			<nav class="wb-navcurr pb-4 pt-4">
+				<h3 class="mt-4">Justice Laws Website</h3>
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+					<li><a style="color: #222222ff" href="/web/20261111082351/https://laws-lois.justice.gc.ca/eng/const-index.html">Constitutional Documents</a></li>
+					<li><a style="color: #222222ff" href="/web/20261111082351/https:
+1c54
+//laws-lois.justice.gc.ca/eng/res-index.html">Related Resources</a></li>
+					<li><a style="color: #222222ff" href="/web/20261111082351/https://laws-lois.justice.gc.ca/eng/laws-index.html/">Consolidated Acts and Regulations</a></li>
+					<li><a style="color: #222222ff" href="/web/20261111082351/https://laws-lois.justice.gc.ca/Search/Search.aspx">Search</a></li>
+					<li><a style="color: #222222ff" href="/web/20261111082351/https://laws-lois.justice.gc.ca/eng/help-index.html/">Help</a></li>
+					<li><a style="color: #222222ff" href="https://web.archive.org/web/20261111082351/https://www.justice.gc.ca/eng/contact/index.html">Contact Us</a></li>
+				</ul>
+			</nav>
+		</div>
+	</div>
+	
+	<div class="gc-contextual">
+		<div class="container">
+			<nav class="wb-navcurr pb-4 pt-4">
+				<h3 class="mt-4">Department of Justice Canada</h3>
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.justice.gc.ca/eng/fl-df/index.html">Family Law</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.justice.gc.ca/eng/cj-jp/index.html">Criminal Justice</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.justice.gc.ca/eng/fund-fina/index.html">Funding</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.justice.gc.ca/eng/csj-sjc/index.html">Canada's System of Justice</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://laws-lois.justice.gc.ca/eng/" rel="external">Laws</a></li>
+				</ul>
+			</nav>
+		</div>
+	</div>
+	<div class="landscape">
+		<div class="container">
+			<nav class="wb-navcurr pb-3 pt-4">
+				<h3 class="mt-3">Government of Canada</h3>
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/contact.html" rel="external">All contacts</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/government/dept.html" rel="external">Departments and agencies</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/government/system.html" rel="external">About government</a></li>
+				</ul>
+				
+				<h4><span class="wb-inv">Themes and topics</span></h4>				
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3">			
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/jobs.html">Jobs</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/immigration-citizenship.html">Immigration and citizenship</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://travel.gc.ca/">Travel and tourism</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/business.html">Business</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/benefits.html">Benefits</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/health.html">Health</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/taxes.html">Taxes</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/environment.html">Environment and natural resources</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/defence.html">National security and defence</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/culture.html">Culture, history and sport</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/policing.html">Policing, justice and emergencies</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/transport.html">Transport and infrastructure</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.international.gc.ca/world-monde/index.aspx?lang=eng">Canada and the world</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/finance.html">Money and finances</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/science.html">Science and innovation</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/indigenous-peoples.html">Indigenous Peoples</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/veterans-military.html">Veterans and military</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/youth.html">Youth</a></li>
+					<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/services/life-events.html">Manage life events</a></li>		
+				</ul>
+			</nav>
+		</div>
+	</div>
+	<div class="brand">
+		<div class="container">
+			<div class="row">
+				<nav class="col-md-9 col-lg-10 ftr-urlt-lnk pb-0">
+					<ul>
+						<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/social.html" rel="external">Social media</a></li>
+						<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/mobile.html" rel="external">Mobile applications</a></li>
+						<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/government/about.html" rel="external">About Canada.ca</a></li>
+						<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/transparency/terms.html" rel="external">Terms and conditions</a></li>
+						<li><a href="https://web.archive.org/web/20261111082351/https://www.canada.ca/en/transparency/privacy.html" rel="external">Privacy</a></li>
+					</ul>
+				</nav>
+				<div class="col-xs-6 visible-sm visible-xs tofpg">
+					<a href="#wb-cont">Top of Page <span class="glyphicon glyphicon-chevron-up"></span></a>
+				</div>
+				<div class="col-xs-6 col-md-3 col-lg-2 text-right">
+					<img src="https://web.archive.org/web/20261111082351im_/https://wet-boew.github.io/themes-dist/GCWeb/GCWeb/assets/wmms-blk.svg" alt="Symbol of the Government of Canada">
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+<!-- ELAPSE --> 
+<!-- Do not remove - this Adobe Analytics tag - STARTS --> 	
+<script>_satellite.pageBottom();</script>
+<!-- Do not remove - this Adobe Analytics tag - STARTS -->
+<script src="/web/20261111082351js_/https://laws-lois.justice.gc.ca/js/tocCheckjs.js"></script>
+</body>
+</html>
+<!--
+     FILE ARCHIVED ON 08:23:51 Nov 11, 2026 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 16:17:44 Dec 14, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.442
+  exclusion.robots: 0.036
+  exclusion.robots.policy: 0.026
+  esindex: 0.007
+  cdx.remote: 8.34
+  LoadShardBlock: 1679.276 (3)
+  Locations.resolve: 1431.856 (3)
+  PetaboxLoader3.datanode: 637.698 (4)
+  load_resource: 569.447
+-->
+0
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:17cbaad0-1188-48c9-83d1-9701d4f5b43b>
+WARC-Warcinfo-ID: <urn:uuid:4b0c406f-ac1b-48dd-8996-56efbd421bd8>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-14T16:17:45Z
+WARC-Block-Digest: sha1:WLKVHKW7X3GUQ2VC3VT3AZ4D7ZVI2LS4
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:4b0c406f-ac1b-48dd-8996-56efbd421bd8>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:d9f97bf8-69d4-4bbe-9d69-ddf4da4d1432>
+WARC-Warcinfo-ID: <urn:uuid:4b0c406f-ac1b-48dd-8996-56efbd421bd8>
+WARC-Concurrent-To: <urn:uuid:17cbaad0-1188-48c9-83d1-9701d4f5b43b>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-14T16:17:45Z
+WARC-Block-Digest: sha1:X5CMTCUGLP3UCX3HLQEPJD65VG2H3YW6
+Content-Type: text/plain
+Content-Length: 300
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://web.archive.org/web/20261111082351/https://laws-lois.justice.gc.ca/eng/acts/C-18.7/page-1.html" 
+
+
