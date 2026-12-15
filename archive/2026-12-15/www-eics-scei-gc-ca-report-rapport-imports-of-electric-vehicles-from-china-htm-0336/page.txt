@@ -1,0 +1,145 @@
+﻿
+EVS-VE
+Imports of electric vehicles from China
+Period start: March 1, 2026 / Period end: February 28, 2027
+Report updated on 2026-12-11 15:00:00 ET
+Year 1 Quota: March 1, 2026 to February 28, 2027
+Product
+Maximum Quota
+Utilized Quota
+Remaining Quota
+EVs-China
+49,000
+19,763
+29,237
+1st Period: March 1, 2026 to August 31, 2026
+March
+April
+May
+June
+July
+August
+Product
+HS 10 Code
+Commodity Description
+Utilization
+Utilization
+Utilization
+Utilization
+Utilization
+Utilization
+Total
+EVs-China
+8703409090
+No plug hyb autos, spark-ignition piston engine SUV/pass vn >35,000
+0
+0
+0
+0
+259
+0
+259
+8703800010
+Electric passenger autos, with only electric motor for propulsion, race cars/station wag/etc =<35000
+0
+0
+0
+465
+4,743
+2,597
+7,805
+Electric passenger autos, with only electric motor for propulsion, race cars/station wag/etc >35,000
+0
+0
+3,510
+135
+957
+2,893
+7,495
+8703800090
+Electric passenger autos, with only electric motor for propulsion SUV/pass vans/etc >35,000
+0
+0
+0
+21
+23
+0
+44
+Total
+0
+0
+3,510
+621
+5,982
+5,490
+15,603
+2nd Period: September 1, 2026 to February 28, 2027
+September
+October
+November
+December
+January
+February
+Product
+HS 10 Code
+Commodity Description
+Utilization
+Utilization
+Utilization
+Utilization
+Utilization
+Utilization
+Total
+EVs-China
+8703409090
+No plug hyb autos, spark-ignition piston engine SUV/pass vn >35,000
+443
+127
+26
+0
+0
+0
+596
+8703800010
+Electric passenger autos, with only electric motor for propulsion, race cars/station wag/etc =<35000
+7
+0
+1,132
+0
+0
+0
+1,139
+Electric passenger autos, with only electric motor for propulsion, race cars/station wag/etc >35,000
+153
+0
+1,868
+300
+0
+0
+2,321
+8703800090
+Electric passenger autos, with only electric motor for propulsion SUV/pass vans/etc =<35000
+0
+0
+2
+73
+0
+0
+75
+Electric passenger autos, with only electric motor for propulsion SUV/pass vans/etc >35,000
+0
+14
+15
+0
+0
+0
+29
+Total
+603
+141
+3,043
+373
+0
+0
+4,160
+Page 1 / 1
