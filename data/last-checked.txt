@@ -287,3 +287,7 @@ Last checked: 2026-12-15, 04:25 CST. rows 639; FAILED 59 (as counted on the page
 Last checked: 2026-12-15, 04:34 CST. rows 639; FAILED 59 (as counted on the page; a recorded baseline is not FAILED)
 Last checked: 2026-12-15, 09:20 CST. rows 639; FAILED 59 (as counted on the page; a recorded baseline is not FAILED)
 Last checked: 2026-12-15, 10:38 CST. rows 639; FAILED 59 (as counted on the page; a recorded baseline is not FAILED)
+Last checked: 2026-12-15, CST CST. rows 640 in staging (UK-PLAN-SPEC-20261217 staged, not uploaded); live 639; FAILED 59 (as counted on the page; a recorded baseline is not FAILED)
+Last checked: 2026-12-15, 21:25 CST. rows 640 in staging (UK-PLAN-SPEC-20261217 staged, not uploaded); live 639; FAILED 59 (as counted on the page; a recorded baseline is not FAILED). Corrects the line above, which printed "CST CST" by a desk slip.
+Last checked: 2026-12-16, 03:20 CST. rows 639; FAILED 59 (as counted on the page; a recorded baseline is not FAILED)
+Last checked: 2026-12-16, 03:31 CST. rows 639; FAILED 59 (as counted on the page; a recorded baseline is not FAILED)
