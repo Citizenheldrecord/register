@@ -1,7 +1,7 @@
 """Display-only reading aids (proposed rule entry R-2026-10-22-A, staged, needs Barry's go).
 Nothing here changes an entry, a status, a date, a score or a fingerprint. It reads
 data/entries.csv and data/essay-links.csv and writes page furniture only."""
-import csv, html, json, os, re
+import collections, csv, html, json, os, re
 from datetime import date, timedelta
 import regcore as rc
 
@@ -55,16 +55,24 @@ def status_summary(rows, iso):
     basis = {}
     for r in rows:
         basis[date_basis(r)] = basis.get(date_basis(r), 0) + 1
+    # 16 Dec 2026 (Barry go t5178u): promises split by who set the scoring date, PASS / FAILED / open.
+    # Display only, same date_basis rule and same promise states as the counts above. No entry changes.
+    split = {k: collections.Counter() for k in ("desk", "mixed", "outside")}
+    for rid, st in c["state"].items():
+        split[date_basis(byid[rid])][st] += 1
+    splitline = "; ".join("%s: %d promises, PASS %d, FAILED %d, open %d" % (lab, sum(split[k].values()), split[k]["PASS"], split[k]["FAILED"], split[k]["Open"])
+                          for k, lab in (("desk", "Benchmark date set by the register"), ("mixed", "Outside date with a scoring window set by the register"), ("outside", "Date set by an outside source")))
     return ('<!-- STATUS-SUMMARY --><div class="panel summary"><b>Status at a glance, as at %s</b>'
             '<p>%d entries = %d promises + %d scoring entries. Of the %d promises: PASS %d, FAILED %d, recorded as fact %d, open %d, due %d, replaced %d, proposed %d, repeating %d. The same numbers, with their definitions, are in the count block on this page.</p>'
             '<p>By section: %s.</p>'
             '<p>Date basis: %d entries have a benchmark date set by the register, %d an outside date with a scoring window set by the register, %d a date set by an outside source. Each row is labelled in its date source cell.</p>'
+            '<p>Promises by date basis (of the %d promises): %s. Open counts promises not yet scored whose scoring date is on or after the count date; the other promises in each group are recorded as fact, due, replaced, proposed or repeating.</p>'
             '<p><b>Past their scoring date and not yet scored: %s.</b></p>'
             '<details><summary>Due in the next 30 days (%d), to %s</summary><table><thead><tr><th>Scoring date</th><th>ID</th><th>Section</th><th>Owner</th></tr></thead><tbody>%s</tbody></table></details>'
             '<p class="small">Built from data/entries.csv each update. Display only: it changes no entry.</p></div><!-- /STATUS-SUMMARY -->\n'
             % (rc.long_date(iso), c["total"], c["promises"], c["scoring_entries"], c["promises"], n["PASS"], n["FAILED"], n["Recorded"], n["Open"], n["Due"],
                n["Replaced"], n["Proposed"], n["Repeating"], secs, basis.get("desk", 0), basis.get("mixed", 0), basis.get("outside", 0),
-               pastline, len(soon), rc.long_date(end), soonrows or '<tr><td colspan="4" class="empty">None.</td></tr>'))
+               c["promises"], splitline, pastline, len(soon), rc.long_date(end), soonrows or '<tr><td colspan="4" class="empty">None.</td></tr>'))
 
 
 def how_to_read(rows, links):
