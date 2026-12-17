@@ -642,3 +642,4 @@ ETH-TSAT-MINISTER-20270331,2026-12-17,not recorded (existing row; method side-fi
 SEB-C44-ASSENT-20261218-SCORED-20261216,2026-12-17,not recorded (existing row; method side-file bootstrapped mechanically),statutory,,scripts/build_row_method.py from data/entries.csv date_source
 HICC-NELSON-RAILTOWN-20271231,2026-12-17,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 HICC-ABBOTSFORD-CPV-20280930,2026-12-17,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+C22-LAWFUL-ACCESS-P2-CIF-20271216,2026-12-17,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source

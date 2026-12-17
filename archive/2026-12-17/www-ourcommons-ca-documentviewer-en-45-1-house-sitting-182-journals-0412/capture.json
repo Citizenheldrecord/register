@@ -1,0 +1,15 @@
+{
+  "url": "https://www.ourcommons.ca/documentviewer/en/45-1/house/sitting-182/journals",
+  "row_id": "",
+  "read_time_cst": "2026-12-17 04:12 CST",
+  "read_time_utc": "2026-12-17T10:12:37Z",
+  "http_status": "200",
+  "tools": {
+    "wget": "GNU Wget 1.25.0 built on linux-gnu.",
+    "chrome": "Google Chrome 157.0.8103.78",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "screenshot": "1280 px wide, top 6000 px of the page",
+  "notes": [],
+  "made_by": "tools/archive_self.py, Citizen Held Record desk (AS-347, Barry go t4571u)"
+}

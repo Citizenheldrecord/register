@@ -1,0 +1,1067 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-17T10:12:59Z
+WARC-Record-ID: <urn:uuid:2dc997ee-43ae-4937-9849-cc997873479d>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:Q5THVGQH52EIHVQOB5E22AQXL6MJXSHC
+Content-Length: 453
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://sencanada.ca/en/content/sen/chamber/451/journals/114jr_2026-12-14-e" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://sencanada.ca/en/content/sen/chamber/451/journals/114jr_2026-12-14-e>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-17T10:12:59Z
+WARC-Record-ID: <urn:uuid:dc343a1d-748d-44ee-a175-aebfcec82f9e>
+WARC-IP-Address: 198.18.128.22
+WARC-Warcinfo-ID: <urn:uuid:2dc997ee-43ae-4937-9849-cc997873479d>
+WARC-Block-Digest: sha1:H43TLFH524V5MKP6SRBB2X7UUNZLFYUY
+Content-Length: 243
+
+GET /en/content/sen/chamber/451/journals/114jr_2026-12-14-e HTTP/1.1
+Host: sencanada.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:f1392f6e-5c08-48ed-977e-2973f035db80>
+WARC-Warcinfo-ID: <urn:uuid:2dc997ee-43ae-4937-9849-cc997873479d>
+WARC-Concurrent-To: <urn:uuid:dc343a1d-748d-44ee-a175-aebfcec82f9e>
+WARC-Target-URI: <https://sencanada.ca/en/content/sen/chamber/451/journals/114jr_2026-12-14-e>
+WARC-Date: 2026-12-17T10:12:59Z
+WARC-IP-Address: 198.18.128.22
+WARC-Block-Digest: sha1:OMPA2J6R7KIGFOTJAUOV56DRPCOHFTV7
+WARC-Payload-Digest: sha1:2QJLQWIQTBHBCL5I3Y6BMGNHLEEVCN56
+Content-Type: application/http;msgtype=response
+Content-Length: 83642
+
+HTTP/1.1 200 OK
+Cache-Control: private,max-age=0
+Transfer-Encoding: chunked
+Content-Type: text/html; charset=utf-8
+Vary: User-Agent
+Server: Microsoft-IIS/10.0
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=63072000; preload
+X-XSS-Protection: 1; mode=block
+Content-Security-Policy: default-src 'self' blob: http://www.google-analytics.com https://e1.envoke.com *.parl.gc.ca www.gstatic.com https://senparlvu.parl.gc.ca https://senvuvideo02.azureedge.net https://ssl.google-analytics.com https://intunesenatecart-sencan.msappproxy.net https://our.umbraco.com cdn.datatables.net www.youtube.com www.googletagmanager.com www.facebook.com *.twitter.com www.emailhippo.com  *.abstractapi.com *.sencanada.ca *.sen.ca wss://cart.sencanada.ca https://www.youtube-nocookie.com www.google.com *.gstatic.com *.recaptcha.net *.google.com; style-src 'self' 'unsafe-inline' *.twitter.com *.sencanada.cawww.gstatic.com  *.sen.ca wss://cart.sencanada.ca *.parl.gc.ca cdn.datatables.net *.gstatic.com *.recaptcha.net *.devexpress.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' www.gstatic.com https://e1.envoke.com www.gstatic.com  www.google.com  http://www.google-analytics.com *.parl.gc.ca https://senparlvu.parl.gc.ca https://senvuvideo02.azureedge.net https://www.google-analytics.com https://www.googletagmanager.com *.twitter.com media.campaigner.com *.sencanada.ca *.sen.ca wss://cart.sencanada.ca cdn.datatables.net *.gstatic.com *.recaptcha.net https://www.instagram.com; frame-src 'self' https://e1.envoke.com https://senparlvu.parl.gc.ca *.parl.gc.ca www.gstatic.com cdn.datatables.net www.youtube.com www.googletagmanager.com www.facebook.com *.twitter.com www.emailhippo.com *.abstractapi.com *.sencanada.ca *.sen.ca wss://cart.sencanada.ca https://www.youtube-nocookie.com  wwww.google.com *.google.com https://youtube.com https://secure.campaigner.com https://www.nfb.ca https://www.onf.ca https://www.instagram.com *.gstatic.com *.recaptcha.net https://www.linkedin.com/; connect-src 'self' https://e1.envoke.com https://senvuvideo02.azureedge.net https://ssl.google-analytics.com https://intunesenatecart-sencan.msappproxy.net https://our.umbraco.com www.gstatic.com cdn.datatables.net *.parl.gc.ca www.youtube.com www.googletagmanager.com www.facebook.com *.twitter.com www.emailhippo.com *.abstractapi.com *.sencanada.ca *.sen.ca wss://cart.sencanada.ca https://www.youtube-nocookie.com wwww.google.com *.google.com *.gstatic.com *.recaptcha.net https://www.google-analytics.com; media-src 'self' 'unsafe-inline' 'unsafe-eval' www.gstatic.com https://e1.envoke.com https://senparlvu.parl.gc.ca https://senvuvideo02.azureedge.net blob:; font-src 'self' *.devexpress.com; worker-src 'self' blob:; img-src 'self' data: https:; 
+X-Powered-By: ASP.NET
+Date: Thu, 17 Dec 2026 10:12:59 GMT
+
+4000
+
+<!DOCTYPE html>
+<html class="lang-en" lang="en">
+<head>
+    
+<script src="/js/devextreme/jquery.min.js"></script>
+
+
+<title>Journals, Issue 114 (December 14, 2026)</title>
+
+<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+
+<meta name="author" content="Senate of Canada" />
+<meta name="description" content="Follow the latest activities in the Senate Chamber" />
+
+
+
+<meta property="og:title" content="Journals, Issue 114 (December 14, 2026)" />
+
+<meta property="og:type" content="website" />
+
+<meta property="og:image" content="/Assets/Images/SenateBuilding.jpg" />
+
+<meta property="og:url" content="/en/in-the-chamber/" />
+
+<meta property="og:locale" content="en" /> 
+<meta property="og:locale:alternate" content="fr" />
+
+<meta property="og:site_name" content="SenCanada" /> 
+
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TBCPMSPRVK"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-TBCPMSPRVK');
+    </script>
+    <!-- End Google Analytics -->
+
+
+<link type="text/css" rel="stylesheet" href="/css/main.min.css" />
+<link type="text/css" rel="stylesheet" href="/Assets/Styles/vendors/fontawesome/css/all.min.css" />
+<link type="text/css" rel="stylesheet" href="/css/devextreme/dx.light.css" />
+    
+</head>
+<body id="top" class="sc-page-in-the-chamber ProdFrontEnd external" data-lb="1" data-generated-on="2026-12-17 5:13:00 a.m.">
+    
+    
+<script type="text/javascript">
+
+    try {
+
+         if (navigator.userAgent.indexOf('MSIE') != -1)
+                var detectIEregexp = /MSIE (\d+\.\d+);/ //test for MSIE x.x
+            else // if no "MSIE" string in userAgent
+                var detectIEregexp = /Trident.*rv[ :]*(\d+\.\d+)/ //test for rv:x.x or rv x.x where Trident string exists
+
+            if (detectIEregexp.test(navigator.userAgent)) {
+                var ieversion = new Number(RegExp.$1)
+                if (ieversion <= 11) {
+                    document.write("<p class='browserupgrade'>You are using an <strong>outdated</strong> browser. Please <a href='http://browsehappy.com/?locale=en'>upgrade your browser</a> to improve your experience.</p>")
+                }
+
+            }
+
+    } catch (error) {
+        console.error(error);
+    }
+
+</script>
+
+
+    <a class="visually-hidden-focusable sc-skip-link" href="#sc-main-content">Skip to main content</a>
+
+    <header class="sc-header">
+        
+
+<div class="sc-header-top">
+    <nav aria-label="External links and language selection">
+        <div class="container">
+            <div class="row space-between">
+                <div class="col">
+                    <a href="https://parl.ca" target="_blank" rel="noopener noreferrer" class="sc-header-top-parliament">
+                        <span class="visually-hidden">Opens in a new window</span>
+                        Parliament of Canada
+                    </a>
+                </div>
+                <div class="col">
+                    <div class="float-end">
+                        <a href="https://lop.parl.ca/sites/Visit/default/en_CA" rel="noopener noreferrer">
+                            <span class="d-none d-sm-inline">
+                                Visit Parliament
+                            </span>
+                            <span class="d-inline d-sm-none">
+                                Visit
+                            </span>
+                        </a>
+
+                        <a href="/fr/content/sen/chamber/451/journals/114jr_2026-12-14-f" data-url-update-session="false" rel="noopener noreferrer" class="sc-header-top-lang">
+                            <span class="d-none d-sm-inline">
+                                Fran&#xE7;ais
+                            </span>
+                            <span class="d-inline d-sm-none">
+                                Fr
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+</div> 
+<div class="sc-header-banner">
+    <nav class="navbar navbar-expand-lg navbar-light" aria-label="Main">
+        <div class="container-lg">
+            <div class="row navbar-images">
+                <div class="col">
+                        <div class="h1">
+        <a href="/en" class="sc-header-banner-logo navbar-brand">
+            <img class="seo-header-menu-image" src="/media/kx2pbwjw/senate-canada-logo-en.svg" width="354" height="63" alt="Senate of Canada" loading="eager">
+        </a>
+                        </div>
+                </div>
+                <div class="col-3 d-flex d-lg-none justify-content-end align-items-center mb-4">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </div>
+            <div class="row collapse navbar-collapse" id="navbarSupportedContent">
+                <div class="col sc-header-banner-menu">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                                <li class="nav-item dropdown sc-header-banner-menu-heading position-static">
+                                    <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <span>Senators</span>
+                                        <i class="fa-solid fa-chevron-right d-lg-none" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-chevron-down d-lg-none" aria-hidden="true"></i>
+                                    </a>
+                                    <div class="container-fluid dropdown-menu sc-header-banner-menu-dropdown">
+                                        <div class="container-lg">
+                                            <div class="row align-items-start">
+                                                <div class="col-lg-2 col-12 sc-header-banner-menu-dropdown-description">
+                                                    <div class="sc-header-banner-menu-dropdown-description-heading">Senators</div>
+                                                    <div class="sc-header-banner-menu-dropdown-description-text my-3">Canada&#x2019;s 105 senators give regions and underrepresented groups a strong voice in Parliament.</div>
+                                                    <a href="/en/senators/" role="button" class="btn sc-header-banner-menu-dropdown-description-btn">Go to Senators</a>
+                                                </div>
+                                                <div class="col-lg-3 sc-header-banner-menu-dropdown-main">
+                                                    <ul class="sc-header-banner-menu-dropdown-main-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/senators/?v=tiles">
+List of Senators                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/senators/?v=contact">
+Contact Information                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/senators/?v=standings">
+Standings                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="https://www.parl.ca/diplomacy/en" target="_blank">
+Parliamentary Diplomacy                </a>
+        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="col sc-header-banner-menu-dropdown-special">
+                                                        <ul class="sc-header-banner-menu-dropdown-special-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/speakers/raymonde-gagne/">
+The Speaker                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/speakers/raymonde-gagne/biography/">
+Biography                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/speakers/raymonde-gagne/role-speaker/">
+Role of the Speaker                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/speakers/raymonde-gagne/rulings-and-statements/">
+Rulings and Statements                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/speakers/raymonde-gagne/news-events/">
+News &amp; Events                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/speakers/raymonde-gagne/contact-us/">
+Contact                </a>
+            </li>
+                                                        </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="nav-item dropdown sc-header-banner-menu-heading position-static">
+                                    <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <span>Chamber</span>
+                                        <i class="fa-solid fa-chevron-right d-lg-none" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-chevron-down d-lg-none" aria-hidden="true"></i>
+                                    </a>
+                                    <div class="container-fluid dropdown-menu sc-header-banner-menu-dropdown">
+                                        <div class="container-lg">
+                                            <div class="row align-items-start">
+                                                <div class="col-lg-2 col-12 sc-header-banner-menu-dropdown-description">
+                                                    <div class="sc-header-banner-menu-dropdown-description-heading">Chamber</div>
+                                                    <div class="sc-header-banner-menu-dropdown-description-text my-3">Read or watch the latest Senate debates and see how senators represent you in Parliament.</div>
+                                                    <a href="/en/in-the-chamber/" role="button" class="btn sc-header-banner-menu-dropdown-description-btn">Go to Chamber</a>
+                                                </div>
+                                                <div class="col-lg-3 sc-header-banner-menu-dropdown-main">
+                                                    <ul class="sc-header-banner-menu-dropdown-main-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/in-the-chamber/order-papers-notice-papers/">
+<em>Order Paper and Notice Paper</em>                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/in-the-chamber/journals/">
+<em>Journals of the Senate</em>                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/in-the-chamber/debates/">
+<em>Debates of the Senate</em>&nbsp;(Hansard)                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/in-the-chamber/votes/">
+Votes                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="https://www.parl.ca/legisinfo/en/overview" target="_blank">
+LEGISinfo                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="http://senparlvu.parl.gc.ca/" target="_blank">
+Watch &amp; Listen                </a>
+        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="col sc-header-banner-menu-dropdown-special">
+                                                        <ul class="sc-header-banner-menu-dropdown-special-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/calendar/">
+Calendar                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/about/procedural-references/">
+Procedural References                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/procedural-references/rules/">
+Rules of the Senate                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/procedural-references/companion-to-the-rules-of-the-senate/">
+Companion to the Rules of the Senate                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/procedural-references/notes/">
+Procedural Notes                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/speakers/rulings/">
+Speaker&#x27;s Rulings                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/procedural-references/senate-procedure-in-practice/">
+Senate Procedure in Practice                </a>
+            </li>
+                                                        </ul>
+                                                </div>
+                                            <
+fb7f
+/div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="nav-item dropdown sc-header-banner-menu-heading position-static">
+                                    <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <span>Committees</span>
+                                        <i class="fa-solid fa-chevron-right d-lg-none" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-chevron-down d-lg-none" aria-hidden="true"></i>
+                                    </a>
+                                    <div class="container-fluid dropdown-menu sc-header-banner-menu-dropdown">
+                                        <div class="container-lg">
+                                            <div class="row align-items-start">
+                                                <div class="col-lg-2 col-12 sc-header-banner-menu-dropdown-description">
+                                                    <div class="sc-header-banner-menu-dropdown-description-heading">Committees</div>
+                                                    <div class="sc-header-banner-menu-dropdown-description-text my-3">Senate committees perform in-depth studies of bills and investigate issues that matter to you.</div>
+                                                    <a href="/en/committees/" role="button" class="btn sc-header-banner-menu-dropdown-description-btn">Go to Committees</a>
+                                                </div>
+                                                <div class="col-lg-3 sc-header-banner-menu-dropdown-main">
+                                                    <ul class="sc-header-banner-menu-dropdown-main-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+            <span class="sc-header-banner-menu-dropdown-main-list-item-heading">
+Business            </span>
+            <br />
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/committees/allmeetings/">
+Schedule of All Meetings                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/committees/studiesandbills/">
+Studies &amp; Bills                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/committees/reports/">
+Reports                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/committees/members-subcommittees-agenda-and-procedure/">
+Members of Subcommittees on Agenda and Procedure                </a>
+            </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+            <span class="sc-header-banner-menu-dropdown-main-list-item-heading">
+Get Involved            </span>
+            <br />
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/committees/forwitnesses/">
+For Witnesses                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/media-centre/">
+Media centre                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/committees/alerts/login/">
+Subscribe to Committee Alerts                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/enewsletter/">
+eNewsletter                </a>
+            </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+            <span class="sc-header-banner-menu-dropdown-main-list-item-heading">
+Resources            </span>
+            <br />
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/committees/about/">
+About Committees                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="https://senparlvu.parl.gc.ca/Harmony" target="_blank">
+Watch &amp; Listen                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="https://www.parl.ca/legisinfo/en/legislation-at-a-glance" target="_blank">
+LEGISinfo                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/procedural-references/">
+Procedural References                </a>
+            </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="col sc-header-banner-menu-dropdown-special">
+                                                            <div data-ajaxpartial-controller="CommitteesAjax" data-ajaxpartial-action="GetCommitteeListPartialView" data-ajaxpartial-priority="OnPageLoad" data-ajaxpartial-data="{&quot;parlsession&quot;:&quot;&quot;}"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="nav-item dropdown sc-header-banner-menu-heading position-static">
+                                    <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <span>News</span>
+                                        <i class="fa-solid fa-chevron-right d-lg-none" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-chevron-down d-lg-none" aria-hidden="true"></i>
+                                    </a>
+                                    <div class="container-fluid dropdown-menu sc-header-banner-menu-dropdown">
+                                        <div class="container-lg">
+                                            <div class="row align-items-start">
+                                                <div class="col-lg-2 col-12 sc-header-banner-menu-dropdown-description">
+                                                    <div class="sc-header-banner-menu-dropdown-description-heading">News</div>
+                                                    <div class="sc-header-banner-menu-dropdown-description-text my-3">Stay up to date with Senate activities and find articles about the Senate&#x2019;s people, history and procedure.</div>
+                                                    <a href="/en/newsroom/" role="button" class="btn sc-header-banner-menu-dropdown-description-btn">Go to News</a>
+                                                </div>
+                                                <div class="col-lg-3 sc-header-banner-menu-dropdown-main">
+                                                    <ul class="sc-header-banner-menu-dropdown-main-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/newsroom/#?NewsType=newsrelease">
+News Releases                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/newsroom/#?NewsType=mediaadvisory">
+Media Advisories                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/media-centre/">
+Media Centre                </a>
+        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="col sc-header-banner-menu-dropdown-special">
+                                                        <ul class="sc-header-banner-menu-dropdown-special-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/sencaplus/">
+SenCA&#x2B;                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/sencaplus/people/">
+People                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/sencaplus/news/">
+News                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/sencaplus/opinion/">
+Opinion                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/sencaplus/how-why/">
+How &amp; Why                </a>
+            </li>
+                                                        </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="nav-item dropdown sc-header-banner-menu-heading position-static">
+                                    <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <span>About</span>
+                                        <i class="fa-solid fa-chevron-right d-lg-none" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-chevron-down d-lg-none" aria-hidden="true"></i>
+                                    </a>
+                                    <div class="container-fluid dropdown-menu sc-header-banner-menu-dropdown">
+                                        <div class="container-lg">
+                                            <div class="row align-items-start">
+                                                <div class="col-lg-2 col-12 sc-header-banner-menu-dropdown-description">
+                                                    <div class="sc-header-banner-menu-dropdown-description-heading">About</div>
+                                                    <div class="sc-header-banner-menu-dropdown-description-text my-3">Find procedural references, financial reports and information about the rehabilitation of Parliament Hill.</div>
+                                                    <a href="/en/about/" role="button" class="btn sc-header-banner-menu-dropdown-description-btn">Go to About</a>
+                                                </div>
+                                                <div class="col-lg-3 sc-header-banner-menu-dropdown-main">
+                                                    <ul class="sc-header-banner-menu-dropdown-main-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/about/senate-explained/">
+The Senate&nbsp;<em>Explained</em>                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/about/art-architecture/">
+Art &amp; Architecture                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/art-architecture/art-heritage/">
+Artwork &amp; Heritage                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/art-architecture/art-heritage/online-collection/">
+Online Collection                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/art-architecture/architecture-rehabilitation/">
+Architecture &amp; Rehabilitation                </a>
+            </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/about/transparency-accountability/">
+Transparency &amp; Accountability                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/proactive/">
+Financial Reports                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/attendance/">
+Senators&#x27; Attendance                </a>
+            </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/about/administration-support/">
+Administration &amp; Support                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/accessibility/">
+Accessibility                </a>
+        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="col sc-header-banner-menu-dropdown-special">
+                                                        <ul class="sc-header-banner-menu-dropdown-special-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/about/visit-the-senate/">
+Visit                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/art-architecture/virtual-tours/">
+Virtual tours                </a>
+            </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/about/careers/">
+Careers                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/careers/page-program/">
+Page Program                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/careers/student-employment/">
+Student Employment Program                </a>
+            </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+            <span class="sc-header-banner-menu-dropdown-main-list-item-heading">
+Resources            </span>
+            <br />
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/publications/">
+Publications                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/photo-gallery/">
+Photo Gallery                </a>
+            </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/procedural-references/">
+Procedural References                </a>
+            </li>
+                                                        </ul>
+                                                </div>
+                                                    <div class="col sc-header-banner-menu-dropdown-feature">
+                                                        <ul class="sc-header-banner-menu-dropdown-feature-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub sc-cta" href="/en/about/publications/">
+                    <img sizes="(min-width: 1400px) 1400px, (min-width: 1200px) 1200px, (min-width: 992px) 992px, (min-width: 768px) 768px, (min-width: 576px) 576px, 576px" srcset="/media/icnmdsce/com_web_nav-publication-featured-2_e.jpg?quality=90&amp;format=webp 576w, /media/icnmdsce/com_web_nav-publication-featured-2_e.jpg?quality=90&amp;format=webp 768w, /media/icnmdsce/com_web_nav-publication-featured-2_e.jpg?quality=90&amp;format=webp 992w, /media/icnmdsce/com_web_nav-publication-featured-2_e.jpg?quality=90&amp;format=webp 1200w, /media/icnmdsce/com_web_nav-publication-featured-2_e.jpg?quality=90&amp;format=webp 1400w" src="/media/icnmdsce/com_web_nav-publication-featured-2_e.jpg?quality=90" alt="" loading="lazy">
+                    <span>Publications</span>
+                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub sc-cta" href="/en/about/careers/">
+                    <img sizes="(min-width: 1400px) 1400px, (min-width: 1200px) 1200px, (min-width: 992px) 992px, (min-width: 768px) 768px, (min-width: 576px) 576px, 576px" srcset="/media/zzwhlzgs/com_web_nav-careers-featured.jpg?quality=90&amp;format=webp 576w, /media/zzwhlzgs/com_web_nav-careers-featured.jpg?quality=90&amp;format=webp 768w, /media/zzwhlzgs/com_web_nav-careers-featured.jpg?quality=90&amp;format=webp 992w, /media/zzwhlzgs/com_web_nav-careers-featured.jpg?quality=90&amp;format=webp 1200w, /media/zzwhlzgs/com_web_nav-careers-featured.jpg?quality=90&amp;format=webp 1400w" src="/media/zzwhlzgs/com_web_nav-careers-featured.jpg?quality=90" alt="" loading="lazy">
+                    <span>Careers</span>
+                </a>
+        </li>
+                                                        </ul>
+                                                    </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="nav-item dropdown sc-header-banner-menu-heading position-static">
+                                    <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <span>Participate</span>
+                                        <i class="fa-solid fa-chevron-right d-lg-none" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-chevron-down d-lg-none" aria-hidden="true"></i>
+                                    </a>
+                                    <div class="container-fluid dropdown-menu sc-header-banner-menu-dropdown">
+                                        <div class="container-lg">
+                                            <div class="row align-items-start">
+                                                <div class="col-lg-2 col-12 sc-header-banner-menu-dropdown-description">
+                                                    <div class="sc-header-banner-menu-dropdown-description-heading">Participate</div>
+                                                    <div class="sc-header-banner-menu-dropdown-description-text my-3">Find out how you can visit the Senate, engage with its work and follow Senate proceedings.</div>
+                                                    <a href="/en/participate/" role="button" class="btn sc-header-banner-menu-dropdown-description-btn">Go to Participate</a>
+                                                </div>
+                                                <div class="col-lg-3 sc-header-banner-menu-dropdown-main">
+                                                    <ul class="sc-header-banner-menu-dropdown-main-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/sengage/">
+SENgage                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/sengage/model-senate/">
+Model Senate                </a>
+            </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/about/visit-the-senate/">
+Visit                </a>
+        </li>
+            <li class="sc-header-banner-menu-dropdown-main-list-item">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-sub" href="/en/about/art-architecture/virtual-tours/">
+Virtual tours                </a>
+            </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="https://senparlvu.parl.gc.ca/Harmony" target="_blank">
+Watch &amp; Listen                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="https://www.parl.ca/legisinfo" target="_blank">
+LEGISinfo                </a>
+        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="col sc-header-banner-menu-dropdown-special">
+                                                        <ul class="sc-header-banner-menu-dropdown-special-list">
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 0px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/committees/forwitnesses/">
+Committee Witnesses                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/committees/alerts/login/">
+Committee Alerts                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/enewsletter/">
+eNewsletter                </a>
+        </li>
+        <li class="sc-header-banner-menu-dropdown-main-list-item" style="margin-top: 15px">
+                <a class="dropdown-item sc-header-banner-menu-dropdown-main-list-item-heading" href="/en/contactus/">
+Contact Us                </a>
+        </li>
+                                                        </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                        <li class="nav-item sc-header-banner-menu-search">
+                            <a class="nav-link">
+                                <span class="visually-hidden">Search</span>
+                                <i class="fa-solid fa-search" style="color:#000;" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div id="home-page-parl-vu-accordion-placeholder"></div>
+</div>
+
+
+
+    </header>
+    <main id="sc-main-content" class="sc-main" tabindex="-1">
+        
+<div class="sc-in-the-chamber">
+    
+
+
+
+
+            
+<div class="container-fluid sc-in-the-chamber-header">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 col-sm-12">
+        <div class="sc-in-the-chamber-nav-html-page-card">
+            <div class="sc-in-the-chamber-nav-html-page-card-prevtitle">Previous Sittings</div>
+            <div class="sc-in-the-chamber-nav-html-page-prevlink">
+                <a class="stretched-link" href="/en/in-the-chamber/order-papers-notice-papers/"><em>Order Paper and Notice Paper</em></a>
+            </div>
+        </div>
+            </div>
+            <div class="col-md-4 col-sm-12">
+        <div class="sc-in-the-chamber-nav-html-page-card">
+            <div class="sc-in-the-chamber-nav-html-page-card-prevtitle">Previous Sittings</div>
+            <div class="sc-in-the-chamber-nav-html-page-prevlink">
+                <a class="stretched-link" href="/en/in-the-chamber/journals/"><em>Journals of the Senate</em></a>
+            </div>
+        </div>
+            </div>
+            <div class="col-md-4 col-sm-12">
+        <div class="sc-in-the-chamber-nav-html-page-card">
+            <div class="sc-in-the-chamber-nav-html-page-card-prevtitle">Previous Sittings</div>
+            <div class="sc-in-the-chamber-nav-html-page-prevlink">
+                <a class="stretched-link" href="/en/in-the-chamber/debates/"><em>Debates of the Senate</em> (Hansard)</a>
+            </div>
+        </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container sc-in-the-chamber-nav">
+    <div class="row justify-content-between">
+        <div class="col-6 d-flex justify-content-start">
+                <a class="btn btn-secondary" href="/en/content/sen/chamber/451/journals/113jr_2026-12-10-e">
+                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                    <span>&nbsp;Previous</span>
+                </a>
+        </div>
+        <div class="col-6 d-flex justify-content-end">
+                <a class="btn btn-secondary" href="/en/content/sen/chamber/451/journals/115jr_2026-12-15-e">
+                    <span>Next&nbsp;</span>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                </a>
+            </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+            <div class="container">
+                <div class="row clearfix">
+                    <div class="col-12">
+                        <div>
+                            <div class="sen-blockgrid">
+<div class="sen-blockgrid-default">
+    
+
+            <div class="sen-BlockGridLayout_FullWidth sc-grid-row " style="" data-grid-block="BlockGridLayout_FullWidth">
+                <div class="container">
+                    <div class="row">
+                        
+
+<div class="col-md-12 sen-blockgrid-area">
+    
+
+            <div class="sen-blockgrid-items-BlockElement_rte " style="" data-grid-block="BlockElement_rte">
+                <link type="text/css" rel="stylesheet" href="/css/blocks/BlockElement_rte.css" />
+                    <h1><strong><em>Journals of the Senate</em></strong></h1>
+<p><span class="sc-header-underline"></span></p>
+
+<link type="text/css" rel="stylesheet" href="/css/webcomms/rte.css" />
+            </div>
+
+</div>
+
+                    </div>
+                </div>
+            </div>
+
+</div>
+</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        <div class="container">
+                <div class="row">
+                    <div class="col-12 text-end sc-in-the-chamber-content-download-pdf">
+                        <a href="/content/sen/chamber/451/journals/pdf/114jr_2026-12-14.pdf" target="_blank">
+                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>Download as PDF
+                            <span class="visually-hidden-focusable">Opens a new window</span>
+                        </a>
+                    </div>
+                </div>
+            <div class="row">
+                <div class="col-12">
+                    <div id="content-viewer-document" class="progress_html_page content-viewer-document">
+                        
+		
+	
+ 
+ 
+ 
+ 
+ 
+ 
+ <div id="portal-middle" >
+ <div id="grey-box">
+ <div id="buttons-container">
+		 
+ </div>
+ <h2><span class="georgia-18">5 Charles III
+ , A.D. 2026, Canada
+ </span></h2>
+ <h2><span class="georgia-18">1st Session, 45th Parliament</span></h2>
+ <h2 class="georgia-18">
+ Issue 114
+ (Unrevised)
+ </h2>
+ <h2>Monday, December 14, 2026<br>6 p.m.</h2>
+ <h2 class="georgia-18">The Honourable RAYMONDE GAGNÉ, Speaker</h2>
+ </div>
+ </div>
+ <br />
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Members convened were:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senators</p>
+ <p ><span class="spanMembersList">Adler</span><span class="spanMembersList">Arnold</span><span class="spanMembersList">Ataullahjan</span><span class="spanMembersList">Aucoin</span><span class="spanMembersList">Audette</span><span class="spanMembersList">Batters</span><span class="spanMembersList">Bernard</span><span class="spanMembersList">Boehm</span><span class="spanMembersList">Boudreau</span><span class="spanMembersList">Brazeau</span><span class="spanMembersList">Burey</span><span class="spanMembersList">Cardozo</span><span class="spanMembersList">Clement</span><span class="spanMembersList">Cormier</span><span class="spanMembersList">Coyle</span><span class="spanMembersList">Deacon (<i>Nova Scotia</i>)</span><span class="spanMembersList">Deacon (<i>Ontario</i>)</span><span class="spanMembersList">Dean</span><span class="spanMembersList">Dhillon</span><span class="spanMembersList">Downe</span><span class="spanMembersList">Duncan</span><span class="spanMembersList">Francis</span><span class="spanMembersList">Fridhandler</span><span class="spanMembersList">Gagné</span><span class="spanMembersList">Galvez</span><span class="spanMembersList">Gerba</span><span class="spanMembersList">Gignac</span><span class="spanMembersList">Harder</span><span class="spanMembersList">Hay</span><span class="spanMembersList">Hébert</span><span class="spanMembersList">Henkel</span><span class="spanMembersList">Housakos</span><span class="spanMembersList">Ince</span><span class="spanMembersList">Karetak-Lindell</span><span class="spanMembersList">Kingston</span><span class="spanMembersList">LaBoucane-Benson</span><span class="spanMembersList">Loffreda</span><span class="spanMembersList">MacAdam</span><span class="spanMembersList">Manning</span><span class="spanMembersList">Martel</span><span class="spanMembersList">Martin</span><span class="spanMembersList">McBean</span><span class="spanMembersList">McCallum</span><span class="spanMembersList">McNair</span><span class="spanMembersList">Miville-Dechêne</span><span class="spanMembersList">Mohamed</span><span class="spanMembersList">Moncion</span><span class="spanMembersList">Moodie</span><span class="spanMembersList">Moreau</span><span class="spanMembersList">Muggli</span><span class="spanMembersList">Osler</span><span class="spanMembersList">Oudar</span><span class="spanMembersList">Ouellette</span><span class="spanMembersList">Pate</span><span class="spanMembersList">Patterson</span><span class="spanMembersList">Petitclerc</span><span class="spanMembersList">Petten</span><span class="spanMembersList">Pitfield</span><span class="spanMembersList">Pupatello</span><span class="spanMembersList">Quinn</span><span class="spanMembersList">Ravalia</span><span class="spanMembersList">Ringuette</span><span class="spanMembersList">Robinson</span><span class="spanMembersList">Ross</span><span class="spanMembersList">Senior</span><span class="spanMembersList">Simons</span><span class="spanMembersList">Sorensen</span><span class="spanMembersList">Surette</span><span class="spanMembersList">Tannas</span><span class="spanMembersList">Tucker</span><span class="spanMembersList">Varone</span><span class="spanMembersList">Wells (<i>Alberta</i>)</span><span class="spanMembersList">Wells (<i>Newfoundland and Labrador</i>)</span><span class="spanMembersList">White</span><span class="spanMembersList">Wilson</span><span class="spanMembersList">Youance</span></p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Members in attendance to business were:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senators</p>
+ <p ><span class="spanMembersList">Adler</span><span class="spanMembersList">Arnold</span><span class="spanMembersList">Ataullahjan</span><span class="spanMembersList">Aucoin</span><span class="spanMembersList">Audette</span><span class="spanMembersList">Batters</span><span class="spanMembersList">Bernard</span><span class="spanMembersList">Boehm</span><span class="spanMembersList">Boudreau</span><span class="spanMembersList">Brazeau</span><span class="spanMembersList">Burey</span><span class="spanMembersList">Cardozo</span><span class="spanMembersList">*Carignan</span><span class="spanMembersList">Clement</span><span class="spanMembersList">Cormier</span><span class="spanMembersList">Coyle</span><span class="spanMembersList">*Dalphond</span><span class="spanMembersList">Deacon (<i>Nova Scotia</i>)</span><span class="spanMembersList">Deacon (<i>Ontario</i>)</span><span class="spanMembersList">Dean</span><span class="spanMembersList">Dhillon</span><span class="spanMembersList">Downe</span><span class="spanMembersList">Duncan</span><span class="spanMembersList">Francis</span><span class="spanMembersList">Fridhandler</span><span class="spanMembersList">Gagné</span><span class="spanMembersList">Galvez</span><span class="spanMembersList">Gerba</span><span class="spanMembersList">Gignac</span><span class="spanMembersList">Harder</span><span class="spanMembersList">Hay</span><span class="spanMembersList">Hébert</span><span class="spanMembersList">Henkel</span><span class="spanMembersList">Housakos</span><span class="spanMembersList">Ince</span><span class="spanMembersList">Karetak-Lindell</span><span class="spanMembersList">Kingston</span><span class="spanMembersList">LaBoucane-Benson</span><span class="spanMembersList">Loffreda</span><span class="spanMembersList">MacAdam</span><span class="spanMembersList">Manning</span><span class="spanMembersList">Martel</span><span class="spanMembersList">Martin</span><span class="spanMembersList">McBean</span><span class="spanMembersList">McCallum</span><span class="spanMembersList">McNair</span><span class="spanMembersList">Miville-Dechêne</span><span class="spanMembersList">Mohamed</span><span class="spanMembersList">Moncion</span><span class="spanMembersList">Moodie</span><span class="spanMembersList">Moreau</span><span class="spanMembersList">Muggli</span><span class="spanMembersList">Osler</span><span class="spanMembersList">Oudar</span><span class="spanMembersList">Ouellette</span><span class="spanMembersList">Pate</span><span class="spanMembersList">Patterson</span><span class="spanMembersList">Petitclerc</span><span class="spanMembersList">Petten</span><span class="spanMembersList">Pitfield</span><span class="spanMembersList">Pupatello</span><span class="spanMembersList">Quinn</span><span class="spanMembersList">Ravalia</span><span class="spanMembersList">Ringuette</span><span class="spanMembersList">Robinson</span><span class="spanMembersList">Ross</span><span class="spanMembersList">Senior</span><span class="spanMembersList">Simons</span><span class="spanMembersList">Sorensen</span><span class="spanMembersList">Surette</span><span class="spanMembersList">Tannas</span><span class="spanMembersList">Tucker</span><span class="spanMembersList">Varone</span><span class="spanMembersList">Wells (<i>Alberta</i>)</span><span class="spanMembersList">Wells (<i>Newfoundland and Labrador</i>)</span><span class="spanMembersList">White</span><span class="spanMembersList">Wilson</span><span class="spanMembersList">Youance</span></p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The first list records senators present in the Senate Chamber during the course of the sitting.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >An asterisk in the second list indicates a senator who, while not present during the sitting, was in attendance to business, as defined in subsections 8(2) and (3) of the <a href="/en/content/sen/Chamber/361/Journals/067app_1998-06-03-e?Language=E&amp;Parl=36&amp;Ses=1"><i>Senators Attendance Policy</i></a>.</p>
+ <h3 >PRAYERS</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >With leave of the Senate,</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator LaBoucane-Benson moved, seconded by the Honourable Senator Duncan:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >That, notwithstanding any provision of the Rules or previous order, for today’s sitting, the period for Senators’ Statements be extended by 15 minutes, for the purpose of paying tribute to the late Right Honourable Paul Martin, P.C., who passed away on December 13, 2026; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >That, notwithstanding rule 5-6(2), the following inquiry be placed on the Order Paper, under the rubric Inquiries under Government Business, for later this day:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.25in;text-indent:0in;" >“By the Honourable Senator LaBoucane-Benson: That she will call the attention of the Senate to the life of the late Right Honourable Paul Martin, P.C.”.
+</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <h2 style="text-transform:uppercase;" >Senators’ Statements</h2>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Some Honourable Senators made statements.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Senate observed a minute of silence in memory of the Right Honourable Paul Martin, P.C., who passed away on December 13, 2026.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Some Honourable Senators made statements.</p>
+ <h2 style="text-transform:uppercase;" >ROUTINE PROCEEDINGS</h2>
+ <h3 >Presenting or Tabling Reports from Committees</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Batters, Deputy Chair of the Standing Senate Committee on Legal and Constitutional Affairs, informed the Senate that, pursuant to the order adopted by the Senate on December 2, 2026, the committee deposited with the Clerk of the Senate on December 11, 2026, its seventeenth report entitled <i>Report on the report on the Statutes Repeal Act for the year 2026</i>.—Sessional Paper No. 1/45-1728S.</p>
+ <h2 style="text-transform:uppercase;" >Orders of the Day</h2>
+ <h2 style="text-transform:uppercase;" >Government Business</h2>
+ <h3 >Bills – Messages from the House of Commons</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Consideration of the message from the House of Commons concerning Bill C-22, An Act respecting lawful access:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;text-align: Right;" >Wednesday, December 9, 2026</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" ><i>EXTRACT, —	</i></p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >That a message be sent to the Senate to acquaint Their Honours that, in relation to Bill C-22, An Act respecting lawful access, the House:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:0in;" >agrees with amendments 1, 2, 4(a)(i), 4(b)(i), 4(b)(vii), 4(c), 4(d)(vi) and 4(e) made by the Senate;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:0in;" >respectfully disagrees with amendment 3 because the Government of Canada is advancing several initiatives to improve the collection and use of data, and much of the information sought by this amendment would not be reported by, or be available to, those responsible for the administration of justice at the time these investigative tools are used;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:0in;" >respectfully disagrees with amendment 4(a)(ii) because in the context of a for greater certainty clause, it introduces new and undefined terms that create uncertainty as to what systemic vulnerability encompasses;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:0in;" >respectfully disagrees with amendments 4(b)(ii), (iii), (iv), (v) and (vi) because they would require every obligation that would result from a regulation to be analyzed individually rather than to be considered together, which impacts the ability to balance the factors, and because the Governor in Council is already required to consider necessity and proportionality when making regulations;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:0in;" >respectfully disagrees with amendments 4(d)(ii), (iii), (iv) and (v) because they would require every obligation that would result from an order to be analyzed individually rather than to be considered together, which impacts the ability to balance the factors; and;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:0in;" >proposes that amendment 4(d)(i) be amended to read as follows:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.25in;text-indent:0in;" >“(i) replace lines 1 and 2 with the following:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.5in;text-indent:0in;" >“(3) The Minister may make an order under subsection (1) only if the Minister is satisfied that the order is necessary and proportional in the circumstances, taking into account the following factors:” ”.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator LaBoucane-Benson moved, seconded by the Honourable Senator Petten:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >That, in relation to Bill C-22, An Act respecting lawful access, the Senate:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(a)</span>agree to the amendment made by the House of Commons to its amendment 4(d)(i); and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">(b)</span>do not insist on its amendments with which the House of Commons has disagreed; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >That a message be sent to the House of Commons to acquaint that house accordingly.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >After debate,</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted, on division.</p>
+ <h3 >Bills – Third Reading</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Third reading of Bill C-44, An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Pupatello moved, seconded by the Honourable Senator Petten, that the bill be read for the third time.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Martin moved, seconded by the Honourable Senator Batters, that further debate on the motion be adjourned until the next sitting.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <h3 >Bills – Reports of Committees</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Consideration of the eleventh report of the Standing Senate Committee on Banking, Commerce and the Economy (<i>Bill S-7, An Act to modernize certain regulatory and administrative processes</i><i>, with an amendment and observations</i>), presented in the Senate on December 10, 2026.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Varone moved, for the Honourable Senator Gignac, seconded by the Honourable Senator Dhillon, that the report be adopted.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >After debate,</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >(<i>Pursuant to the order adopted by the Senate on December 8, 2026, the bill, as amended, was placed on the Orders of the Day for third reading </i><i>at the next sitting</i>.)</p>
+ <hr class="lineBelow" >
+ <p style="margin-top:6mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Ordered : That Order No. 1, under <b>Bills – Third Reading</b> be again called.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Resuming debate on the motion of the Honourable Senator Pupatello, seconded by the Honourable Senator Petten, for the third reading of Bill C-44, An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >After debate,</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted, on division.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The bill was then read for the third time and passed.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Ordered, That a message be sent to the House of Commons to acquaint that House that the Senate has passed this bill, without amendment.</p>
+ <h3 >Reports of Committees – Other</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Orders No. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29 and 30 were called and postponed until the next sitting.</p>
+ <h3 >Motions</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Order No. 1 was called and postponed until the next sitting.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator LaBoucane-Benson moved, seconded by the Honourable Senator Petten:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >That, pursuant to section 3 of the <i>Statutes Repeal Act</i>, S.C. 2008, c. 20, the Senate resolve that the Act and the provisions of the other Acts listed below, which have not come into force in the period since their adoption, not be repealed:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">1.</span><i>Parliamentary Employment and Staff Relations Act</i>, R.S.C. 1985, c. 33 (2nd Supp):</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:0in;" >–Part II;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">2.</span><i>Contraventions Act</i>, S.C. 1992, c. 47:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:0in;" >–paragraph 8(1)(d), subsection 9(1), section 10, subsection 12(1), sections 13 to 15, subsections 17(1) to (3), section 18, subsection 21(1), sections 22, 23, 25, 26, 28 to 30, 32 to 38, 41, 44 to 47, 50 to 53, 56, 57 and 60 to 62;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">3.</span><i>Comprehensive Nuclear Test-Ban Treaty Implementation Act</i>, S.C. 1998, c. 32;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">4.</span><i>Yukon Act</i>, S.C. 2002, c. 7:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:0in;" >–sections 70 to 75 and 77, subsection 117(2), sections 167, 168, 210, 211, 221, 227, 233 and 283;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">5.</span><i>Payment Card Networks Act</i>, S.C. 2010, c. 12, s. 1834:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:0in;" >–sections 6 and 7;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">6.</span><i>Protecting Canada’s Immigration System Act</i>, S.C. 2012, c. 17:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:0in;" >–sections 70 to 77;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">7.</span><i>Jobs, Growth and Long-term Prosperity Act</i>, S.C. 2012, c. 19:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:0in;" >–sections 459, 460, 462 and 463;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">8.</span><i>Strengthening Military Justice in the Defence of Canada Act</i>, S.C. 2013, c. 24:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:0in;" >–sections 12 and 46;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">9.</span><i>Safeguarding Canada’s Seas and Skies Act</i>, S.C. 2014, c. 29:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:0in;" >–section 28, subsection 29(1), sections 31, 33, 35, 37 to 39, subsection 40(1), sections 41 to 49, subsections 50(2) and (5), sections 52, 53, 55 and 56;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">10.</span><i>Economic Action Plan 2014 Act, No. 2,</i> S.C. 2014, c. 39:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:0in;" >–sections 306, 308, subsection 309(1), section 311, subsection 313(2);</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:0in;" >–sections 387 to 400;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">11.</span><i>Common Sense Firearms Licensing Act</i>, S.C. 2015, c. 27:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:0in;" >–sections 10, 15 and 35;</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">12.</span><i>An Act to amend the Immigration and Refugee Protection Act, the Civil Marriage Act and the Criminal Code and to make consequential amendments to other Acts</i>, S.C. 2015, c. 29:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:0in;" >–section 2; and</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.125in;text-indent:-0.25in;padding-left:0.25in;" ><span class="markerlistfloatandclear" style="margin-right:0.25in;">13.</span><i>Lake Superior National Marine Conservation Area Act</i>, S.C. 2015, c. 38:</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0.375in;text-indent:0in;" >–section 4.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >After debate,</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <h3 >Inquiries</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Orders No. 1, 2, 3, 4 and 5 were called and postponed until the next sitting.</p>
+ <h2 style="text-transform:uppercase;" >Other Business</h2>
+ <h3 >Commons Public Bills – Second Reading</h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Second reading of Bill C-221, An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims).</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Martin moved, seconded by the Honourable Senator Batters, that the bill be read for the second time.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >After debate,</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The bill was then read for the second time.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Martin moved, seconded by the Honourable Senator Ataullahjan, that the bill be referred to the Standing Senate Committee on Legal and Constitutional Affairs.</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The question being put on the motion, it was adopted.</p>
+ <center ><span class="lineBelowMinor">o o o</span></center>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Orders No. 2, 3 and 4 were called and postponed until the next sitting.</p>
+ <h2 style="text-transform:uppercase;" >ADJOURNMENT
+</h2>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >At 8:17 p.m., pursuant to the order adopted by the Senate on December 2, 2026, the Senate adjourned until 2 p.m., tomorrow.</p>
+ <h2 style="text-transform:uppercase;" >DOCUMENTS DEPOSITED WITH THE CLERK OF THE SENATE PURSUANT TO RULE 14-1(7)</h2>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >Seventeenth report of the Standing Senate Committee on Legal and Constitutional Affairs, entitled <i>Report on the report on the Statutes Repeal Act for the year 2026</i>, deposited with the Clerk of the Senate on December 11, 2026, pursuant to the order adopted by the Senate on December 2, 2026.—Sessional Paper No. 1/45-1728S.</p>
+ <h3 ><i>Changes in Membership of Committees Pursuant to Rule 12-5</i></h3>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" ><b>Special Senate Committee on the Building Canada Strong Act</b></p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Patterson replaced the Honourable Senator Osler (<i>December 14, 2026</i>).</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Osler replaced the Honourable Senator Patterson (<i>December 14, 2026</i>).</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Patterson replaced the Honourable Senator Osler (<i>December 11, 2026</i>).</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Osler replaced the Honourable Senator Patterson (<i>December 11, 2026</i>).</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" ><b>Standing Senate Committee on National Security, Defence and Veterans Affairs</b></p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Kingston replaced the Honourable Senator Youance (<i>December 14, 2026</i>).</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Ringuette replaced the Honourable Senator Yussuff (<i>December 14, 2026</i>).</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Yussuff replaced the Honourable Senator Greenwood (<i>December 14, 2026</i>).</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Greenwood replaced the Honourable Senator Yussuff (<i>December 11, 2026</i>).</p>
+ <p style="margin-top:0mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator McBean replaced the Honourable Senator Pate (<i>December 11, 2026</i>).</p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" ><b>Standing Senate Committee on Official Languages</b></p>
+ <p style="margin-top:3mm;margin-right:0mm;margin-bottom:0mm;margin-left:0in;text-indent:0in;" >The Honourable Senator Aucoin replaced the Honourable Senator Osler (<i>December 14, 2026</i>).</p>
+ 
+
+                    </div>
+                </div>
+            </div>
+        </div>
+</div>
+
+
+<link type="text/css" rel="stylesheet" href="/css/views/inthechamber/inthechamber.css" />
+    <link type="text/css" rel="stylesheet" href="/css/old_website/senate-debates-styles.css" />
+
+        <a href="#top" id="backtotop" class="hide">
+            <i class="fa-regular fa-arrow-alt-circle-up" aria-hidden="true"></i>
+            <span class="visually-hidden">Back to top</span>
+        </a>
+    </main>
+    <footer class="sc-footer">
+        <div data-ajaxpartial-controller="LayoutAjax" data-ajaxpartial-action="GetFooter" data-ajaxpartial-priority="OnPageLoad"></div>
+        
+
+
+    </footer>
+
+    <script>
+    // JS Namespaces
+    var sen = sen || {};
+    sen.ajax = sen.ajax || {};
+    sen.lang = 'en';
+    
+    //Control if ssome logs are shown using a debug mode
+    sen.debugMode = false;
+
+    sen.sencanada = sen.sencanada || {};
+    sen.sencanada.konami = sen.sencanada.konami || {};
+
+    sen.sencanada.lang = 'en';
+</script>
+    <script src="/js/bootstrap/5.3.9/bootstrap.bundle.min.js"></script>
+<script src="/Assets/Scripts/underscore.js/underscore-min.js"></script>
+<script src="/Assets/Scripts/navigo/navigo.min.js"></script>
+
+<script src="/js/devextreme/dx.web.js"></script>
+<script src="/js/devextreme/devextreme-license.js" type="text/javascript"></script>
+
+<script src="/Assets/Scripts/sen/ajax.js"></script>
+<script src="/Assets/Scripts/sen/back-to-top.js"></script>
+<script src="/Assets/Scripts/main.js"></script>
+<script src="/Assets/Scripts/sen/calendar.bundle.js"></script>
+<script src="/Assets/Scripts/sen/print.js"></script>
+
+<script src="/Assets/Scripts/clappr/0.4.3/clappr.min.js"></script>
+<!-- HLS Playback -->
+<script src="/Assets/Scripts/clappr/hlsjs-playback.min.js"></script>
+<!-- SenateClpprPlugins -->
+<script src="/Assets/Scripts/sen/sen.web.scripts.clappr.plugins/sen.web.scripts.clappr.plugins.js"></script>
+<!-- Load configs into SenateClapprPlayer -->
+<script src="/Assets/Scripts/sen/parl-vu-accordion-player.js"></script>    
+
+
+    
+</body>
+</html> 
+0
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:f59acfb6-6683-4945-a323-39c24a868145>
+WARC-Warcinfo-ID: <urn:uuid:2dc997ee-43ae-4937-9849-cc997873479d>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-17T10:13:00Z
+WARC-Block-Digest: sha1:U3ZCB2INVVPEEDKD3RX3ASMC3YXII2UJ
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:2dc997ee-43ae-4937-9849-cc997873479d>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:fe17a1ed-2651-4043-b4a3-37af549a1d1d>
+WARC-Warcinfo-ID: <urn:uuid:2dc997ee-43ae-4937-9849-cc997873479d>
+WARC-Concurrent-To: <urn:uuid:f59acfb6-6683-4945-a323-39c24a868145>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-17T10:13:00Z
+WARC-Block-Digest: sha1:DTFIKN6M5KSOIVQN3MU2SB2YBLN5TKIC
+Content-Type: text/plain
+Content-Length: 273
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://sencanada.ca/en/content/sen/chamber/451/journals/114jr_2026-12-14-e" 
+
+
