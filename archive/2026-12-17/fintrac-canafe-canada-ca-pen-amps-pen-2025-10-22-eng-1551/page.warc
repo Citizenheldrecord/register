@@ -1,0 +1,436 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-17T21:51:56Z
+WARC-Record-ID: <urn:uuid:de1e0b58-8a7f-4812-8618-ca71937d40ef>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:5SQEJXVMR7M67WKVIR2SSFCR5RI32OU6
+Content-Length: 438
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://fintrac-canafe.canada.ca/pen/amps/pen-2025-10-22-eng" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://fintrac-canafe.canada.ca/pen/amps/pen-2025-10-22-eng>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-17T21:51:57Z
+WARC-Record-ID: <urn:uuid:92073a4a-8a0c-4f59-9c56-6ea308187d14>
+WARC-IP-Address: 198.18.128.7
+WARC-Warcinfo-ID: <urn:uuid:de1e0b58-8a7f-4812-8618-ca71937d40ef>
+WARC-Block-Digest: sha1:5CJRBIDLJAUILBTQIJAKNUYDXCQQICPK
+Content-Length: 228
+
+GET /pen/amps/pen-2025-10-22-eng HTTP/1.1
+Host: fintrac-canafe.canada.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:a66f0e3d-ee33-4bca-9c4c-e9d673c49334>
+WARC-Warcinfo-ID: <urn:uuid:de1e0b58-8a7f-4812-8618-ca71937d40ef>
+WARC-Concurrent-To: <urn:uuid:92073a4a-8a0c-4f59-9c56-6ea308187d14>
+WARC-Target-URI: <https://fintrac-canafe.canada.ca/pen/amps/pen-2025-10-22-eng>
+WARC-Date: 2026-12-17T21:51:57Z
+WARC-IP-Address: 198.18.128.7
+WARC-Block-Digest: sha1:IJUZ6VNDBI6NICH6V7FNCXKVJVXB4JST
+WARC-Payload-Digest: sha1:5JHSTMUY6635LWKI3QPJYU567TESV6FS
+Content-Type: application/http;msgtype=response
+Content-Length: 32167
+
+HTTP/1.1 200 OK
+Date: Thu, 17 Dec 2026 21:51:57 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: nginx
+Access-Control-Allow-Origin: https://www.youtube.com
+Cache-Control: max-age=0, no-cache, no-store, must-revalidate
+Pragma: no-cache
+Set-Cookie: ARRAffinity=c5cf363689a72f76023c12a6ffdac44f48ff0423897860c551ca948250ad0051;Path=/;HttpOnly;Secure;Domain=ftpc-pr-publicwebsite-app.azurewebsites.net
+Set-Cookie: ARRAffinitySameSite=c5cf363689a72f76023c12a6ffdac44f48ff0423897860c551ca948250ad0051;Path=/;HttpOnly;SameSite=None;Secure;Domain=ftpc-pr-publicwebsite-app.azurewebsites.net
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-XSS-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'self'; script-src 'self' https://www.googletagmanager.com/gtag/js https://*.googletagmanager.com https://www.youtube.com  https://platform.twitter.com https://syndication.twitter.com https://cdn.syndication.twimg.com 'unsafe-inline'; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com https://www.youtube.com data:; style-src 'self'  https://fonts.googleapis.com  'unsafe-inline'; font-src 'self'  https://fonts.googleapis.com https://fonts.gstatic.com *.fontawesome.com data:; frame-src 'self' youtube.com https://www.youtube.com platform.twitter.com https://syndication.twitter.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.canada.ca/content/dam/canada/sitemenu/sitemenu-v2-en.html  https://www.canada.ca/content/dam/canada/sitemenu/sitemenu-v2-fr.html; object-src 'none'; media-src 'self' *.youtube.com;
+
+2a49
+﻿<!DOCTYPE html><!--[if lt IE 9]><html class="no-js lt-ie9" lang="en" dir="ltr"><![endif]--><!--[if gt IE 8]><!-->
+<html class="no-js" lang="en" dir="ltr">
+<!--<![endif]-->
+<head>
+
+
+
+    <meta charset="utf-8">
+    <!-- Version 19.7.1 Web Experience Toolkit (WET) / Boîte à outils de l'expérience Web (BOEW)
+		wet-boew.github.io/wet-boew/License-en.html / wet-boew.github.io/wet-boew/Licence-fr.html -->
+	<title>Administrative monetary penalty on Xeltox Enterprises Ltd.</title>
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+    <meta name="description" content="Nature of the administrative violations committed by Xeltox Enterprises Ltd. (also operating as Cryptomus), a money services business incorporated in British Columbia.">
+    <meta name="dcterms.title" content="Administrative monetary penalty on Xeltox Enterprises Ltd. | FINTRAC – Canada.ca  ">
+    <meta name="dcterms.creator" content="Government of Canada, Financial Transactions and Reports Analysis Centre of Canada">
+    <meta name="dcterms.issued" title="W3CDTF" content="2025-10-22">
+    <meta name="dcterms.modified" title="W3CDTF" content="2025-10-22">
+    <meta name="dcterms.subject" title="scheme"  content="government communications; press releases; information dissemination; economic crime; money laundering; compliance; offences; financial reporting; economic sanctions">
+    <meta name="dcterms.language" title="ISO639-2"  content="eng">
+
+	<link href="/theme-wet10/gcweb/assets/favicon.ico" rel="icon" type="image/x-icon">
+	<!--<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">-->
+	<link rel="stylesheet" href="/theme-wet10/gcweb/css/wet-boew.min.css">
+
+	<link rel="stylesheet" href="/theme-wet10/GCWeb/css/theme.min.css">
+    <link rel="stylesheet" href="/scripts/css/fintrac.css">
+	
+	<!--InvitationManager Files -->
+	<link rel="stylesheet" href="/invitation-manager/Overlay.css">
+	<!-- End InvitationManager Files -->
+
+<noscript><link rel="stylesheet" href="/theme-wet10/wet-boew/css/noscript.min.css" /></noscript>
+
+	  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P63QM5N0BY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-P63QM5N0BY');
+  </script>
+
+	
+</head>
+<body vocab="http://schema.org/" typeof="WebPage">
+
+
+
+<nav id='nav'>
+<ul id="wb-tphp">
+<li class="wb-slc">
+<a class="wb-sl" href="#wb-cont">Skip to main content</a>
+</li>
+<li class="wb-slc">
+<a class="wb-sl" href="#wb-info">Skip to 'About government'</a>
+</li>
+</ul>
+</nav>
+
+
+<header>
+<div id="wb-bnr" class="container">
+<div class="row">
+<section id="wb-lng" class="col-xs-3 col-sm-12 pull-right text-right">
+<h2 class="wb-inv">Language selection</h2>
+<ul class="list-inline mrgn-bttm-0">
+<li>
+<!-- Check this -->
+<a lang="fr" hreflang="fr"  href="/pen/amps/pen-2025-10-22-fra">
+<span class="hidden-xs">Français</span><abbr title="Français" class="visible-xs h3 mrgn-tp-sm mrgn-bttm-0 text-uppercase">fr</abbr></a>
+</li>
+</ul>
+</section>
+<div class="brand col-xs-9 col-sm-5 col-md-4" property="publisher" resource="#wb-publisher" typeof="GovernmentOrganization">
+
+
+<a href="https://www.canada.ca/en.html" property="url"><img src="/theme-wet10/GCWeb/assets/sig-blk-en.svg" alt="Government of Canada" property="logo"><span class="wb-inv"> / <span lang="fr">Gouvernement du Canada</span></span></a>
+<meta property="name" content="Government of Canada">
+<meta property="areaServed" typeof="Country" content="Canada">
+<link property="logo" href="/theme-wet10/GCWeb/assets/wmms-blk.svg">
+</div>
+<section id="wb-srch" class="col-lg-offset-4 col-md-offset-4 col-sm-offset-2 col-xs-12 col-sm-5 col-md-4">
+<h2>Search</h2>
+<form action="https://www.canada.ca/en/financial-transactions-reports-analysis/search.html" method="get" name="cse-search-box" role="search">
+<div class="form-group wb-srch-qry">
+<label for="wb-srch-q" class="wb-inv">Search FINTRAC website</label>
+<input id="wb-srch-q" list="wb-srch-q-ac" class="wb-srch-q form-control" name="q" type="search" value="" size="34" maxlength="170" placeholder="Search FINTRAC website">
+<datalist id="wb-srch-q-ac">
+</datalist>
+</div>
+<div class="form-group submit">
+<button type="submit" id="wb-srch-sub" class="btn btn-primary btn-small" name="wb-srch-sub"><span class="glyphicon-search glyphicon"></span><span class="wb-inv">Search</span></button>
+</div>
+</form>
+</section>
+</div>
+</div>
+
+	
+	<nav class="gcweb-menu" typeof="SiteNavigationElement">
+	<div class="container">
+
+	<h2 class="wb-inv">Menu</h2>
+	<button type="button" aria-haspopup="true" aria-expanded="false"><span class="wb-inv">Main </span>Menu <span class="expicon glyphicon glyphicon-chevron-down"></span></button>
+	<ul role="menu" aria-orientation="vertical" data-ajax-replace="https://www.canada.ca/content/dam/canada/sitemenu/sitemenu-v2-en.html">
+	<li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/jobs.html">Jobs and the workplace</a></li>
+	<li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/immigration-citizenship.html">Immigration and citizenship</a></li>
+	<li role="presentation"><a role="menuitem" href="https://travel.gc.ca/">Travel and tourism</a></li>
+	<li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/business.html">Business and industry</a></li>
+	<li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/benefits.html">Benefits</a></li>
+	<li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/health.html">Health</a></li>
+	<li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/taxes.html">Taxes</a></li>
+	<li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/environment.html">Environment and natural resources</a></li>
+	<li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/defence.html">National security and defence</a></li>
+	<li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/culture.html">Culture, history and sport</a></li>
+	<li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/policing.html">Policing, justice and emergencies</a></li>
+	<li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/transport.html">Transport and infrastructure</a></li>
+	<li role="presentation"><a role="menuitem" href="https://international.gc.ca/world-monde/index.aspx?lang=eng">Canada and the world</a></li>
+	<li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/finance.html">Money and finances</a></li>
+	<li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/science.html">Science and innovation</a></li>
+	</ul>
+	</div>
+	</nav>
+
+
+<nav id="wb-bc" property="breadcrumb">
+<h2>You are here:</h2>
+<div class="container">
+<ol class="breadcrumb">
+<li><a href='https://www.canada.ca/en.html'>Canada.ca</a> </li><li><a href='/intro-eng'>FINTRAC</a> </li><li><a href='/guidance-directives/guidance-directives-eng'>Obligations and guidance</a> </li><li><a href='/pen/1-eng'>Enforcement actions</a> </li><li><a href='/pen/4-eng'>Public notice of administrative monetary penalties</a> </li></ol>
+</div>
+</nav>
+</header>
+<main property="mainContentOfPage" resource="#wb-main" class="container" typeof="WebPageElement">
+<h1  id="wb-cont" property="name">Administrative monetary penalty on Xeltox Enterprises Ltd.</h1>
+
+
+<p>[<strong>2025-10-22</strong>]</p>
+
+
+<p>Xeltox Enterprises Ltd, also operating under the name Cryptomus and previously  known as Certa Payments Ltd, is a reporting entity in the money services  business sector that provides virtual currency transaction services. Sabina  Salim Kizi Berdieva of Bukhara, Uzbekistan is listed as its sole director. Kakhanova  Renata Andreyevna of Almaty, Kazakhstan, acting as a representative of Xeltox  Enterprises Ltd., filed for a trademark for the Cryptomus name and branding  with the Canadian Intellectual Property Office on September 11, 2024. </p>
+  <p>Xeltox Enterprises Ltd. is incorporated in British Columbia and is  registered as operating from a Vancouver address (Suite 170, 422 Richards  Street) associated with a mailbox service. This address is different from the  address found in the British Columbia Registry Services. During FINTRAC&rsquo;s  examination in March 2025, representatives of Xeltox Enterprises Ltd.  communicated with FINTRAC from Uzbekistan and Spain, as Xeltox Enterprises Ltd.  had no employees working in Canada. </p>
+  <p>On July 17, 2025, FINTRAC proposed an administrative monetary penalty of  $176,960,190 on Xeltox Enterprises Ltd. for 2,593 instances across 6 types of  violations where the entity contravened the Proceeds of Crime (Money  Laundering) and Terrorist Financing Act and associated Regulations, each causing  severe harm and demonstrating significant, widespread non-compliance with  regulatory requirements and subject to a penalty.</p>
+  <p>The nature of these violations include:</p>
+<ul>
+  <li>Failure, on  1,068 separate occasions, to submit suspicious transaction reports for  transactions involving known darknet markets and virtual currency wallets  linked to criminal activity, such as trafficking in child sexual abuse  material, movement of fraud proceeds, laundering of ransomware payments, and  financial flows with reasonable grounds to suspect they were related to  sanctions evasion.</li>
+  <li>Failure to  comply with a Ministerial Directive, as demonstrated in connection to financial  transactions associated with the Islamic Republic of Iran.</li>
+  <li>Failure to  develop and apply written compliance policies and procedures that are kept up  to date and, in the case of an entity, are approved by a senior officer.</li>
+  <li>Failure to  assess and document the risk of a money laundering offence or a terrorist  activity financing offence in the course of its activities, taking into  consideration the prescribed factors.</li>
+  <li>Failure to  submit, on 4 separate occasions, a notification of a change to the information provided in a prescribed  application in the prescribed manner and with the prescribed information.</li>
+  <li>Failure to  report, on 1,518 separate occasions, the receipt from a client of an amount in  virtual currency of $10,000 or more in the course of a single transaction,  together with the prescribed information.</li>
+</ul>
+<
+4c3b
+p>Following the issuance of the Notice of Violation, Xeltox Enterprises  Ltd. submitted representations to FINTRAC&rsquo;s Director and Chief Executive  Officer (CEO) with respect to the violations and the proposed penalty pursuant to  the reporting entity&rsquo;s rights under the Proceeds  of Crime (Money Laundering) and Terrorist Financing Act. In reviewing the details  of the case and the representations submitted by Xeltox Enterprises Ltd.,  FINTRAC&rsquo;s Director and CEO found that Xeltox Enterprises Ltd. committed all  2,593 contraventions of the Proceeds of Crime (Money Laundering) and  Terrorist Financing Act and associated Regulations across all 6 types of violations  and confirmed the administrative monetary penalty of $176,960,190 on October  16, 2025, finding that the penalty was appropriate based on the nature of the  violations, the volume of the instances, and to ensure compliance within a  high-risk sector. Xeltox Enterprises Ltd. has appealed the penalty to the Federal Court.</p>
+
+
+
+<h2>Nature of violation</h2>
+<dl class="dl-horizontal">
+      <dt>Violation #1</dt>
+      <dd>
+    <p><strong>Failure of a person or entity to report financial transactions that occurred in the course of its activities and in respect of which there are reasonable grounds to suspect that the transactions are related to the commission or the attempted commission of a money laundering or a terrorist activity financing offence that occurred on 1,068 separate occasions during the period of July 1, 2024 – July 31, 2024, which is contrary to section 7 of the Proceeds of Crime (Money Laundering) and Terrorist Financing Act</strong></p>
+	
+<p>Xeltox Enterprises Ltd., operating as Cryptomus, failed to  submit 1,068 transaction reports where there were reasonable grounds to suspect  that one or more transactions or attempted transactions were related to the  commission or attempted commission of a money laundering or terrorist activity  financing offence. This failure results in the loss of critical financial  information that could have been used by FINTRAC to produce actionable  financial intelligence for the investigation and prosecution of money  laundering and terrorist financing offences. In these 1,068 instances, Xeltox  Enterprises Ltd. failed to report suspicious transactions to FINTRAC despite known  indicators of potential money laundering or terrorist financing, as outlined  below:</p>
+<ul>
+  <li>Funds or virtual currency are added or withdrawn  from a virtual currency address or wallet with direct and indirect exposure  links to known suspicious sources, including Dark Web marketplaces,  mixing/tumbling services, questionable gambling sites, illegal activities (e.g.,  ransomware) and/or theft reports.</li>
+  <li>Client sends or receives virtual currency from an  address that is known to be associated with a darknet marketplace (e.g., ASAP  Market (formerly ASEAN), Mega Darknet Market, Blacksprut Market, and OMG!OMG!  Market) or has direct or indirect exposure to darknet marketplaces.</li>
+  <li>Transactions involve persons or entities identified  by the media, law enforcement and/or intelligence agencies as being linked to  criminal activities. </li>
+  <li>A transaction has direct or indirect transactional  exposure to virtual currency exchanges or services located in Russia or in  another high-risk jurisdiction with weak anti-money laundering regulations.</li>
+  <li>Virtual currency addresses match addresses on  recognized watch lists such as the list of the Office of Foreign Assets Control  (OFAC) or law enforcement information.</li>
+</ul>
+<p>Violation #1 is classified by the regulations  as a Very Serious violation. The imposed penalty takes into account the  criteria in section 73.11 of the Proceeds of Crime (Money Laundering) and  Terrorist Financing Act and section 6 of the Proceeds of Crime (Money  Laundering) and Terrorist Financing Administrative Monetary Penalties  Regulations.</p>
+
+
+      </dd>
+			<dt>Violation #2</dt>
+      <dd>
+    <p><strong>Failure to comply with a ministerial directive – Proceeds of Crime (Money Laundering) and Terrorist Financing Act, section 11.43</strong></p>
+	
+<p>Xeltox  Enterprises Ltd., operating as Cryptomus,  failed to comply with the Ministerial Directive on Financial Transactions  Associated with the Islamic Republic of Iran. Specifically, the  examination of the money services business revealed 7,557 instances where Xeltox  Enterprises Ltd. failed to report to FINTRAC transactions originating from  Iran, conducted between July 1, 2024 and December 31, 2024, regardless of the  amount. Xeltox Enterprises Ltd. was to treat these 7,557 transactions as high  risk, verify the identity of the sender(s)/beneficiary(ies) of the  transactions, exercise due diligence, maintain a record of the transactions and  report the transactions to FINTRAC. Xeltox Enterprises Ltd. failed to complete  any of its obligations under the Iran Directive.</p>
+<p>Failing to  comply with a minister's directive could interfere with the achievement of the  objectives described under paragraphs 3(c) and (d) of the Proceeds of Crime  (Money Laundering) and Terrorist Financing Act with respect to fulfilling  Canada's international commitments to fight transnational crime, particularly  money laundering/terrorist financing, and enhancing Canada's targeted measures  to protect its financial system from money laundering/terrorist financing.  Non-compliance with a minister's directive poses a very high risk to the  integrity of Canada's financial system and the safety of Canadians. This is  because detection and mitigation measures would not be applied to transactions  originating from or destined to a foreign state or a foreign entity that has an  ineffective or insufficient anti-money laundering and anti-terrorist financing  regime. This could mean that suspicious transactions related to money  laundering or terrorist financing offences could remain undetected, posing a  risk to the financial system and the safety of Canadians.</p>
+  <p>Violation #2 is classified by the regulations  as a Very Serious violation. The imposed penalty takes into account the  criteria in section 73.11 of the Proceeds of Crime (Money Laundering) and  Terrorist Financing Act and section 6 of the Proceeds of Crime (Money  Laundering) and Terrorist Financing Administrative Monetary Penalties  Regulations.</p>
+      </dd>
+		
+				<dt>Violation #3</dt>
+      <dd>
+    <p><strong>Failure to develop and apply written compliance policies and procedures that are kept up to date and, in the case of an entity, are approved by a senior officer – Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations, paragraph 156(1)(b)</strong></p>
+	
+	
+   <p>FINTRAC  determined Xeltox Enterprises Ltd., operating as Cryptomus, had  incomplete and inadequate policies and procedures. FINTRAC found that the policies and procedures documents of Xeltox  Enterprises Ltd. were not tailored to reflect the  organization&rsquo;s operations in practice and had not been kept up to date as  required by the Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations.  Specifically, FINTRAC found several deficiencies in key areas such as:</p>
+<ul>
+  <li>Business relationship;</li>
+  <li>Ongoing monitoring;</li>
+  <li>Know-your-client practices;</li>
+
+  <li>Politically Exposed Persons, Heads of International  Organizations, and third-party determinations;</li>
+  <li>Reporting obligations on suspicious transactions,  terrorist property and large virtual currency transactions;</li>
+  <li>Travel rule; and</li>
+  <li>Ministerial Directives on Russia, North Korea and  Iran.</li>
+</ul>
+<p>Policies and procedures are critical in a  compliance program as they set out and communicate important principles and  standards that employees and delegated persons with compliance responsibilities  must meet in a consistent manner. Documented policies and procedures also serve  to ensure clarity and consistency in business operations. Failing to develop,  apply, and keep written compliance policies and procedures up to date can  result in not meeting other requirements set out in the Proceeds of Crime  (Money Laundering) and Terrorist Financing Act and associated Regulations, and  under-values sound business practices designed to minimize a business&rsquo; exposure  to money laundering and terrorist activity financing. Partially documented  policies and procedures potentially leave employees, or those acting on behalf  of the business, unaware of the exact actions to take or appropriate decisions  to make, in order to comply, when specific situations arise in practice.</p>
+  <p>Violation #3 is classified by the regulations  as a Serious violation. The imposed penalty takes into account the criteria in  section 73.11 of the Proceeds of Crime (Money Laundering) and Terrorist  Financing Act and section 6 of the Proceeds of Crime (Money Laundering) and  Terrorist Financing Administrative Monetary Penalties Regulations.</p>
+  </dd>
+	
+	
+		<dt>Violation #4</dt>
+      <dd>
+    <p><strong>Failure of a person or entity to assess and document the risk referred to in subsection 9.6(2) of the Act, taking into consideration prescribed factors, which is contrary to subsection 9.6(1) of the Proceeds of Crime (Money Laundering) and Terrorist Financing Act and Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations, paragraph 156(1)(c)</strong></p>
+	
+	<p>Xeltox  Enterprises Ltd., operating as Cryptomus,  did not assess and document risks related to money laundering and terrorist  financing activity.</p><p>
+  Xeltox  Enterprises Ltd. failed to consider the risks of  their products, services, and delivery channels, risks related to new  developments and technologies, or other relevant factors. Xeltox Enterprises  Ltd. also failed to establish risk  assessment processes for clients and business relationships. Finally, Xeltox  Enterprises Ltd. did not assess the specific  geographical risks that are associated with its operations.</p><p>
+  Assessing and documenting money laundering and  terrorist financing risks ensures that reporting entities are aware of their  potential exposure and vulnerability. Failing to assess and document the risks  of money laundering and terrorist financing prevents reporting entities from identifying  areas of its operations that are vulnerable to being exploited for these  purposes, and prevents appropriate mitigation measures from being put in place.  This can also lead to failing to identify high-risk clients and business  relationships for which enhanced risk mitigation measures must be applied. This  can further result in the failure to detect and report suspicious transactions  to FINTRAC.</p><p>
+  Violation #4 is classified by the  regulations as a Serious violation. The imposed penalty takes into account the  criteria in section 73.11 of the Proceeds of Crime (Money Laundering) and  Terrorist Financing Act and section 6 of the Proceeds of Crime (Money  Laundering) and Terrorist Financing Administrative Monetary Penalties  Regulations.</p>
+
+	
+ </dd>
+ <dt>Violation #5</dt>
+      <dd>
+    <p><strong>Failure to submit notification of change to money services business registration – Proceeds of Crime (Money Laundering) and Terrorist Financing Registration Regulations, paragraph 4(b) and section 5</strong></p>
+	
+	<p>FINTRAC found 4 instances where Xeltox  Enterprises Ltd., operating as Cryptomus,  failed to maintain up-to-date registration information with the Centre. During  the examination, Xeltox Enterprises Ltd. admitted  that it only deals in virtual currency, as opposed to what appeared on its money  services business registry application. Xeltox Enterprises Ltd. further admitted that the phone number provided was  not affiliated with Xeltox Enterprises Ltd., that the e-mail addresses provided to FINTRAC  with its registrations were inaccessible and had not been updated and, finally,  Xeltox  Enterprises Ltd. admitted that the company&rsquo;s legal  name was Xeltox Enterprises Ltd., but that its operating name was Cryptomus and  that this was not updated in the registration.</p><p>
+  The money services business registration  information lets FINTRAC know of the types of activities, products and services  provided by money services businesses that could be used for money laundering  and terrorist financing, such as cash transactions and transferable monetary  instruments, international electronic funds transfers, informal remittance  systems and foreign currency exchanges. Money services business registration  information also includes details on a business&rsquo; model and size. This  information allows FINTRAC to understand the complexity of the business&rsquo;  operations and helps to assess the risks and consequences of non-compliance.  Registration information that is not submitted in the prescribed manner or that  is incomplete, outdated, or unclear diminishes the effectiveness of FINTRAC's  compliance activities and its ability to ensure compliance in the money  services business sector.</p><p>
+  Violation #5 is classified by the  regulations as a Serious violation. The imposed penalty takes into account the  criteria in section 73.11 of the Proceeds of Crime (Money Laundering) and Terrorist Financing Act and section 6 of  the Proceeds of Crime (Money Laundering) and Terrorist Financing Administrative  Monetary Penalties Regulations.</p>
+
+	
+ </dd>
+ 
+ <dt>Violation #6</dt>
+      <dd>
+    <p><strong>Failure to report a large virtual currency transaction of $10,000 or more in the course of a single transaction, together with the prescribed information – Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations, paragraph 30(1)(f)</strong></p>
+	
+	<p>Xeltox  Enterprises Ltd., operating as Cryptomus,  failed to submit large virtual currency transaction reports with the prescribed  information.</p><p>
+  Using blockchain analytics, FINTRAC identified that  Xeltox  Enterprises Ltd. failed to report at least 1,518  transactions meeting the threshold for large virtual currency transaction  reporting between July 1, 2024 and July 31, 2024.</p><p>
+  Failure to submit a prescribed report such as a  Large Virtual Currency Transaction Report results in a loss of intelligence for  FINTRAC which may prevent it from using that information to carry out its  mandate per paragraphs 40(b) and 40(d) of the Proceeds of Crime (Money  Laundering) and Terrorist Financing Act.</p><p>
+  Violation #6 is classified by the  regulations as a Minor violation. The imposed penalty takes into account the  criteria in section 73.11 of the Proceeds of Crime (Money Laundering) and  Terrorist Financing Act and section 6 of the Proceeds of Crime (Money  Laundering) and Terrorist Financing Administrative Monetary Penalties  Regulations.</p>
+
+	
+ </dd>
+			
+	</dl>
+
+<h2>Related link </h2>
+<ul>
+    <li><a href="/new-neuf/nr/2025-10-22-eng">News Release : FINTRAC imposes an administrative monetary penalty on Xeltox Enterprises Ltd</a></li>
+</ul>
+
+<div class="container">
+<div class="pagedetails">
+	
+	<dl id="wb-dtmd">
+	<dt>Date Modified:&#32;</dt>
+	<dd><time property="dateModified">2025-10-22</time></dd>
+	</dl>
+	</div>	</div>
+</main>
+ 
+<footer id="wb-info">
+
+
+				﻿<h2 class="wb-inv">About this site</h2>
+<div class="gc-contextual">
+		<div class="container">
+			<nav>
+				<h3>Financial Transactions and Reports Analysis Centre of Canada (FINTRAC)</h3>
+				<ul class="list-col-xs-1 list-col-sm-2 list-col-md-3"><li><a href="/contact-contactez/1-eng">Contact FINTRAC</a></li><li><a href="/new-neuf/1-eng">FINTRAC news</a></li><li><a href="/contact-contactez/list-liste-eng">Join FINTRAC’s mailing list</a></li></ul>
+			</nav>
+		</div>
+	</div>
+
+<div class="gc-main-footer">
+		<div class="container">
+			<nav>	
+<h3>Government of Canada</h3>
+				<ul class="list-col-xs-1 list-col-sm-2 list-col-md-3"><li><a href="https://www.canada.ca/en/contact.html">All contacts</a></li>
+					<li><a href="https://www.canada.ca/en/government/dept.html">Departments and agencies</a></li>
+					<li><a href="https://www.canada.ca/en/government/system.html">About government</a></li></ul>
+				<h4><span class="wb-inv">Themes and topics</span></h4>
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3"><li><a href="https://www.canada.ca/en/services/jobs.html">Jobs</a></li>
+					<li><a href="https://www.canada.ca/en/services/immigration-citizenship.html">Immigration and citizenship</a></li>
+					<li><a href="https://travel.gc.ca/">Travel and tourism</a></li>
+					<li><a href="https://www.canada.ca/en/services/business.html">Business</a></li>
+					<li><a href="https://www.canada.ca/en/services/benefits.html">Benefits</a></li>
+					<li><a href="https://www.canada.ca/en/services/health.html">Health</a></li>
+					<li><a href="https://www.canada.ca/en/services/taxes.html">Taxes</a></li>
+					<li><a href="https://www.canada.ca/en/services/environment.html">Environment and natural resources</a></li>
+					<li><a href="https://www.canada.ca/en/services/defence.html">National security and defence</a></li>
+					<li><a href="https://www.canada.ca/en/services/culture.html">Culture, history and sport</a></li>
+					<li><a href="https://www.canada.ca/en/services/policing.html">Policing, justice and emergencies</a></li>
+					<li><a href="https://www.canada.ca/en/services/transport.html">Transport and infrastructure</a></li>
+					<li><a href="https://www.international.gc.ca/world-monde/index.aspx?lang=eng">Canada and the world</a></li>
+					<li><a href="https://www.canada.ca/en/services/finance.html">Money and finances</a></li>
+					<li><a href="https://www.canada.ca/en/services/science.html">Science and innovation</a></li>
+					<li><a href="https://www.canada.ca/en/services/indigenous-peoples.html">Indigenous Peoples</a></li>
+					<li><a href="https://www.canada.ca/en/services/veterans-military.html">Veterans and military</a></li>
+					<li><a href="https://www.canada.ca/en/services/youth.html">Youth</a></li></ul>
+</nav>
+		</div>
+		</div>
+	
+			
+		<div class="gc-sub-footer">
+		<div class="container d-flex align-items-center">
+			<nav>
+				<h3 class="wb-inv">Government of Canada Corporate</h3>
+				<ul>
+					<li><a href="https://www.canada.ca/en/social.html">Social media</a></li>
+					<li><a href="https://www.canada.ca/en/mobile.html">Mobile applications</a></li>
+					<li><a href="https://www.canada.ca/en/government/about.html">About Canada.ca</a></li><li><a href="https://www.canada.ca/en/transparency/terms.html">Terms and conditions</a></li>
+					<li><a href="https://www.canada.ca/en/transparency/privacy.html">Privacy</a></li></ul>			</nav>
+			<div class="wtrmrk align-self-end">
+				<img src="/theme-wet10/GCWeb/assets/wmms-blk.svg" alt="Symbol of the Government of Canada">
+			</div>
+		</div>
+	</div>
+	
+	
+	
+</footer>
+<script src="/theme-wet10/wet-boew/js/jquery/2.2.4/jquery.js"></script>
+<script src="/theme-wet10/wet-boew/js/wet-boew.min.js"></script>
+<script src="/theme-wet10/GCWeb/js/theme.min.js"></script>
+<script src="/scripts/dev-banner.js"></script>
+
+<!-- InvitationManager Files -->
+<script src="/invitation-manager/Overlay.js"></script>
+<script src="/invitation-manager/InvitationManager.js"></script>
+<!-- End InvitationManager Files -->
+
+
+
+
+
+</body>
+</html>
+0
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:4a908bb2-1007-4880-8d83-4747eba404aa>
+WARC-Warcinfo-ID: <urn:uuid:de1e0b58-8a7f-4812-8618-ca71937d40ef>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-17T21:51:57Z
+WARC-Block-Digest: sha1:X6GZPWE6OR5DAT5P7XZJDFUF6UCYVKJM
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:de1e0b58-8a7f-4812-8618-ca71937d40ef>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:3b9bad7e-357a-4bb4-a8e8-98d0aeb259e5>
+WARC-Warcinfo-ID: <urn:uuid:de1e0b58-8a7f-4812-8618-ca71937d40ef>
+WARC-Concurrent-To: <urn:uuid:4a908bb2-1007-4880-8d83-4747eba404aa>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-17T21:51:57Z
+WARC-Block-Digest: sha1:PQZXCGZ335ATOLVTHC77JKY5J2DRE6M2
+Content-Type: text/plain
+Content-Length: 258
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://fintrac-canafe.canada.ca/pen/amps/pen-2025-10-22-eng" 
+
+

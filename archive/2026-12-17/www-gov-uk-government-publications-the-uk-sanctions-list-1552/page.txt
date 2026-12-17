@@ -1,0 +1,1230 @@
+The UK Sanctions List - GOV.UK
+Cookies on GOV.UK
+We use some essential cookies to make this website work.
+We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services.
+We also use cookies set by other sites to help us deliver content from their services.
+You have accepted additional cookies.
+You can
+change your cookie settings
+at any time.
+You have rejected additional cookies.
+You can
+change your cookie settings
+at any time.
+Accept additional cookies
+Reject additional cookies
+View cookies
+Hide cookie message
+Skip to main content
+GOV.UK
+Navigation menu
+Menu
+Menu
+Services and information
+Benefits
+Births, death, marriages and care
+Business and self-employed
+Childcare and parenting
+Citizenship and living in the UK
+Crime, justice and the law
+Disabled people
+Driving and transport
+Education and learning
+Employing people
+Environment and countryside
+Housing and local services
+Money and tax
+Passports, travel and living abroad
+Visas and immigration
+Working, jobs and pensions
+Government activity
+Departments
+Departments, agencies and public bodies
+News
+News stories, speeches, letters and notices
+Guidance and regulation
+Detailed guidance, regulations and rules
+Research and statistics
+Reports, analysis and official statistics
+Policy papers and consultations
+Consultations and strategy
+Transparency
+Data, Freedom of Information releases and corporate reports
+Search GOV.UK
+×
+Search GOV.UK
+Search
+Search GOV.UK
+Search
+Home
+International
+Current UK sanctions regimes
+Guidance
+The UK Sanctions List
+Find out which people, entities and ships are designated or specified under regulations made under the Sanctions and Anti-Money Laundering Act 2018, and why.
+From:
+Foreign, Commonwealth & Development Office
+Published:
+6 July 2020
+Last updated:
+17 December 2026
+—
+See all updates
+Get emails about this page
+Documents
+Search the UK Sanctions List
+https://search-uk-sanctions-list.service.gov.uk/
+ODT format UK Sanctions List
+https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.odt
+ODS format UK Sanctions List
+https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.ods
+XML format UK Sanctions List
+https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml
+HTML format UK Sanctions List
+https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.html
+Text format UK Sanctions List
+https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.txt
+CSV format UK Sanctions List
+https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.csv
+PDF format UK Sanctions List
+https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.pdf
+UK Sanctions List schema
+XML
+,
+16 KB
+Format guide for the UK Sanctions List
+https://www.gov.uk/guidance/format-guide-for-the-uk-sanctions-list
+UK Sanctions List search tool: user guide
+HTML
+Details
+The UK Sanctions List is now the only source for all UK sanctions designations. The OFSI Consolidated List of Asset Freeze Targets closed on Wednesday 28 January 2026 and is no longer being updated. It is
+available for reference purposes on its old page
+.
+See
+how to manage the change
+for further details.
+Russia: list of entities named in relation to financial and investment restrictions
+There is a separate list of entities subject to financial and investment restrictions under the Russia sanctions regime:
+Entities subject to financial and investment restrictions
+Notifications when the list is updated
+For timely updates on all additions and changes to the sanctions list, sign up to
+get UK sanctions email alerts
+.
+More information
+How to challenge a sanctions decision
+A guide is available that covers
+how to seek a variation or revocation of a a sanctions designation
+.
+Sanctions regimes
+For statutory guidance, list of designations and sanctions notices for each UK sanctions regime, go to
+Current UK sanctions regimes
+.
+Contact
+For general information on sanctions or queries that relate to the UK Sanctions List: contact the Foreign, Commonwealth & Development Office’s Sanctions Directorate on
+Fcdo.correspondence@fcdo.gov.uk
+Updates to this page
+Last updated:
+17 December 2026
+Show all updates
+17 December 2026
+Made 1 correction under the ISIL (Da’esh) and Al-Qaida sanctions regime and 1 correction under the Russia sanctions regime.
+17 December 2026
+Revoked and remade 1 specification under the Russia sanctions regime.
+16 December 2026
+Made 3 variations under the Russia sanctions regime.
+16 December 2026
+Made 1 revocation under the Russia sanctions regime.
+15 December 2026
+Added 4 new designations under the South Sudan sanctions regime.
+14 December 2026
+Added 1 new designation under the Cyber sanctions regime.
+11 December 2026
+Made 13 variations under the ISIL (Da’esh) and Al-Qaida sanctions regime.
+9 December 2026
+Made 1 correction under the Russia sanctions regime.
+7 December 2026
+Made 1 correction under the Global Human Rights and International Humanitarian Law sanctions regime.
+2 December 2026
+Added 17 new designations under the Russia sanctions regime.
+1 December 2026
+Made 1 correction under the Russia sanctions regime.
+26 November 2026
+Added 1 specification under the Libya sanctions regime. Furthermore, made 1 amendment under the Chemical Weapons sanctions regime and made 1 correction under the Global Human Rights and International Humanitarian Law sanctions regime.
+24 November 2026
+Added 4 new designations under the Global Human Rights and International Humanitarian Law sanctions regime and made 1 variation under the Yemen sanctions regime.
+23 November 2026
+Added 1 new designation under the Global Human Rights and International Humanitarian Law sanctions regime and 4 new designations under the Myanmar sanctions regime.
+23 November 2026
+Made 1 variation under the ISIL (Da’esh) and Al-Qaida sanctions regime.
+20 November 2026
+Made 1 revocation under the Russia sanctions regime.
+17 November 2026
+Made 1 correction under the Russia sanctions regime.
+17 November 2026
+Made 1 variation under the Democratic People's Republic of Korea sanctions regime.
+17 November 2026
+Added 9 new designations under the Global Human Rights and International Humanitarian Law sanctions regime.
+12 November 2026
+Made 1 variation under the Democratic Republic of the Congo sanctions regime.
+12 November 2026
+Added 11 new designations, 9 new specifications and made 1 variation under the Russia sanctions regime.
+10 November 2026
+Made 3 variations under the Russia sanctions regime.
+3 November 2026
+Made 1 correction under the Russia sanctions regime.
+30 October 2026
+Made 5 amendments under the Afghanistan sanctions regime.
+29 October 2026
+Made 1 correction under the ISIL (Da'esh) & Al-Qaida sanctions regime and 1 variation under the Russia sanctions regime.
+27 October 2026
+Made 3 variations under the ISIL (Da'esh) & Al-Qaida sanctions regime.
+27 October 2026
+Made 3 delistings under the ISIL (Da'esh) & Al-Qaida sanctions regime.
+26 October 2026
+Added 15 new designations under the Sudan sanctions regime.
+16 October 2026
+Made 3 variations under the ISIL (Da'esh) & Al-Qaida sanctions regime.
+15 October 2026
+Made 1 variation under the Russia sanctions regime.
+12 October 2026
+Added 2 new designations under the Iran sanctions regime.
+8 October 2026
+Made 3 corrections under the Russia sanctions regime and 1 correction under the Libya Sanctions regime.
+8 October 2026
+Added 26 designations, 12 specifications and made 2 variations under the Russia sanctions regime.
+7 October 2026
+Made 1 delisting under the Iraq sanctions regime.
+6 October 2026
+Made 1 revocation under the Syria sanctions regime.
+2 October 2026
+Revoked and remade 2 specifications and made 2 administrative amendments under the Russia sanctions regime.
+1 October 2026
+Added 23 new designations and 8 new specifications under the Russia sanctions regime.
+29 September 2026
+Made 1 variation under the ISIL (Da'esh) & Al-Qaeda sanctions regime.
+21 September 2026
+Made 1 revocation under the Russia sanctions regime.
+11 September 2026
+Made 1 variation under the Russia sanctions regime.
+10 September 2026
+Made 1 variation under the Russia sanctions regime, 1 correction under the ISIL (Da'esh) and Al Qaeda sanctions regime and 1 correction under the Global Human Rights sanctions regime.
+9 September 2026
+Made 1 variation under the Global Human Rights sanctions regime.
+8 September 2026
+Added 5 new designations under the Global Human Rights sanctions regime and 1 new designation under the Counter-Terrorism (International) sanctions regime.
+7 September 2026
+Made a variation under the ISIL (Da'esh) and Al-Qaeda sanctions regime.
+3 September 2026
+Made 1 amendment under the Russia sanctions regime.
+2 September 2026
+Made 4 amendments under the Russia sanctions regime.
+28 August 2026
+Made 1 variation under the Afghanistan sanctions regime.
+27 August 2026
+Made 2 variations under the Afghanistan sanctions regime.
+20 August 2026
+Made 21 variations under the ISIL (Da'esh) and Al-Qaeda sanctions regime.
+17 August 2026
+Made 4 variations under the ISIL (Da'esh) and Al-Qaeda sanctions regime.
+14 August 2026
+Made 4 variations under the ISIL (Da'esh) and Al-Qaeda sanctions regime.
+6 August 2026
+Added 13 new designations and 6 new specifications under the Russia sanctions regime.
+31 July 2026
+Made 5 variations under the Afghanistan sanctions regime.
+24 July 2026
+Added 1 new specification under the Libya sanctions regime.
+23 July 2026
+Made 2 variations and 1 correction under the Russia sanctions regime.
+17 July 2026
+Made 1 revocation (de-listing) under the Libya sanctions regime and added 8 new designations under the Democratic Republic of the Congo sanctions regime.
+16 July 2026
+Added 11 new designations under the Sudan sanctions regime.
+15 July 2026
+Made 1 variation under the Global Anti-Corruption sanctions regime.
+14 July 2026
+Made 1 variation under the Russia sanctions regime.
+13 July 2026
+Added 1 new designation under the Iran sanctions regime.
+13 July 2026
+Added 14 new designations under the Cyber sanctions regime and 10 new designations under the Russia sanctions regime.
+10 July 2026
+Made 1 variation under the Isil (Da'esh) and Al-Qaeda sanctions regime.
+7 July 2026
+Made 2 amendments and 1 revocation (de-listing) under the Russia sanctions regime.
+6 July 2026
+Added 9 new designations under the Chemical Weapons sanctions regime.
+26 June 2026
+Made 1 revocation (de-listing) under the Libya sanctions regime.
+24 June 2026
+Made 1 variation under the Russia sanctions regime.
+16 June 2026
+Added 43 new designations and 27 new specifications under the Russia sanctions regime.
+9 June 2026
+Added 8 new designations under the Global Human Rights sanctions regime and made 5 variations under the Russia sanctions regime.
+4 June 2026
+Made 1 revocation (de-listing) and 1 amendment under the Russia sanctions regime.
+2 June 2026
+Made 1 variation under the Global Anti-Corruption sanctions regime.
+28 May 2026
+Made 4 amendments under the Global Irregular Migration sanctions regime.
+26 May 2026
+Added 18 new designations under the Russia sanctions regime.
+22 May 2026
+Made 7 revocations (de-listings) under the ISIL (Da’esh) and Al-Qaida regime.
+15 May 2026
+Made 3 variations and 1 correction under the Russia sanctions regime.
+14 May 2026
+Made 1 revocation (de-listing), 1 variation and 3 corrections under the Russia sanctions regime. Made 4 corrections under the Iran sanctions regime. Made 1 correction under the Afghanistan sanctions regime.
+11 May 2026
+Added 12 new designations under the Iran sanctions regime.
+11 May 2026
+Added 85 new designations under the Russia sanctions regime.
+5 May 2026
+Added 18 designations under the Russia sanctions regime and 17 designations under the Global Irregular Migration sanctions regime.
+29 April 2026
+Added 1 new designation and made 3 variations under the Sudan sanctions regime. Made 17 variations under the Afghanistan sanctions regime. Made 1 variation under the Russia sanctions regime.
+16 April 2026
+Made 3 variations under the Afghanistan sanctions regime and 1 correction under the Global Human Rights sanctions regime.
+14 April 2026
+Made 4 variations under the Afghanistan sanctions regime and 1 administrative amendment under the Global Human Rights sanctions regime.
+31 March 2026
+Added 1 new designation under the ISIL (Da'esh) and Al-Qaeda sanctions regime.
+27 March 2026
+Added 2 new designations under the ISIL (Da'esh) and Al-Qaeda sanctions regime.
+26 March 2026
+Added 10 new designations under the Global Human Rights sanctions regime.
+17 March 2026
+Made 1 variation, 4 amendments and 1 revocation under the Russia sanctions regime.
+16 March 2026
+Made 1 variation under the Russia sanctions regime.
+12 March 2026
+Made 1 variation under the Russia sanctions regime.
+11 March 2026
+Made 22 variations under the Afghanistan sanctions regime.
+6 March 2026
+Made 1 variation under the Russia sanctions regime.
+2 March 2026
+Made 1 revocation under the Russian sanctions regime.
+2 March 2026
+Made 1 delisting under the ISIL (Da'esh) and Al-Qaida sanctions regime.
+27 February 2026
+Made 1 variation under the Global Anti-Corruption sanctions regime.
+25 February 2026
+Made 4 variations under the Sudan sanctions regime.
+24 February 2026
+Added 297 new designations under the Russia sanctions regime.
+13 February 2026
+Made 1 variation under the Russia sanctions regime.
+12 February 2026
+Added 'UK Sanctions List search tool: user guide'.
+10 February 2026
+Corrected 1 designation under the Myanmar sanctions regime and 1 specification under the Russia sanctions regime.
+6 February 2026
+Made 1 variation and 1 revocation under the Russia sanctions regime.
+5 February 2026
+Added 6 new designations under the Sudan sanctions regime.
+2 February 2026
+Added 11 new designations under the Iran sanctions regime.
+28 January 2026
+Updated to reflect the closure of the OFSI Consolidated List on 28 January 2026. The UK Sanctions List is now the only source for all UK sanctions designations.
+16 January 2026
+Made 1 variation under the Russia sanctions regime.
+22 December 2025
+Added link to the UK Sanctions List format guide.
+19 December 2025
+Added 9 new designations under the Syria sanctions regime, and made 1 variation under the Russia sanctions regime.
+18 December 2025
+Made 24 designations under the Russia sanctions regime.
+17 December 2025
+Made 4 revocations (de-listings) under the Syria sanctions regime, and 1 revocation (de-listing) under the Iran (Nuclear) sanctions regime.
+16 December 2025
+Added the new PDF format of the UK Sanctions List, and updated the links to the ODT and ODS formats.
+12 December 2025
+Added 4 new designations under the Sudan sanctions regime.
+10 December 2025
+Contact details for the Home Office have been updated. Made 1 de-listing under the UN Iraq sanctions regime.
+9 December 2025
+Added 7 new designations under the Russia sanctions regime and 2 new designations under the Cyber sanctions regime.
+4 December 2025
+Added 8 new designations under the Cyber sanctions regime and 4 new designations under the Russia sanctions regime.
+4 December 2025
+Added 2 new designations under the Counter Terrorism (Domestic) sanctions regime.
+3 December 2025
+Added new CSV and Text formats of the UK Sanctions List, and updated the link to the HTML format.
+28 November 2025
+Made 1 variation under the Russia sanctions regime.
+24 November 2025
+Made 1 administrative amendment under the Cyber sanctions regime.
+19 November 2025
+Added 6 new designations under the Cyber sanctions regime and 1 new designation under the Russia sanctions regime. Also made 1 variation under the Cyber sanctions regime.
+14 November 2025
+Added UK Sanctions List schema.
+7 November 2025
+Made 2 de-listings under the UN ISIL (Da'esh) and Al-Qaida sanctions regime.
+6 November 2025
+Added 2 new designations under the Counter Terrorism (Domestic) sanctions regime.
+3 November 2025
+Made 1 variation under the Iran Sanctions Regime.
+30 October 2025
+Made 1 administrative amendment under the Iran sanctions regime.
+30 October 2025
+Added 1 new designation under the Iran sanctions regime.
+23 October 2025
+Made 4 variations and 1 administrative amendment under the Russia sanctions regime.
+22 October 2025
+Added 13 new designations under the Global Irregular Migration and Trafficking in Persons sanctions regime.
+20 October 2025
+Added 2 new designations under the Haiti sanctions regime.
+17 October 2025
+Amended 1 designation under the UN ISIL (Da'esh) & Al-Qaida Sanctions Regime.
+16 October 2025
+Made 1 variation under the Russia sanctions regime. Made 1 administrative amendment under the Global Human Rights sanctions regime.
+15 October 2025
+Added 51 new specifications and 39 new designations under the Russia Sanctions Regime. Made 1 variation and 1 amendment under the Russia Sanctions regime.
+14 October 2025
+Added 12 new designations under the Global Human Rights sanctions regime.
+13 October 2025
+Updated page to say that the OFSI Consolidated List of Asset Freeze Targets is closing and from 28 January 2026 the UK Sanctions List will be the only source for all UK sanctions designations.
+8 October 2025
+Amended 2 designations under the Iran (Nuclear) sanctions regime and 7 designations under the UN ISIL (Da'esh) and Al-Qaida sanctions regime.
+3 October 2025
+Made 2 administrative amendments under the Counter Terrorism (Domestic) sanctions regime and 1 administrative amendment under the Iran (Nuclear) sanctions regime.
+1 October 2025
+Reimposed 121 UN designations under the Iran (Nuclear) sanctions regime.
+29 September 2025
+Added 71 new designations under the Iran (Nuclear) regime.
+25 September 2025
+Added 2 new designations under the Counter-Terrorism sanctions regime.
+23 September 2025
+Made 1 variation under the Russia sanctions regime.
+22 September 2025
+Made 1 revocation (de-listing) under the Russia sanctions regime.
+19 September 2025
+Added 2 new specifications and 4 new designations under the Russia Sanctions Regime.
+18 September 2025
+Made 1 variation under the Russia sanctions regime.
+12 September 2025
+Added 70 new specifications and 30 new designations under the Russia Sanctions Regime.
+11 September 2025
+Made 1 revocation (de-listing) under the Russia sanctions regime.
+3 September 2025
+Made 11 new designations under the Russia sanctions regime.
+28 August 2025
+Made 1 amendment under the Chemical Weapons sanctions regime.
+21 August 2025
+Added 5 new designations under the Iran sanctions regime.
+20 August 2025
+Added 8 new designations under the Russia sanctions regime.
+15 August 2025
+Made 1 revocation (de-listing) under the Democratic Republic of the Congo Sanctions Regime.
+13 August 2025
+Amended 1 designation under the Global Irregular Migration sanctions regime.
+12 August 2025
+Made 1 administrative amendment under the Global Irregular Migration sanctions regime, 2 administrative amendments under the Cyber sanctions regime and 1 amendment under the UN Iraq sanctions regime.
+Removed 2 duplicate listings from the Cyber sanctions regime.
+31 July 2025
+Made 19 variations under the Cyber sanctions regime and 1 variation under the Russia sanctions regime.
+24 July 2025
+Made 2 administrative amendments under the Russia sanctions regime.
+23 July 2025
+Added 25 new designations under the Global Irregular Migration sanctions regime.
+21 July 2025
+Added 137 new specifications and 2 new designations under the Russia sanctions regime. Made 2 administrative amendments under the Russia sanctions regime.
+18 July 2025
+Added 19 new designations under the Cyber sanctions regime and 4 new designations under the Russia sanctions regime. Also varied 2 existing designations under the Cyber sanctions regime.
+10 July 2025
+Added 2 new designations under the Haiti sanctions regime.
+7 July 2025
+Added 3 new designations under the Chemical Weapons sanctions regime.
+1 July 2025
+Made 3 administrative amendments under the Russia sanctions regime.
+26 June 2025
+Made 16 administrative amendments under the Russia sanctions regime and made 1 administrative amendment under the ISIL (Da'esh) and Al-Qaida sanctions regime.
+18 June 2025
+Made 1 revocation (de-listing) under the Global Anti-Corruption regime and added 1 new designation under the ISIL (Da'esh) and Al-Qaida sanctions regime.
+17 June 2025
+Added 10 new designations and 20 new ship specifications under the Russia sanctions regime.
+13 June 2025
+Made one revocation (de-listing) under the Russia sanctions regime.
+12 June 2025
+Made 1 de-listing and 2 administrative amendments under the Isil (Da'esh) and Al-Qaeda sanctions regime.
+10 June 2025
+Added 2 new designations under the Global Human Rights sanctions regime.
+27 May 2025
+Made 5 revocations (de-listings) under the Zimbabwe sanctions regime.
+23 May 2025
+Made 12 administrative amendments and 1 delisting under the Isil (Da'esh) and Al-Qaeda sanctions regime and 1 administrative amendment under the Russia sanctions regime.
+20 May 2025
+Added 7 new designations under the Global Human Rights Sanctions Regime.
+20 May 2025
+Added 82 new designations and 18 new specifications under the Russia sanctions regime.
+9 May 2025
+Added 101 new specifications and 9 new designations under the Russia sanctions regime.
+1 May 2025
+Made one variation under the Russia sanctions regime.
+25 April 2025
+Amended the Statement of Reasons on 348 designations under the Syria sanctions regime to reflect the provisions in the Syria (Sanctions) (EU Exit) (Amendment) Regulations 2025.
+24 April 2025
+Made 12 revocations (de-listings) under the Syria Sanctions Regime.
+14 April 2025
+Added 2 new designations under the Iran sanctions regime. Made two variations and one administrative amendment under the Russia sanctions regime.
+10 April 2025
+Added 4 new designations under the Global Human Rights sanctions regime.
+9 April 2025
+Made 3814 variations under all 28 UK autonomous and mixed sanctions regimes.
+2 April 2025
+Added 13 new designations under the Global Anti-Corruption Regime.
+27 March 2025
+Made 2 administrative amendments under the Russia sanctions regime.
+24 March 2025
+Added 4 new designations under the Global Human Rights sanctions regime. Made 1 administrative amendment under the Russia sanctions regime.
+20 March 2025
+Made 1 variation under the Russia sanctions regime.
+19 March 2025
+Made 1 revocation (de-listing) and 1 administrative amendment under the Russia sanctions regime. Made 1 administrative amendment under the Belarus sanctions regime. Made 1 administrative amendment under the Global Human rights regime.
+18 March 2025
+Link added for signing up to the new joint UK sanctions email alert service, provided by the Foreign, Commonwealth & Development Office (FCDO), the Office of Financial Sanctions Implementation (OFSI) and the Office of Trade Sanctions Implementation (OTSI).
+7 March 2025
+Made two revocations (de-listings) under the Russia Sanctions Regime. Also made one variation under the Russia Sanctions Regime.
+6 March 2025
+Made 24 revocations (de-listings) under the Syria sanctions regime.
+28 February 2025
+Made 1 variation under the Global Anti-Corruption Regime.
+26 February 2025
+Made 1 revocation (de-listing) under the Russia sanctions regime.
+24 February 2025
+Added 67 new designations and 40 new ship specifications under the Russia sanctions regime. Also made 1 variation under the Russia sanctions regime.
+19 February 2025
+Made one variation under the Global Human Rights sanctions regime.
+14 February 2025
+Added 5 new designations and made 1 variation under the Russia sanctions regime
+11 February 2025
+Added 8 new designations to the Cyber sanctions regime.
+10 February 2025
+Made 1 revocation (de-listing) under the Russia sanctions regime.
+30 January 2025
+Made 1 revocation (de-listing) under the Russia sanctions regime.
+27 January 2025
+Added 9 new designations under the Belarus sanctions regime.
+17 January 2025
+Made 1 administrative amendment under the Venezuela sanctions regime.
+15 January 2025
+Made 1 administrative amendment under the Russia sanctions regime.
+10 January 2025
+Added 2 new designations under the Russia sanctions regime and 15 new designations under the Venezuela sanctions regime.
+8 January 2025
+Added 1 new designation under the Counter-Terrorism sanctions regime and made 2 administrative amendments under the Russia sanctions regime.
+2 January 2025
+Made 1 delisting (revocation) under the Libya sanctions regime.
+19 December 2024
+Added 5 new designations under the Global Human Rights sanctions regime and made 1 variation under the Belarus sanctions regime.
+18 December 2024
+Made 1 administrative amendment under the Russia sanctions regime.
+17 December 2024
+Made 6 administrative amendments under the Belarus sanctions regime.
+17 December 2024
+Restored ODS format of the Sanctions List.
+17 December 2024
+Added 20 new specifications and 2 new designations under the Russia sanctions regime.
+9 December 2024
+Added 3 new designations under the Global Anti-Corruption sanctions regime, 1 new designation under the Democratic Republic of the Congo sanctions regime and 1 new designation under the Russia sanctions regime.
+5 December 2024
+Made 3 amendments under the Isil (Da'esh) and Al-Qaeda sanctions regime.
+3 December 2024
+Added 1 new designation under the Counter-Terrorism sanctions regime.
+25 November 2024
+Added 2 new designations and 30 new specifications under the Russia sanctions regime.
+21 November 2024
+Added 8 new designations under the Global Anti-Corruption sanctions regime.
+19 November 2024
+Added 10 new designations under the Russia sanctions regime.
+18 November 2024
+Added 2 new designations under the Iran sanctions regime and 1 under the Russia sanctions regime.
+15 November 2024
+Made 1 revocation (de-listing) and 3 administrative amendments under the Russia sanctions regime.
+11 November 2024
+Added 2 new designations under the Sudan sanctions regime.
+7 November 2024
+Made 1 administrative amendment under the Chemical Weapons sanctions regime.
+7 November 2024
+Added 5 new designations under the Central African Republic sanctions regime, 1 new designation under the Chemical Weapons sanctions regime, 2 new designations under the Libya sanctions regime, 1 new designation under the Mali sanctions regime and 46 new designations under the Russia sanctions regime.
+29 October 2024
+Added 6 new designations under the Myanmar sanctions regime.
+28 October 2024
+Added 6 new designations under the Russia sanctions regime.
+17 October 2024
+Made 1 delisting (revocation) under the Russia sanctions regime.
+17 October 2024
+Made 1 administrative amendment under the Russia sanctions regime.
+17 October 2024
+Added 22 new specifications and 1 new designation under the Russia sanctions regime.
+15 October 2024
+Added 7 new designations under the Global Human Rights sanctions regime.
+14 October 2024
+Added 9 new designations under the Iran sanctions regime.
+11 October 2024
+Made 2 variations under the Russia sanctions regime.
+10 October 2024
+Added contact details for the Office of Trade Sanctions Implementation (OTSI), who took over trade sanctions civil enforcement in October 2024.
+8 October 2024
+Added 4 new designations under the Chemical Weapons sanctions regime.
+3 October 2024
+Added 1 new designation under the Belarus sanctions regime.
+1 October 2024
+Added 16 new designations under the Cyber sanctions regime and 2 new designations under the Haiti sanctions regime.
+26 September 2024
+Added 5 new ship specifications and 2 new designations under the Russia sanctions regime.
+20 September 2024
+Made 1 administrative amendment under the Democratic People's Republic of Korea sanctions regime.
+11 September 2024
+Added 10 new ship specifications under the Russia sanctions regime and made 1 administrative amendment under the Iran sanctions regime.
+10 September 2024
+Added 7 new designations under the Iran sanctions regime and 3 new designations under the Russia sanctions regime. Added 5 new ship specifications under the Russia sanctions regime.
+2 September 2024
+Added 4 new designations under the Iran sanctions regime.
+29 August 2024
+Made 2 variations under the Counter-Terrorism sanctions regime.
+27 August 2024
+Made 1 revocation (de-listing) under the Isil (Da'esh) and Al-Qaeda sanctions regime.
+9 August 2024
+Added 7 new designations under the Belarus sanctions regime.
+1 August 2024
+Made 2 revocations (de-listings) under the Yemen sanctions regime.
+31 July 2024
+17 specifications revoked and re-specified under the Russia sanctions regime.
+29 July 2024
+Made 2 administrative amendments under the Russia sanctions regime.
+18 July 2024
+Restored the ODT, ODS and XML versions of the UK Sanctions List.
+18 July 2024
+Added 11 new specifications under the Russia sanctions regime.
+26 June 2024
+Made 1 administrative amendment and 2 variations under the Russia sanctions regime.
+25 June 2024
+Made 1 revocation under the Russia sanctions regime.
+13 June 2024
+Added 42 new designations and 6 new ship specifications under the Russia sanctions regime and 2 new designations under the Central African Republic sanctions regime.
+7 June 2024
+Made 1 variation under the Myanmar sanctions regime.
+31 May 2024
+Made 1 variation under the Russia sanctions regime.
+30 May 2024
+Made 1 variation under the Russia sanctions regime.
+22 May 2024
+Added 3 new designations under the Somalia sanctions regime.
+17 May 2024
+Added 3 new designations under the Democratic People’s Republic of Korea sanctions regime and 1 new designation under the Russia sanctions regime. Made 1 administrative amendment under the Isil (Da’esh) and Al-Qaeda sanctions regime and 1 administrative amendment under the Global Human Rights sanctions regime.
+8 May 2024
+Made 1 variation under the Russia sanctions regime.
+7 May 2024
+Added 1 new designation under the Cyber sanctions regime.
+3 May 2024
+Made 1 variation under the Russia sanctions regime.
+3 May 2024
+Added 6 new designations under the Global Human Rights sanctions regime.
+30 April 2024
+Added 3 new designations under the Global Anti-Corruption sanctions regime.
+29 April 2024
+Made 1 administrative amendment under the Isil (Da'esh) and Al-Qaeda sanctions regime.
+25 April 2024
+Added 6 new designations under the Iran sanctions regime.
+18 April 2024
+Added 13 new designations under the Iran sanctions regime.
+16 April 2024
+Made 1 administrative amendment under the Democratic People's Republic of Korea sanctions regime.
+15 April 2024
+Added 3 new designations under the Sudan sanctions regime.
+27 March 2024
+Added 2 new designations under the Counter-Terrorism sanctions regime. Made 1 administrative amendment under the Russia sanctions regime.
+25 March 2024
+Added 3 new designations under the Cyber sanctions regime.
+11 March 2024
+Made 1 administrative amendment under the Democratic People's Republic of Korea sanctions regime.
+5 March 2024
+Made 1 revocation (de-listing) under the Russia sanctions regime.
+28 February 2024
+Made 1 administrative amendment under the Russia sanctions regime and 1 administrative amendment under the Democratic Republic of the Congo sanctions regime.
+27 February 2024
+Added 5 new designations under the Iran sanctions regime and 1 under the Yemen sanctions regime.
+23 February 2024
+Made 1 administrative amendment under the Isil (Da'esh) and Al-Qaeda sanctions regime, 1 administrative amendment under the Central African Republic sanctions regime, 3 administrative amendments under the Democratic Republic of the Congo sanctions regime and 1 variation under the Russia sanctions regime.
+22 February 2024
+Added 2 new designations under the Belarus sanctions regime and 50 new designations under the Russia sanctions regime. Made 3 variations under the Russia sanctions regime.
+21 February 2024
+Added 6 new designations under the Democratic Republic of the Congo sanctions regime.
+21 February 2024
+Added 6 new designations under the Global Human Rights sanctions regime.
+12 February 2024
+Added 4 new designations under the Global Human Rights sanctions regime and made 1 variation under the Russia sanctions regime.
+6 February 2024
+Made 1 variation under the Russia sanctions regime.
+2 February 2024
+Made 1 variation under the Libya sanctions regime.
+1 February 2024
+Added 4 new designations under the Myanmar sanctions regime.
+31 January 2024
+Made 1 variation under the Russia sanctions regime.
+29 January 2024
+ODT, XML, and HTML formats of the UK Sanctions List added.
+29 January 2024
+Added 8 new designations under the Iran sanctions regime.
+25 January 2024
+Added 4 new designations under the Yemen sanctions regime.
+23 January 2024
+Added 1 new designation under the Cyber sanctions regime,
+22 January 2024
+Added 6 new designations under the Counter-Terrorism (International) sanctions regime.
+15 January 2024
+Added 1 new designation under the Bosnia and Herzegovina sanctions regime and made 4 amendments under the Isil (Da'esh) and Al-Qaeda sanctions regime.
+11 January 2024
+Made 14 administrative amendments under the Isil (Da'esh) and Al-Qaeda sanctions regime.
+8 January 2024
+Made 2 administrative amendments under the Democratic People's Republic of Korea sanctions regime and 7 administrative amendments under the Isil (Da'esh) and Al-Qaeda sanctions regime.
+21 December 2023
+Made 1 variation under the Russia sanctions regime and 36 administrative amendments under the Iran sanctions regime.
+18 December 2023
+Made 3 administrative amendments under the Iran sanctions regime, 1 administrative amendment and 1 variation under the Russia sanctions regime.
+15 December 2023
+Added 1 new designation and made 27 variations under the Russia sanctions regime.
+14 December 2023
+Transferred 173 designated persons from the Iran (Human Rights) regime to the Iran sanctions regime and added 8 new designations to the Iran sanctions regime.
+13 December 2023
+Added 7 new designations under the Counter-Terrorism (International) sanctions regime.
+11 December 2023
+Added 4 new designations under the Haiti sanctions regime, made 1 variation under the Counter-Terrorism (International) sanctions regime, 1 administrative amendment under the Russia sanctions regime and 2 under the Belarus sanctions regime.
+8 December 2023
+Added 17 new designations under the Belarus sanctions regime, 16 under the Global Human Rights sanctions regime, 8 under the Syria sanctions regime, 5 under the Iran (Human Rights) sanctions regime.
+7 December 2023
+Added 2 new designations under the Cyber sanctions regime.
+6 December 2023
+Added 45 new designations under the Russia sanctions regime and 1 under the Belarus sanctions regime.
+30 November 2023
+Made 1 variation under the Russia sanctions regime and 5 amendments under the Libya sanctions regime.
+27 November 2023
+Made 1 administrative amendment under the Iran (Nuclear) sanctions regime.
+16 November 2023
+Made 4 administrative amendments under the Isil (Da'esh) and Al-Qaeda sanctions regime.
+15 November 2023
+Made 1 administrative amendment under the Russia sanctions regime and 1 variation under the Iran (Nuclear) sanctions regime.
+14 November 2023
+Added 6 new designations under the Counter-Terrorism (International) sanctions regime.
+10 November 2023
+Made 1 variation under the Russia sanctions regime.
+9 November 2023
+Made 1 revocation (de-listing) under the Russia sanctions regime.
+8 November 2023
+Added 29 new designations under the Russia sanctions regime.
+31 October 2023
+Added 6 new designations under the Myanmar sanctions regime.
+26 October 2023
+Added 2 new designations under the Democratic Republic of the Congo sanctions regime, made 4 administrative amendments under the Iran (Nuclear) sanctions regime and 2 under the Russia sanctions regime.
+23 October 2023
+Made 1 amendment under the Haiti sanctions regime.
+20 October 2023
+Made 1 administrative amendment under the Iran (Nuclear) sanctions regime.
+19 October 2023
+Made 6 revocations (de-listings) under the Iran (Nuclear) sanctions regime.
+18 October 2023
+Transferred 78 designations from UN sanctions to UK autonomous sanctions under the Iran (Nuclear) sanctions regime.
+17 October 2023
+Made 1 amendment under the Libya sanctions regime.
+6 October 2023
+Made 1 revocation (de-listing) under the Iraq sanctions regime.
+29 September 2023
+Added 11 new designations under the Russia sanctions regime.
+27 September 2023
+Made 1 administrative amendment under the Russia sanctions regime.
+22 September 2023
+Made 3 administrative amendments to the Isil (Da'esh) and Al-Qaeda sanctions regime.
+19 September 2023
+Made 1 variation under the Russia sanctions regime.
+15 September 2023
+Added 5 new designations under the Iran (Human Rights) sanctions regime.
+7 September 2023
+Added 11 new designations under the Cyber sanctions regime.
+1 September 2023
+Made 8 de-listings under the Mali sanctions regime.
+31 August 2023
+Made 1 variation under the Belarus sanctions regime.
+21 August 2023
+Made 9 administrative amendments under the Democratic People's Republic of Korea sanctions regime.
+17 August 2023
+Made 1 variation under the Russia sanctions regime.
+10 August 2023
+Added 4 new designations under the Global Anti-Corruption sanctions regime.
+8 August 2023
+Added 6 new designations under the Belarus sanctions regime and 19 new designations under the Russia sanctions regime.
+31 July 2023
+Added 6 new designations and made 1 administrative amendment under the Russia sanctions regime.
+28 July 2023
+Made 2 variations under the Russia sanctions regime and 1 administrative amendment under the Isil (Da'esh) and Al-Qaeda sanctions regime.
+26 July 2023
+Made 1 administrative amendment under the Sudan sanctions regime and 1 administrative amendment under the Central African Republic sanctions regime.
+25 July 2023
+Made 2 administrative amendments under the ISIL (Da’esh) and Al-Qaida sanctions regime.
+21 July 2023
+Made 1 revocation (removal of a duplicate listing) under the Russia sanctions regime.
+20 July 2023
+Made 1 revocation (de-listing) under the Russia sanctions regime.
+20 July 2023
+Added 7 new designations under the Central African Republic sanctions regime, 5 new designations under the Sudan sanctions regime and 1 new designation under the Mali sanctions regime.
+17 July 2023
+Added 14 new designations and made 10 variations under the Russia sanctions regime.
+12 July 2023
+Added 6 new designations under the Sudan sanctions regime.
+11 July 2023
+Made 1 revocation (de-listing) under the Syria sanctions regime.
+7 July 2023
+Made 1 variation under the Russia sanctions regime and 2 administrative amendments under The Democratic People's Republic of Korea sanctions regime.
+6 July 2023
+Added 13 new designations under the Iran (Human Rights) sanctions regime.
+6 July 2023
+Made 1 revocation (de-listing) under the Russia sanctions regime.
+5 July 2023
+Made 1 revocation (de-listing) under the Myanmar sanctions regime.
+3 July 2023
+Made 16 administrative amendments under the Democratic People's Republic of Korea sanctions regime.
+23 June 2023
+Made 3 variations under the Russia sanctions regime.
+19 June 2023
+Added 2 new designations under The Democratic Republic of the Congo sanctions regime and 2 new designations under the Syria sanctions regime.
+15 June 2023
+Made 1 administrative amendment under the Russia sanctions regime.
+6 June 2023
+Made 2 revocations (de-listings) under the ISIL (Da’esh) and Al-Qaida sanctions regime.
+5 June 2023
+Made 1 administrative amendment under the ISIL (Da'esh) and Al-Qaida sanctions regime.
+31 May 2023
+Made one variation and two administrative amendments under the Russia sanctions regime. Added one new designation under the Somalia sanctions regime.
+22 May 2023
+Made one variation under the Haiti sanctions regime and four administrative amendments under the Russia sanctions regime.
+19 May 2023
+Added 86 new designations and made 3 revocations (de-listings) under the Russia sanctions regime.
+16 May 2023
+Made 2 administrative corrections under the Russia sanctions regime and 1 under the Syria sanctions regime.
+10 May 2023
+Made 1 variation under the Myanmar sanctions regime.
+27 April 2023
+Added 2 new designations under the ISIL (Da'esh) and Al-Qaida sanctions regime.
+24 April 2023
+Added 4 new designations under the Iran (Human Rights) sanctions regime.
+21 April 2023
+Added 3 new designations under the Russia sanctions regime and 2 new designations under the Global Human Rights sanctions regime.
+18 April 2023
+Added 1 new designation under the Counter-Terrorism sanctions regime.
+13 April 2023
+Made 8 administrative amendments under the Russia sanctions regime.
+12 April 2023
+Added 11 new designations and made 1 amendment under the Russia sanctions regime.
+6 April 2023
+Made 1 administrative amendment under the Cyber sanctions regime and 1 administrative amendment under the Russia sanctions regime.
+28 March 2023
+Added 11 new designations under the Syria sanctions regime. Made 1 de-listing under the Iraq sanctions regime.
+27 March 2023
+Added 3 designations under the Myanmar sanctions regime.
+22 March 2023
+Made 1 variation and 1 revocation (de-listing) under the Russia sanctions regime. Made 1 administrative amendment under the Global Anti-Corruption sanctions regime.
+21 March 2023
+1,730 persons currently designated under the Russia sanctions regime have been amended on the UK Sanctions List and are now subject to Trust Services sanctions.
+20 March 2023
+Added 7 new designations under the Iran (Human Rights) sanctions regime
+17 March 2023
+Made 1 revocation (de-listing) under the Russia sanctions regime and 1 variation under the Russia sanctions regime.
+10 March 2023
+Made 22 administrative amendments under the Russia sanctions regime. Made 2 de-listings under the Iraq sanctions regime.
+8 March 2023
+Added 1 new designation under the Central African Republic sanctions regime, 1 new designation under the South Sudan sanctions regime, 2 new designations under the Iran (Human Rights) sanctions regime, 1 new designation under the Syria sanctions regime.
+7 March 2023
+Made 1 administrative amendment under The Democratic Republic of the Congo sanctions regime and 2 minor administrative corrections under the Russia sanctions regime.
+24 February 2023
+Made 1 revocation (de-listing) under the Libya sanctions regime.
+24 February 2023
+Added 92 designations under the Russia sanctions regime. Made 1 variation under the Russia sanctions regime.
+20 February 2023
+Added 8 designations under the Iran (Human Rights) sanctions regime. Made 1 minor administrative correction under the Cyber sanctions regime.
+10 February 2023
+Added 3 new designations under the Global Anti-Corruption sanctions regime.
+9 February 2023
+Added 7 new designations under the Cyber sanctions regime.
+8 February 2023
+Added 15 designations under the Russia sanctions regime. Made 29 administrative changes under the the ISIL (Da'esh) and Al-Qaida sanctions regime.
+31 January 2023
+Added 4 designations under the Myanmar sanctions regime and 1 designation under the ISIL (Da’esh) and and Al-Qaeda sanctions regime.
+23 January 2023
+Added 7 designations under the Iran (Human Rights) sanctions regime. Removed 1 duplication under the Russia sanctions regime.
+17 January 2023
+Added 1 designation under the the ISIL (Da'esh) and Al-Qaida sanctions regime. Made 1 minor administrative correction under the Russia sanctions regime.
+14 January 2023
+Added 1 new designation under the Iran (Human Rights) sanctions regime.
+28 December 2022
+Added 1 new designation under the Haiti sanctions regime. Made 3 minor administrative corrections under the Russia sanctions regime
+16 December 2022
+Made 1 administrative correction under the Russia sanctions regime and 1 variation under the Belarus sanctions regime.
+13 December 2022
+Added 4 designations under the Russia sanctions regime.
+13 December 2022
+Added 12 designations and made 1 administrative correction under the Russia sanctions regime.
+12 December 2022
+Made 2 administrative corrections under the Global Anti-Corruption regime, 3 administrative corrections under the Global Human Rights regime, 1 administrative correction under the Iran (Human Rights) regime and 1 administrative correction under the South Sudan sanctions regime.
+9 December 2022
+Added 8 new designations under the Global Human Rights regime, 5 new designations under the Global Anti-Corruption regime, 1 new designation under the Mali sanctions regime, 2 new designations under the South Sudan sanctions regime, 3 new designations under the Myanmar sanctions regime, 10 new designations under the Iran (Human Rights) regime and 1 new designation under the Russia sanction regime.
+30 November 2022
+Added 22 new designations and made 1 administrative correction under the Russia sanctions regime.
+14 November 2022
+Added 24 new designations under the Iran (Human Rights) sanctions regime.
+11 November 2022
+Made 1 variation under the Russia sanctions regime. Also made some minor administrative amendments under the Myanmar sanctions regime.
+2 November 2022
+Added 4 designations and made 6 administrative changes under the Russia sanctions regime.
+20 October 2022
+Added 4 new designations under the Russia sanctions regime. Made 1 administrative correction under the Russia sanctions regime and 1 administrative correction under the Mali sanctions regime.
+10 October 2022
+Added 8 designations under the Iran (Human Rights) regime and made 3 amendments under the Mali sanctions regime.
+5 October 2022
+Added 1 new designation under the Yemen sanctions regime.
+4 October 2022
+Made 1 designation and 1 delisting under the Russia sanctions regime.
+30 September 2022
+Added 1 designation under the Russia sanctions regime.
+26 September 2022
+Made 92 new designations under the Russia sanctions regime. Also made 3 minor corrections under the Russia sanctions regime and 1 minor correction under the Libya sanctions regime.
+16 September 2022
+Made 1 amendment under the Libya sanctions regime. Made 68 variations, 55 minor amendments and 4 revocations under the Russia sanctions regime. Made 2 minor amendments under the Democratic People’s Republic of Korea sanctions regime.
+6 September 2022
+Made 1 amendment under the Russia sanctions regime.
+2 September 2022
+Made minor administrative corrections under the Russia sanctions regime. Made 1 de-listing under the Iraq sanctions regime.
+24 August 2022
+Added 3 designations to the Myanmar sanctions regime.
+23 August 2022
+Made 41 amendments and 1 revocation under the Russia sanctions regime, and 1 amendment under the International Counter-Terrorism sanctions regime
+9 August 2022
+Changed 27 certifications from urgent to standard designations, under the Russia sanctions regime.
+2 August 2022
+Russia sanctions regime: 2 new designations, 17 certifications from urgent to standard designations, 1 revocation and 1 amendment; Venezuela sanctions regime: 1 amendment; Democratic People’s Republic of Korea sanctions regime 44 amendments.
+26 July 2022
+Added 42 new designations under the Russia sanctions regime and 5 under the Syria sanctions regime
+20 July 2022
+Made amendments to 7 designations under the Russia Sanctions Regime and to 1 designation under the Libya Sanctions Regime
+12 July 2022
+Made amendments to 19 designations under the Russia sanctions regime and amendments to 6 designations under the Belarus sanctions regime.
+7 July 2022
+Made 1 variation under the Belarus sanctions regime
+5 July 2022
+Added 2 new designations under the Russia sanctions regime; made amendments to 3 designations under the Russia sanctions regime and 1 designation under the Democratic People’s Republic of Korea regime; revoked 9 designations from the Cyber sanctions regime and 4 designations under the Russia sanctions regime.
+4 July 2022
+Added 7 new designations under the Russia sanctions regime; made 43 amendments and 2 variations to designations under the Russia sanctions regime.
+29 June 2022
+Added 13 new designations under the Russia sanctions regime and 7 new designations under the Syria sanctions regime. Made administrative corrections to 2 listings under the Russia regime and 1 listing under the Myanmar regime.
+24 June 2022
+Made amendments to 58 designations under the Russia sanctions regime, to 1 designation under the Myanmar regime and made administrative changes to 57 designations under the ISIL (Da'esh) and Al-Qaeda regime.
+16 June 2022
+Added 12 new designations under the Russia sanctions regime and 6 new designations under the Myanmar sanctions regime. Made administrative changes to listings under the Russia, ISIL (Da’esh) and Al-Qaeda regimes.
+14 June 2022
+Made amendments to 37 designations under the Russia sanctions regime and to 6 designations under the ISIL (Da'esh) and Al-Qaida sanctions regime.
+27 May 2022
+List updated: 299 amendments to designations under the Russia regime; 9 amendments to designations under the cyber regime; and 6 amendments to designations under the Belarus regime.
+24 May 2022
+Amendments to 63 designations under the Russia sanctions regime
+20 May 2022
+Three de-listings from the Iraq regime, five amendments / corrections to the Russia regime and two amendments to the Syria regime.
+19 May 2022
+Added 3 new designations under the Russia sanctions regime.
+13 May 2022
+Amendments made to a number of designations under the Syria regime.
+13 May 2022
+Added 12 new designations under the Russia regime.
+9 May 2022
+Made amendments to 88 designations under the Russia sanctions regime.
+5 May 2022
+Added 1 new designation and made 1 amendment under the Russia regime.
+4 May 2022
+Added 63 new designations under the Russia regime.
+26 April 2022
+Made amendments to 195 designations under the Russia sanctions regime
+21 April 2022
+Added 26 new designations under the Russia regime.
+19 April 2022
+Three de-listings for the Iraq regime.
+14 April 2022
+Added 2 new listings under the Russia sanctions regime.
+13 April 2022
+Added 206 new listings under the Russia sanctions regime.
+11 April 2022
+Two new designations under the Bosnia and Herzegovina regime.
+8 April 2022
+Added 3 new listings under the Russia sanctions regime.
+6 April 2022
+Added 9 new listings and made 1 variation under the Russia sanctions regime
+5 April 2022
+1 adminstrative correction under the Russia sanctions regime and 1 administrative correction under the ISIL (Da'esh) and Al-Qaida sanctions regime.
+4 April 2022
+Made 2 amendments under the ISIL (Da'esh) and Al-Qaida sanctions regime and 1 amendment under the Russia sanctions regime.
+31 March 2022
+There have been 3 additions made under the Russia sanctions regime.
+31 March 2022
+There have been 14 additions made under the Russia sanctions regime.
+30 March 2022
+Amendments made to 3 listings under the Russia regime and 1 listing under the Belarus regime. 1 delisting under the Russia regime and 2 minor corrections under the Russia and Chemical Weapons regimes.
+25 March 2022
+Added 6 new listings under the Myanmar sanctions regime.
+24 March 2022
+Added one new designation under the cyber sanctions regime.
+24 March 2022
+Added 59 new listings under the Russia sanctions regime and 6 new listings under the Belarus sanctions regime.
+18 March 2022
+Variations to a number of designations under the Zimbabwe, Belarus and Chemical Weapons sanctions regimes.
+15 March 2022
+Added 14 new listings under the Russia sanctions regime.
+15 March 2022
+Added 350 new listings under the Russia sanctions regime and 9 new listings under the Cyber sanctions regime.
+11 March 2022
+Variations to 44 designations under the international counter-terrorism regime, and one variation under the domestic counter-terrorism regime.
+11 March 2022
+Added 386 new listings under the Russia sanctions regime.
+10 March 2022
+Variations to 5 designations under the Republic of Guinea-Bissau sanctions regime
+10 March 2022
+Added 7 new designations under the Russia sanctions regime.
+8 March 2022
+Added 1 new listing under the ISIL (Da'esh) and Al-Qaida regime and 4 minor corrections under the Iran (nuclear) regime.
+4 March 2022
+Variations to a number of designations under the Iran (Nuclear) regime. 7 revocations under the Iraq regime and 2 revocations under the ISIL (Da'esh) and Al-Qaida regime.
+3 March 2022
+Added 2 new listings under the Russia sanctions regime.
+3 March 2022
+Variations to a number of designations under The Democratic Republic of the Congo, South Sudan and The Democratic People's Republic of Korea regimes. 1 revocation under The Democratic Republic of the Congo regime.
+1 March 2022
+Added 2 new listings under the Russia sanctions regime.
+1 March 2022
+Added 6 new listings under the Russia sanctions regime and 1 new listing under the Yemen sanctions regime.
+1 March 2022
+Added 1 new listing under the Russia sanctions regime
+28 February 2022
+Added 3 new listings under the Russia sanctions regime.
+28 February 2022
+Removed the old formats of the UK Sanctions List from this page - they were retired on 28 February 2022.
+25 February 2022
+Added two new listings under the Russia sanctions regime.
+24 February 2022
+Added 11 new listings under the Russia sanctions regime
+22 February 2022
+Administrative corrections to two listings under the Russia sanctions regime.
+22 February 2022
+Added 8 new listings under the Russia (Sanctions) (EU Exit) Regulations 2019.
+21 February 2022
+One addition to the Somalia regime.
+18 February 2022
+Administrative corrections made to the 4 new formats of the UK Sanctions List. No changes have been made to actual designations or listings.
+14 February 2022
+Administrative corrections made to the 4 new formats of the UK sanctions list. No changes have been made to actual designations or listings.
+4 February 2022
+One variation to a listing under the Belarus regime and one amendment to a listing under the Venezuela regime.
+31 January 2022
+Added new formats of the UK Sanctions List.
+Added 3 new listings under the Myanmar regime and 1 amendment to a listing under the Libya regime.
+28 January 2022
+Variations to a number of designations under the Venezuela and Iran (Human Rights) regimes, as well as four revocations under the Iran (Human Rights) regime.
+25 January 2022
+One delisting under the ISIL (Da'esh) and Al-Qaida regime.
+19 January 2022
+One revocation and one addition under the Libya regime; three delistings under the ISIL (Da'esh) and Al-Qaida regime
+17 January 2022
+Added samples of new Sanctions List structure and formats
+13 January 2022
+Two additions to the Global Human Rights regime.
+6 January 2022
+Five listings removed and two additions made under the ISIL regime. Some other minor amendments also made.
+22 December 2021
+Updated to include 2 new UN designations, under the ISIL (Daesh) and Central African Republic regime.
+10 December 2021
+Four new listings under the Myanmar regime and one under the Global Human Rights regime.
+9 December 2021
+Two listings removed from the Iraq regime and three minor amendments under the Yemen regime.
+2 December 2021
+New designations under the Belarus regime and minor changes to two listings under the Syria regime and two listings under the Russia regime
+30 November 2021
+Technical corrections made to the list published on 26 November 2021. No designations have been made, varied or revoked.
+26 November 2021
+One new listing under the ISIL (Da'esh) and Al-Qaida regime.
+15 November 2021
+Eight new listings under the Nicaragua regime.
+10 November 2021
+Three new listings under the Yemen regime.
+26 October 2021
+One new listing under the Libya regime.
+30 September 2021
+Delistings under the Syria regime and one amendment under the Myanmar regime.
+23 September 2021
+Publication to correct the UK Sanctions List due to a technical error
+22 September 2021
+One delisting under Iraq regime.
+9 September 2021
+A number of delistings from the Iraq regime.
+7 September 2021
+One delisting under ISIL (Da’esh) and Al-Qaida regime.
+2 September 2021
+New listings under the Myanmar regime.
+20 August 2021
+Seven new listings under the chemical weapons regime.
+12 August 2021
+One delisting under the Syria regime.
+9 August 2021
+A new designation and variations to seven existing designations under the Belarus regime.
+2 August 2021
+A correction to the name of one of the regulations.
+22 July 2021
+New designations under the global anti-corruption regime.
+21 July 2021
+One new designation under the Belarus regime.
+16 July 2021
+Amendments to one listing under the GHR regime.
+12 July 2021
+Amendments made under Belarus and Syria regimes.
+8 July 2021
+One delisting made under Belarus regime and one delisting made under Syria regime.
+1 July 2021
+Delisting made under Iraq regime and one amendment made under Russia regime.
+25 June 2021
+One amendment made under Belarus regime.
+24 June 2021
+This update corrects a technical error that arose from publication on 22 June.
+22 June 2021
+This update corrects a technical error that arose when we uploaded the new designations under the Myanmar and Belarus regimes on 21 June.
+21 June 2021
+New designations under Myanmar and Belarus regimes and one amendment under Russia regime.
+18 June 2021
+New designation under ISIL (Da’esh) and Al-Qaida and one amendment under Russia regime.
+17 May 2021
+New designation under Myanmar regime.
+13 May 2021
+New designations and one amendment under Libya regime.
+30 April 2021
+Amendments made to designations in Libya regime.
+29 April 2021
+Previous listings revoked under the Burma regime. New designations made under the Myanmar regime.
+26 April 2021
+New designations made under the global anti-corruption sanctions regime.
+16 April 2021
+Designations delisted under Iraq regime.
+7 April 2021
+Designation amended under ISIL (Da’esh) and Al-Qaida regime.
+6 April 2021
+Designation delisted under Central African Republic regime, designation amended under Yemen regime.
+1 April 2021
+New designation made under Global Human Rights regime. Amendments made to information under some regimes.
+25 March 2021
+New designation made under Global Human Rights regime. Amendments made to information under some regimes.
+24 March 2021
+Amendments made to information for some regimes.
+22 March 2021
+New designations added under the Global Human Rights sanctions regime.
+15 March 2021
+New designations added under Syria regime. Information for some designations has been amended.
+8 March 2021
+Removed a person listed under the Sudan regime.
+2 March 2021
+Three new designations under the Somalia regime.
+26 February 2021
+A new listing under the Yemen regime and minor changes to 2 other designations.
+25 February 2021
+Six new listings under the Burma sanctions regime, and some factual updates to other designations.
+18 February 2021
+New designations added under Belarus and Burma regimes. Information for some designations has been amended.
+1 February 2021
+New designations added under Zimbabwe regime. Information for some designations has been amended.
+20 January 2021
+Information for some designations has been amended.
+19 January 2021
+Removal of designations from Iraq regime. Information for some designations has been amended.
+8 January 2021
+Information for some designations has been amended.
+31 December 2020
+The UK's sanctions framework has changed.
+10 December 2020
+New designations added under the Global Human Rights Sanctions regime in response to serious human rights violations in Venezuela, Russia, The Gambia and Pakistan
+29 September 2020
+New designations added under the Global Human Rights sanctions regime in response to serious human rights violations in Belarus.
+6 July 2020
+First published.
+Sign up for emails or print this page
+Get emails about this page
+Print this page
+Related content
+UK sanctions
+How to request variation or revocation of a sanctions designation or review of a UN listing
+How to request a review of the designation or specification of a ship
+Collection
+UK sanctions
+Invasion of Ukraine
+UK visa support for Ukrainian nationals
+Move to the UK if you're coming from Ukraine
+Homes for Ukraine: record your interest
+Find out about the UK’s response
+Explore the topic
+Current UK sanctions regimes
+Embargoes and trade sanctions
+UK financial sanctions
+Topical events
+Russian invasion of Ukraine: UK government response
+Is this page useful?
+Maybe
+Yes
+this page is useful
+No
+this page is not useful
+Thank you for your feedback
+Report a problem with this page
+Help us improve GOV.UK
+Do not include personal or financial information like your National Insurance number or credit card details.
+This field is for robots only. Please leave blank
+What were you doing?
+What went wrong?
+Send
+Cancel
+Help us improve GOV.UK
+To help us improve GOV.UK, we’d like to know more about your visit today.
+Please fill in this survey (opens in a new tab
+)
+.
+Cancel
+Services and information
+Benefits
+Births, death, marriages and care
+Business and self-employed
+Childcare and parenting
+Citizenship and living in the UK
+Crime, justice and the law
+Disabled people
+Driving and transport
+Education and learning
+Employing people
+Environment and countryside
+Housing and local services
+Money and tax
+Passports, travel and living abroad
+Visas and immigration
+Working, jobs and pensions
+Government activity
+Departments
+News
+Guidance and regulation
+Research and statistics
+Policy papers and consultations
+Transparency
+How government works
+Get involved
+Support links
+Help
+Privacy
+Cookies
+Accessibility statement
+Contact
+Terms and conditions
+Rhestr o Wasanaethau Cymraeg
+Government Digital Service
+All content is available under the
+Open Government Licence v3.0
+, except where otherwise stated
+© Crown copyright

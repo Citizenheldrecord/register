@@ -1,0 +1,44 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-17T21:50:19Z
+WARC-Record-ID: <urn:uuid:9a724529-07ca-4639-84dd-d6c2aa1134ab>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:JXLULHWBC7AU7MTLMNVNT2GU7YYM6ZEI
+Content-Length: 518
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng" 
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:0ce1e541-2eac-4411-bae1-3acc0383adff>
+WARC-Warcinfo-ID: <urn:uuid:9a724529-07ca-4639-84dd-d6c2aa1134ab>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-17T21:50:19Z
+WARC-Block-Digest: sha1:VGT5VEAAULE7PO5H5VZKHMC5WAXOI233
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:9a724529-07ca-4639-84dd-d6c2aa1134ab>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:229f64e6-3353-4358-8e3d-ec23b8222a84>
+WARC-Warcinfo-ID: <urn:uuid:9a724529-07ca-4639-84dd-d6c2aa1134ab>
+WARC-Concurrent-To: <urn:uuid:0ce1e541-2eac-4411-bae1-3acc0383adff>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-17T21:50:19Z
+WARC-Block-Digest: sha1:NSBSM7BYBRCGEOHABXGZ5M2S3W6QGX2B
+Content-Type: text/plain
+Content-Length: 338
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng" 
+
+

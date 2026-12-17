@@ -1,0 +1,96 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-17T21:51:48Z
+WARC-Record-ID: <urn:uuid:f9a1f9a2-d351-4da7-837e-0d5da12acec2>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:SZHZRRPZQ5BXTDALIDA6HVQXZX7WUIJO
+Content-Length: 444
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-17T21:51:49Z
+WARC-Record-ID: <urn:uuid:3a77ec91-d6bb-40fe-9017-468e8ab7d4e0>
+WARC-IP-Address: 198.18.128.9
+WARC-Warcinfo-ID: <urn:uuid:f9a1f9a2-d351-4da7-837e-0d5da12acec2>
+WARC-Block-Digest: sha1:YFDTOCSHXTXYRWOOKVW5LCMVCO3D2SNS
+Content-Length: 234
+
+GET /legal-content/EN/TXT/?uri=OJ:L_202602846 HTTP/1.1
+Host: eur-lex.europa.eu
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:bda7d4a2-2281-46c9-b525-d735d8088a2d>
+WARC-Warcinfo-ID: <urn:uuid:f9a1f9a2-d351-4da7-837e-0d5da12acec2>
+WARC-Concurrent-To: <urn:uuid:3a77ec91-d6bb-40fe-9017-468e8ab7d4e0>
+WARC-Target-URI: <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846>
+WARC-Date: 2026-12-17T21:51:49Z
+WARC-IP-Address: 198.18.128.9
+WARC-Block-Digest: sha1:Q6RBKI66OAGFTRR72M3O6ZNNE5JYFFTV
+WARC-Payload-Digest: sha1:3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ
+Content-Type: application/http;msgtype=response
+Content-Length: 590
+
+HTTP/1.1 202 Accepted
+Server: CloudFront
+Date: Thu, 17 Dec 2026 21:51:49 GMT
+Content-Length: 0
+Connection: keep-alive
+x-amzn-waf-action: challenge
+Cache-Control: no-store, max-age=0
+Content-Type: text/html; charset=UTF-8
+Access-Control-Allow-Origin: *
+Access-Control-Max-Age: 86400
+Access-Control-Allow-Methods: OPTIONS,GET,POST
+Access-Control-Expose-Headers: x-amzn-waf-action
+X-Cache: Error from cloudfront
+Via: 1.1 318fe93142e3d774ccec57a011070fba.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: HIO52-P5
+X-Amz-Cf-Id: aiu6V2JUm8oTTYszhjCAI8BbNPzmiBN96PWqi1HRYti-3ZZHs5PJSA==
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:058c5b7e-2fe9-45a1-b600-fb6a16aaa7d3>
+WARC-Warcinfo-ID: <urn:uuid:f9a1f9a2-d351-4da7-837e-0d5da12acec2>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-17T21:51:49Z
+WARC-Block-Digest: sha1:VQZGYRKKNEALLVMMMO3GP3GA2XCMPPNS
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:f9a1f9a2-d351-4da7-837e-0d5da12acec2>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:017692dc-04b7-4e2d-be1b-3e6bb3909877>
+WARC-Warcinfo-ID: <urn:uuid:f9a1f9a2-d351-4da7-837e-0d5da12acec2>
+WARC-Concurrent-To: <urn:uuid:058c5b7e-2fe9-45a1-b600-fb6a16aaa7d3>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-17T21:51:49Z
+WARC-Block-Digest: sha1:DH4EAIJ5DFM4XYFPWIZ4DMUYKTJYXTKC
+Content-Type: text/plain
+Content-Length: 264
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846" 
+
+
