@@ -1,0 +1,633 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-18T08:12:42Z
+WARC-Record-ID: <urn:uuid:aedae02b-f555-483e-b6cf-72b0d9560209>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:PJPOSJHMJI4I42YOB6M4ORSAYXYM4OXY
+Content-Length: 454
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.govinfo.gov/content/pkg/CDOC-119hdoc202/html/CDOC-119hdoc202.htm" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://www.govinfo.gov/content/pkg/CDOC-119hdoc202/html/CDOC-119hdoc202.htm>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-18T08:12:42Z
+WARC-Record-ID: <urn:uuid:1547d5b5-3bc4-4c89-9812-7aa9f0b57ae9>
+WARC-IP-Address: 198.18.128.6
+WARC-Warcinfo-ID: <urn:uuid:aedae02b-f555-483e-b6cf-72b0d9560209>
+WARC-Block-Digest: sha1:DWNVAXY6TK4CMLM7GORFJVI5J3MD2TJB
+Content-Length: 244
+
+GET /content/pkg/CDOC-119hdoc202/html/CDOC-119hdoc202.htm HTTP/1.1
+Host: www.govinfo.gov
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:89020735-a92d-4240-99f8-d41e5fb714fb>
+WARC-Warcinfo-ID: <urn:uuid:aedae02b-f555-483e-b6cf-72b0d9560209>
+WARC-Concurrent-To: <urn:uuid:1547d5b5-3bc4-4c89-9812-7aa9f0b57ae9>
+WARC-Target-URI: <https://www.govinfo.gov/content/pkg/CDOC-119hdoc202/html/CDOC-119hdoc202.htm>
+WARC-Date: 2026-12-18T08:12:42Z
+WARC-IP-Address: 198.18.128.6
+WARC-Block-Digest: sha1:YZE25K5FFKHDLFVTU7QHQGTJELZ6ZJDY
+WARC-Payload-Digest: sha1:UZ73DKGPW6Z2ZBNG47ASQGBGBHXB7HX3
+Content-Type: application/http;msgtype=response
+Content-Length: 25816
+
+HTTP/1.1 200 OK
+Date: Fri, 18 Dec 2026 08:12:42 GMT
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: cloudflare
+Last-Modified: Fri, 20 Nov 2026 16:31:23 GMT
+Vary: Accept-Encoding
+Content-Disposition: inline; filename="CDOC-119hdoc202.htm"
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Referrer-Policy: no-referrer-when-downgrade
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Content-Security-Policy: default-src 'self'  https://analytics.govinfo.gov https://stackpath.bootstrapcdn.com https://cdn.jsdelivr.net https://maxcdn.bootstrapcdn.com; frame-ancestors 'self'; script-src 'unsafe-inline' 'unsafe-eval' 'self' *.videodelivery.net *.cloudflarestream.com  https://cdn.jsdelivr.net  https://stackpath.bootstrapcdn.com https://api.data.gov https://maxcdn.bootstrapcdn.com https://www.google.com/recaptcha https://recaptcha.google.com/recaptcha; object-src 'unsafe-inline' 'self' ; style-src 'unsafe-inline' 'self' https://cdn.jsdelivr.net https://maxcdn.bootstrapcdn.com https://api.data.gov  https://stackpath.bootstrapcdn.com https://fonts.googleapis.com https://www.google.com/recaptcha https://recaptcha.google.com/recaptcha; img-src 'unsafe-inline' 'self' https://maxcdn.bootstrapcdn.com https://stackpath.bootstrapcdn.com  https://analytics.govinfo.gov data:; font-src 'unsafe-inline' 'self' https://cdn.jsdelivr.net  https://stackpath.bootstrapcdn.com https://api.data.gov https://maxcdn.bootstrapcdn.com https://fonts.gstatic.com https://fonts.googleapis.com; connect-src 'self' *.videodelivery.net *.cloudflarestream.com https://cdn.jsdelivr.net  https://api.data.gov https://analytics.govinfo.gov; frame-src 'self'  https://stackpath.bootstrapcdn.com https://maxcdn.bootstrapcdn.com https://www.google.com/recaptcha https://recaptcha.google.com/recaptcha;
+cf-cache-status: DYNAMIC
+CF-RAY: a6bcb43c698cc146-PDX
+
+5d3b
+<html><body><pre>
+[House Document 119-202]
+[From the U.S. Government Publishing Office]
+
+
+
+119th Congress, 2d Session - - - - - - - - - - - - House Document 119-202
+
+
+
+
+ 
+    CERTIFICATIONS PURSUANT TO SECTION 115 OF THE LINDSEY O. GRAHAM 
+                SANCTIONING RUSSIA AND IRAN ACT OF 2026
+
+                               __________
+
+
+                             COMMUNICATION
+
+                                  from
+
+                   THE PRESIDENT OF THE UNITED STATES
+
+                              transmitting
+
+    CERTIFICATIONS PURSUANT TO SECTION 115 OF THE LINDSEY O. GRAHAM 
+     SANCTIONS RUSSIA AND IRAN ACT OF 2026, PURSUANT TO 22 U.S.C. 
+10815(b)(1) (A-B); PUBLIC LAW 119-111, SEC. 115(b)(1)(A-B); (140 STAT. 
+                                 1043)
+
+
+
+
+
+
+               [GRAPHIC(S) NOT AVAILABLE IN TIFF FORMAT] 
+
+
+
+
+
+
+   October 19, 2026.--Referred jointly to the Committees on Foreign 
+          Affairs and the Judiciary, and ordered to be printed 
+                                 ______
+                                
+                   U.S. GOVERNMENT PUBLISHING OFFICE
+
+79-011                     WASHINGTON : 2026             
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          
+          
+          
+          
+          
+          
+          
+          
+          
+                                           The White House,
+                                      Washington, October 16, 2026.
+Hon. Mike Johnson,
+Speaker of the House of Representatives,
+Washington, DC.
+    Dear Mr. Speaker: Please find below the Lindsey O. Graham 
+Sanctioning Russia and Iran Act of 2026 Waiver Certification 
+and Report.
+    Acting under the authorities vested in me as the President 
+of the United States, I make the following certification 
+pursuant to section 115 of the Lindsey O. Graham Sanctioning 
+Russia and Iran Act of 2026 (22 U.S.C. 10812 et seq.) (the 
+Graham Act):
+    I certify that it is in the national interests of the 
+United States to waive the application of section 102 regarding 
+sanctions provisions and other restrictions.
+    The basis for my certification is that the application of 
+sanctions provisions and other restrictions pursuant to section 
+102 of the Graham Act, including the requirement in section 
+102(d) to maintain sanctions and other measures provided for 
+under any Executive Order issued to address the national 
+emergency that the President continued on March 24, 2026, with 
+respect to specified harmful foreign activities of the 
+Government of the Russian Federation, would at this time impede 
+ongoing U.S. efforts to negotiate a durable and comprehensive 
+peace between Ukraine and the Russian Federation.
+    While I am exercising the discretion afforded to me under 
+section 115 of the Graham Act, I or my delegee will apply 
+sanctions provisions or restrictions under the Act if I or my 
+delegee determine that the application of such sanctions 
+provisions or restrictions is necessary to incentivize 
+resolution of the Russia-Ukraine war or otherwise determine 
+that circumstances have changed such that a waiver is no longer 
+in the national interests of the United States.
+    These waivers shall take effect on October 16, 2026.
+            Sincerely,
+                                                   Donald J. Trump.                                                   
+                                           The White House,
+                                      Washington, October 16, 2026.
+Hon. Mike Johnson,
+Speaker of the House of Representatives,
+Washington, DC.
+    Dear Mr. Speaker: Please find below the Lindsey O. Graham 
+Sanctioning Russia and Iran Act of 2026 Waiver Certification 
+and Report.
+    Acting under the authorities vested in me as the President 
+of the United States, I make the following certification 
+pursuant to section 115 of the Lindsey O. Graham Sanctioning 
+Russia and Iran Act of 2026 (22 U.S.C. 10812 et seq.) (the 
+Graham Act):
+    I certify that it is in the national interests of the 
+United States to waive the application of section 103 regarding 
+sanctions provisions and other restrictions.
+    The basis for my certification is that the application of 
+sanctions provisions and other restrictions pursuant to section 
+103 of the Graham Act at this time would impede ongoing U.S. 
+efforts to negotiate a durable and comprehensive peace between 
+Ukraine and the Russian Federation.
+    While I am exercising the discretion afforded to me under 
+section 115 of the Graham Act, I or my delegee will apply 
+sanctions provisions or restrictions under the Act if I or my 
+delegee determine that the application of such sanctions 
+provisions or restrictions is necessary to incentivize 
+resolution of the Russia-Ukraine war or otherwise determine 
+that circumstances have changed such that a waiver is no longer 
+in the national interests of the United States.
+    These waivers shall take effect on October 16, 2026.
+            Sincerely,
+                                                   Donald J. Trump.
+                                           The White House,
+                                      Washington, October 16, 2026.
+Hon. Mike Johnson,
+Speaker of the House of Representatives,
+Washington, DC.
+    Dear Mr. Speaker: Please find below the Lindsey O. Graham 
+Sanctioning Russia and Iran Act of 2026 Waiver Certification 
+and Report.
+    Acting under the authorities vested in me as the President 
+of the United States, I make the following certification 
+pursuant to section 115 of the Lindsey O. Graham Sanctioning 
+Russia and Iran Act of 2026 (22 U.S.C. 10812 et seq.) (the 
+Graham Act):
+    I certify that it is in the national interests of the 
+United States to waive the application of section 104 regarding 
+sanctions provisions and other restrictions.
+    The basis for my certification is that the application of 
+sanctions provisions and other restrictions pursuant to section 
+104 of the Graham Act at this time would impede ongoing U.S. 
+efforts to negotiate a durable and comprehensive peace between 
+Ukraine and the Russian Federation.
+    While I am exercising the discretion afforded to me under 
+section 115 of the Graham Act, I or my delegee will apply 
+sanctions provisions or restrictions under the Act if I or my 
+delegee determine that the application of such sanctions 
+provisions or restrictions is necessary to incentivize 
+resolution of the Russia-Ukraine war or otherwise determine 
+that circumstances have changed such that a waiver is no longer 
+in the national interests of the United States.
+    These waivers shall take effect on October 16, 2026.
+            Sincerely,
+                                                   Donald J. Trump.
+                                           The White House,
+                                      Washington, October 16, 2026.
+Hon. Mike Johnson,
+Speaker of the House of Representatives,
+Washington, DC.
+    Dear Mr. Speaker: Please find below the Lindsey O. Graham 
+Sanctioning Russia and Iran Act of 2026 Waiver Certification 
+and Report.
+    Acting under the authorities vested in me as the President 
+of the United States, I make the following certification 
+pursuant to section 115 of the Lindsey O. Graham Sanctioning 
+Russia and Iran Act of 2026 (22 U.S.C. 10812 et seq.) (the 
+Graham Act):
+    I certify that it is in the national interests of the 
+United States to waive the application of section 105 regarding 
+sanctions provisions and other restrictions.
+    The basis for my certification is that the application of 
+sanctions provisions and other restrictions pursuant to section 
+105 of the Graham Act at this time would impede ongoing U.S. 
+efforts to negotiate a durable and comprehensive peace between 
+Ukraine and the Russian Federation.
+    While I am exercising the discretion afforded to me under 
+section 115 of the Graham Act, I or my delegee will apply 
+sanctions provisions or restrictions under the Act if I or my 
+delegee determine that the application of such sanctions 
+provisions or restrictions is necessary to incentivize 
+resolution of the Russia-Ukraine war or otherwise determine 
+that circumstances have changed such that a waiver is no longer 
+in the national interests of the United States.
+    These waivers shall take effect on October 16, 2026.
+            Sincerely,
+                                                   Donald J. Trump.
+                                           The White House,
+                                      Washington, October 16, 2026.
+Hon. Mike Johnson,
+Speaker of the House of Representatives,
+Washington, DC.
+    Dear Mr. Speaker: Please find below the Lindsey O. Graham 
+Sanctioning Russia and Iran Act of 2026 Waiver Certification 
+and Report.
+    Acting under the authorities vested in me as the President 
+of the United States, I make the following certification 
+pursuant to section 115 of the Lindsey O. Graham Sanctioning 
+Russia and Iran Act of 2026 (22 U.S.C. 10812 et seq.) (the 
+Graham Act):
+    I certify that it is in the national interests of the 
+United States to waive the application of section 106 regarding 
+sanctions provisions and other restrictions.
+    The basis for my certification is that the application of 
+sanctions provisions and other restrictions pursuant to section 
+106 of the Graham Act at this time would impede ongoing U.S. 
+efforts to negotiate a durable and comprehensive peace between 
+Ukraine and the Russian Federation.
+    While I am exercising the discretion afforded to me under 
+section 115 of the Graham Act, I or my delegee will apply 
+sanctions provisions or restrictions under the Act if I or my 
+delegee determine that the application of such sanctions 
+provisions or restrictions is necessary to incentivize 
+resolution of the Russia-Ukraine war or otherwise determine 
+that circumstances have changed such that a waiver is no longer 
+in the national interests of the United States.
+    These waivers shall take effect on October 16, 2026.
+            Sincerely,
+                                                   Donald J. Trump.
+                                           The White House,
+                                      Washington, October 16, 2026.
+Hon. Mike Johnson,
+Speaker of the House of Representatives,
+Washington, DC.
+    Dear Mr. Speaker: Please find below the Lindsey O. Graham 
+Sanctioning Russia and Iran Act of 2026 Waiver Certification 
+and Report.
+    Acting under the authorities vested in me as the President 
+of the United States, I make the following certification 
+pursuant to section 115 of the Lindsey O. Graham Sanctioning 
+Russia and Iran Act of 2026 (22 U.S.C. 10812 et seq.) (the 
+Graham Act):
+    I certify that it is in the national interests of the 
+United States to waive the application of section 107 regarding 
+sanctions provisions and other restrictions.
+    The basis for my certification is that the application of 
+sanctions provisions and other restrictions pursuant to section 
+107 of the Graham Act at this time would impede ongoing U.S. 
+efforts to negotiate a durable and comprehensive peace between 
+Ukraine and the Russian Federation.
+    While I am exercising the discretion afforded to me under 
+section 115 of the Graham Act, I or my delegee will apply 
+sanctions provisions or restrictions under the Act if I or my 
+delegee determine that the application of such sanctions 
+provisions or restrictions is necessary to incentivize 
+resolution of the Russia-Ukraine war or otherwise determine 
+that circumstances have changed such that a waiver is no longer 
+in the national interests of the United States.
+    These waivers shall take effect on October 16, 2026.
+            Sincerely,
+                                                   Donald J. Trump.
+                                           The White House,
+                                      Washington, October 16, 2026.
+Hon. Mike Johnson,
+Speaker of the House of Representatives,
+Washington, DC.
+    Dear Mr. Speaker: Please find below the Lindsey O. Graham 
+Sanctioning Russia and Iran Act of 2026 Waiver Certification 
+and Report.
+    Acting under the authorities vested in me as the President 
+of the United States, I make the following certification 
+pursuant to section 115 of the Lindsey O. Graham Sanctioning 
+Russia and Iran Act of 2026 (22 U.S.C. 10812 et seq.) (the 
+Graham Act):
+    I certify that it is in the national interests of the 
+United States to waive the application of section 108 regarding 
+sanctions provisions and other restrictions.
+    The basis for my certification is that the application of 
+sanctions provisions and other restrictions pursuant to section 
+108 of the Graham Act at this time would impede ongoing U.S. 
+efforts to negotiate a durable and comprehensive peace between 
+Ukraine and the Russian Federation.
+    While I am exercising the discretion afforded to me under 
+section 115 of the Graham Act, I or my delegee will apply 
+sanctions provisions or restrictions under the Act if I or my 
+delegee determine that the application of such sanctions 
+provisions or restrictions is necessary to incentivize 
+resolution of the Russia-Ukraine war or otherwise determine 
+that circumstances have changed such that a waiver is no longer 
+in the national interests of the United States.
+    These waivers shall take effect on October 16, 2026.
+            Sincerely,
+                                                   Donald J. Trump.
+                                           The White House,
+                                      Washington, October 16, 2026.
+Hon. Mike Johnson,
+Speaker of the House of Representatives
+Washington, DC.
+    Dear Mr. Speaker: Please find below the Lindsey O. Graham 
+Sanctioning Russia and Iran Act of 2026 Waiver Certification 
+and Report.
+    Acting under the authorities vested in me as the President 
+of the United States, I make the following certification 
+pursuant to section 115 of the Lindsey O. Graham Sanctioning 
+Russia and Iran Act of 2026 (22 U.S.C. 10812 et seq.) (the 
+Graham Act):
+    I certify that it is in the national interests of the 
+United States to waive the application of section 109 regarding 
+sanctions provisions and other restrictions.
+    The basis for my certification is that the application of 
+sanctions provisions and other restrictions pursuant to section 
+109 of the Graham Act at this time would impede ongoing U.S. 
+efforts to negotiate a durable and comprehensive peace between 
+Ukraine and the Russian Federation.
+    While I am exercising the discretion afforded to me under 
+section 115 of the Graham Act, I or my delegee will apply 
+sanctions provisions or restrictions under the Act if I or my 
+delegee determine that the application of such sanctions 
+provisions or restrictions is necessary to incentivize 
+resolution of the Russia-Ukraine war or otherwise determine 
+that circumstances have changed such that a waiver is no longer 
+in the national interests of the United States.
+    These waivers shall take effect on October 16, 2026.
+            Sincerely,
+                                                   Donald J. Trump.
+                                           The White House,
+                                      Washington, October 16, 2026.
+Hon. Mike Johnson,
+Speaker of the House of Representatives,
+Washington, DC.
+    Dear Mr. Speaker: Please find below the Lindsey O. Graham 
+Sanctioning Russia and Iran Act of 2026 Waiver Certification 
+and Report.
+    Acting under the authorities vested in me as the President 
+of the United States, I make the following certification 
+pursuant to section 115 of the Lindsey O. Graham Sanctioning 
+Russia and Iran Act of 2026 (22 U.S.C. 10812 et seq.) (the 
+Graham Act):
+    I certify that it is in the national interests of the 
+United States to waive the application of section 110 regarding 
+sanctions provisions and other restrictions.
+    The basis for my certification is that the application of 
+sanctions provisions and other restrictions pursuant to section 
+110 of the Graham Act at this time would impede ongoing U.S. 
+efforts to negotiate a durable and comprehensive peace between 
+Ukraine and the Russian Federation.
+    While I am exercising the discretion afforded to me under 
+section 115 of the Graham Act, I or my delegee will apply 
+sanctions provisions or restrictions under the Act if I or my 
+delegee determine that the application of such sanctions 
+provisions or restrictions is necessary to incentivize 
+resolution of the Russia-Ukraine war or otherwise determine 
+that circumstances have changed such that a waiver is no longer 
+in the national interests of the United States.
+    These waivers shall take effect on October 16, 2026.
+            Sincerely,
+                                                   Donald J. Trump.
+                                           The White House,
+                                      Washington, October 16, 2026.
+Hon. Mike Johnson,
+Speaker of the House of Representatives,
+Washington, DC.
+    Dear Mr. Speaker: Please find below the Lindsey O. Graham 
+Sanctioning Russia and Iran Act of 2026 Waiver Certification 
+and Report.
+    Acting under the authorities vested in me as the President 
+of the United States, I make the following certification 
+pursuant to section 115 of the Lindsey O. Graham Sanctioning 
+Russia and Iran Act of 2026 (22 U.S.C. 10812 et seq.) (the 
+Graham Act):
+    I certify that it is in the national interests of the 
+United States to waive the application of section 111 regarding 
+sanctions provisions and other restrictions.
+    The basis for my certification is that the application of 
+sanctions provisions and other restrictions pursuant to section 
+111 of the Graham Act at this time would impede ongoing U.S. 
+efforts to negotiate a durable and comprehensive peace between 
+Ukraine and the Russian Federation.
+    While I am exercising the discretion afforded to me under 
+section 115 of the Graham Act, I or my delegee will apply 
+sanctions provisions or restrictions under the Act if I or my 
+delegee determine that the application of such sanctions 
+provisions or restrictions is necessary to incentivize 
+resolution of the Russia-Ukraine war or otherwise determine 
+that circumstances have changed such that a waiver is no longer 
+in the national interests of the United States.
+    These waivers shall take effect on October 16, 2026.
+            Sincerely,
+                                                   Donald J. Trump.
+                                           The White House,
+                                      Washington, October 16, 2026.
+Hon. Mike Johnson,
+Speaker of the House of Representatives,
+Washington, DC.
+    Dear Mr. Speaker: Please find below the Lindsey O. Graham 
+Sanctioning Russia and Iran Act of 2026 Waiver Certification 
+and Report.
+    Acting under the authorities vested in me as the President 
+of the United States, I make the following certification 
+pursuant to section 115 of the Lindsey O. Graham Sanctioning 
+Russia and Iran Act of 2026 (22 U.S.C. 10812 et seq.) (the 
+Graham Act):
+    I certify that it is in the national interests of the 
+United States to waive the application of section 112 regarding 
+duties.
+    The basis for my certification is that increasing the rate 
+of duty for all goods imported into the United States from the 
+Russian Federation at this time would impede ongoing U.S. 
+efforts to negotiate a durable and comprehensive peace between 
+Ukraine and the Russian Federation.
+    While I am exercising the discretion afforded to me under 
+section 115 of the Graham Act, I or my delegee will impose the 
+increased rate of duty on goods from the Russian Federation, 
+consistent with the terms of the Act and my October 16, 2026, 
+Executive Order, should I or my delegee determine that such an 
+increase is necessary to incentivize resolution of the Russia-
+Ukraine war, or otherwise determine that circumstances have 
+changed such that a waiver is no longer in the national 
+interests of the United States.
+    These waivers shall take effect on October 16, 2026.
+            Sincerely,
+                                                   Donald J. Trump.
+                                           The White House,
+                                      Washington, October 16, 2026.
+Hon. Mike Johnson,
+Speaker of the House of Representatives,
+Washington, DC.
+    Dear Mr. Speaker: Please find below the Lindsey O. Graham 
+Sanctioning Russia and Iran Act of 2026 Waiver Certification 
+and Report.
+    Acting under the authorities vested in me as the President 
+of the United States, I make the following certification 
+pursuant to section 113 of the Lindsey O. Graham Sanctioning 
+Russia and Iran Act of 2026 (22 U.S.C. 10812 et seq.) (the 
+Graham Act):
+    I certify that it is in the national interests of the 
+United States to waive the application of section 113(a) 
+regarding duties.
+    The basis for my certification is that increasing the rate 
+of duty for all goods imported into the United States from 
+these countries at this time would impede ongoing U.S. efforts 
+to negotiate a durable and comprehensive peace between Ukraine 
+and the Russian Federation.
+    While I am exercising the discretion afforded to me under 
+section 115 of the Graham Act, I or my delegee will impose the 
+increased rates of duty on certain imports as required by 
+section 113(a), consistent with the terms of the Act and my 
+October 16, 2026, Executive Order, if I or my delegee determine 
+that such an increase is necessary to incentivize resolution of 
+the Russia-Ukraine war, or otherwise determine that 
+circumstances have changed such that a waiver is no longer in 
+the national interests of the United States.
+    These waivers shall take effect on October 16, 2026.
+            Sincerely,
+                                                   Donald J. Trump.
+                                           The White House,
+                                      Washington, October 16, 2026.
+Hon. Mike Johnson,
+Speaker of the House of Representatives,
+Washington, DC.
+    Dear Mr. Speaker: Please find below the Lindsey O. Graham 
+Sanctioning Russia and Iran Act of 2026 Waiver Certification 
+and Report.
+    Acting under the authorities vested in me as the President 
+of the United States, I make the following certification 
+pursuant to section 115 of the Lindsey O. Graham Sanctioning 
+Russia and Iran Act of 2026 (22 U.S.C. 10812 et seq.) (the 
+Graham Act):
+    I certify that it is in the national interests of the 
+United States to waive the application of section 117 regarding 
+sanctions provisions and other restrictions.
+    The basis for my certification is that the application of 
+sanctions provisions and other restrictions pursuant to section 
+117 of the Graham Act at this time would impede ongoing U.S. 
+efforts to negotiate a durable and comprehensive peace between 
+Ukraine and the Russian Federation.
+    While I am exercising the discretion afforded to me under 
+section 115 of the Graham Act, I or my delegee will apply 
+sanctions provisions or restrictions under the Act if I or my 
+delegee determine that the application of such sanctions 
+provisions or restrictions is necessary to incentivize 
+resolution of the Russia-Ukraine war or otherwise determine 
+that circumstances have changed such that a waiver is no longer 
+in the national interests of the United States.
+    These waivers shall take effect on October 16, 2026.
+            Sincerely,
+                                                   Donald J. Trump.
+
+                                  [all]  
+</pre></body></html>
+
+0
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:4ece2482-baf4-4c13-962a-3b6f3c75fa60>
+WARC-Warcinfo-ID: <urn:uuid:aedae02b-f555-483e-b6cf-72b0d9560209>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-18T08:12:42Z
+WARC-Block-Digest: sha1:GLL44RDNMVLCMX2XAKVKDBA2PB3SQJLQ
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:aedae02b-f555-483e-b6cf-72b0d9560209>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:8394b089-f8c0-41b5-8826-7959d7767d50>
+WARC-Warcinfo-ID: <urn:uuid:aedae02b-f555-483e-b6cf-72b0d9560209>
+WARC-Concurrent-To: <urn:uuid:4ece2482-baf4-4c13-962a-3b6f3c75fa60>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-18T08:12:42Z
+WARC-Block-Digest: sha1:SVAWBDSJZ54ZANSXQMZTMKTGDMDULN4A
+Content-Type: text/plain
+Content-Length: 274
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.govinfo.gov/content/pkg/CDOC-119hdoc202/html/CDOC-119hdoc202.htm" 
+
+
