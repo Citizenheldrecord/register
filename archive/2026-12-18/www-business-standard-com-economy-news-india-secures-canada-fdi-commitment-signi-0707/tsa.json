@@ -1,0 +1,25 @@
+{
+  "manifest": "SHA256SUMS.txt",
+  "manifest_sha256": "a45a3e21e0fb0c46c788b29941b475422135738a4743b1a0a2fc14f4c71bd036",
+  "tokens": [
+    {
+      "tsa": "freetsa",
+      "url": "https://freetsa.org/tsr",
+      "token": "SHA256SUMS.txt.freetsa.tsr",
+      "cafile": "tsa-certs/freetsa-cacert.pem",
+      "untrusted": "tsa-certs/freetsa-tsa.crt",
+      "gen_time_utc": "Dec 18 13:07:53.409 2026 GMT"
+    },
+    {
+      "tsa": "sectigo",
+      "url": "https://timestamp.sectigo.com",
+      "token": "SHA256SUMS.txt.sectigo.tsr",
+      "cafile": "tsa-certs/usertrust-rsa-root.pem",
+      "untrusted": "",
+      "gen_time_utc": "Dec 18 13:07:53 2026 GMT"
+    }
+  ],
+  "notes": [
+    "digicert: no token (curl rc=35, HTTP 000)"
+  ]
+}

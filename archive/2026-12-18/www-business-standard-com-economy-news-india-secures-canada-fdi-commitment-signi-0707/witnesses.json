@@ -1,0 +1,19 @@
+{
+  "tried_at_cst": "2026-12-18 07:07 CST",
+  "witnesses": [
+    {
+      "witness": "wayback",
+      "held": true,
+      "status": "CONFIRMED",
+      "url": "https://web.archive.org/web/20261218130748/https://www.business-standard.com/economy/news/india-secures-canada-fdi-commitment-significantly-above-efta-s-100-billion-126121300320_1.html",
+      "note": "saved and OPENED, same capture"
+    },
+    {
+      "witness": "archive.today",
+      "held": false,
+      "status": "FAILED",
+      "url": "",
+      "note": "no capture (curl rc=35) curl: (35) Send failure: Broken pipe"
+    }
+  ]
+}
