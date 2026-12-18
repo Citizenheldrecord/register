@@ -1,0 +1,2223 @@
+Government Bill (Senate) S-8 (45-1) - First Reading - Combatting Financial Crimes and Drug Trafficking Act - Parliament of Canada
+Skip to main content
+Parliament of Canada
+Visit Parliament
+Visit
+Français
+FR
+Senate
+House of Commons
+Bill
+S-8
+If you have any questions or comments regarding the accessibility of this publication, please contact us at
+accessible@parl.gc.ca
+.
+First Reading
+LEGIS
+info
+Bilingual view
+XML
+PDF
+Skip to Document Navigation
+Skip to Document Content
+ENGLISH
+SUMMARY
+SUMMARY
+TABLE OF PROVISIONS
+TABLE OF PROVISIONS
+1 Short Title
+1 Short Title
+2 PART 1 Proceeds of Crime (Money Laundering) and Terrorist Financing Act
+2 PART 1 Proceeds of Crime (Money Laundering) and Terrorist Financing Act
+2 Amendments to the Act
+2 Amendments to the Act
+37 Related Amendments
+37 Related Amendments
+37 Personal Information Protection and Electronic Documents Act
+37 Personal Information Protection and Electronic Documents Act
+39 Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations
+39 Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations
+40 Proceeds of Crime (Money Laundering) and Terrorist Financing Registration Regulations
+40 Proceeds of Crime (Money Laundering) and Terrorist Financing Registration Regulations
+43 Proceeds of Crime (Money Laundering) and Terrorist Financing Administrative Monetary Penalties Regulations
+43 Proceeds of Crime (Money Laundering) and Terrorist Financing Administrative Monetary Penalties Regulations
+49 Coordinating Amendments
+49 Coordinating Amendments
+51 Coming into Force
+51 Coming into Force
+52 PART 2 Canada Post Corporation Act
+52 PART 2 Canada Post Corporation Act
+First Session, Forty-fifth Parliament,
+3-4-5 Charles III, 2025-2026
+SENATE OF CANADA
+BILL S-8
+An Act respecting certain measures relating to proceeds of crime, terrorist financing, sanctions evasion and the detection of non-mailable matter transmitted by post
+FIRST READING,
+November
+3, 2026
+THE HONOURABLE SENATOR MOREAU, P.‍‍‍C.
+91263
+SUMMARY
+Part 1 amends the
+Proceeds of Crime (Money Laundering) and Terrorist Financing Act
+to, among other things,
+(a)
+prohibit certain entities from accepting cash deposits from third parties and certain persons or entities from accepting cash payments, donations or deposits of $10,000 or more;
+(b)
+add new grounds of ineligibility for registration with the Financial Transactions and Reports Analysis Centre of Canada (FINTRAC);
+(c)
+require persons or entities that are newly registered to provide information to FINTRAC on their activities;
+(d)
+add new powers and duties for the Minister of Finance in relation to national security and to safeguarding the integrity of Canada’s financial system;
+(e)
+permit a person or entity referred to in section 5 of that Act to collect and use an individual’s personal information without that individual’s knowledge or consent if
+(i)
+the information is disclosed to the person or entity by a government department, institution or agency or a law enforcement agency, and
+(ii)
+the collection and use are for the purposes of detecting or deterring money laundering, terrorist activity financing or sanctions evasion or for a consistent purpose;
+(f)
+create requirements and offences in relation to virtual currency automated teller machines; and
+(g)
+increase the number of criminal record checks that are required under certain provisions of that Act.
+It also makes related amendments to the
+Personal Information Protection and Electronic Documents Act
+and certain regulations made under the
+Proceeds of Crime (Money Laundering) and Terrorist Financing Act
+.
+Part 2 amends the
+Canada Post Corporation Act
+to permit the demand, seizure, detention or retention, under the
+Criminal Code
+, the
+Controlled Drugs and Substances Act
+or the
+Cannabis Act
+, of anything that is in the course of post.
+Available on the Senate of Canada website at the following address:
+www.sencanada.ca/en
+TABLE OF PROVISIONS
+An Act respecting certain measures relating to proceeds of crime, terrorist financing, sanctions evasion and the detection of non-mailable matter transmitted by post
+Short Title
+1
+Combatting Financial Crimes and Drug Trafficking Act
+PART
+1
+Proceeds of Crime (Money Laundering) and Terrorist Financing Act
+Amendments to the Act
+2
+Related Amendments
+37
+Personal Information Protection and Electronic Documents Act
+39
+Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations
+40
+Proceeds of Crime (Money Laundering) and Terrorist Financing Registration Regulations
+43
+Proceeds of Crime (Money Laundering) and Terrorist Financing Administrative Monetary Penalties Regulations
+Coordinating Amendments
+49
+2026, c. 4
+50
+Bill C-36
+Coming into Force
+51
+Order in council
+PART
+2
+Canada Post Corporation Act
+52
+1st Session, 45th Parliament,
+3
+-
+4
+-
+5
+Charles III,
+2025
+-
+2026
+SENATE OF CANADA
+BILL S-8
+An Act respecting certain measures relating to proceeds of crime, terrorist financing, sanctions evasion and the detection of non-mailable matter transmitted by post
+His Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:
+Short Title
+Short title
+1
+This Act may be cited as the
+Combatting Financial Crimes and Drug Trafficking Act
+.
+PART
+1
+Proceeds of Crime (Money Laundering) and Terrorist Financing Act
+2000, c. 17; 2001, c. 41, s. 48
+Amendments to the Act
+2
+(
+1
+)
+Subsection
+2
+(
+1
+) of the
+Proceeds of Crime (Money Laundering) and Terrorist Financing Act
+is amended by adding the following in alphabetical order:
+Start of inserted block
+cash
+means coins referred to in section
+7
+of the
+Currency Act
+, notes referred to in section
+7.‍1
+of that Act or coins or bank-notes of countries other than Canada.‍ (
+espèces
+)
+End of inserted block
+(
+2
+)
+Subsection
+2
+(
+1
+) of the Act is amended by adding the following in alphabetical order:
+Start of inserted block
+virtual currency automated teller machine
+means an automated banking machine that is capable of being used to conduct, in whole or in part, transactions involving virtual currency. For greater certainty, a machine is not excluded from this definition by reason only that it does not provide access to accounts maintained by a person or entity referred to in section
+5.
+‍ (
+guichet automatique de monnaie virtuelle
+)
+End of inserted block
+3
+The heading of Part
+1
+of the Act is replaced by the following:
+Record Keeping, Verifying Identity, Reporting of Suspicious Transactions, Registration and
+Insertion start
+Other Requirements
+Insertion end
+4
+The Act is amended by adding the following after section
+6
+:
+Virtual currency automated teller machine
+Start of inserted block
+6.‍01
+Except in prescribed circumstances, a person or entity that operates a virtual currency automated teller machine shall, in accordance with the regulations, keep a record of every transaction that is conducted using the virtual currency automated teller machine. This requirement is deemed to be a requirement of the regulations.
+End of inserted block
+5
+The Act is amended by adding the following after section
+6.‍1
+:
+Virtual currency automated teller machine
+Start of inserted block
+6.‍11
+Except in prescribed circumstances, a person or entity that operates a virtual currency automated teller machine shall ensure that the identity of each person or entity that conducts a transaction using the virtual currency automated teller machine is verified in accordance with the regulations. This requirement is deemed to be a requirement of the regulations.
+End of inserted block
+6
+Section
+9
+of the Act is amended by adding the following after subsection (
+1
+):
+Virtual currency automated teller machine
+Start of inserted block
+(
+1.‍1
+)
+A person or entity that operates a virtual currency automated teller machine shall report to the Centre, in the form and manner specified by the Director, each transaction that is conducted using the virtual currency automated teller machine. The report must be made no later than
+15
+days after the day on which the transaction is conducted and must include
+(a)
+the terminal identification number of the virtual currency automated teller machine;
+(b)
+the date and time of the transaction;
+(c)
+the addresses of the digital wallets involved;
+(d)
+the name and address of the person or entity that conducted the transaction and, in the case of a person, their date of birth;
+(e)
+the type and amount of each virtual currency involved; and
+(f)
+any prescribed information.
+End of inserted block
+7
+The Act is amended by adding the following after section
+9.‍11
+:
+Virtual currency automated teller machine
+Start of inserted block
+9.‍12
+A person or entity that operates a virtual currency automated teller machine shall ensure that the value of all transactions that a person or entity conducts within
+24
+consecutive hours using the virtual currency automated teller machine does not exceed $
+1,000.
+End of inserted block
+8
+The Act is amended by adding the following after section
+9.‍2
+:
+Third party cash deposits
+Start of inserted block
+9.‍21
+Except in prescribed circumstances, any entity referred to in paragraph
+5
+(a), (b), (d), (e), (e.‍
+1
+), (f) or (l) is prohibited from accepting cash deposits into an account from a depositor who is not the holder of the account or authorized to give instructions on that account.
+End of inserted block
+9
+Subsection
+9.‍31
+(
+1
+) of the Act is replaced by the following:
+Prohibition if unregistered
+9.‍31
+(
+1
+)
+Insertion start
+An
+Insertion end
+entity referred to in paragraph
+5
+(a), (b), (d), (e), (e.‍
+1
+),
+Insertion start
+(g)
+Insertion end
+,
+Insertion start
+(h)
+Insertion end
+or
+Insertion start
+(h.‍
+1
+)
+Insertion end
+and
+Insertion start
+any
+Insertion end
+other entity that is referred to in section
+5
+and that is prescribed shall
+Insertion start
+not
+Insertion end
+open or maintain an account for, or have a correspondent banking relationship with, a person or entity referred to in paragraph
+5
+(h.‍
+1
+)
+Insertion start
+or a person or entity that operates a virtual currency automated teller machine located in Canada
+Insertion end
+unless that person or entity is registered with the Centre under section
+11.‍1.
+10
+The Act is amended by adding the following after section
+9.‍93
+:
+Virtual currency automated teller machine
+Start of inserted block
+9.‍94
+A person or entity that operates a virtual currency automated teller machine shall provide the Centre with the following up-to-date information regarding each virtual currently automated teller machine that it operates:
+(a)
+the terminal identification number;
+(b)
+the brand, model and serial number;
+(c)
+the number of notes that the virtual currency automated teller machine can contain;
+(d)
+the name and address of the place of business at which the virtual currency automated teller machine is located and the nature of the principal business of the place of business;
+(e)
+the source of cash that is loaded into the virtual currency automated teller machine;
+(f)
+the method used to transport cash to and from the virtual currency automated teller machine; and
+(g)
+the digital wallet address used by the person or entity to operate the virtual currency automated teller machine.
+End of inserted block
+11
+Subsection
+11.‍11
+(
+1
+) of the Act is amended by adding the following after paragraph (d):
+Start of inserted block
+(d.‍
+1
+)
+a person or entity that is specified in a directive issued under section
+11.‍206
+that, if reviewed, has been confirmed under subsection
+11.‍31
+(
+3
+);
+(d.‍
+2
+)
+a person or entity that is a
+payment service provider
+, as defined in section
+2
+of the
+Retail Payment Activities Act
+, and that is not registered under that Act because of
+(i)
+a directive issued under section
+40
+of that Act that, if reviewed, has been confirmed under subsection
+41
+(
+2
+) of that Act, or
+(ii)
+a directive issued under subsection
+46
+(
+2
+) or section
+47
+of that Act;
+(d.‍
+3
+)
+a person or entity that is subject to a compliance order under subsection
+73.‍17
+(
+1
+) and is not making substantial progress in meeting the terms of the order;
+(d.‍
+4
+)
+a person or entity that had an application for registration denied or had a registration revoked and that has not remedied the reason for the denial or revocation;
+(d.‍
+5
+)
+a person or entity that is acting on behalf of or in concert with a person or entity referred to in paragraph (d.‍
+4
+);
+End of inserted block
+12
+The Act is amended by adding the following after section
+11.‍16
+:
+Denial of application — false or misleading information
+Start of inserted block
+11.‍161
+If the Centre has reasonable grounds to believe that an applicant provided false or misleading information in an application for registration, including by omission, the Centre shall deny the application and shall, without delay, inform the applicant of the denial.
+End of inserted block
+13
+The Act is amended by adding the following after section
+11.‍171
+:
+Revocation — false or misleading information
+Start of inserted block
+11.‍172
+If the Centre has reasonable grounds to believe that a registered person or entity provided false or misleading information in an application for registration, including by omission, the Centre shall revoke the registration and shall, without delay, inform the person or entity of the revocation.
+End of inserted block
+14
+The Act is amended by adding the following after section
+11.‍19
+:
+Start of inserted block
+Commencement and Cessation of Activities
+End of inserted block
+Commencement of activities
+Start of inserted block
+11.‍191
+(
+1
+)
+A registered person or entity shall, within
+90
+days after the day on which they are registered, provide the following information to the Centre:
+(a)
+confirmation of whether the person or entity has commenced any of the activities for which they are registered; and
+(b)
+the name, address, account number and branch number or transit number of every financial entity, and every entity outside Canada that provides financial services, with which the person or entity
+maintains
+an account for the purpose of providing services referred to in paragraph
+5
+(h) or (h.‍
+1
+).
+End of inserted block
+Activities not commenced
+Start of inserted block
+(
+2
+)
+If the registered person or entity has not commenced any of the activities for which they are registered or has not provided the information referred to in paragraph (
+1
+)‍(b) within the deadline referred to in subsection (
+1
+), the person or entity is deemed to have ceased all of the activities for which they are registered.
+End of inserted block
+Extension of deadline
+Start of inserted block
+(
+3
+)
+The Centre may extend the deadline referred to in subsection (
+1
+) if it is satisfied that the person or entity is making substantial progress towards commencing the activities for which the person or entity is registered.
+End of inserted block
+List of activities
+Start of inserted block
+11.‍192
+A registered person or entity shall, within
+90
+days after the day on which they are registered, provide the Centre with a list of the activities for which the person or entity is registered that the person or entity is carrying out.
+End of inserted block
+Commencement of new activity
+Start of inserted block
+11.‍193
+A registered person or entity that plans to commence an activity for which they are required to be registered but are not registered shall notify the Centre of the plan at least
+30
+days before commencing the activity.
+End of inserted block
+15
+The Act is amended by adding the following after section
+11.‍2
+:
+False or misleading information
+Start of inserted block
+11.‍2001
+If a registered person or entity has provided information under subsection
+11.‍191
+(
+1
+) or section
+11.‍192, 11.‍193
+or
+11.‍2
+and the Centre has reasonable grounds to believe that the person or entity provided false or misleading information, including by omission, the Centre shall revoke the registration of the person or entity and shall, without delay, inform the person or entity of the revocation.
+End of inserted block
+16
+The heading before section
+11.‍3
+of the Act is replaced by the following:
+Start of inserted block
+Review of Registration Applications and Registrations
+End of inserted block
+Designation
+Start of inserted block
+11.‍201
+The Minister may designate a person or government authority for the purposes of section
+11.‍205.
+End of inserted block
+Decision to review
+Start of inserted block
+11.‍202
+The Minister may decide to review the application for registration or registration of a person or entity if the Minister is of the opinion that it is necessary to do so for reasons related to national security or to safeguarding the integrity of Canada’s financial system. In that case, the Minister shall notify the Centre of the decision and the Centre shall then notify the person or entity.
+End of inserted block
+Timeline for review
+Start of inserted block
+11.‍203
+If the Minister decides to review the application for registration or registration of a person or entity, the Minister shall conduct the review within the prescribed period, but the Minister may extend the period for conducting the review for one or more periods equal to the prescribed period if the Minister considers it necessary to do so and notifies the Centre. In that case, the Centre shall notify the person or entity of the extension.
+End of inserted block
+Notice to Centre
+Start of inserted block
+11.‍204
+The Minister shall notify the Centre if, after completing a review of an application for registration or of a registration, the Minister decides not to issue a directive under section
+11.‍206.
+End of inserted block
+Additional information
+Start of inserted block
+11.‍205
+An applicant or registered person or entity shall provide the Minister and any designated person or government authority with any additional information that the Minister, person or government authority requests in relation to the applicant or registered person or entity, the activities for which they are registered that they are carrying out or the activities for which registration is required that they plan to carry out.
+End of inserted block
+Directive — ineligibility
+Start of inserted block
+11.‍206
+The Minister may, for any of the following reasons, issue a written directive to the Centre providing that a person or entity specified in the directive is not eligible for registration:
+(a)
+there are reasons related to national security or to safeguarding the integrity of Canada’s financial system;
+(b)
+the person or entity failed to provide information in accordance with section
+11.‍205
+or
+82.‍02
+;
+(c)
+an order made under section
+11.‍207,
+or an undertaking required under that section, that is in relation to the person or entity has not been complied with;
+(d)
+a condition imposed under section
+11.‍208
+in relation to the person or entity has not been complied with;
+(e)
+the person or entity has not complied with an order made under subsection
+11.‍209
+(
+1
+) or (
+3
+);
+(f)
+the person or entity has provided false or misleading information, including by omission, to the Minister.
+End of inserted block
+Undertakings
+Start of inserted block
+11.‍207
+The Minister may, by order, require any person or entity to provide an undertaking in relation to an application for registration or in relation to any registered person or entity if the Minister is of the opinion that it is necessary to do so for reasons related to national security or to safeguarding the integrity of Canada’s financial system.
+End of inserted block
+Conditions
+Start of inserted block
+11.‍208
+The Minister may, by order, impose conditions on any person or entity in relation to an application for registration or in relation to any registered person or entity if the Minister is of the opinion that it is necessary to do so for reasons related to national security or to safeguarding the integrity of Canada’s financial system.
+End of inserted block
+Order
+Start of inserted block
+11.‍209
+(
+1
+)
+The Minister may, by order, direct an applicant or registered person or entity to take or to refrain from taking any measures related to the carrying out of activities for which registration is required if the Minister is of the opinion that it is necessary to do so for reasons related to national security or to safeguarding the integrity of Canada’s financial system.
+End of inserted block
+Opportunity for representations
+Start of inserted block
+(
+2
+)
+Subject to subsection (
+3
+), no order is to be made under subsection (
+1
+) unless the applicant or registered person or entity is provided with an opportunity to make representations in respect of the matter.
+End of inserted block
+Temporary order
+Start of inserted block
+(
+3
+)
+If, in the Minister’s opinion, the length of time required for representations to be made might be prejudicial to the public interest, the Minister may make a temporary order that has the same effect as an order made under subsection (
+1
+). The temporary order ceases to have effect
+30
+days after the day on which it is made or after the end of a shorter period that is specified in the order.
+End of inserted block
+Continued effect
+Start of inserted block
+(
+4
+)
+The temporary order continues to have effect after the end of the
+30
+-day period or shorter period if no representations are made to the Minister within that period, or, if representations are made, if the Minister notifies the applicant or registered person or entity that the Minister is not satisfied that there are sufficient grounds for revoking the order.
+End of inserted block
+Copy to Centre
+Start of inserted block
+11.‍21
+The Minister shall provide the Centre with a copy of each order the Minister makes under section
+11.‍207
+or
+11.‍208
+or subsection
+11.‍209
+(
+1
+) or (
+3
+) and the Centre shall, as soon as feasible, provide a copy to the person or entity in question.
+End of inserted block
+Directive — suspension of registrations
+Start of inserted block
+11.‍22
+The Minister may, for reasons related to national security or to safeguarding the integrity of Canada’s financial system, issue a written directive to the Centre requiring it, for a specified period,
+(a)
+to suspend the consideration of all applications for registration or for renewals of registration; or
+(b)
+to suspend the consideration of applications for registration or for renewals of registration that are made by persons or entities in a class of persons or entities specified in the directive.
+End of inserted block
+Statutory Instruments Act
+Start of inserted block
+11.‍23
+The following instruments are not statutory instruments within the meaning of the
+Statutory Instruments Act
+:
+(a)
+a directive issued under section
+11.‍206
+;
+(b)
+an order made under section
+11.‍207
+;
+(c)
+an order made under section
+11.‍208
+;
+(d)
+an order made under subsection
+11.‍209
+(
+1
+) or (
+3
+); and
+(e)
+a directive issued under section
+11.‍22.
+End of inserted block
+Start of inserted block
+Review of Decisions and Directives
+End of inserted block
+17
+Subsection
+11.‍3
+(
+1
+) of the Act is replaced by the following:
+Application for review of decision
+11.‍3
+(
+1
+)
+Within
+30
+days after the day on which
+Insertion start
+a
+Insertion end
+person or entity receives a decision to deny their application
+Insertion start
+for registration
+Insertion end
+, or
+Insertion start
+to
+Insertion end
+revoke their registration,
+Insertion start
+for a reason other than ineligibility under paragraph
+11.‍11
+(
+1
+)‍(d.‍
+1
+) or (d.‍
+2
+)
+Insertion end
+, the person or entity may apply in writing to the Director of the Centre for a review of the decision and may provide any information in support of
+Insertion start
+the
+Insertion end
+application for review.
+18
+The Act is amended by adding the following after section
+11.‍3
+:
+Application for review of directive
+Start of inserted block
+11.‍31
+(
+1
+)
+Within
+30
+days after the day on which a person or entity receives a decision to deny their application for registration, or to revoke their registration, by reason of ineligibility under paragraph
+11.‍11
+(
+1
+)‍(d.‍
+1
+), the person or entity may apply in writing to the Minister for a review of the directive in question and may provide any information in support of the application for review.
+End of inserted block
+Review by Minister
+Start of inserted block
+(
+2
+)
+The Minister shall review the directive and shall take into consideration any information that the Minister deems relevant.
+End of inserted block
+Decision of Minister
+Start of inserted block
+(
+3
+)
+The Minister may confirm or repeal the directive and shall provide the Centre with notice of the decision. The Centre shall, without delay, serve a copy of the notice on the person or entity.
+End of inserted block
+19
+The heading before section
+11.‍42
+of the Act is replaced by the following:
+Ministerial
+Insertion start
+Directives
+Insertion end
+20
+Subsection
+11.‍42
+(
+1
+) of the Act is replaced by the following:
+Directive — measures
+11.‍42
+(
+1
+)
+In addition to any other measure required by this Act, the Minister may, by written directive, require any person or entity referred to in section
+5
+to take, in order to safeguard the integrity of Canada’s financial system, any measure specified in the directive with respect to any financial transaction, or any financial transaction within a class of financial transactions, that occurs or is attempted in the course of
+Insertion start
+the
+Insertion end
+activities
+Insertion start
+of the person or entity
+Insertion end
+, or with respect to any activity that is related to any such financial transaction or class of financial transactions.
+21
+The Act is amended by adding the following after section
+11.‍42
+:
+Directive — limitation and prohibition
+Start of inserted block
+11.‍421
+(
+1
+)
+The Minister may, by written directive, impose a limit or prohibition on any person or entity referred to in section
+5
+with respect to entering into, undertaking or facilitating, directly or indirectly, any financial transaction, or any financial transaction within a class of financial transactions, involving a virtual currency automated teller machine.
+End of inserted block
+Application of subsections 11.‍42(3) and (5)
+Start of inserted block
+(
+2
+)
+Subsections
+11.‍42
+(
+3
+) and (
+5
+) apply to a directive issued under subsection (
+1
+).
+End of inserted block
+22
+The heading before section
+11.‍49
+of the Act is replaced by the following:
+Start of inserted block
+Regulations
+End of inserted block
+23
+(
+1
+)
+The portion of subsection
+11.‍49
+(
+1
+) of the Act before paragraph (b) is replaced by the following:
+Regulations — limitation and prohibition
+11.‍49
+(
+1
+)
+The
+Insertion start
+Minister
+Insertion end
+may make regulations
+(a)
+imposing a limitation or prohibition on any person or entity referred to in section
+5
+with respect to entering into, undertaking or facilitating, directly or indirectly, any financial transaction, or any financial transaction within a class of financial transactions;
+(
+2
+)
+Subsection
+11.‍49
+(
+2
+) of the Act is replaced by the following:
+Consultation — Minister of Foreign Affairs
+(
+2
+)
+The Minister shall consult with the Minister of Foreign Affairs before
+Insertion start
+making
+Insertion end
+a regulation
+Insertion start
+that applies to financial transactions, or financial transactions within a class of financial transactions, originating from or bound for any foreign state, any foreign entity or any entity referred to in paragraph
+5
+(e.‍
+1
+)
+Insertion end
+.
+Consultation — Minister of Public Safety and Emergency Preparedness
+Start of inserted block
+(
+2.‍1
+)
+The Minister shall consult with the Minister of Public Safety and Emergency Preparedness before making, for reasons related to national security, a regulation that applies to financial transactions, or financial transactions within a class of financial transactions, other than those referred to in subsection (
+2
+).
+End of inserted block
+(
+3
+)
+The portion of subsection
+11.‍49
+(
+3
+) of the Act before paragraph (a) is replaced by the following:
+Relevant circumstances
+(
+3
+)
+The Minister may, before making a
+Insertion start
+regulation
+Insertion end
+, take into account any circumstance that the Minister considers relevant. However, the Minister may only make a
+Insertion start
+regulation
+Insertion end
+(
+4
+)
+Subsection
+11.‍49
+(
+3
+) of the Act is amended by striking out “or” at the end of paragraph (b), by adding “or” at the end of paragraph (c) and by adding the following after paragraph (c):
+Start of inserted block
+(d)
+if there is a significant risk that a person or entity referred to in section
+5
+may be facilitating the financing of threats to the security of Canada and, as a result, the Minister is of the opinion that there could be an adverse impact on national security, an adverse impact on the integrity of Canada’s financial system or a reputational risk to that system.
+End of inserted block
+24
+The Act is amended by adding the following after section
+11.‍7
+:
+Start of inserted block
+PART
+1.‍2
+Collection and Use of Personal Information
+End of inserted block
+Collection of personal information
+Start of inserted block
+11.‍71
+(
+1
+)
+A person or entity referred to in section
+5
+may collect an individual’s personal information without the individual’s knowledge or consent if
+(a)
+the personal information is disclosed to the person or entity by the Royal Canadian Mounted Police or by a prescribed government department, institution or agency or a prescribed law enforcement agency; and
+(b)
+the discloser of the personal information affirms to the person or entity in writing that it considers that
+(i)
+the disclosure is for the purpose of detecting or deterring money laundering, terrorist activity financing or sanctions evasion,
+(ii)
+the disclosure is made without the individual’s knowledge or consent, and
+(iii)
+making the disclosure with the individual’s knowledge or consent would compromise the ability to detect or deter money laundering, terrorist activity financing or sanctions evasion.
+End of inserted block
+Consistent purpose
+Start of inserted block
+(
+2
+)
+The discloser may, in its written affirmation, set out an additional purpose that is consistent with the purposes set out in subparagraph (
+1
+)‍(b)‍(i).
+End of inserted block
+Use of personal information
+Start of inserted block
+11.‍72
+(
+1
+)
+A person or entity referred to in section
+5
+may, without an individual’s knowledge or consent, use the individual’s personal information collected under section
+11.‍71
+only for the purposes for which it was disclosed to the person or entity or for the purpose of detecting or deterring a contravention of the laws of Canada or a province that relates to money laundering, terrorist activity financing or sanctions evasion.
+End of inserted block
+For greater certainty
+Start of inserted block
+(
+2
+)
+For greater certainty, the person or entity must not use the personal information with the intent to prejudice a criminal investigation, whether or not a criminal investigation has begun.
+End of inserted block
+Immunity
+Start of inserted block
+11.‍73
+No criminal or civil proceedings lie against a person or entity that, in good faith, collects or uses personal information under this Part.
+End of inserted block
+Interpretation
+Start of inserted block
+11.‍74
+Nothing in this Part limits or affects any other lawful authority to disclose, collect or use an individual’s personal information without the individual’s knowledge or consent.
+End of inserted block
+25
+Paragraph
+40
+(b) of the Act is replaced by the following:
+(b)
+collects, analyses, assesses and discloses information in order to assist in the detection, prevention and deterrence of money laundering, of the financing of terrorist activities and of sanctions evasion, and in order to assist the Minister in carrying out the Minister’s powers and duties under
+Insertion start
+sections
+11.‍201
+to
+11.‍22
+or
+Insertion end
+Part
+1.‍1
+;
+26
+Sections
+53.‍1
+to
+53.‍3
+of the Act are replaced by the following:
+Disclosure of information on request
+53.‍1
+(
+1
+)
+The Director shall, at the request of the Minister or an officer of the Department of Finance, disclose to the Minister or officer, in the form and manner that the Minister or officer directs, any information
+Insertion start
+under the control of
+Insertion end
+the Centre that the Minister or officer considers relevant for the purpose of carrying out the Minister’s powers and duties under
+Insertion start
+sections
+11.‍201
+to
+11.‍22
+or
+Insertion end
+Part
+1.‍1.
+Director may disclose information
+(
+2
+)
+If the Director is of the opinion that
+Insertion start
+any
+Insertion end
+information
+Insertion start
+under the control of
+Insertion end
+the Centre would assist the Minister in carrying out the Minister’s powers and duties under
+Insertion start
+sections
+11.‍201
+to
+11.‍22
+or
+Insertion end
+Part
+1.‍1,
+the Director may disclose that information to the Minister or any officer of the Department of Finance whom the Director considers appropriate.
+Limitation — use
+Start of inserted block
+(
+3
+)
+Subject to subsection (
+5
+), any information obtained under subsection (
+1
+) or (
+2
+) may be used by the Minister only for the purpose of carrying out the Minister’s powers and duties under sections
+11.‍201
+to
+11.‍22
+or Part
+1.‍1.
+End of inserted block
+Confidentiality
+Start of inserted block
+(
+4
+)
+Subject to subsection (
+5
+), any information obtained under subsection (
+1
+) or (
+2
+) as well as any information prepared from that information is confidential and the Minister, the officer or any person or government authority designated under section
+11.‍201
+shall treat it accordingly.
+End of inserted block
+Subsequent disclosure
+Start of inserted block
+(
+5
+)
+The Minister, the officer or any person or government authority designated under section
+11.‍201
+may disclose information that was obtained under subsection (
+1
+) or (
+2
+) to any government authority or regulatory body if the disclosure is necessary to assist the Minister in carrying out the Minister’s powers and duties under sections
+11.‍201
+to
+11.‍22
+or Part
+1.‍1
+and the government authority or regulatory body agrees to treat the information as confidential.
+End of inserted block
+Records
+Start of inserted block
+(
+6
+)
+The Director shall cause to be kept a record of any request for information referred to in subsection (
+1
+) and of any information that is disclosed under that subsection.
+End of inserted block
+27
+The portion of subsection
+74
+(
+1
+) of the Act before paragraph (a) is amended by replacing “
+6, 6.‍1
+” with “
+6
+to
+6.‍11
+”.
+28
+The portion of subsection
+75
+(
+1
+) of the Act before paragraph (a) is replaced by the following:
+Offence — sections 7, 7.‍1 and 9.‍12 and subsection 11.‍49(1)
+75
+(
+1
+)
+Every person or entity that contravenes section
+7, 7.‍1
+or
+Insertion start
+9.‍12
+Insertion end
+or any regulation made under subsection
+11.‍49
+(
+1
+) is guilty of an offence and liable
+29
+Subsection
+77
+(
+1
+) of the Act is replaced by the following:
+Reporting — section 9
+77
+(
+1
+)
+Every person or entity that contravenes subsection
+9
+(
+1
+),
+Insertion start
+(
+1.‍1
+)
+Insertion end
+or (
+3
+) is guilty of an offence and liable on summary conviction to a fine of not more than $
+10,000,000.
+30
+The Act is amended by adding the following after section
+77.‍3
+:
+Offence — virtual currency automated teller machine
+Start of inserted block
+77.‍31
+(
+1
+)
+Every person or entity commits an offence that, knowing that a machine is a virtual currency automated teller machine,
+(a)
+operates the machine;
+(b)
+provides the space in which the machine is available for use; or
+(c)
+loads the machine with cash or collects the cash that was deposited into the machine in the course of its use.
+End of inserted block
+Offence — software
+Start of inserted block
+(
+2
+)
+Every person or entity commits an offence that offers for sale, sells or otherwise makes available software, knowing that the software will facilitate transactions involving virtual currency by means of a virtual currency automated teller machine located in Canada.
+End of inserted block
+Non-application — subsection (1)
+Start of inserted block
+(
+3
+)
+Subsection (
+1
+) does not apply to a person or entity if
+(a)
+the person or entity holds a licence under an Act of a province to operate the virtual currency automated teller machine; and
+(b)
+the virtual currency automated teller machine is located in that province.
+End of inserted block
+Non-application — paragraphs (1)‍(b) and (c)
+Start of inserted block
+(
+4
+)
+Paragraphs (
+1
+)‍(b) and (c) do not apply to a person or entity if the virtual currency automated teller machine
+(a)
+is operated by a person or entity that holds a licence under an Act of a province to do so; and
+(b)
+is located in that province.
+End of inserted block
+Non-application — subsection (2)
+Start of inserted block
+(
+5
+)
+Subsection (
+2
+) does not apply to a person or entity if the person or entity offers for sale, sells or otherwise makes the software available to a person or entity that holds a license under an Act of a province to operate a virtual currency automated teller machine.
+End of inserted block
+Punishment
+Start of inserted block
+(
+6
+)
+Every person or entity that is guilty of an offence under this section is liable
+(a)
+on summary conviction, to a fine of not more than $
+2,500,000
+or to imprisonment for a term of not more than two years less a day, or to both; or
+(b)
+on conviction on indictment, to a fine of not more than $
+5,000,000
+or to imprisonment for a term of not more than five years, or to both.
+End of inserted block
+31
+The Act is amended by adding the following after section
+77.‍4
+:
+Offence — cash payments, donations or deposits of $10,000 or more
+Start of inserted block
+77.‍5
+(
+1
+)
+Every person or entity that is engaged in a business, a profession or the solicitation of financial donations from the public commits an offence if the person or entity accepts a cash payment, donation or deposit of $
+10,000
+or more in a single transaction or in a prescribed series of related transactions that total $
+10,000
+or more.
+End of inserted block
+Foreign currency
+Start of inserted block
+(
+2
+)
+For the purposes of subsection (
+1
+), if a cash payment, donation or deposit is made in a foreign currency, the equivalent value in Canadian dollars of that payment, donation or deposit is calculated
+(a)
+in accordance with the exchange rate published by the Bank of Canada for the date on which the payment, donation or deposit was accepted; or
+(b)
+if no exchange rate is published by the Bank of Canada for that foreign currency, the exchange rate that the person or entity would use in the ordinary course of business at the time of the payment, donation or deposit.
+End of inserted block
+Exceptions
+Start of inserted block
+(
+3
+)
+Subsection (
+1
+) does not apply to any person or entity that
+(a)
+is referred to in paragraph
+5
+(a), (b), (d), (e), (e.‍
+1
+), (f) or (l);
+(b)
+is prescribed; or
+(c)
+accepts a cash payment, donation or deposit of a prescribed class.
+End of inserted block
+Punishment
+Start of inserted block
+(
+4
+)
+Every person or entity that is guilty of an offence under subsection (
+1
+) is liable
+(a)
+on summary conviction, to a fine; or
+(b)
+on conviction on indictment, to a fine of not more than three times the amount of the payment, donation or deposit accepted.
+End of inserted block
+32
+The portion of section
+79
+of the Act before paragraph (a) is replaced by the following:
+Offence by employee, agent or mandatary
+79
+In a prosecution for an offence under section
+75, 77
+or
+Insertion start
+77.‍5
+Insertion end
+,
+33
+(
+1
+)
+Subsection
+81
+(
+1
+) of the Act is replaced by the following:
+Time limitation — five years
+81
+(
+1
+)
+Proceedings under paragraph
+74
+(
+1
+)‍(a)
+Insertion start
+or
+Insertion end
+(
+2
+)‍(a),
+75
+(
+1
+)‍(a) or
+76
+(a), subsection
+77
+(
+1
+) or (
+2
+), paragraph
+77.‍1
+(
+2
+)‍(a) or
+77.‍2
+(
+2
+)‍(a)
+Insertion start
+or subsection
+77.‍31
+(
+6
+)
+Insertion end
+may be instituted within, but not after, five years after the time when the subject-matter of the proceedings arose.
+(
+2
+)
+Subsection
+81
+(
+2
+) of the Act is replaced by the following:
+Time limitation — eight years
+(
+2
+)
+Proceedings under paragraph
+77.‍3
+(
+3
+)‍(a),
+77.‍4
+(a) or
+Insertion start
+77.‍5
+(
+4
+)‍(a)
+Insertion end
+may be instituted within, but not after, eight years after the time when the subject-matter of the proceedings arose.
+34
+The Act is amended by adding the following after section
+82
+:
+Start of inserted block
+PART
+5.‍1
+Administration and Enforcement by the Minister
+End of inserted block
+Start of inserted block
+End of inserted block
+Designation
+Start of inserted block
+82.‍01
+The Minister may designate persons or classes of persons for the purposes of sections
+82.‍02
+to
+82.‍04.
+End of inserted block
+Information request — person or entity
+Start of inserted block
+82.‍02
+(
+1
+)
+A designated person may request in writing that a person or entity, within the time and in the manner specified by the designated person, provide the designated person with any information that the designated person considers necessary for a purpose related to verifying compliance with an undertaking required under section
+11.‍207,
+a condition imposed under section
+11.‍208
+or an order made under subsection
+11.‍209
+(
+1
+) or (
+3
+).
+End of inserted block
+Compliance with request
+Start of inserted block
+(
+2
+)
+The person or entity shall comply with the request.
+End of inserted block
+Powers — designated person
+Start of inserted block
+82.‍03
+(
+1
+)
+A designated person may, from time to time, examine the records and inquire into the business and affairs of a person or entity for the purpose of verifying compliance with an undertaking required under section
+11.‍207,
+a condition imposed under section
+11.‍208
+or an order made under subsection
+11.‍209
+(
+1
+) or (
+3
+) and for that purpose may
+(a)
+enter any place in which the designated person has reasonable grounds to believe that there are records relevant to verifying compliance with the undertaking, condition or order;
+(b)
+use any computer system in the place, or cause it to be used, to examine data contained in or available to it;
+(c)
+reproduce any record, or cause it to be reproduced, from the data in the form of a printout or other intelligible output and remove the printout or other output for examination or copying; or
+(d)
+use any copying equipment in the place or cause it to be used.
+End of inserted block
+Duty to assist
+Start of inserted block
+(
+2
+)
+The owner or person in charge of the place and every person in the place shall give all assistance that is reasonably required to enable the designated person to perform their functions under this section and shall provide any documents or information, and access to any data, that are specified by the designated person.
+End of inserted block
+Warrant to enter dwelling-house
+Start of inserted block
+82.‍04
+(
+1
+)
+If the place is a dwelling-house, a designated person may enter it without the occupant’s consent only under the authority of a warrant issued under subsection (
+2
+).
+End of inserted block
+Authority to issue warrant
+Start of inserted block
+(
+2
+)
+On
+ex parte
+application, a justice of the peace may issue a warrant authorizing a designated person to enter a dwelling-house, subject to any conditions specified in the warrant, if the justice is satisfied by information on oath that
+(a)
+the dwelling-house is a place referred to in paragraph
+82.‍03
+(
+1
+)‍(a);
+(b)
+entry to the dwelling-house is necessary for a purpose related to verifying compliance with the undertaking, condition or order; and
+(c)
+entry was refused by the occupant or there are reasonable grounds to believe that entry will be refused by, or that consent to entry cannot be obtained from, the occupant.
+End of inserted block
+Court enforcement
+Start of inserted block
+82.‍05
+(
+1
+)
+If a person or entity is not complying with an undertaking required under section
+11.‍207,
+a condition imposed under section
+11.‍208
+or an order made under subsection
+11.‍209
+(
+1
+) or (
+3
+), the Minister may, in addition to any other action that may be taken under this Act, apply to a superior court for an order requiring the person or entity to comply with the undertaking, condition or order.
+End of inserted block
+Powers of court
+Start of inserted block
+(
+2
+)
+The court may make the order and may make any other order the court thinks fit.
+End of inserted block
+Appeal
+Start of inserted block
+(
+3
+)
+An appeal from an order made under subsection (
+2
+) lies in the same manner and to the same court as an appeal from any other order of the court.
+End of inserted block
+35
+The Act is amended by replacing “
+20
+%” with “
+5
+%” in the following provisions:
+(a)
+paragraph
+9.‍93
+(
+2
+)‍(b);
+(b)
+paragraph
+11.‍11
+(
+1
+)‍(e); and
+(c)
+paragraph
+11.‍12
+(
+1
+)‍(c).
+36
+The English version of the Act is amended by replacing “the Canadian financial system” with “Canada’s financial system” in the following provisions:
+(a)
+paragraphs
+11.‍42
+(
+4
+)‍(b) to (d);
+(b)
+paragraphs
+11.‍49
+(
+3
+)‍(b) and (c); and
+(c)
+subsection
+53.‍31
+(
+1
+).
+Related Amendments
+2000, c. 5
+Personal Information Protection and Electronic Documents Act
+37
+(
+1
+)
+Subsection
+7
+(
+1
+) of the
+Personal Information Protection and Electronic Documents Act
+is amended by adding the following after paragraph (b.‍
+01
+):
+Start of inserted block
+(b.‍
+02
+)
+the collection is made in accordance with section
+11.‍71
+of the
+Proceeds of Crime (Money Laundering) and Terrorist Financing Act
+;
+End of inserted block
+(
+2
+)
+Subsection
+7
+(
+2
+) of the Act is amended by striking out “or” at the end of paragraph (c.‍
+1
+), by adding “or” at the end of paragraph (d) and by adding the following after paragraph (d):
+Start of inserted block
+(e)
+it is used in accordance with section
+11.‍72
+of the
+Proceeds of Crime (Money Laundering) and Terrorist Financing Act
+.
+End of inserted block
+38
+Paragraph
+9
+(
+3
+)‍(c.‍
+1
+) of the Act is replaced by the following:
+(c.‍
+1
+)
+the information was collected under paragraph
+7
+(
+1
+)‍(b)
+Insertion start
+or (b.‍
+02
+)
+Insertion end
+;
+SOR/2002-184
+Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations
+39
+(
+1
+)
+Subsection
+1
+(
+1
+) of the
+Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations
+is replaced by the following:
+1
+(
+1
+)
+Insertion start
+The following definitions apply
+Insertion end
+in the Act and in these Regulations.
+shell bank
+means a foreign financial institution that
+(a)
+does not have a place of business that
+(i)
+is located at a fixed address — where it employs one or more persons on a full-time basis and maintains operating records related to its banking activities — in a country in which it is authorized to conduct banking activities, and
+(ii)
+is subject to inspection by the regulatory authority that licensed it to conduct banking activities; and
+(b)
+is not controlled by, or under common control with, a depository institution, credit union or foreign financial institution that maintains a place of business referred to in paragraph (a) in Canada or in a foreign country.‍ (
+Insertion start
+banque fictive
+Insertion end
+)
+Start of inserted block
+virtual currency
+means
+(a)
+a digital representation of value that can be used for payment or investment purposes, that is not a fiat currency and that can be readily exchanged for funds or for another virtual currency that can be readily exchanged for funds; or
+(b)
+a private key of a cryptographic system that enables a person or entity to have access to a digital representation of value referred to in paragraph (a).‍ (
+monnaie virtuelle
+)
+End of inserted block
+(
+2
+)
+The definition
+virtual currency
+in subsection
+1
+(
+2
+) of the Regulations is repealed.
+SOR/2007-121
+Proceeds of Crime (Money Laundering) and Terrorist Financing Registration Regulations
+40
+The
+Proceeds of Crime (Money Laundering) and Terrorist Financing Registration Regulations
+are amended by adding the following after section
+6.‍1
+:
+Start of inserted block
+Review of Registration Applications and Registrations
+7
+The prescribed period for the purposes of section
+11.‍203
+of the Act is
+180
+days beginning on the day after the day on which the Minister decides to review the application for registration or the registration.
+End of inserted block
+41
+Part B of Schedule
+1
+to the Regulations is amended by adding the following after item
+18
+:
+Start of inserted block
+19
+Any licence, registration or authorization number issued to applicant by any agency or body that, under federal or provincial law, supervises or regulates applicant or that issues licences to applicant for their activities or services
+End of inserted block
+42
+The Regulations are amended by replacing “
+20
+%” with “
+5
+%” in the following provisions:
+(a)
+section
+3
+;
+(b)
+paragraphs
+7
+(a) to (c) of Part B of Schedule
+1
+;
+(c)
+paragraphs
+8
+(a) to (c) of Part B of Schedule
+1
+;
+(d)
+the portion of item
+8.‍2
+of Part B of Schedule
+1
+before paragraph (a); and
+(e)
+items
+9
+and
+10
+of Part C of Schedule
+1.
+SOR/2007-292
+Proceeds of Crime (Money Laundering) and Terrorist Financing Administrative Monetary Penalties Regulations
+43
+Part
+1
+of the schedule to the
+Proceeds of Crime (Money Laundering) and Terrorist Financing Administrative Monetary Penalties Regulations
+is amended by adding the following before item
+1
+:
+Column 1
+Column 2
+Item
+Provision of Act
+Classification of Violation
+0.‍1
+6.‍01
+Minor
+0.‍2
+6.‍11
+Minor
+44
+Part
+1
+of the schedule to the Regulations is amended by adding the following after item
+1
+:
+Column 1
+Column 2
+Item
+Provision of Act
+Classification of Violation
+1.‍1
+9(1.‍1)
+Serious
+45
+Part
+1
+of the schedule to the Regulations is amended by adding the following after item
+2
+:
+Column 1
+Column 2
+Item
+Provision of Act
+Classification of Violation
+2.‍1
+9.‍12
+Very Serious
+46
+Part
+1
+of the schedule to the Regulations is amended by adding the following after item
+3
+:
+Column 1
+Column 2
+Item
+Provision of Act
+Classification of Violation
+3.‍1
+9.‍21
+Very serious
+47
+Part
+1
+of the schedule to the Regulations is amended by adding the following after item
+14.‍7
+:
+Column 1
+Column 2
+Item
+Provision of Act
+Classification of Violation
+14.‍8
+9.‍94
+Serious
+48
+Part
+1
+of the schedule to the Regulations is amended by adding the following after item
+20
+:
+Column 1
+Column 2
+Item
+Provision of Act
+Classification of Violation
+20.‍1
+11.‍191(1)
+Serious
+20.‍2
+11.‍192
+Minor
+20.‍3
+11.‍193
+Minor
+Coordinating Amendments
+2026, c. 4
+49
+On the first day on which both section
+77
+of the
+Strengthening Canada’s Immigration System and Borders Act
+and section
+3
+of this Act are in force, the heading of Part
+1
+of the English version of the
+Proceeds of Crime (Money Laundering) and Terrorist Financing Act
+is replaced by the following:
+Record Keeping, Verifying Identity, Reporting of Suspicious Transactions, Registration, Enrolment and Other Requirements
+Bill C-36
+50
+(
+1
+)
+Subsections (
+2
+) to (
+5
+) apply if Bill C-
+36,
+introduced in the
+1
+st session of the
+45
+th Parliament and entitled
+An Act to enact the Protecting Privacy and Consumer Data Act, to amend the Personal Information Protection and Electronic Documents Act and to make amendments to other Acts
+(in this section referred to as the “other Act”), receives royal assent.
+(
+2
+)
+If section
+3
+of the other Act comes into force before section
+24
+of this Act, then sections
+37
+and
+38
+of this Act are deemed never to have come into force and are repealed.
+(
+3
+)
+If section
+3
+of the other Act comes into force on the same day as section
+24
+of this Act, then sections
+37
+and
+38
+of this Act are deemed never to have come into force and are repealed.
+(
+4
+)
+On the first day on which both section
+24
+of this Act and subsection
+14
+(
+2
+) of the
+Protecting Privacy and Consumer Data Act
+, as enacted by section
+1
+of the other Act, are in force,
+(a)
+paragraphs
+14
+(
+2
+)‍(a) and (b) of the
+Protecting Privacy and Consumer Data Act
+are replaced by the following:
+(a)
+use personal information for a purpose other than a purpose determined and recorded under subsection
+12
+(
+3
+) in any of the circumstances set out in sections
+18, 20
+and
+21,
+subsections
+22
+(
+1
+) and (
+3
+), sections
+23, 24, 26, 30
+and
+39,
+subsection
+41.‍1
+(
+2
+) and section
+50
+; or
+(b)
+disclose personal information for a purpose other than a purpose determined and recorded under subsection
+12
+(
+3
+) in any of the circumstances set out in section
+18,
+subsections
+22
+(
+1
+) and (
+3
+), sections
+23
+to
+28
+and
+31
+to
+36,
+subsection
+38
+(
+3
+) and sections
+40, 41
+and
+42
+to
+50.
+(b)
+the
+Protecting Privacy and Consumer Data Act
+is amended by adding the following after section
+41
+:
+Proceeds of Crime (Money Laundering) and Terrorist Financing Act
+41.‍1
+(
+1
+)
+An organization may collect an individual’s personal information without their knowledge or consent if the personal information is collected in accordance with section
+11.‍71
+of the
+Proceeds of Crime (Money Laundering) and Terrorist Financing Act
+.
+Use
+(
+2
+)
+An organization may use an individual’s personal information without their knowledge or consent in accordance with section
+11.‍72
+of that Act.
+(
+5
+)
+On the first day on which section
+24
+of this Act and subsections
+14
+(
+2
+) and
+70
+(
+7
+) of the
+Protecting Privacy and Consumer Data Act
+, as enacted by section
+1
+of the other Act, are all in force, subsection
+70
+(
+7
+) of the
+Protecting Privacy and Consumer Data Act
+is amended by adding the following after paragraph (d):
+(d.‍
+1
+)
+the information was collected under subsection
+41.‍1
+(
+1
+);
+Coming into Force
+Order in council
+51
+(
+1
+)
+Subsection
+2
+(
+1
+), sections
+3
+,
+8
+,
+31
+and
+32
+, subsection
+33
+(
+2
+) and section
+46
+come into force on a day or days to be fixed by order of the Governor in Council.
+90th day after royal assent
+(
+2
+)
+Sections
+4
+,
+5
+,
+7
+,
+14
+,
+15
+,
+27
+,
+28
+,
+35
+,
+41
+to
+43
+,
+45
+and
+48
+come into force on the
+90
+th day after the day on which this Act receives royal assent.
+180th day after royal assent
+(
+3
+)
+Sections
+6
+,
+10
+,
+29
+,
+44
+and
+47
+come into force on the
+180
+th day after the day on which this Act receives royal assent.
+Eighteen months after royal assent
+(
+4
+)
+Section
+30
+and subsection
+33
+(
+1
+) come into force on the day that, in the eighteenth month after the month in which this Act receives royal assent, has the same calendar number as the day on which this Act receives royal assent or, if that eighteenth month has no day with that number, on the last day of that eighteenth month.
+PART
+2
+Canada Post Corporation Act
+R.‍S.‍, c. C-10
+52
+The
+Canada Post Corporation Act
+is amended by adding the following after section
+40
+:
+Start of inserted block
+Demand, Seizure, Detention and Retention
+End of inserted block
+Liability to seizure — other Acts
+Start of inserted block
+40.‍1
+(
+1
+)
+Despite subsection
+40
+(
+3
+), anything in the course of post is liable to demand, seizure, detention or retention under the
+Criminal Code
+, the
+Controlled Drugs and Substances Act
+or the
+Cannabis Act
+, in addition to the Acts referred to in that subsection.
+End of inserted block
+Notice
+Start of inserted block
+(
+2
+)
+If anything in the course of post is demanded, seized, detained or retained under an Act referred to in subsection (
+1
+), notice of the demand, seizure, detention or retention must be given in writing to the Corporation within
+60
+days after the demand, seizure, detention or retention unless the thing in the course of post has, before the end of that period, been delivered to its addressee or returned to the Corporation.
+End of inserted block
+Not liable
+Start of inserted block
+(
+3
+)
+Subject to subsection
+40
+(
+1.‍1
+), His Majesty in right of Canada, any servant or agent of His Majesty and the Corporation are not liable to any person for any claim arising from a demand, seizure, detention or retention, under an Act referred to in subsection (
+1
+) or
+40
+(
+3
+), of anything in the course of post.
+End of inserted block
+53
+Section
+48
+of the Act is replaced by the following:
+Opening mail
+48
+Every person commits an offence who,
+Insertion start
+unless
+Insertion end
+expressly authorized by or under this Act,
+Insertion start
+the
+Criminal Code
+Insertion end
+, the
+Customs Act
+,
+Insertion start
+the
+Controlled Drugs and Substances Act
+Insertion end
+, the
+Proceeds of Crime (Money Laundering) and Terrorist Financing Act
+or
+Insertion start
+the
+Cannabis Act
+Insertion end
+, knowingly opens, keeps, secretes, delays or detains, or permits to be opened, kept, secreted, delayed or detained, any mail bag or mail or any receptacle or device authorized by the Corporation for the posting of mail.
+Published under authority of the Senate of Canada
+Publication Explorer
+Publication Explorer
+ParlVU
+Senate
+House of Commons
+Library of Parliament
+Employment at Parliament
+Important Notices

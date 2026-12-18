@@ -649,3 +649,6 @@ UK-PANDI-COAL-BAN-20270331,2026-12-18,not recorded (existing row; method side-fi
 DSRB-TABLED-20261216-SCORED-20261217,2026-12-18,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 EU-ICSU-EUCO-20261218-SCORED-20261218,2026-12-18,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 GRAHAM-RPT-SCORED-20261217,2026-12-18,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+S8-CASH-MAIL-20270630,2026-12-18,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+C31-CARF-UNHOSTED-20270630,2026-12-18,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+C43-DTC-CONSENT-20270630,2026-12-18,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
