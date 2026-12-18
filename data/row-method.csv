@@ -652,3 +652,4 @@ GRAHAM-RPT-SCORED-20261217,2026-12-18,not recorded (existing row; method side-fi
 S8-CASH-MAIL-20270630,2026-12-18,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 C31-CARF-UNHOSTED-20270630,2026-12-18,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 C43-DTC-CONSENT-20270630,2026-12-18,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+BLOOD-TRIBE-T7-RELEASE-20271231,2026-12-18,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source

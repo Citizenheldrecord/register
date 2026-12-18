@@ -1,0 +1,19 @@
+{
+  "tried_at_cst": "2026-12-18 03:57 CST",
+  "witnesses": [
+    {
+      "witness": "wayback",
+      "held": true,
+      "status": "CONFIRMED",
+      "url": "https://web.archive.org/web/20261218095716/https://bloodtribe.org/communique-from-chief-aakaayaamihtsinima-traveller-plaited-hair-on-behalf-of-blood-tribe-council/",
+      "note": "saved and OPENED, same capture"
+    },
+    {
+      "witness": "archive.today",
+      "held": false,
+      "status": "FAILED",
+      "url": "",
+      "note": "no capture (curl rc=35) curl: (35) Send failure: Broken pipe"
+    }
+  ]
+}

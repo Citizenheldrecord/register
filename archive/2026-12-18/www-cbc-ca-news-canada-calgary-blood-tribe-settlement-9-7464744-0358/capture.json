@@ -1,0 +1,15 @@
+{
+  "url": "https://www.cbc.ca/news/canada/calgary/blood-tribe-settlement-9.7464744",
+  "row_id": "BLOOD-TRIBE-T7-RELEASE-20271231",
+  "read_time_cst": "2026-12-18 03:58 CST",
+  "read_time_utc": "2026-12-18T09:58:10Z",
+  "http_status": "200",
+  "tools": {
+    "wget": "GNU Wget 1.25.0 built on linux-gnu.",
+    "chrome": "Google Chrome 157.0.8103.78",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "screenshot": "1280 px wide, top 6000 px of the page",
+  "notes": [],
+  "made_by": "tools/archive_self.py, Citizen Held Record desk (AS-347, Barry go t4571u)"
+}
