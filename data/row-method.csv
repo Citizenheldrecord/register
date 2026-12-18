@@ -646,3 +646,4 @@ C22-LAWFUL-ACCESS-P2-CIF-20271216,2026-12-17,not recorded (existing row; method 
 CA-XELTOX-SANC-20270131,2026-12-17,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 CA-PSOPS-IN2-DISCLOSE-20270331,2026-12-17,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 UK-PANDI-COAL-BAN-20270331,2026-12-17,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+DSRB-TABLED-20261216-SCORED-20261217,2026-12-17,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source

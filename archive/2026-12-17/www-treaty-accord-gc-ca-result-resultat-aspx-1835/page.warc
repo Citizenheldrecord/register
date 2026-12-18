@@ -1,0 +1,309 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-18T00:35:14Z
+WARC-Record-ID: <urn:uuid:3a745594-0450-4449-b904-9af10f67c09d>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:H6D3USQ6RLDEHCFE2MRDCJK3BQOOIBIS
+Content-Length: 512
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.treaty-accord.gc.ca/result-resultat.aspx?lang=eng&type=1&text=Defence%2c+Security+and+Resilience+Bank&page=1&maxRecords=50" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://www.treaty-accord.gc.ca/result-resultat.aspx?lang=eng&type=1&text=Defence%2c+Security+and+Resilience+Bank&page=1&maxRecords=50>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-18T00:35:14Z
+WARC-Record-ID: <urn:uuid:cb37bcf0-6bd6-4ea2-82e1-d8151b67c1da>
+WARC-IP-Address: 198.18.128.29
+WARC-Warcinfo-ID: <urn:uuid:3a745594-0450-4449-b904-9af10f67c09d>
+WARC-Block-Digest: sha1:7KLNF76VVW26JFHVMY4DV7FESFMFXSWQ
+Content-Length: 302
+
+GET /result-resultat.aspx?lang=eng&type=1&text=Defence%2c+Security+and+Resilience+Bank&page=1&maxRecords=50 HTTP/1.1
+Host: www.treaty-accord.gc.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:2e0522b0-98e3-4340-93ce-e0b816f4c592>
+WARC-Warcinfo-ID: <urn:uuid:3a745594-0450-4449-b904-9af10f67c09d>
+WARC-Concurrent-To: <urn:uuid:cb37bcf0-6bd6-4ea2-82e1-d8151b67c1da>
+WARC-Target-URI: <https://www.treaty-accord.gc.ca/result-resultat.aspx?lang=eng&type=1&text=Defence%2c+Security+and+Resilience+Bank&page=1&maxRecords=50>
+WARC-Date: 2026-12-18T00:35:14Z
+WARC-IP-Address: 198.18.128.29
+WARC-Block-Digest: sha1:AT7DCXHTMFV4OQEP6HI2EEQ2BAL6SQKU
+WARC-Payload-Digest: sha1:FRZUQA56RCKHJAG4LUHTEZ42CMZ4YORD
+Content-Type: application/http;msgtype=response
+Content-Length: 13374
+
+HTTP/1.1 200 OK
+Cache-Control: private
+Content-Type: text/html; charset=utf-8
+Server: Microsoft-IIS/10.0
+Set-Cookie: ASP.NET_SessionId=hrm1inbwa0sbtug4fici4trq; path=/; HttpOnly; SameSite=Lax
+X-AspNet-Version: 4.0.30319
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-FRAME-OPTIONS: DENY
+Content-Security-Policy: frame-ancestors 'none'
+Date: Fri, 18 Dec 2026 00:35:25 GMT
+Content-Length: 12941
+
+
+<!DOCTYPE html>
+
+<!--[if lt IE 9]><html class="no-js lt-ie9" lang="en" dir="ltr"><![endif]-->
+<!--[if gt IE 8]><!-->
+<html xmlns="http://www.w3.org/1999/xhtml" class="no-js" lang="en" dir="ltr">
+<!--<![endif]-->
+    <head>
+        <meta charset="utf-8"/>
+        <!-- Web Experience Toolkit (WET) / Boîte à outils de l'expérience Web (BOEW)
+            wet-boew.github.io/wet-boew/License-en.html / wet-boew.github.io/wet-boew/Licence-fr.html -->
+        <title>Search Results - Canada.ca</title>
+        <meta content="width=device-width,initial-scale=1" name="viewport"/>
+        <!-- Load closure template scripts -->
+        <link rel="stylesheet" href="https://www.canada.ca/etc/designs/canada/cdts/gcweb/v5_0_4/cdts/cdts-app-styles.css" integrity="sha512-LdDduYGImuTiQIQCuQgOEttk+oe7wg5+rauqTbA/Qi1qTeZuvBcWcoqr5Nn1mHepDsboEadVW9HnHuMAOqJefA==" crossorigin="anonymous"/>
+        <script type="text/javascript" src="https://www.canada.ca/etc/designs/canada/cdts/gcweb/v5_0_4/cdts/compiled/wet-en.js" integrity="sha512-reULdZ/+TEPuOMKrdXU9eZwBCNdwClGquv6pGBUTmE+NCu/r2aXKfvL84LycCaUCEvbPilOSkY9dT9hsPDFbfA==" crossorigin="anonymous" data-cdts-setup='{"cdnEnv":"prod","mode":"app","base":{},"top":{"appName":[{"href":"/","text":"Treaties"}],"lngLinks":[{"href":"https://www.treaty-accord.gc.ca/result-resultat.aspx?lang=fra\u0026amp;type=1\u0026amp;text=Defence%2c+Security+and+Resilience+Bank\u0026amp;page=1\u0026amp;maxRecords=50","lang":"fr","text":"Français"}],"search":true,"breadcrumbs":[{"href":"index.aspx","title":"Home"},{"href":"section.aspx","title":"Treaty Law Division"},{"title":"Search"}],"topSecMenu":true},"preFooter":{"showPostContent":true,"showFeedback":{},"showShare":false},"footer":{"contactLink":[]},"secmenu":{"sections":[{"sectionName":"Treaty Law Division","sectionLink":"section.aspx?lang=eng","menuLinks":[]},{"sectionName":"Treaty List","sectionLink":"search-recherche.aspx?type=10\u0026amp;page=TLA\u0026amp;lang=eng","menuLinks":[{"href":"search-recherche.aspx?type=10\u0026amp;page=TLA\u0026amp;lang=eng","text":"All"},{"href":"search-recherche.aspx?type=1\u0026amp;page=TLB\u0026amp;lang=eng","text":"Bilateral"},{"href":"search-recherche.aspx?type=2\u0026amp;page=TLM\u0026amp;lang=eng","text":"Multilateral"},{"href":"search-recherche.aspx?type=3\u0026amp;page=TLM\u0026amp;lang=eng","text":"Depositary Only"}]},{"sectionName":"Canada Treaty Series","sectionLink":"cts-rtc.aspx?lang=eng","menuLinks":[]},{"sectionName":"Other Sites of Interest","sectionLink":"sites-sites.aspx?lang=eng","menuLinks":[]},{"sectionName":"Treaty Practice and Procedure","sectionLink":"procedures.aspx?lang=eng","menuLinks":[]},{"sectionName":"Contact Us","sectionLink":"contact-contactez.aspx?lang=eng","menuLinks":[]}]},"onCDTSPageFinalized":[]}'></script> 
+        <noscript>
+            <!-- Write closure fall-back static file -->
+            <!--[if gte IE 9 | !IE ]><!-->
+<link href="https://www.canada.ca/etc/designs/canada/cdts/gcweb/v5_0_4/wet-boew/assets/favicon.ico" rel="icon" type="image/x-icon">
+<link rel="stylesheet" href="https://www.canada.ca/etc/designs/canada/cdts/gcweb/v5_0_4/wet-boew/css/theme.min.css" integrity="sha512-TnW6eFyZZiRuaOHkqjArxdDAftdNat1ZOifNsmEHL3HZ6BKnUB2TrWSybHGapzt3irVO0YSSDRSG0z0+pms4CQ==" crossorigin="anonymous">
+<link rel="stylesheet" href="https://www.canada.ca/etc/designs/canada/cdts/gcweb/v5_0_4/cdts/cdtsfixes.css" integrity="sha512-O8/COC4Cq1nQOxirAImSFJ1/ZrAHwbpiwr+A5mub0T9sbEfCb5NlcQc872m32R8IKAUO+9R4olSntWMvwgav5Q==" crossorigin="anonymous">
+<!--<![endif]-->
+<!--[if lt IE 9]>
+<link href="https://www.canada.ca/etc/designs/canada/cdts/gcweb/v5_0_4/wet-boew/assets/favicon.ico" rel="shortcut icon">
+
+
+<![endif]-->
+<!--[if lte IE 9]><![endif]-->
+<!-- Are you using the application templates? If so add the following CSS file -->
+<!-- <link rel="stylesheet" href="https://www.canada.ca/etc/designs/canada/cdts/gcweb/v5_0_4/cdts/cdtsapps.css" integrity="sha512-pllArZYYppb/vU1WgEXGBshnLiCGBJUWdhEpuCoedOktwLkY1MvwUdCDctGv5K0lr/BcPEe8bh5oRpJWZjsqkA==" crossorigin="anonymous">-->
+<link rel="stylesheet" href="https://www.canada.ca/etc/designs/canada/cdts/gcweb/v5_0_4/wet-boew/css/noscript.min.css" integrity="sha512-7DQjwfu2NyIcUk05DMhAL36nQoXO4BuI+HEbWjlOkG2llAHHiGYVROsWLNSIaGeu+P8BfQgUjZsNyxbSfQMkmA==" crossorigin="anonymous">
+<link rel="stylesheet" href="https://www.canada.ca/etc/designs/canada/cdts/gcweb/v5_0_4/cdts/cdtsnoscript.css" integrity="sha512-pKYJ8b1T/bA9RGk3wPeYyVwa6ATJC9d6nIglnmkX/JYP11LzwBTh2FgEEGPU2fcff6OIgOHEMavI26s2gltejg==" crossorigin="anonymous">
+        </noscript>
+         <link rel="stylesheet" type="text/css" href="Styles/TreatyStyle.css" />
+
+        <!-- GoC.WebTemplate Version ASPX 5.0.9264.32562 -->
+        <!-- GoC.WebTemplate.Core Version 5.0.9264.32634 -->
+
+       <!-- Stephane Google Analytics 2023 start-->
+       <!-- Global site tag (gtag.js) - Google Analytics - GAC Master (GA4) start -->
+       <script src="https://www.googletagmanager.com/gtag/js?id=G-MTE7792H4X"></script>
+       <script>
+           window.dataLayer = window.dataLayer || [];
+           function gtag() { dataLayer.push(arguments); }
+           gtag('js', new Date());
+           gtag('config', 'G-MTE7792H4X');
+       </script>
+       <!-- Global site tag (gtag.js) - Google Analytics - GAC Master (GA4) end -->
+
+       <!-- Global site tag (gtag.js) - Google Analytics - GAC Treaty (GA4) start -->
+       <script src="https://www.googletagmanager.com/gtag/js?id=G-50XGG155J0"></script>
+       <script>
+           window.dataLayer = window.dataLayer || [];
+           function gtag() { dataLayer.push(arguments); }
+           gtag('js', new Date());
+           gtag('config', 'G-50XGG155J0');
+       </script>
+       <!-- Global site tag (gtag.js) - Google Analytics - GAC Treaty (GA4) end -->
+       <!-- Stephane Google Analytics 2023 end -->
+    </head>
+    <body vocab="http://schema.org/" typeof="WebPage">
+                        
+        <div id="cdts-def-top">
+            <!-- Write closure fall-back static file -->
+            <nav aria-label="Skip Links">
+<ul id="wb-tphp">
+<li class="wb-slc"><a class="wb-sl" href="#wb-cont">Skip to main content</a></li>
+<li class="wb-slc visible-xs visible-sm visible-md visible-lg"><a class="wb-sl" href="#wb-info">Skip to "About this Web application"</a></li>
+</ul>
+</nav>
+<header aria-label="Government of Canada">
+<div id="wb-bnr" class="container">
+<div class="row">
+<div class="brand col-xs-9 col-sm-5 col-md-4" property="publisher" typeof="GovernmentOrganization">
+<img src="https://www.canada.ca/etc/designs/canada/cdts/gcweb/v5_0_4/wet-boew/assets/sig-blk-en.svg" alt="Government of Canada" property="logo">
+<span class="wb-inv"> / <span lang="fr">Gouvernement du Canada</span></span>
+<meta property="name" content="Government of Canada">
+<meta property="areaServed" typeof="Country" content="Canada">
+<link property="logo" href="https://www.canada.ca/etc/designs/canada/cdts/gcweb/v5_0_4/wet-boew/assets/wmms-blk.svg">
+</div>
+</div>
+</div>
+<div class="app-bar">
+<div class="container">
+<div class="row">
+<section class="col-xs-12">
+<h2 class="wb-inv">Name of Web application</h2>
+<a class="app-name" href="#[YourApplicationName]">Name of Web application</a>
+</section>
+</div>
+</div>
+</div>
+</header>
+            
+        </div>
+        <div class="container">
+            <div class="row">
+                <nav class="wb-sec col-md-3" typeof="SiteNavigationElement" id="wb-sec" role="navigation">
+                    <!-- Write closure fall-back static file -->
+                    <p>The menu is not available when Javascript is disabled.</p>
+                </nav>
+                <main property="mainContentOfPage" class="col-md-9" role="main" typeof="WebPageElement">
+                    <!-- the main content -->
+                    
+    <h1 class="Title2">
+        <span id="MainContent_lblSearchHeader">Search Results</span>
+    </h1>
+    <form method="post" action="./result-resultat.aspx?lang=eng&amp;type=1&amp;text=Defence%2c+Security+and+Resilience+Bank&amp;page=1&amp;maxRecords=50" id="Form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKLTY3MTYxMTQzNA9kFgJmD2QWAmYPZBYEAgEPDxYCHgRUZXh0BQ5TZWFyY2ggUmVzdWx0c2RkAgMPZBYKAgEPFgIeB1Zpc2libGVoFgICAQ8PFgIfAAW2AlRoZSBkYXRhIHlvdSBhcmUgdHJ5aW5nIHRvIGFjY2VzcyBpcyBub3QgY3VycmVudGx5IGF2YWlsYWJsZS4gUGxlYXNlIHRyeSBhZ2FpbiBsYXRlci4gSWYgeW91IHJlcXVpcmUgYSBzcGVjaWZpYyBkb2N1bWVudCBvbiBhbiB1cmdlbnQgYmFzaXMgYW5kIGFyZSB1bmFibGUgdG8gcmV0cmlldmUgaXQgZnJvbSB0aGUgd2Vic2l0ZSwgcGxlYXNlIGNvbnRhY3QgdGhlIFRyZWF0eSBMYXcgRGl2aXNpb24gYXQ6IDxhIGhyZWY9Im1haWx0bzppbmZvLmpsaUBpbnRlcm5hdGlvbmFsLmdjLmNhIj5pbmZvLmpsaUBpbnRlcm5hdGlvbmFsLmdjLmNhPC9hPi5kZAIDD2QWAgIBDw8WAh8ABRFObyBUcmVhdGllcyBmb3VuZGRkAgUPFgIfAWhkAgkPFgIeCWlubmVyaHRtbGVkAgsPZBYCAgEPDxYEHwAFElNob3cgTW9yZSBUcmVhdGllcx8BaGRkZKwMor3LtE1ghFG7/5mxfPfYB6jP2/6KugcVIESb9NCL" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['Form1'];
+if (!theForm) {
+    theForm = document.Form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=Qb4IzH0ChkzIn-D0OKOCd97PDY4vpWYQEH8rrrSoIlK0A2-zeEp3PQz6O_GaACsJvv0JNM_QcDdZvpUquLsNdudQ3ThtJIOIxdEFJAzZMZs1&amp;t=639319350540000000" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=o3lY2aFD0nAsUKm52Rv3X79PTfuPTZlk0rSIfXNH-1uP2yRIQXZnR0FX3gnDJdAj4ER-0Q6jMZjIC3lhAHwix9iQjXkwd5Ve2kh5JMi5epB53CUbJedjcZuqq5cWPrjcwggxdu1Q-46DSJ_lUQ2l_Egb-NSbuwayYUQ_nbw7NE41&amp;t=1aa034c7" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=p042cxC-ir4p8S1z9nas0wOUeEqPa_sJtNybflVJOQNMlAbXAg_ztbZnt413wc4yf3XojY7SxfdvDsNbL_ousMTS1Z_oxTknbgJsvMATfuAS0nUsfuXhh_beQTW3_63OJEt0XWMpN-RajvS3e__Kjcu2cbMV19lO4LkAc3Jl41GvB5WepSHxfgBmBTTs2vjn0&amp;t=1aa034c7" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="BFDB0600" />
+	<input type="hidden" name="__SCROLLPOSITIONX" id="__SCROLLPOSITIONX" value="0" />
+	<input type="hidden" name="__SCROLLPOSITIONY" id="__SCROLLPOSITIONY" value="0" />
+</div>
+        
+        <div id="MainContent_divNoRecordsFound" class="module-alert divError">
+            <span id="MainContent_lblNoRecCount" style="font-weight:bold;">No Treaties found</span>
+        </div>
+        
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$MainContent$ScriptManager1', 'Form1', [], [], [], 90, 'ctl00');
+//]]>
+</script>
+
+
+        <div id="MainContent_divContent" class="clsBorder pageMargin"></div>
+
+        <div id="MainContent_divPager" style="margin-top: 12px">
+            
+        </div>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+
+theForm.oldSubmit = theForm.submit;
+theForm.submit = WebForm_SaveScrollPositionSubmit;
+
+theForm.oldOnSubmit = theForm.onsubmit;
+theForm.onsubmit = WebForm_SaveScrollPositionOnSubmit;
+//]]>
+</script>
+</form>
+
+                    <!-- end main content -->
+                    <div id="cdts-def-preFooter">
+                        <!-- Write closure fall-back static file -->
+                        <section class="pagedetails ">
+<h2 class="wb-inv">"Page details"</h2>
+<div class="row">
+<div class="col-xs-12">
+<dl id="wb-dtmd">
+<dt>Date modified:&#32;</dt>
+<dd><time property="dateModified">2019-03-01</time></dd>
+</dl>
+</div>
+</div>
+</section>
+
+                    </div>
+                </main>
+             </div>
+        </div>
+        <div id="cdts-def-footer">
+            <!-- Write closure fall-back static file -->
+            <footer id="wb-info">
+<div class="gc-sub-footer">
+<div class="container d-flex align-items-center">
+<nav aria-labelledby="aboutWebApp">
+<h3 class="wb-inv" id="aboutWebApp">Government of Canada Corporate</h3>
+<ul>
+<li><a href="https://www.canada.ca/en/transparency/terms.html">Terms and conditions</a></li>
+<li><a href="https://www.canada.ca/en/transparency/privacy.html">Privacy</a></li>
+</ul>
+</nav>
+<div class="col-xs-6 visible-sm visible-xs tofpg">
+<a href="#wb-cont">Top of Page <span class="glyphicon glyphicon-chevron-up"></span></a>
+</div>
+<div class="wtrmrk align-self-end">
+<img src="https://www.canada.ca/etc/designs/canada/cdts/gcweb/v5_0_4/wet-boew/assets/wmms-blk.svg" alt="Symbol of the Government of Canada">
+</div>
+</div>
+</div>
+</footer>
+        </div>
+    </body>
+</html>
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:f56e4a5b-d376-4a56-bfdc-11d6b1b24377>
+WARC-Warcinfo-ID: <urn:uuid:3a745594-0450-4449-b904-9af10f67c09d>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-18T00:35:25Z
+WARC-Block-Digest: sha1:5ORLMHHWHZ2XR2PD7F7DQWT2ZQMGT4K3
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:3a745594-0450-4449-b904-9af10f67c09d>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:c52ec52a-be06-46f2-b372-5f61495feba5>
+WARC-Warcinfo-ID: <urn:uuid:3a745594-0450-4449-b904-9af10f67c09d>
+WARC-Concurrent-To: <urn:uuid:f56e4a5b-d376-4a56-bfdc-11d6b1b24377>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-18T00:35:25Z
+WARC-Block-Digest: sha1:NODS5QDYQOEXN6FFO3R2XF4CQOXXD3I4
+Content-Type: text/plain
+Content-Length: 332
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.treaty-accord.gc.ca/result-resultat.aspx?lang=eng&type=1&text=Defence%2c+Security+and+Resilience+Bank&page=1&maxRecords=50" 
+
+
