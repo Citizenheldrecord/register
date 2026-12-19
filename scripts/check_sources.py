@@ -184,6 +184,26 @@ def main(argv=None):
         # entry that supersedes it; the original row's own status never changes. Count both.
         scored_by = {(r.get("supersedes_id") or "").strip() for r in meta.values()
                      if (r.get("status") or "").strip().upper().startswith("SCORED") and (r.get("supersedes_id") or "").strip()}
+        # Barry go t5405s27292 (19 Dec 2026): a replaced row counts as scored only when its replacement
+        # chain (rows whose supersedes_id points back along the chain) reaches a SCORED row. An unreplaced
+        # row, or a replaced row whose chain never reaches a SCORED row, is not counted. Cycle guard: seen.
+        _repl = {}
+        for r in meta.values():
+            _sid = (r.get("supersedes_id") or "").strip()
+            if _sid:
+                _repl.setdefault(_sid, []).append(r)
+        def _chain_scored(rid, seen):
+            for k in _repl.get(rid, []):
+                kid = (k.get("id") or "").strip()
+                if not kid or kid in seen:
+                    continue
+                seen.add(kid)
+                if (k.get("status") or "").strip().upper().startswith("SCORED") or _chain_scored(kid, seen):
+                    return True
+            return False
+        for _rid in list(_repl):
+            if _rid not in scored_by and _chain_scored(_rid, {_rid}):
+                scored_by.add(_rid)
     extra = {}
     if a.claims:
         with open(a.claims, newline="") as f:

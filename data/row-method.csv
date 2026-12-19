@@ -660,3 +660,4 @@ PSPC-BUY-STEEL-20270630,2026-12-18,not recorded (existing row; method side-file 
 GX4-SCORED-20261218,2026-12-18,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
 NS1-CHK-SCORED-20261218,2026-12-18,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 O3-SCORED-20261218,2026-12-18,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+IRCC-PSR-GROUP-ZERO-2027,2026-12-19,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
