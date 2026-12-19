@@ -1,0 +1,1778 @@
+Government Bill (House of Commons) C-40 (45-1) - Royal Assent - Strengthening Canada's Defence Sector Act - Parliament of Canada
+Skip to main content
+Parliament of Canada
+Visit Parliament
+Visit
+Français
+FR
+Senate
+House of Commons
+Bill
+C-40
+If you have any questions or comments regarding the accessibility of this publication, please contact us at
+accessible@parl.gc.ca
+.
+First Reading
+Second Reading
+Third Reading
+Royal Assent
+LEGIS
+info
+Bilingual view
+XML
+PDF
+Skip to Document Navigation
+Skip to Document Content
+ENGLISH
+RECOMMENDATION
+RECOMMENDATION
+SUMMARY
+SUMMARY
+1 Short Title
+1 Short Title
+2 PART 1 Canadian Corporation for Defence Investment Act
+2 PART 1 Canadian Corporation for Defence Investment Act
+2 Enactment of Act
+2 Enactment of Act
+3 Transitional Provisions
+3 Transitional Provisions
+13 Related Amendments
+13 Related Amendments
+13 National Defence Act
+13 National Defence Act
+14 Salaries Act
+14 Salaries Act
+15 Consequential Amendments
+15 Consequential Amendments
+15 Financial Administration Act
+15 Financial Administration Act
+16 Public Service Superannuation Act
+16 Public Service Superannuation Act
+17 Customs Tariff
+17 Customs Tariff
+18 PART 2 Defence Production Act
+18 PART 2 Defence Production Act
+18 Amendments to the Act
+18 Amendments to the Act
+42 Consequential Amendments to the Access to Information Act
+42 Consequential Amendments to the Access to Information Act
+44 Terminology Changes
+44 Terminology Changes
+46 PART 3 Review, Coordinating Amendment and Coming into Force
+46 PART 3 Review, Coordinating Amendment and Coming into Force
+46 Review and Report
+46 Review and Report
+47 Coordinating Amendment
+47 Coordinating Amendment
+48 Coming into Force
+48 Coming into Force
+First Session, Forty-fifth Parliament,
+3-4-5 Charles III, 2025-2026
+STATUTES OF CANADA 2026
+CHAPTER 37
+An Act respecting production, procurement and investment in relation to national defence and national security
+ASSENTED TO
+December 16, 2026
+BILL C-40
+RECOMMENDATION
+Her Excellency the Governor General recommends to the House of Commons the appropriation of public revenue under the circumstances, in the manner and for the purposes set out in a measure entitled “
+An Act respecting production, procurement and investment in relation to national defence and national security
+”.
+SUMMARY
+This enactment contains measures relating to production, procurement and investment in respect of national defence and national security.
+Part 1 enacts the
+Canadian Corporation for Defence Investment Act
+. That Act establishes the Canadian Corporation for Defence Investment, a corporation whose mandate is to, among other things, carry out activities related to production, procurement and investment in respect of national defence for the benefit of the Canadian Forces or the Department of National Defence or for associated governments. The mandate of the Corporation also includes the promotion of the development and participation of small and medium-size Canadian businesses working in sectors related to national defence. Part 1 also makes related and consequential amendments to other Acts.
+Part 2 amends the
+Defence Production Act
+to, among other things,
+(a)
+extend the application of that Act to supplies and projects related to national security and to services related to national defence and national security;
+(b)
+provide that the Minister of Public Works and Government Services has the authority to acquire supplies and services related to national defence and national security that are required for the purposes of a department, board or agency of the Government of Canada, subject to certain exceptions;
+(c)
+extend the purposes for which that Minister may engage in stockpiling to include national defence and national security, including economic security, and the defence and security of an associated government or other state;
+(d)
+provide that Minister with new financial authorities, including the authority to enter into financial transactions for the purpose of investment in national defence and national security sectors; and
+(e)
+establish procurement rules in relation to national defence and national security.
+Part 2 also makes consequential amendments to the
+Access to Information Act
+and terminology changes to certain legislative texts.
+Part 3 provides for a review of the operation of the
+Canadian Corporation for Defence Investment Act
+and the amendments to the
+Defence Production Act
+.
+Available on the House of Commons website at the following address:
+www.ourcommons.ca
+3
+-
+4
+-
+5
+Charles III
+CHAPTER 37
+An Act respecting production, procurement and investment in relation to national defence and national security
+[
+Assented to 16th December, 2026
+]
+His Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:
+Short Title
+Short title
+1
+This Act may be cited as the
+Strengthening Canada’s Defence Sector Act
+.
+PART
+1
+Canadian Corporation for Defence Investment Act
+Enactment of Act
+Enactment
+2
+The
+Canadian Corporation for Defence Investment Act
+is enacted as follows:
+An Act respecting the establishment of the Canadian Corporation for Defence Investment
+Short Title
+Short title
+1
+This Act may be cited as the
+Canadian Corporation for Defence Investment Act
+.
+Definitions
+Definitions
+2
+The following definitions apply in this Act.
+Corporation
+means the Canadian Corporation for Defence Investment established under section
+4
+.‍ (
+Société
+)
+Minister
+means the member of the King’s Privy Council for Canada designated under section
+3
+.‍ (
+ministre
+)
+Designation
+Minister
+3
+The Governor in Council may, by order, designate a member of the King’s Privy Council for Canada as the Minister for the purposes of this Act.
+Establishment
+Establishment
+4
+A corporation is established to be known as the Canadian Corporation for Defence Investment. The Corporation may also carry on activities, and identify itself, as the Defence Investment Agency.
+Head office
+5
+The head office of the Corporation is to be at a place in Canada that is designated by the Governor in Council.
+Capacity
+6
+The Corporation has the capacity and the rights, powers and privileges of a natural person.
+Agent of His Majesty
+7
+(
+1
+)
+The Corporation is an agent of His Majesty in right of Canada.
+Exception
+(
+2
+)
+However, the Governor in Council may declare that the Corporation is not an agent of His Majesty when the Corporation is carrying out activities specified by the Governor in Council.
+Contracts
+(
+3
+)
+The Corporation may enter into contracts with His Majesty as though it were not an agent of His Majesty.
+Mandate and Powers, Duties and Functions
+Mandate
+8
+Subject to section
+9
+, the Corporation’s mandate is to
+(a)
+carry out activities related to production, procurement and investment in respect of national defence for the benefit of the Canadian Forces or the Department of National Defence;
+(b)
+carry out activities related to production, procurement and investment in respect of national defence for an
+associated government
+, as defined in section
+2
+of the
+Defence and National Security Production and Procurement Act
+, at the Minister’s request and as may be directed by the Minister;
+(c)
+provide advice on matters related to the Corporation’s mandate to the Minister, or any other federal minister, at the Minister’s request and as may be directed by the Minister;
+(d)
+carry out any other activity that the Governor in Council may assign to it; and
+(e)
+promote the development and participation of small and medium-size Canadian businesses working in sectors related to national defence.
+Minister’s power to direct
+9
+(
+1
+)
+The Minister may
+(a)
+after consulting with the Minister of National Defence, direct that the Corporation carry out or not carry out any activity or class of activities referred to in paragraph
+8
+(a); and
+(b)
+direct that the Corporation carry out any activity or class of activities within its mandate in a specified manner, including by directing that the Corporation obtain the Minister’s approval, at any specified point, before continuing to carry out an activity.
+Best interests
+(
+2
+)
+The Corporation must do as the Minister directs, and doing so is deemed to be in the best interests of the Corporation.
+Participation of Indigenous peoples
+(
+3
+)
+The Minister must direct the Corporation on the manner in which it is to
+(a)
+support the participation of Indigenous peoples in matters related to its activities; and
+(b)
+consider the protection and acquisition of intellectual property rights in carrying out its activities.
+Powers
+10
+(
+1
+)
+To carry out its mandate, the Corporation may
+(a)
+exercise the powers set out in sections
+15
+and
+16
+of the
+Defence and National Security Production and Procurement Act
+, with any reference to the Minister of Public Works and Government Services in those sections to be read as a reference to the Corporation;
+(b)
+make loans to any person;
+(c)
+make advance payments to any person;
+(d)
+with the approval of the Minister of Finance, guarantee the repayment of, or provide loan insurance or credit insurance in respect of, any financial obligation undertaken by any person;
+(e)
+with the approval of the Minister of Finance, acquire, exercise, assign or dispose of any
+shares
+, as defined in paragraph
+90
+(
+5
+)‍(e) of the
+Financial Administration Act
+, of a corporation, or any other financial or similar instrument; and
+(f)
+where authorized by the Governor in Council on the recommendation of the Minister with the concurrence of the Minister of Finance, enter into any other financial agreement or arrangement.
+For greater certainty
+(
+2
+)
+For greater certainty, loan insurance or credit insurance provided under paragraph (
+1
+)‍(d) constitutes a guarantee for the purposes of subsection
+29
+(
+1
+) of the
+Financial Administration Act
+.
+Application of other provisions
+11
+(
+1
+)
+Sections
+3.‍1, 3.‍2, 11, 16.‍1, 20, 21, 23
+to
+25
+and
+28
+of the
+Defence and National Security Production and Procurement Act
+apply with respect to the Corporation’s exercise of the powers referred to in paragraph
+10
+(
+1
+)‍(a), with any reference to the Minister of Public Works and Government Services in those sections to be read as a reference to the Corporation and with any other necessary modifications.
+For greater certainty
+(
+1.‍1
+)
+For the purposes of section
+11
+of the
+Defence and National Security Production and Procurement Act
+, the Corporation does not require the authorization of the Governor in Council.
+Minister’s exercise of powers
+(
+2
+)
+The Minister may exercise any powers under sections
+13, 14
+and
+29
+of the
+Defence and National Security Production and Procurement Act
+in respect of the Corporation’s activities.
+No payment out of Consolidated Revenue Fund
+(
+3
+)
+No amount may be paid out of the Consolidated Revenue Fund under section
+17
+of the
+Defence and National Security Production and Procurement Act
+in respect of the Corporation’s activities.
+Disposal
+12
+Subsection
+99
+(
+2
+) of the
+Financial Administration Act
+does not apply in respect of any sale or other disposal or lease of property held by the Corporation.
+Other government services and facilities
+13
+A department, board or agency of the Government of Canada may provide services and facilities to the Corporation to assist it in carrying out its mandate.
+Provision of services and facilities
+14
+The Corporation may provide services and facilities to a department, board or agency of the Government of Canada.
+Financial Provisions
+Expenditures from Consolidated Revenue Fund
+15
+(
+1
+)
+On the recommendation of the Corporation, the Minister of Finance may pay out of the Consolidated Revenue Fund to the Corporation any amount for the purpose of exercising any of the powers under paragraphs
+10
+(
+1
+)‍(a) to (c) or for any other purpose prescribed by regulation.
+Maximum amount
+(
+2
+)
+The aggregate amount paid out under subsection (
+1
+) must not at any time exceed $
+1
+billion.
+Deductions
+(
+3
+)
+The following amounts, if they are in respect of the same item for which a payment has been made under subsection (
+1
+) and have been paid by the Corporation to the Receiver General, are to be deducted from the aggregate amount referred to in subsection (
+2
+):
+(a)
+any amount in respect of the disposition of anything under Part
+1
+of the
+Defence and National Security Production and Procurement Act
+;
+(b)
+any amount in respect of the repayment of the principal amount of a loan made under paragraph
+10
+(
+1
+)‍(b);
+(c)
+any amount in respect of the repayment of an advance payment made under paragraph
+10
+(
+1
+)‍(c);
+(d)
+any amount in respect of a payment received from an
+associated government
+, as defined in section
+2
+of the
+Defence and National Security Production and Procurement Act
+; or
+(e)
+any amount in respect of a payment for any purpose prescribed by regulation referred to in subsection (
+1
+).
+Limitation on deductions
+(
+4
+)
+The total of the amounts deducted under subsection (
+3
+) in respect of any item must not exceed the total payments made under subsection (
+1
+) with respect to the same item.
+Amendment
+(
+5
+)
+The maximum amount set out in subsection (
+2
+) may be amended by an appropriation Act.
+Definition of
+item
+(
+6
+)
+In this section,
+item
+means
+(a)
+a thing referred to in paragraph (
+3
+)‍(a);
+(b)
+a loan referred to in paragraph (
+3
+)‍(b);
+(c)
+an advance payment referred to in paragraph (
+3
+)‍(c);
+(d)
+the subject-matter of an amount referred to in paragraph (
+3
+)‍(d); or
+(e)
+the subject-matter of an amount referred to in paragraph (
+3
+)‍(e).
+Loans to Corporation
+16
+At the request of the Corporation and on the recommendation of the Minister, the Minister of Finance may make loans to the Corporation out of the Consolidated Revenue Fund on any terms that the Minister of Finance may fix.
+Fees for services
+17
+The Corporation may charge fees for services that it provides in the exercise of its powers, duties and functions under this Act.
+Forgiving debt or obligation
+18
+The Corporation may forgive a debt or obligation referred to in section
+24.‍1
+of the
+Financial Administration Act
+only with the approval of the Minister and the concurrence of the Minister of Finance.
+Financial year
+19
+The Corporation’s financial year begins on April
+1
+and ends on the next March
+31
+unless the Governor in Council directs otherwise.
+Board of Directors
+Establishment and composition
+20
+(
+1
+)
+The Corporation has a board of directors consisting of
+(a)
+an Executive Chairperson of the board of directors;
+(b)
+a Chief Executive Officer of the Corporation;
+(c)
+the Deputy Minister of the department that supports the Minister, as an
+ex officio
+director; and
+(d)
+up to two other directors.
+Additional directors
+(
+2
+)
+In addition, the Governor in Council may designate up to two positions of deputy head of a federal department or equivalent rank, and the person occupying any such designated position is an
+ex officio
+director.
+Executive Chairperson
+(
+3
+)
+The Executive Chairperson is to be appointed by the Governor in Council on a part-time basis, to hold office during pleasure for the term that the Governor in Council considers appropriate. For greater certainty, the Executive Chairperson is an
+officer-director
+, as defined in section
+104.‍1
+of the
+Financial Administration Act
+, for the purposes of Division II of Part X of that Act.
+Chief Executive Officer
+(
+4
+)
+The Chief Executive Officer is to be appointed by the Governor in Council on a full-time basis, to hold office during pleasure for a term of not more than four years.
+Other directors
+(
+5
+)
+The directors referred to in paragraph (
+1
+)‍(d) may have a background or expertise in the military or the defence industry, including with respect to innovation, research, commercialization or investment, and are to be appointed by the Governor in Council on a part-time basis, to hold office during pleasure for a term of not more than four years.
+Reappointment
+(
+6
+)
+Directors referred to in paragraphs (
+1
+)‍(a), (b) and (d) are eligible to be reappointed for additional terms.
+Vice-chairperson
+(
+7
+)
+The Governor in Council may designate one of the directors referred to in paragraph (
+1
+)‍(d) as Vice-chairperson.
+Consultation
+(
+8
+)
+The Minister must consult the board of directors with respect to the appointment of the Executive Chairperson and of the Chief Executive Officer.
+Remuneration
+21
+(
+1
+)
+The Governor in Council may fix the remuneration to be paid to the directors referred to in paragraphs
+20
+(
+1
+)‍(a), (b) and (d).
+Other benefits
+(
+2
+)
+The board of directors may fix, in accordance with regulations made under paragraph
+108
+(
+3
+)‍(b) of the
+Financial Administration Act
+, the benefits, other than remuneration, to be received by the directors referred to in paragraphs
+20
+(
+1
+)‍(a), (b) and (d).
+Absence or incapacity — Executive Chairperson
+22
+(
+1
+)
+If the Executive Chairperson is absent or incapacitated or their office is vacant, the Vice-chairperson is to act as Executive Chairperson. If, in addition, the Vice-chairperson is absent or incapacitated or their office is vacant, the board of directors may authorize one of its members to act as Executive Chairperson for a period of up to
+90
+days or, with the approval of the Governor in Council, for any longer period.
+Chief Executive Officer
+(
+2
+)
+If the Chief Executive Officer is absent or incapacitated or if their office is vacant, the board of directors may authorize any individual to act as Chief Executive Officer for a period of up to
+90
+days or, with the approval of the Governor in Council, for any longer period.
+Compensation
+Compensation
+23
+The Executive Chairperson, Chief Executive Officer, directors referred to in paragraph
+20
+(
+1
+)‍(d) and officers and employees of the Corporation are deemed to be employees for the purposes of the
+Government Employees Compensation Act
+and are deemed to be employed in the federal public administration for the purposes of regulations made under section
+9
+of the
+Aeronautics Act
+.
+Regulations
+Governor in Council
+24
+(
+1
+)
+The Governor in Council may make regulations for the purpose of carrying out the purposes and provisions of this Act.
+Certain circumstances
+(
+2
+)
+The Governor in Council may, on the recommendation of the Minister with the concurrence of the Minister of Finance, make regulations
+(a)
+respecting the loans that may be made under paragraph
+10
+(
+1
+)‍(b) and the guarantees that may be given, as well as the loan insurance or credit insurance that may be provided, under paragraph
+10
+(
+1
+)‍(d);
+(b)
+specifying the circumstances in which and the manner in which the Corporation may exercise the powers under paragraph
+10
+(
+1
+)‍(e); and
+(c)
+providing for any other purpose for which an amount may be paid out of the Consolidated Revenue Fund under subsection
+15
+(
+1
+).
+Coming into Force
+Order in council
+25
+The provisions of this Act come into force on a day or days to be fixed by order of the Governor in Council.
+Transitional Provisions
+Definitions
+3
+The following definitions apply in sections
+4
+to
+12
+.
+Act
+means the
+Canadian Corporation for Defence Investment Act
+.‍ (
+Loi
+)
+Agency
+means the portion of the federal public administration, within the Department of Public Works and Government Services, known as the Defence Investment Agency.‍ (
+Agence
+)
+Corporation
+means the Canadian Corporation for Defence Investment.‍ (
+Société
+)
+Rights and property transferred
+4
+All rights and property of His Majesty under the administration, management and control of the Minister of Public Works and Government Services and used for the operations and activities of the Agency are transferred to the Corporation.
+Obligations and liabilities transferred
+5
+All obligations and liabilities of His Majesty incurred in respect of the Agency are transferred to the Corporation.
+Contracts, instruments and acts and other documents
+6
+Every reference to the Minister of Public Works and Government Services or to the Agency in a contract, instrument or act or other document executed or signed by or on behalf of the Agency is, unless the context requires otherwise, to be read as a reference to the Corporation.
+Executive Chairperson’s interim powers
+7
+During the period before the first day on which there is an Executive Chairperson and at least two other directors of the board of directors of the Corporation in office, the Executive Chairperson constitutes the board of directors of the Corporation and may exercise all the powers of the board.
+Executive Chairperson and Chief Executive Officer — first appointments
+8
+Subsection
+20
+(
+8
+) of the Act does not apply in respect of the appointment of the first Executive Chairperson of the board of directors of the Corporation or of the first Chief Executive Officer of the Corporation.
+Employees
+9
+Nothing in the Act is to be construed as affecting the status of an employee who, immediately before the day on which this section comes into force, occupied a position in the Agency, except that the employee, beginning on that day, occupies that position in the Corporation.
+Mobility — employees
+10
+An employee described in section
+9
+is deemed, while they occupy a position in the Corporation, to be a person who is employed in a portion of the federal public administration that has been designated under subsection
+35
+(
+4
+) of the
+Public Service Employment Act
+.
+Transfer of appropriations
+11
+Any amount that is appropriated, for the fiscal year in which this section comes into force, by an appropriation Act based on the Estimates for that year for defraying the federal public administration’s charges and expenses for the Agency and that is unexpended on the day on which this section comes into force is deemed, on that day, to be an amount appropriated for defraying the charges and expenses for the Corporation.
+Payments out of Consolidated Revenue Fund
+12
+On the requisition of the Minister of Finance, there may be paid out of the Consolidated Revenue Fund, within
+180
+days after the day on which this section comes into force, a sum not exceeding in the aggregate $
+30
+million to the Corporation for defraying its charges and expenses.
+Related Amendments
+R.‍S.‍, c. N-5
+National Defence Act
+13
+The
+National Defence Act
+is amended by adding the following after section
+6
+:
+Associate Minister — procurement
+6.‍1
+The Governor General may, by commission under the Great Seal, appoint an Associate Minister of National Defence for Procurement to hold office during pleasure and to exercise and perform any powers, duties and functions of the Minister that may be assigned to the Associate Minister by the Governor in Council.
+R.‍S.‍, c. S-3
+Salaries Act
+14
+Subsection
+4.‍1
+(
+3
+) of the
+Salaries Act
+is amended by adding the following after paragraph (j):
+(j.‍
+1
+)
+the Associate Minister of National Defence for Procurement;
+Consequential Amendments
+R.‍S.‍, c. F-11
+Financial Administration Act
+15
+Part I of Schedule III to the
+Financial Administration Act
+is amended by adding the following in alphabetical order:
+Canadian Corporation for Defence Investment
+Société canadienne d’investissement pour la défense
+R.‍S.‍, c. P-36
+Public Service Superannuation Act
+16
+Part I of Schedule I to the
+Public Service Superannuation Act
+is amended by adding the following in alphabetical order:
+Canadian Corporation for Defence Investment
+Société canadienne d’investissement pour la défense
+1997, c. 36
+Customs Tariff
+17
+The reference to “the Minister of Public Works and Government Services” set out in the Description of Goods of tariff item No.
+9982.‍00.‍00
+in the List of Tariff Provisions set out in the schedule to the
+Customs Tariff
+is replaced by the following:
+the Minister designated under section
+3
+of the
+Canadian Corporation for Defence Investment Act
+, the Minister of National Defence or the Minister of Public Works and Government Services
+PART
+2
+Defence Production Act
+R.‍S.‍, c. D-1
+Amendments to the Act
+18
+The long title of the
+Defence Production Act
+is replaced by the following:
+An Act respecting production and procurement in relation to defence and national security and respecting the control of certain goods
+19
+Section
+1
+of the Act is replaced by the following:
+Short title
+1
+This Act may be cited as the
+Defence and National Security Production and Procurement Act
+.
+20
+The heading before section
+2
+of the Act is replaced by the following:
+Definitions and interpretation
+21
+(
+1
+)
+The definition
+sale
+in section
+2
+of the Act is repealed.
+(
+2
+)
+The definitions
+associated government
+,
+defence projects
+and
+government issue
+in section
+2
+of the Act are replaced by the following:
+associated government
+means
+(a)
+His Majesty’s Government in the United Kingdom or any other government of the Commonwealth,
+(b)
+the government of a country that is a member of the North Atlantic Treaty Organisation,
+(c)
+the government of a country, or an international organization of states, that is recognized by the North Atlantic Treaty Organisation as a partner in good standing of that Organisation,
+(d)
+the European Union or the government of any of its member states, and
+(e)
+the government of any other country designated by the Governor in Council as being a country the defence of which is vital to the defence of Canada; (
+gouvernement associé
+)
+defence projects
+means
+(a)
+military works, including buildings, aerodromes, airports, dockyards, roads and defence fortifications,
+(b)
+works required for the production, maintenance or storage of defence supplies,
+(c)
+works in relation to residential communities, including non-military residential communities, on federal real property or federal immovables under the administration of the Minister of National Defence, or
+(d)
+works required for the purposes of national security; (
+ouvrage de défense
+)
+government issue
+means machinery, machine tools, equipment or defence supplies that are furnished by the Minister or by an agent of His Majesty on behalf of His Majesty or of an associated government, or that are acquired on behalf of His Majesty or of an associated government with funds provided by the Minister, an agent of His Majesty or an associated government; (
+fournitures d’État
+)
+(
+3
+)
+The definition
+defence contract
+in section
+2
+of the Act is amended by striking out “and” at the end of paragraph (a) and by adding the following after that paragraph:
+(a.‍
+1
+)
+a contract with His Majesty or an agent of His Majesty, or with an associated government, that in any way relates to defence services, and
+(
+4
+)
+Paragraph (a) of the definition
+defence subcontract
+in section
+2
+of the Act is replaced by the following:
+(a)
+to perform all or any part of the work or service or make or furnish anything for the purpose of any other defence contract,
+(
+5
+)
+Paragraph (c) of the definition
+defence subcontract
+in section
+2
+of the Act is replaced by the following:
+(c)
+under which any part of the services performed or to be performed consists of soliciting, attempting to negotiate or negotiating any other defence contract or soliciting or negotiating for the acquisition or disposition of anything, or for the acquisition or provision of any services, required to fulfill any other defence contract,
+(
+6
+)
+Paragraphs (a) to (c) of the definition
+defence supplies
+in section
+2
+of the Act are replaced by the following:
+(a)
+anything — including any physical thing, animal, data or intangible or incorporeal property — that is required or used for the purposes of national defence or national security or for cooperative efforts for defence or security being carried on by the Government of Canada and an associated government,
+(b)
+a vessel of any kind, whether floating or submersible, other than a pleasure craft, and
+(c)
+anything used for the production or supply of anything referred to in paragraph (a) or (b) or for the construction of defence projects; (
+matériel de défense
+)
+(
+7
+)
+Section
+2
+of the Act is amended by adding the following in alphabetical order:
+acquire
+includes to lease; (
+acquérir
+)
+defence services
+means services that are required or provided for the purposes of national defence or national security, for cooperative efforts for defence or security being carried on by the Government of Canada and an associated government or for the construction of defence projects, but does not include legal services and services provided by an individual in their capacity as an officer or employee of His Majesty or as a member of the Canadian Forces; (
+service de défense
+)
+dispose
+includes to consign and to lease; (
+disposer
+)
+22
+The headings before section
+3
+and section
+3
+of the Act are replaced by the following:
+Multiple purposes permissible
+3
+For greater certainty, works, things and services are not excluded, respectively, from the definitions
+defence projects
+,
+defence supplies
+or
+defence services
+in section
+2
+merely because the works, things or services are required, used or provided for an additional purpose beyond what is set out in the applicable definition.
+PART
+0.‍1
+General
+Act prevails
+3.‍1
+The powers, duties and functions conferred by or under this Act may be exercised or performed despite anything in the
+Department of Public Works and Government Services Act
+.
+Non-disclosure of information
+3.‍2
+No information with respect to an individual business that has been obtained under or by virtue of this Act shall be disclosed without the consent of the person carrying on that business, except
+(a)
+to a government department, or any person authorized by a government department, requiring the information for the purpose of the discharge of the functions of that department; or
+(b)
+for the purposes of any prosecution for an offence under this Act or, with the consent of the Minister, for the purposes of any civil suit or other proceeding at law.
+23
+The Act is amended by adding the following after section
+9
+:
+Powers of specific government companies
+9.‍1
+The Canadian Commercial Corporation, or a company to which the
+Government Corporations Operation Act
+applies, has capacity and power to make arrangements to act on behalf of the Minister under this Act or to enter into contracts to act as agent of His Majesty under this Act and the making of those arrangements or the entry into those contracts and the carrying out of those arrangements or contracts shall be deemed to be included in the objects and purposes for which the Corporation or the company was incorporated.
+PART
+1
+Production, Procurement and Investment
+Purpose
+Purpose of this Part
+9.‍2
+The purposes of this Part are to
+(a)
+provide for the supply of things and services, and for the construction of works, in relation to national defence and national security, including by fostering the capabilities and capacities of persons and industries to supply those things and services and by recognizing the importance of collaborative research, development, testing and evaluation platforms that involve the Canadian Armed Forces, industry and post-secondary institutions; and
+(b)
+regulate procurement in relation to national defence and national security.
+24
+Subsections
+10
+(
+1
+) and (
+2
+) of the Act are replaced by the following:
+Exclusive authority
+10
+(
+1
+)
+Subject to the
+Canadian Corporation for Defence Investment Act
+, the Minister has the exclusive authority to
+(a)
+acquire defence supplies and defence services required for the purposes of a department, board or agency of the Government of Canada; and
+(b)
+construct defence projects required for the purposes of any department, board or agency referred to in paragraph (a), except for defence projects to be constructed by individuals in their capacity as officers or employees of His Majesty or as members of the Canadian Forces.
+Exception — Shared Services Canada
+(
+2
+)
+The exercise of the powers referred to in subsection (
+1
+) is subject to any specification made by the Governor in Council under paragraph
+6
+(a) or (c) of the
+Shared Services Canada Act
+.
+25
+Section
+11
+of the Act is replaced by the following:
+Acts on behalf of associated government
+11
+The Minister, if authorized by the Governor in Council to do so, may do or undertake, on behalf of an associated government, any act or thing that the Minister is authorized to do or undertake by this Part on behalf of His Majesty.
+Delegation — other ministers
+11.‍1
+(
+1
+)
+The Minister may, subject to any terms that the Minister may specify, delegate any of the Minister’s powers, duties or functions under this Part to an appropriate minister, other than a power, duty or function set out in subsection
+15.‍1
+(
+1
+),
+17
+(
+1
+) or
+26
+(
+2
+).
+For greater certainty
+(
+2
+)
+For greater certainty, nothing in subsection (
+1
+) is to be construed as preventing an appropriate minister from doing the activities described in subsection
+15.‍1
+(
+1
+) under any other Act of Parliament or any other law.
+Delegation — chief executive
+(
+3
+)
+The Minister may, with respect to a department over which the Minister does not preside but for which the Minister is the appropriate minister, delegate any of the Minister’s powers, duties or functions under this Part, other than those set out in subsection
+15.‍1
+(
+1
+),
+17
+(
+1
+) or
+26
+(
+2
+), to the chief executive of that department.
+Subdelegation — chief executive
+(
+4
+)
+The appropriate minister for a department may, subject to and in accordance with the delegation under subsection (
+1
+), subdelegate to the chief executive of that department any of the powers, duties or functions that were delegated to the appropriate minister under that subsection.
+Subdelegation — other persons
+(
+5
+)
+The chief executive of a department may, subject to and in accordance with the delegation under subsection (
+3
+) or the subdelegation under subsection (
+4
+), subdelegate to any person under their authority any of the powers, duties or functions that were delegated or subdelegated to them under subsection (
+3
+) or (
+4
+).
+Definitions
+(
+6
+)
+The following definitions apply in this section.
+appropriate minister
+has the same meaning as in section
+2
+of the
+Financial Administration Act
+.‍ (
+ministre compétent
+)
+chief executive
+means
+(a)
+with respect to a department named in Part I of Schedule VI to the
+Financial Administration Act
+, its deputy minister;
+(b)
+with respect to a department named in Part II or III of that Schedule, the person occupying the position set out opposite that name; and
+(c)
+with respect to a department that is not named in that Schedule, the chief executive officer, deputy head or the person who occupies any other similar position in that department.‍ (
+administrateur principal
+)
+26
+Section
+12
+of the Act and the heading before it are replaced by the following:
+Duties of Minister
+12
+The Minister shall
+(a)
+examine into, organize, mobilize and conserve the resources of Canada that contribute to defence supplies and their sources of supply;
+(b)
+examine into, organize, mobilize and conserve the workforce, agencies and facilities available for the supply of defence supplies, the provision of defence services and the construction of defence projects;
+(c)
+explore, estimate and provide for the fulfillment of the present and future needs of the Government of Canada and the community with respect to the supply of defence supplies, the provision of defence services and the construction of defence projects; and
+(d)
+generally take steps to mobilize, conserve and coordinate all economic and industrial facilities in respect of defence supplies, defence services and defence projects and their supply, provision or construction.
+27
+(
+1
+)
+Subsection
+13
+(
+1
+) of the Act is replaced by the following:
+Request for information
+13
+(
+1
+)
+The Minister may, by notice in writing, require that a person referred to in subsection (
+2
+) provide the Minister with any information with respect to
+(a)
+defence supplies produced, dealt in or controlled by the person or that the person holds, has contracted for or contemplates acquiring, as well as the sources of supply for them;
+(b)
+defence services provided by the person or that the person has contracted to provide or contemplates providing, as well as the sources of supply for them; and
+(c)
+the facilities or accommodation that the person has available for or that are adaptable to the production or storage of defence supplies, the provision of defence services or the construction of defence projects.
+Duty to provide
+(
+1.‍1
+)
+The person referred to in the notice shall provide the requested information at the times, and in the form and manner, specified in the notice.
+(
+2
+)
+The portion of subsection
+13
+(
+2
+) of the English version of the Act before paragraph (a) is replaced by the following:
+Persons providing information
+(
+2
+)
+Subsection (
+1
+) applies with respect to any person who
+(
+3
+)
+Subsection
+13
+(
+2
+) of the Act is amended by striking out “or” at the end of paragraph (a), by adding “or” at the end of paragraph (b) and by adding the following after paragraph (b):
+(c)
+provides defence services or carries on a business that, in the opinion of the Minister, is suitable for providing defence services.
+28
+Section
+14
+of the Act is replaced by the following:
+Other departments to assist Minister in obtaining information
+14
+If a government department has, under any Act, the power to obtain, for any purpose, information on matters with respect to which the Minister is empowered to require that information be provided under subsection
+13
+(
+1
+), that department shall, if so required by the Minister, exercise that power for the purpose of assisting the Minister in obtaining that information.
+29
+Section
+15
+of the Act is replaced by the following:
+Stockpiling
+15
+(
+1
+)
+Subject to this Part, the Minister may, on behalf of His Majesty, acquire, store, maintain, transport or dispose of anything designated by the Governor in Council.
+Designation
+(
+2
+)
+For the purposes of subsection (
+1
+), the Governor in Council may designate anything that is essential to the needs of Canada, of a community in or outside of Canada or of an associated government for
+(a)
+the purposes of national defence, of national security, including economic security, or of the defence or security of an associated government or other state; or
+(b)
+the purpose of safeguarding against possible shortages of the thing.
+30
+The Act is amended by adding the following after section
+15
+:
+Financial assistance
+15.‍1
+(
+1
+)
+For a purpose related to production, procurement or investment in respect of national defence or national security, or for a purpose related to defence supplies, defence services or a defence project or to subsection
+15
+(
+1
+), the Minister may
+(a)
+make loans to any person;
+(b)
+make advance payments to any person;
+(c)
+with the approval of the Minister of Finance, guarantee the repayment of any financial obligation undertaken by any person; and
+(d)
+where authorized by the Governor in Council on the recommendation of the Minister with the concurrence of the Minister of Finance, enter into any other financial agreement or arrangement.
+For greater certainty
+(
+2
+)
+For greater certainty, the Minister’s powers set out in subsection (
+1
+) are in addition to the Minister’s other powers under this Part.
+Intellectual property rights
+(
+3
+)
+The Minister shall consider the protection and acquisition of intellectual property rights in exercising the Minister’s powers set out in subsection (
+1
+).
+31
+The heading before section
+16
+of the Act is repealed.
+32
+(
+1
+)
+The portion of section
+16
+of the Act before paragraph (a) is replaced by the following:
+Ministerial powers
+16
+The Minister may, on behalf of His Majesty and subject to this Part,
+(
+2
+)
+Paragraph
+16
+(a) of the Act is replaced by the following:
+(a)
+acquire, utilize, store, transport or dispose of defence supplies;
+(
+3
+)
+Paragraphs
+16
+(c) to (g) of the Act are replaced by the following:
+(c)
+construct, acquire or dispose of defence projects;
+(d)
+acquire defence services or professional or commercial services other than defence services;
+(e)
+acquire or dispose of real or personal property or any interest in real or personal property, or an immovable or a movable or any right in an immovable or a movable, that, in the Minister’s opinion, is or is likely to be useful for any purpose mentioned in paragraph (a), (b) or (c); and
+(f)
+do all things that, in the Minister’s opinion, are incidental to or useful for any of the matters referred to in paragraphs (a) to (e) or that may be authorized by the Governor in Council with respect to the procurement, construction or disposition of defence supplies or defence projects or the procurement of defence services.
+33
+The Act is amended by adding the following after section
+16
+:
+Dealings for other purposes
+16.‍1
+Anything that is acquired or produced, any service that is acquired, and any work that is acquired or constructed, under this Part may be dealt with under this Part for any purpose.
+34
+Sections
+17
+to
+19
+of the Act are replaced by the following:
+Expenditures from Consolidated Revenue Fund
+17
+(
+1
+)
+The Minister may pay out of the Consolidated Revenue Fund any amount payable in respect of the exercise of any power under any of subsection
+15
+(
+1
+), paragraphs
+15.‍1
+(
+1
+)‍(a) and (b) and section
+16
+or in respect of any other purpose prescribed by regulation.
+Maximum amount
+(
+2
+)
+The aggregate amount paid out under subsection (
+1
+) must not at any time exceed $
+1
+billion.
+Deductions
+(
+3
+)
+The following amounts, if they are in respect of the same item for which a payment has been made under subsection (
+1
+), are to be deducted from the aggregate amount referred to in subsection (
+2
+):
+(a)
+any amount deposited in the Consolidated Revenue Fund that is received from the disposition of anything under this Part;
+(b)
+any amount deposited in the Consolidated Revenue Fund in repayment of the principal amount of a loan or in repayment of an advance payment;
+(c)
+any amount charged to another appropriation that is authorized by Parliament;
+(d)
+any amount deposited in the Consolidated Revenue Fund that is received from an associated government or an agent of His Majesty; and
+(e)
+any amount deposited in the Consolidated Revenue Fund in relation to an amount paid out in respect of a purpose prescribed by regulation under paragraph
+33
+(
+2
+)‍(b).
+Limitation on deductions
+(
+4
+)
+The total of the amounts deducted under subsection (
+3
+) in respect of any item must not exceed the total payments made under subsection (
+1
+) with respect to the same item.
+Losses
+(
+5
+)
+A loss sustained in the acquisition and subsequent disposition of anything, or on account of any loan or advance payment or otherwise, and in respect of which a payment has been made under subsection (
+1
+) may be deducted from the aggregate amount referred to in subsection (
+2
+) if Parliament authorizes the deduction in an appropriation Act.
+Amendment
+(
+6
+)
+The maximum amount set out in subsection (
+2
+) may be amended by an appropriation Act.
+Definition of
+item
+(
+7
+)
+In this section,
+item
+means
+(a)
+a thing referred to in paragraph (
+3
+)‍(a);
+(b)
+a loan or advance payment referred to in paragraph (
+3
+)‍(b);
+(c)
+the subject-matter of an appropriation referred to in paragraph (
+3
+)‍(c);
+(d)
+the subject-matter of an amount received that is referred to in paragraph (
+3
+)‍(d); or
+(e)
+the subject-matter of an amount referred to in paragraph (
+3
+)‍(e).
+Limitation
+18
+Subject to the regulations, the Minister is not authorized to make, in respect of the exercise of a power under paragraph
+15.‍1
+(
+1
+)‍(a), a payment out of the Consolidated Revenue Fund under subsection
+17
+(
+1
+) if the exercise of the power is for the purpose of
+(a)
+the construction, acquisition, extension or improvement of capital equipment or works by any person; or
+(b)
+research, development or innovation in relation to defence supplies or defence services.
+35
+Paragraph
+20
+(b) of the Act is replaced by the following:
+(b)
+subject to any provisions in the contract, His Majesty or the associated government in whom the title is vested is entitled at any time to remove or dispose of the government issue or building.
+36
+The Act is amended by adding the following after section
+25
+:
+Rules on Competitive Procurement
+Application
+26
+(
+1
+)
+Sections
+27
+to
+29
+apply with respect to a defence contract, or a contract to acquire things or services under section
+15,
+that provides for the payment of any money by His Majesty and that is not a lease of real property or immovables.
+Exclusive authority
+(
+2
+)
+The Minister has the exclusive authority to determine any question as to whether a contract is one that is described in subsection (
+1
+).
+Application of regulations — inconsistency or conflict
+(
+3
+)
+Nothing in sections
+27
+to
+29
+precludes the application of regulations made under section
+41
+of the
+Financial Administration Act
+to contracts described in subsection (
+1
+). However, regulations made in respect of sections
+27
+to
+29
+prevail — and, for greater certainty, those sections also prevail — over regulations made under that section
+41
+to the extent of any inconsistency or conflict.
+Competitive procurement process
+27
+Subject to section
+28,
+the Minister shall conduct a competitive procurement process for a contract before entering into it.
+Exceptions
+28
+The Minister may dispense with conducting a competitive procurement process with respect to a contract if, in the Minister’s opinion,
+(a)
+the contract is for the purposes of addressing an urgent operational requirement;
+(b)
+the dispensation is necessary for the purposes of
+(i)
+conducting military operations,
+(ii)
+constructing, maintaining or operating critical defence projects, or
+(iii)
+safeguarding national security;
+(c)
+the dispensation is warranted in order to support a sector of the Canadian economy that is important to national defence or to national security, including economic security;
+(d)
+the contract is for defence supplies or defence services that are interoperable with defence projects, defence supplies or defence services — or that are interchangeable with defence supplies or defence services — of the Government of Canada or of an associated government;
+(e)
+the contract is in relation to sensitive technology;
+(f)
+only one person is capable of performing the contract;
+(g)
+the purpose of the contract is, for operational reasons, to fulfill an interim requirement for defence supplies or defence services or to ensure defence logistical capabilities on an interim basis;
+(h)
+the contract is related to a contract referred to in paragraph (g);
+(i)
+the contract is for the purpose of research, development or innovation in relation to defence supplies or defence services;
+(j)
+the contract is for defence supplies or defence services that were the subject of funding provided by the Government of Canada for research, development or innovation;
+(k)
+the contract is to be entered into
+(i)
+with a government entity,
+(ii)
+under an agreement or arrangement with a government entity, or
+(iii)
+under a procedure of an international organization of states of which Canada is a member;
+(l)
+any exception, set out in regulations made under section
+41
+of the
+Financial Administration Act
+, to a requirement to conduct a competitive procurement process applies, with any necessary modifications, in the circumstances; or
+(m)
+any other exception prescribed by regulation applies in the circumstances.
+Exclusion
+29
+(
+1
+)
+The Minister may exclude any person from participating in a competitive procurement process if the Minister has reasonable grounds to believe that the person, any person related to that person or anything proposed to be used in the performance of the contract poses a risk to national defence, national security or public safety.
+Reasons not required
+(
+2
+)
+The Minister is not required to provide a person who has been excluded under subsection (
+1
+) with the reasons for the exclusion.
+37
+Sections
+30
+to
+32
+of the Act are repealed.
+38
+Section
+33
+of the Act is replaced by the following:
+Regulations
+33
+(
+1
+)
+The Governor in Council may make regulations to carry out the purposes and provisions of this Part, including regulations
+(a)
+respecting the exercise of the Minister’s powers under section
+15
+;
+(b)
+authorizing the Minister, for the purposes of national defence or national security or if faced with an emergency, to require that any person do anything, under the control and direction of the Minister, that the Minister may do under section
+15
+;
+(c)
+fixing terms that are deemed to be expressly set out in contracts, or classes of contracts, entered into under this Part or in documents, or classes of documents, relating to such contracts and their formation;
+(d)
+respecting the provision of information in relation to the costing of contracts described in subsection
+26
+(
+1
+);
+(e)
+respecting the procedure for conducting a competitive procurement process under section
+27
+; and
+(f)
+respecting the meaning of “urgent operational requirement”, “sensitive technology” and “government entity” for the purposes of section
+28.
+Regulations — certain provisions
+(
+2
+)
+The Governor in Council may, on the recommendation of the Minister with the concurrence of the Minister of Finance, make regulations
+(a)
+respecting the loans that may be made under paragraph
+15.‍1
+(
+1
+)‍(a) and the guarantees that may be given under paragraph
+15.‍1
+(
+1
+)‍(c);
+(b)
+providing for any other purpose for which an amount may be paid out of the Consolidated Revenue Fund under subsection
+17
+(
+1
+); and
+(c)
+respecting exceptions to the limitation set out in section
+18.
+Orders
+(
+3
+)
+The Governor in Council may make orders to carry out the purposes and provisions of this Part.
+Inconsistency or conflict
+(
+4
+)
+Nothing in paragraph (
+1
+)‍(c) precludes the application of regulations made under section
+42
+of the
+Financial Administration Act
+to contracts entered into under this Part. However, regulations made under paragraph (
+1
+)‍(c) prevail over regulations made under that section
+42
+to the extent of any inconsistency or conflict.
+39
+The Act is amended by adding the following after section
+33
+:
+Regulations — administrative monetary penalties
+33.‍1
+(
+1
+)
+The Governor in Council may make regulations establishing an administrative monetary penalties scheme for the purpose of promoting compliance with respect to the regulations made under paragraph
+33
+(
+1
+)‍(b) or (d), including regulations
+(a)
+respecting appeals of any orders or decisions in proceedings relating to the scheme; and
+(b)
+in relation to the recovery, as a debt, of unpaid penalties and any additional penalty to be paid in respect of those unpaid penalties.
+Request for review
+(
+2
+)
+The regulations shall provide a right to request a review by the Minister of any acts or omissions that constitute an alleged violation or the amount of a penalty.
+Maximum penalty
+(
+3
+)
+The maximum penalty in respect of a violation is $
+2,000,000.
+Offence or violation
+(
+4
+)
+If an act or omission can be proceeded with as a violation under a regulation made under subsection (
+1
+) or as an offence under this Act, proceeding in one manner precludes proceeding in the other.
+40
+Subsection
+45
+(
+2
+) of the Act is replaced by the following:
+Other offences
+(
+2
+)
+Every person who contravenes any other provision of this Act, with the exception of section
+27,
+or any provision of the regulations is guilty of an offence punishable on summary conviction and liable to a fine of not more than $
+25,000
+or to imprisonment for a term of not more than
+12
+months, or to both.
+41
+The schedule to the Act is amended by replacing every reference to “
+Defence Production Act
+” with a reference to “
+Defence and National Security Production and Procurement Act
+”.
+R.‍S.‍, c. A-1
+Consequential Amendments to the
+Access to Information Act
+42
+Schedule II to the
+Access to Information Act
+is amended by striking out the reference to
+Defence Production Act
+Loi sur la production de défense
+and the corresponding reference to “section
+30
+”.
+43
+Schedule II to the Act is amended by adding, in alphabetical order, a reference to
+Defence and National Security Production and Procurement Act
+Loi sur la production et l’approvisionnement pour la défense et la sécurité nationale
+and a corresponding reference to “section
+3.‍2
+”.
+Terminology Changes
+Replacement of “
+Defence Production Act
+”
+44
+Every reference to “
+Defence Production Act
+” is replaced by a reference to “
+Defence and National Security Production and Procurement Act
+” in the following provisions:
+(a)
+in the
+Export Permits Regulations
+,
+(i)
+the definition
+DPA controlled goods
+in section
+1,
+and
+(ii)
+clauses
+3
+(
+3
+)‍(b)‍(i)‍(A) and (B) and subparagraph
+3
+(
+3
+)‍(b)‍(ii);
+(b)
+the definition
+Act
+in section
+1
+of the
+Controlled Goods Regulations
+; and
+(c)
+in the
+Shipment by Post of Certain Prohibited Firearms and Prohibited Devices by Certain Businesses Regulations
+,
+(i)
+subsection
+2
+(
+2
+),
+(ii)
+subsection
+2.‍1
+(
+2
+), and
+(iii)
+subsection
+2.‍2
+(
+2
+).
+Other references to
+Defence Production Act
+45
+Unless the context requires otherwise, every reference to the
+Defence Production Act
+in any provision of an Act of Parliament or of a
+statutory instrument
+, as defined in subsection
+2
+(
+1
+) of the
+Statutory Instruments Act
+, is to be read as a reference to the
+Defence and National Security Production and Procurement Act
+.
+PART
+3
+Review, Coordinating Amendment and Coming into Force
+Review and Report
+Review
+46
+(
+1
+)
+The Minister of Public Works and Government Services and the
+Minister
+, as defined in section
+2
+of the
+Canadian Corporation for Defence Investment Act
+, must undertake a review of the operation of that Act and the amendments to the
+Defence and National Security Production and Procurement Act
+made by this Act within five years after the day on which this subsection comes into force.
+Report
+(
+2
+)
+A report on the review must be laid before each House of Parliament as soon as feasible after the report is completed.
+Coordinating Amendment
+Bill C-31
+47
+If Bill C-
+31
+, introduced in the
+1
+st session of the
+45
+th Parliament and entitled
+Budget
+2025
+Implementation Act, No.
+2
+, receives royal assent, then the Division of that Act entitled “
+Defence Investment Agency Act
+and
+Defence Production Act
+” is repealed.
+Coming into Force
+Order in council
+48
+The provisions of this Act, other than sections
+2
+and
+47
+, come into force on a day or days to be fixed by order of the Governor in Council.
+Published under authority of the Speaker of the House of Commons
+Publication Explorer
+Publication Explorer
+ParlVU
+Senate
+House of Commons
+Library of Parliament
+Employment at Parliament
+Important Notices
