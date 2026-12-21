@@ -1,0 +1,8 @@
+# FAILED entry fields: GX-REPLY-1218-SCORED-20261218
+
+## Line 2026-12-21
+- 1. Required / record on scoring date: The test required that by 18 Dec 2026 SCC docket 42200 shows the appellants' single factum in reply to all interventions and each respondent group's single factum in reply to all interventions filed ("FAILED: any of those reply factums is missing by that date. Docket rechecked 24 to 48 hours later before any FAILED entry."). The record: the SCC 42200 docket, final recheck read 2026-12-20 21:07 CST and re-read 2026-12-21 00:11 CST (HTTP 200), lists "Reply factum on appeal, (Book Form), Incomplete, (Printed version due on 2026-12-29)" dated 2026-12-18 by the Ehattesaht respondents and "Reply factum on appeal, (Letter Form), Incomplete, (Printed version due on 2026-12-24)" dated 2026-12-17 by the Gitxaala respondents, and no reply factum by the appellants (Chief Gold Commissioner of British Columbia). Primary https://www.scc-csc.ca/cases-dossiers/search-recherche/42200/.
+- 2. Why still live: the appeal was adjourned to the 2027 Fall session by the Chief Justice order of 17 Dec 2026 ("The motion is granted and the appeal is adjourned to the 2027 Fall session."), and the docket lists no appellants' reply factum to the interventions. Blocking layer: courts.
+- 3. Accountable: Appellants in SCC 42200 (Chief Gold Commissioner of British Columbia); SCC Registrar.
+- 4. Closing document or promise: none on record as of 2026-12-21 00:11 CST (read: https://www.scc-csc.ca/cases-dossiers/search-recherche/42200/).
+- 5. Next check: no dated next step found; late watch until 2027-12-18 (LATE-WATCH.csv, opened on the 2026-12-18 scoring date), then quarterly recheck.
