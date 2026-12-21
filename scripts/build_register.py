@@ -589,6 +589,21 @@ def apply_footer(t, name):
     return t.replace("</body>", FOOTER + "</body>", 1)
 
 
+# Google indexing (Barry go t5529s27833, 21 December 2026): every build keeps the canonical link
+# pointing at the primary register, so the mirror is never indexed as a duplicate.
+CANONICAL_BASE = "https://register.sovereignrealism.ca/"
+
+def ensure_canonical(t, name):
+    url = CANONICAL_BASE + ("" if name == "index.html" else name)
+    tag = '<link rel="canonical" href="%s">' % url
+    if 'rel="canonical"' in t:
+        return t
+    head_end = t.find("</head>")
+    m = re.search(r'<meta name="viewport"[^>]*>\n', t[:head_end] if head_end >= 0 else t)
+    if not m:
+        return t
+    return t[:m.end()] + tag + "\n" + t[m.end():]
+
 def render_index(tpl, rows, csv_text, csv_name, json_name, csv_sha, iso):
     ld = rc.long_date(iso)
     links = ra.load_links()
@@ -970,8 +985,11 @@ def build(uid, out_dir, source, allow_overwrite=False):
     csv_sha = sha(csv_text.encode("utf-8"))
     readme = render_readme(open(os.path.join(ROOT, "README.md"), encoding="utf-8").read(), rows, csv_name, csv_sha, iso)
     index = render_index(open(os.path.join(ROOT, "index.html"), encoding="utf-8").read(), rows, csv_text, csv_name, json_name, csv_sha, iso)
+    index = ensure_canonical(index, "index.html")
     pe_path = os.path.join(ROOT, "plain-english.html")
     plain = apply_footer(open(pe_path, encoding="utf-8").read(), "plain-english.html") if os.path.exists(pe_path) else None
+    if plain is not None:
+        plain = ensure_canonical(plain, "plain-english.html")
     if plain is not None:
         ov = overlaps_md(rows)
         if ov:

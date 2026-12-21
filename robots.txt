@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://register.sovereignrealism.ca/sitemap.xml
