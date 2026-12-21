@@ -563,21 +563,21 @@ def next_on_clock(rows, iso, n=5):
             % (rc.long_date(iso), cells, pd))
 
 
-CODEBERG = "https://codeberg.org/citizen-held-record/register"
+MIRROR = "https://mirror.sovereignrealism.ca/"   # Cloudflare Pages mirror (Codeberg retired 21 December 2026, Barry go t5525u)
 
 
 def copies_line(uid):
-    """Display only (rule entry R-2026-10-19-J): names the copies and the update the Codeberg copy is refreshed to."""
-    return ('<!-- COPIES --><p class="copies" id="copies-line">Copies of this record: GitHub (this site) and Codeberg, <a href="%s">%s</a> '
-            '(manual copy; the desk refreshes it to update %s after each push and checks the checksum below).</p><!-- /COPIES -->'
-            % (CODEBERG, CODEBERG, html.escape(uid)))
+    """Display only (rule entry R-2026-10-19-J): names the copies and the update the Cloudflare Pages mirror is refreshed to."""
+    return ('<!-- COPIES --><p class="copies" id="copies-line">Copies of this record: GitHub (this site, <a href="https://register.sovereignrealism.ca/">https://register.sovereignrealism.ca/</a>) and the mirror on Cloudflare Pages, <a href="%s">%s</a> '
+            '(the desk refreshes it to update %s after each push and checks the checksum below).</p><!-- /COPIES -->'
+            % (MIRROR, MIRROR, html.escape(uid)))
 
 
 CC_BY = "https://creativecommons.org/licenses/by/4.0/"
 FOOTER = ('<!-- COPYRIGHT --><footer class="copyright"><p class="small">&copy; 2026 Barry Sharp. Sovereign Realism register. '
           'Licensed under <a href="%s" rel="license">CC BY 4.0</a>: share and adapt with credit. '
           'Full licence text: <a href="LICENSE">LICENSE</a>.</p>'
-          '<p class="small">First published by Barry Sharp in 2026. Every entry is dated, archived and kept in public history on <a href="https://github.com/Citizenheldrecord/register">GitHub</a> and <a href="https://codeberg.org/citizen-held-record/register">Codeberg</a>, so the record shows who built it and when.</p></footer><!-- /COPYRIGHT -->\n' % CC_BY)
+          '<p class="small">First published by Barry Sharp in 2026. Every entry is dated, archived and kept in public history on <a href="https://github.com/Citizenheldrecord/register">GitHub</a> and <a href="https://mirror.sovereignrealism.ca/">the mirror on Cloudflare Pages</a>, so the record shows who built it and when.</p></footer><!-- /COPYRIGHT -->\n' % CC_BY)
 
 
 def apply_footer(t, name):

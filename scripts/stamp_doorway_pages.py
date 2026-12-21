@@ -60,14 +60,14 @@ def stamp_page(name: str, text: str, live: dict, built: str, update_id: str = ''
     letter = " (update %s)" % update_id if update_id else ""
     built_line = (
         "Built %s%s from the register's data file, "
-        "https://citizenheldrecord.github.io/register/data/entries.csv "
+        "https://register.sovereignrealism.ca/data/entries.csv "
         "(%d rows, sha256 %s), as at %s. Display only: it changes no entry."
         % (built, letter, n, sha, live["long"])
     )
     built_pat = (
         r"Built \d{4}-\d{2}-\d{2}(?:\s+\d{1,2}:\d{2}\s*CST)?(?:\s+\(update \d{4}-\d{2}-\d{2}[a-z]?\))? "
         r"from the register's data file,\s*"
-        r"https://citizenheldrecord\.github\.io/register/data/entries\.csv\s*"
+        r"https://(?:citizenheldrecord\.github\.io/register|register\.sovereignrealism\.ca)/data/entries\.csv\s*"
         r"\(\d+ rows, sha256 [0-9a-fA-F]{64}\), as at [^.]+\. Display only: it changes no entry\."
     )
     text, k = _sub(text, built_pat, built_line, required=False, name="Built line in " + name)

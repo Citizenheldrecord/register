@@ -448,7 +448,7 @@ function renderMeta() {
   $("last-checked-line").textContent = DATA.lastChecked || "Last checked: not found in data/last-checked.txt.";
   $("verify").textContent = "Checked in this browser: the SHA-256 of the loaded data/entries.csv is shown above.";
   const copies = $("copies-line");
-  if (copies) copies.innerHTML = 'Copies of this record: the live site on <a href="https://github.com/Citizenheldrecord/register">GitHub</a> and the Codeberg mirror, <a href="https://codeberg.org/citizen-held-record/register">https://codeberg.org/citizen-held-record/register</a> (manual copy; the desk refreshes it after each push and checks the checksum). This page is a live register and is not those sites.';
+  if (copies) copies.innerHTML = 'Copies of this record: the live site on <a href="https://register.sovereignrealism.ca/">GitHub Pages</a> and the mirror on Cloudflare Pages, <a href="https://mirror.sovereignrealism.ca/">https://mirror.sovereignrealism.ca/</a> (the desk refreshes it after each push and checks the checksum). This page is a live register and is not those sites.';
   const hist = document.getElementById("checked-history");
   if (hist) hist.textContent = (DATA.lastCheckedAll || "").trim();
 }
