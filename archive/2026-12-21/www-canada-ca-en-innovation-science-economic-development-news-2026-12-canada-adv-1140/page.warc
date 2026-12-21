@@ -1,0 +1,889 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-21T17:40:18Z
+WARC-Record-ID: <urn:uuid:f48cfdf1-5c30-4e79-8bdf-1888d8822efe>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:T5RY7BBYV7YAFJDHQALJBKVN63GDFQ24
+Content-Length: 566
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-21T17:40:18Z
+WARC-Record-ID: <urn:uuid:5a18f535-13ff-4c7f-bbd6-45d0e6155fc5>
+WARC-IP-Address: 198.18.128.25
+WARC-Warcinfo-ID: <urn:uuid:f48cfdf1-5c30-4e79-8bdf-1888d8822efe>
+WARC-Block-Digest: sha1:WUQW4VQK36HSIYRUABB76XUUC4IGADAD
+Content-Length: 356
+
+GET /en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html HTTP/1.1
+Host: www.canada.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:0ece74de-27ec-4278-ae36-9444b6625f2e>
+WARC-Warcinfo-ID: <urn:uuid:f48cfdf1-5c30-4e79-8bdf-1888d8822efe>
+WARC-Concurrent-To: <urn:uuid:5a18f535-13ff-4c7f-bbd6-45d0e6155fc5>
+WARC-Target-URI: <https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html>
+WARC-Date: 2026-12-21T17:40:18Z
+WARC-IP-Address: 198.18.128.25
+WARC-Block-Digest: sha1:FKNAH2DQ5UMLGPUPC6JNMF44G7NI2L7O
+WARC-Payload-Digest: sha1:FITRTMVQFNBS5AASA6QKFZ3ZMOXU6GUS
+Content-Type: application/http;msgtype=response
+Content-Length: 36804
+
+HTTP/1.1 200 OK
+Content-Type: text/html;charset=utf-8
+Server: Apache
+X-Dispatcher: dispatcher1cacentral1-29958879
+X-Vhost: publish
+X-Content-Type-Options: nosniff
+Last-Modified: Mon, 21 Dec 2026 15:35:47 GMT
+X-Akamai-Transformed: 9 - 0 pmb=mRUM,1
+Vary: Accept-Encoding
+Date: Mon, 21 Dec 2026 17:40:18 GMT
+Content-Length: 35476
+Connection: keep-alive
+Set-Cookie: aka-ca-site-token=46d02e174c8200008264296b0302000058082500; path=/; secure
+Server-Timing: cdn-cache; desc=HIT
+Server-Timing: edge; dur=1
+Alt-Svc: h3=":443"; ma=93600
+Access-Control-Allow-Origin: *
+X-Frame-Options: DENY
+Strict-Transport-Security: max-age=31536000
+Akamai-GRN: 0.46d02e17.1797874818.e56b990c
+Set-Cookie: ak_bmsc=38F14CF32B4D6F8BCD5EFF9F7968B8B8~000000000000000000000000000000~YAAQRtAuF4Q+EoKiAQAA052wmQKCo+Q/cF28gV1XfP8ayDUae4O+BiZiq4n2pfD9lW8KH4ODKoX+42bO8rkLgTqDHYfN0e2w9/xVuENJP41bzu1leeR/3jBg0TQSjuqrRjFEwcG3uCctcKisZYaNQ7jQ8rjeEXaLoAG3FdhZJ2l1RHhnTuC6q8M92Tnvcuk7wXyP+0t3ctLx8ilj43I4r9FJ35ZH+AfIFyuZUP1DBGNDnb9RMQmPzy1V9jqGYxhxWywL82enuBkQJ/VN/oTXPVIpc0vxFe+K/cH3vp0K4pKXDREP6zsCfPFOMEt8s5O05HLWJpanh9O9FdUvZ8FNTJ5S50D5oODMlKbVBhBocekBQB8dXXYHY2w=; Domain=.canada.ca; Path=/; Expires=Mon, 21 Dec 2026 19:40:18 GMT; Max-Age=7200; HttpOnly
+Server-Timing: ak_p; desc="1797874818407_388943942_3849033996_33_10179_9_58_-";dur=1
+
+<!doctype html>
+
+<!--[if lt IE 9]>
+<html class="no-js lt-ie9" dir="ltr" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" dir="ltr" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<!--<![endif]-->
+<head>
+    
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta charset="utf-8"/>
+<title>Canada advances to next phase of Quantum Champions Program to strengthen sovereign computing capabilities - Canada.ca</title>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+
+
+	<meta name="content-page-ref" content="qDXvbDLVz6dqE3VkUsNuO8r0_3qSA32wexBvmgjf3guhiGze0M8u5mVAhq69G5stJuWJJcbD7E8V-7TYf5MB3qrSp4PsCWzjrRIqkD8wUuvJizmJ5_-XOYfUNG07Zf26IdKwCDASmVOQB06VHxWnt-U03J5QyJtSlPql6rcOjiY9-VZl_P-KyPc6w8wpi1zhIH_sWcts8hUqdp4Acc7w5AjXYG_Qoz40UqAhPsbnCS5aDuS0rDMN1VoAYCRdWIsAoVsGmtFk3TWzWMc4hfllkQ">
+<link rel="schema.dcterms" href="http://purl.org/dc/terms/"/>
+	<link rel="canonical" href="https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html"/>
+    <link rel="alternate" hreflang="en" href="https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html"/>
+	<link rel="alternate" hreflang="fr" href="https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-canada-amorce-la-prochaine-phase-du-programme-des-champions-quantiques-canadiens-en-vue-de-renforcer-les-capacites-de-calcul-souveraines.html"/>
+	<meta name="description" content="Proposed $200 million investment would help Canadian quantum companies scale breakthrough technologies and strengthen Canada’s position as a global quantum leader"/>
+  	<meta name="keywords" content="Economics and Industry,Innovation, Science and Economic Development Canada,Canada,Business and industry,general public,news releases,Hon. Evan Solomon,Hon. Mélanie Joly"/>
+	<meta name="author" content="Innovation, Science and Economic Development Canada"/>
+	<meta name="dcterms.title" content="Canada advances to next phase of Quantum Champions Program to strengthen sovereign computing capabilities"/>
+	<meta name="dcterms.description" content="Proposed $200 million investment would help Canadian quantum companies scale breakthrough technologies and strengthen Canada’s position as a global quantum leader"/>
+	<meta name="dcterms.creator" content="Innovation, Science and Economic Development Canada"/>
+	
+	<meta name="dcterms.language" title="ISO639-2/T" content="eng"/>
+	<meta name="dcterms.subject" title="gccore" content="Economics and Industry"/>
+	
+	
+	<meta name="dcterms.issued" title="W3CDTF" content="2026-12-21"/>
+	<meta name="dcterms.modified" title="W3CDTF" content="2026-12-21"/>
+	<meta name="dcterms.audience" content="general public"/>
+	<meta name="dcterms.spatial" content="Canada"/>
+  	<meta name="dcterms.type" content="news releases"/>
+	
+	
+	<meta name="dcterms.identifier" content="Innovation _Science_and_Economic_Development_Canada"/>
+	<meta name="generator" content="gcnews"/>
+ 	
+	
+
+
+
+	<meta prefix="fb: https://www.facebook.com/2008/fbml" property="fb:pages" content="378967748836213, 160339344047502, 184605778338568, 237796269600506, 10860597051, 14498271095, 209857686718, 160504807323251, 111156792247197, 113429762015861, 502566449790031, 312292485564363, 1471831713076413, 22724568071, 17294463927, 1442463402719857, 247990812241506, 730097607131117, 1142481292546228, 1765602380419601, 131514060764735, 307780276294187, 427238637642566, 525934210910141, 1016214671785090, 192657607776229, 586856208161152, 1146080748799944, 408143085978521, 490290084411688, 163828286987751, 565688503775086, 460123390028, 318424514044, 632493333805962, 370233926766473, 173004244677, 1562729973959056, 362400293941960, 769857139754987, 167891083224996, 466882737009651, 126404198009505, 135409166525475, 664638680273646, 169011506491295, 217171551640146, 182842831756930, 1464645710444681, 218822426028, 218740415905, 123326971154939, 125058490980757, 1062292210514762, 1768389106741505, 310939332270090, 285960408117397, 985916134909087, 655533774808209, 1522633664630497, 686814348097821, 230798677012118, 320520588000085, 103201203106202, 273375356172196, 61263506236, 353102841161, 1061339807224729, 1090791104267764, 395867780593657, 1597876400459657, 388427768185631, 937815283021844, 207409132619743, 1952090675003143, 206529629372368, 218566908564369, 175257766291975, 118472908172897, 767088219985590, 478573952173735, 465264530180856, 317418191615817, 428040827230778, 222493134493922, 196833853688656, 194633827256676, 252002641498535, 398018420213195, 265626156847421, 202442683196210, 384350631577399, 385499078129720, 178433945604162, 398240836869162, 326182960762584, 354672164565195, 375081249171867, 333050716732105, 118996871563050, 240349086055056, 119579301504003, 185184131584797, 333647780005544, 306255172770146, 369589566399283, 117461228379000, 349774478396157, 201995959908210, 307017162692056, 145928592172074, 122656527842056">
+
+
+	
+
+
+    
+
+
+	<script src="//assets.adobedtm.com/be5dfd287373/abb618326704/launch-3eac5e076135.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" integrity="sha256-mUZM63G8m73Mcidfrv5E+Y61y7a12O5mW4ezU3bxqW4=" crossorigin="anonymous"/>
+<script blocking="render" src="/etc/designs/canada/wet-boew/js/gcdsloader.min.js"></script>
+<link rel="stylesheet" href="/etc/designs/canada/wet-boew/css/theme.min.css"/>
+<link href="/etc/designs/canada/wet-boew/assets/favicon.ico" rel="icon" type="image/x-icon"/>
+<noscript><link rel="stylesheet" href="/etc/designs/canada/wet-boew/css/noscript.min.css"/></noscript>
+
+
+
+
+
+
+    <meta name="dcterms.minister" content="Hon. Evan Solomon,Hon. Mélanie Joly"/>
+    
+    
+    
+
+    
+    
+
+
+
+    
+         
+
+                                <script>!function(a){var e="https://s.go-mpulse.net/boomerang/",t="addEventListener";if("False"=="True")a.BOOMR_config=a.BOOMR_config||{},a.BOOMR_config.PageParams=a.BOOMR_config.PageParams||{},a.BOOMR_config.PageParams.pci=!0,e="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="KBFUZ-C9D7G-RB8SX-GRGEN-HGMC9",function(){function n(e){a.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!a.BOOMR||!a.BOOMR.version&&!a.BOOMR.snippetExecuted){a.BOOMR=a.BOOMR||{},a.BOOMR.snippetExecuted=!0;var i,_,o,r=document.createElement("iframe");if(a[t])a[t]("load",n,!1);else if(a.attachEvent)a.attachEvent("onload",n);r.src="javascript:void(0)",r.title="",r.role="presentation",(r.frameElement||r).style.cssText="width:0;height:0;border:0;display:none;",o=document.getElementsByTagName("script")[0],o.parentNode.insertBefore(r,o);try{_=r.contentWindow.document}catch(O){i=document.domain,r.src="javascript:var d=document.open();d.domain='"+i+"';void(0);",_=r.contentWindow.document}_.open()._l=function(){var a=this.createElement("script");if(i)this.domain=i;a.id="boomr-if-as",a.src=e+"KBFUZ-C9D7G-RB8SX-GRGEN-HGMC9",BOOMR_lstart=(new Date).getTime(),this.body.appendChild(a)},_.write("<bo"+'dy onload="document._l();">'),_.close()}}(),"".length>0)if(a&&"performance"in a&&a.performance&&"function"==typeof a.performance.setResourceTimingBufferSize)a.performance.setResourceTimingBufferSize();!function(){if(BOOMR=a.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var e=""=="true"?1:0,t="",n="fie3vriqhqtl4jqacqezqaa2qrvsszec-f-784dc7b4c-clienttons-s.akamaihd.net",i="false"=="true"?2:1,_={"ak.v":"41","ak.cp":"368225","ak.ai":parseInt("231651",10),"ak.ol":"0","ak.cr":9,"ak.ipv":6,"ak.proto":"http/1.1","ak.rid":"e56b990c","ak.r":51265,"ak.a2":e,"ak.m":"dscb","ak.n":"essl","ak.cport":64862,"ak.gh":"23.46.208.70","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1797874818","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==RwWPks5cRoHgRrl7cOtAHCosofsCn0FYRQDGkFJ5Q0Cy7fw2MSigBxlyU8nc9vugGH1oLhh5lKtkOruqsP3Vuw3HBtM0p7e/l8NYhxgl4JPHPodOZg/4CCBUN3aSyCacmUYfNTTsc0IXvaKWYelqDB7rPywTzlRh9AaXobbvyL+8yzQSd3BFMd8oaacqGbK+DykGiTGk+BRdOzeSUPzlIyIilE2Oi2gL9aHjMnePRavC6kQEDu8Vjxr4juuDhdX3Nke3z4LT1zV8HGItlXKzgIDIV03qbk3gsAghKi8R8UKnhHKlrG8vxF4t+/JFNMFm+f8KzUnpjlesusdopBzrf8UoFXxxOk0SjWuvul5JEMnVUxhig8XbC/4+SCuxAvu/Zl2KpIoUtQic80KtwhQQjSlfw8HpRZY06reTxyh84dk=","ak.pv":"853","ak.dpoabenc":"","ak.tf":i};if(""!==t)_["ak.ruds"]=t;var o={i:!1,av:function(e){var t="http.initiator";if(e&&(!e[t]||"spa_hard"===e[t]))_["ak.feo"]=void 0!==a.aFeoApplied?1:0,BOOMR.addVar(_)},rv:function(){var a=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(a)}};BOOMR.plugins.AK={akVars:_,akDNSPreFetchDomain:n,init:function(){if(!o.i){var a=BOOMR.subscribe;a("before_beacon",o.av,null,null),a("onbeacon",o.rv,null,null),o.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+
+<body vocab="http://schema.org/" resource="#wb-webpage" typeof="WebPage">
+
+<script type="application/ld+json">
+{
+        "@context": "http://schema.org",
+        "@type": "NewsArticle",
+		"@id": "#json-ld",
+		"mainEntityOfPage":{
+                    "@type":"WebPageElement",
+                    "@id":"#mainContent"
+        },
+		"sameAs": "#mainContent",
+        "headline": "Canada advances to next phase of Quantum Champions Program to strengthen sovereign computing capabilities",
+        "datePublished": "2026-12-21T10:30:10",
+        "dateModified": "2026-12-21T10:30:09",
+        "description": "Proposed $200 million investment would help Canadian quantum companies scale breakthrough technologies and strengthen Canada’s position as a global quantum leader",
+        "author": {
+          "@type": "GovernmentOrganization",
+          "name": "Innovation, Science and Economic Development Canada",
+		  "parentOrganization": {
+                "@type": "GovernmentOrganization",
+                "name": "Government of Canada",
+				"@id":"#publisher"
+           }
+        },
+        "publisher": {
+          "@type": "GovernmentOrganization",
+          "name": "Government of Canada",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.canada.ca/etc/designs/canada/wet-boew/assets/sig-blk-en.png"
+          },
+		  "parentOrganization": { "@id": "#publisher" }
+        },
+        "image": "https://www.canada.ca/content/dam/canada/bck-srh.jpg",
+		"speakable": {
+                    "@type": "SpeakableSpecification",
+                    "cssSelector": [
+                    "h1",
+                    ".teaser"
+                    ]
+        }
+}
+
+</script>
+
+
+    
+
+
+
+
+    
+        
+        
+        <div class="newpar new section">
+
+</div>
+
+    
+        
+        
+        <div class="par iparys_inherited">
+
+    
+    
+    
+    
+        
+        
+        <div class="global-header"><nav><ul id="wb-tphp">
+	<li class="wb-slc"><a class="wb-sl" href="#wb-cont">Skip to main content</a></li>
+	<li class="wb-slc"><a class="wb-sl" href="#wb-info">Skip to &#34;About government&#34;</a></li>
+	
+</ul></nav>
+
+<header>
+	<div id="wb-bnr" class="container">
+		<div class="row">
+			
+			<section id="wb-lng" class="col-xs-3 col-sm-12 pull-right text-right">
+    <h2 class="wb-inv">Language selection</h2>
+    <div class="row">
+        <div class="col-md-12">
+            <ul class="list-inline mrgn-bttm-0">
+                <li>
+                    <a lang="fr" href="/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-canada-amorce-la-prochaine-phase-du-programme-des-champions-quantiques-canadiens-en-vue-de-renforcer-les-capacites-de-calcul-souveraines.html">
+                        
+                            <span class="hidden-xs" translate="no">Fran&ccedil;ais</span>
+                            <abbr title="Fran&ccedil;ais" class="visible-xs h3 mrgn-tp-sm mrgn-bttm-0 text-uppercase" translate="no">fr</abbr>
+                        
+                        
+                    </a>
+                </li>
+                
+                
+            </ul>
+        </div>
+    </div>
+</section>
+				<div class="brand col-xs-9 col-sm-5 col-md-4" property="publisher" resource="#wb-publisher" typeof="GovernmentOrganization">
+					
+                    
+					
+						
+						<a href="/en.html" property="url">
+							<img src="/etc/designs/canada/wet-boew/assets/sig-blk-en.svg" alt="Government of Canada" property="logo"/>
+							<span class="wb-inv"> /
+								
+								<span lang="fr">Gouvernement du Canada</span>
+							</span>
+						</a>
+					
+					<meta property="name" content="Government of Canada"/>
+					<meta property="areaServed" typeof="Country" content="Canada"/>
+					<link property="logo" href="/etc/designs/canada/wet-boew/assets/wmms-blk.svg"/>
+				</div>
+				<section id="wb-srch" class="col-lg-offset-4 col-md-offset-4 col-sm-offset-2 col-xs-12 col-sm-5 col-md-4">
+					<h2>Search</h2>
+					
+<form action="/en/sr/srb.html" method="get" name="cse-search-box" role="search">
+	<div class="form-group wb-srch-qry">
+		
+		    <label for="wb-srch-q" class="wb-inv">Search Canada.ca</label>
+			<input id="wb-srch-q" list="wb-srch-q-ac" class="wb-srch-q form-control" name="q" type="search" value="" size="34" maxlength="170" placeholder="Search Canada.ca"/>
+		    
+		
+
+		<datalist id="wb-srch-q-ac">
+		</datalist>
+	</div>
+	<div class="form-group submit">
+	<button type="submit" id="wb-srch-sub" class="btn btn-primary btn-small" name="wb-srch-sub"><span class="glyphicon-search glyphicon"></span><span class="wb-inv">Search</span></button>
+	</div>
+</form>
+
+				</section>
+		</div>
+	</div>
+	<hr/>
+	
+	<div class="container"><div class="row">
+		
+        <div class="col-md-8">
+        <nav class="gcweb-menu" typeof="SiteNavigationElement">
+		<h2 class="wb-inv">Menu</h2>
+		<button type="button" aria-haspopup="true" aria-expanded="false"><span class="wb-inv">Main </span>Menu <span class="expicon glyphicon glyphicon-chevron-down"></span></button>
+<ul role="menu" aria-orientation="vertical" data-ajax-replace="/content/dam/canada/sitemenu/sitemenu-v2-en.html">
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/jobs.html">Jobs and the workplace</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/immigration-citizenship.html">Immigration and citizenship</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://travel.gc.ca/">Travel and tourism</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/business.html">Business and industry</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/benefits.html">Benefits</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/health.html">Health</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/taxes.html">Taxes</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/environment.html">Environment and natural resources</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/defence.html">National security and defence</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/culture.html">Culture, history and sport</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/policing.html">Policing, justice and emergencies</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/transport.html">Transport and infrastructure</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.international.gc.ca/world-monde/index.aspx?lang=eng">Canada and the world</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/finance.html">Money and finances</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/science.html">Science and innovation</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/life-events.html">Manage life events</a></li>
+</ul>
+
+		
+        </nav>   
+        </div>
+		
+		
+		
+    </div></div>
+	
+		<nav id="wb-bc" property="breadcrumb"><h2 class="wb-inv">You are here:</h2><div class="container"><ol class="breadcrumb">
+<li><a href='/en.html'>Canada.ca</a></li>
+</ol></div></nav>
+
+
+	
+
+  
+</header>
+</div>
+
+    
+
+</div>
+
+    
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+<!--/* Hide Nav; Hide Right Rail /*-->
+
+    <main role="main" property="mainContentOfPage" typeof="WebPageElement" resource="#wb-main" class="container">
+        <div>
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="news-release-container base-content-container parbase aem-GridColumn aem-GridColumn--default--12">
+
+<div id="news-release-container">
+
+    <!-- News Release -->
+    <div>
+
+    
+        <hgroup id="wb-cont">
+            <h1 property="name headline"><strong>Canada advances to next phase of Quantum Champions Program to strengthen sovereign computing capabilities</strong></h1>
+            <p class="gc-byline">From:
+                <a href="/en/innovation-science-economic-development.html">Innovation, Science and Economic Development Canada</a>
+            </p>
+        </hgroup>
+    
+    
+</div>
+    <div>
+
+    
+    
+        <h2>News release</h2>
+    
+</div>
+    <p class="teaser hidden">Proposed $200 million investment would help Canadian quantum companies scale breakthrough technologies and strengthen Canada’s position as a global quantum leader</p>
+
+    <div class="mrgn-bttm-md">
+
+<div class="row"> 
+
+	
+    
+        <div class="col-md-auto">
+<div class="cmp-text">
+    <p><strong>Proposed $200 million investment would help Canadian quantum companies scale breakthrough technologies and strengthen Canada’s position as a global quantum leader</strong></p> 
+<p><strong>December 21, 2026</strong> – Ottawa, Ontario&nbsp;</p> 
+<p>Canada is home to some of the world’s most promising quantum computing companies, pioneering researchers and cutting-edge technologies. As countries around the world race to secure leadership in quantum technologies, Canada is taking action to ensure that Canadian innovation, talent and intellectual property continue to grow, scale and succeed here at home.</p> 
+<p>Today, the Honourable Evan Solomon, Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the Federal Economic Development Agency for Southern Ontario, and the Honourable Mélanie Joly, Minister of Industry and Minister responsible for Canada Economic Development for Quebec Regions, announced Phase 2 of the <a href="https://ised-isde.canada.ca/site/ised/en/programs-and-initiatives/quantum-canada/canadian-quantum-champions-program">Canadian Quantum Champions Program</a>, a key initiative under <a href="https://www.canada.ca/en/department-national-defence/corporate/reports-publications/industrial-strategy/security-sovereignty-prosperity.html">Canada’s Defence Industrial Strategy</a> to build a strong domestic quantum computing sector and secure Canada’s place in the global quantum economy.</p> 
+<p>Building on Phase 1, the Government of Canada intends to provide up to $200 million in proposed contributions through Phase 2 of the program. The funding would help retain and support leading Canadian quantum computing companies as they move toward fault-tolerant quantum computing, strengthen Canada’s economic competitiveness and advance a key sovereign capability.</p> 
+<p>Quantum computing has the potential to transform industries, strengthen national security and unlock solutions beyond the reach of today’s most advanced computers. Through the Canadian Quantum Champions Program, the government is helping advance industrial-scale quantum technologies that could drive breakthroughs in health care, advanced materials, resource management and defence.</p> 
+<p>Cyber security is another area where quantum computing will have a major impact, and Canada is already working to move the systems Canadians rely on every day to quantum-safe encryption. Building fault-tolerant quantum computing capability here, with Canadian companies and talent, will help Canada shape how the world stays secure in the quantum era.</p> 
+<p>Phase 1 of the Canadian Quantum Champions Program, <a href="https://www.canada.ca/en/innovation-science-economic-development/news/2025/12/minister-solomon-announces-major-new-quantum-initiative.html">announced by Minister Solomon</a> on December 15, 2025, provided up to $92 million in total funding to support four Canadian quantum computing companies: Anyon Systems and Nord Quantique in Quebec, Photonic in British Columbia, and Xanadu Quantum Technologies in Ontario.</p> 
+<p>Companies that successfully complete Phase 1 and are deemed eligible to advance will be invited to apply for Phase 2. Intake, proposal review and negotiation of contribution agreements are expected to begin in early 2027.</p>
+</div>
+
+    
+
+</div>
+	
+</div></div>
+
+    
+
+    
+        
+        
+
+        <div>
+
+    
+    
+        <h2>Quotes</h2>
+    
+</div>
+        
+
+        
+
+
+        
+    
+
+    
+    
+        
+            
+        
+				
+                    
+    			
+                
+                
+                    <blockquote data-emptytext="Blockquote">
+                        <p>“Canada has some of the world’s most promising quantum companies. But developing breakthrough technology is only half the challenge. We also need to make sure these capabilities are built, scaled and anchored here in Canada. Quantum computing will help shape our economic prosperity, national security and technological sovereignty for decades to come. We’re investing now to ensure Canada has a leading role in that future.”<br> – The Honourable Evan Solomon, Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the Federal Economic Development Agency for Southern Ontario</p>
+                    </blockquote>
+                
+            
+        
+				
+                    
+    			
+                
+                
+                    <blockquote data-emptytext="Blockquote">
+                        <p>“Canada’s economic security depends on our ability to develop and control critical technologies. That is why building domestic capacity in strategic sectors like quantum computing is a priority under Canada’s Defence Industrial Strategy. Reducing our reliance on foreign technologies is essential to building a more sovereign and resilient Canadian economy.”<br> – The Honourable Mélanie Joly, Minister of Industry and Minister responsible for Canada Economic Development for Quebec Regions</p>
+                    </blockquote>
+                
+            
+        
+
+        
+    
+ 
+
+        
+    
+        <div>
+
+    
+    
+        <h2>Quick facts</h2>
+    
+</div>
+        
+
+        
+
+
+        
+    
+
+    
+    
+        
+            
+
+    
+
+            <ul>
+                <li>
+                	
+              			
+						
+                			<p>Quantum technologies are expected to play an increasingly important role in scientific discovery, economic growth and national security.</p>
+						
+                		
+                    	
+                <li>
+                	
+              			
+						
+                			<p>The Canadian Quantum Champions Program is a merit-based, phased initiative designed to help anchor and scale Canadian quantum computing companies.</p>
+						
+                		
+                    	
+                <li>
+                	
+              			
+						
+                			<p>Phase 1 of the program, <a href="https://www.canada.ca/en/innovation-science-economic-development/news/2025/12/minister-solomon-announces-major-new-quantum-initiative.html">announced by Minister Solomon</a> on December 15, 2025, provided up to $92 million in total funding.</p>
+						
+                		
+                    	
+                <li>
+                	
+              			
+						
+                			<p>The Government of Canada intends to provide up to $200 million in proposed contributions through Phase 2 of the program. Only companies that successfully complete Phase 1 and meet eligibility requirements will be invited to apply for Phase 2.</p>
+						
+                		
+                    	
+                <li>
+                	
+              			
+						
+                			<p>Intake, proposal assessments and contribution agreement negotiations are anticipated to begin in early 2027.</p>
+						
+                		
+                    	
+	    	</li>
+            </ul>
+                
+                
+	
+
+        
+    
+ 
+
+        
+
+        
+
+        
+
+
+    
+
+    <section class="lnkbx well">
+        <h2 class="mrgn-tp-0">Associated links</h2>
+
+        <ul>
+            
+                <li>
+                    <a href="https://www.canada.ca/en/innovation-science-economic-development/news/2025/12/minister-solomon-announces-major-new-quantum-initiative.html" title="Minister Solomon announces major new quantum initiative">Minister Solomon announces major new quantum initiative</a>
+                </li>
+            
+                <li>
+                    <a href="https://ised-isde.canada.ca/site/national-quantum-strategy/en/canadas-national-quantum-strategy" title="Canada’s National Quantum Strategy">Canada’s National Quantum Strategy</a>
+                </li>
+            
+                <li>
+                    <a href="https://ised-isde.canada.ca/site/ised/en/programs-and-initiatives/quantum-canada/canadian-quantum-champions-program" title="Canadian Quantum Champions Program">Canadian Quantum Champions Program</a>
+                </li>
+            
+                <li>
+                    <a href="https://www.canada.ca/en/department-national-defence/corporate/reports-publications/industrial-strategy/security-sovereignty-prosperity.html" title="Canada’s Defence Industrial Strategy">Canada’s Defence Industrial Strategy</a>
+                </li>
+            
+                <li>
+                    <a href="https://budget.canada.ca/2025/report-rapport/toc-tdm-en.html" title="Budget 2025">Budget 2025</a>
+                </li>
+            
+        </ul>
+
+        
+    </section>
+
+
+
+
+    
+        <div>
+
+    
+    
+        <h2>Contacts</h2>
+    
+</div>
+        
+    
+
+    
+        <p>Leela Polushin<br> Press Secretary<br> Office of the Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the Federal Economic Development Agency for Southern Ontario<br><a href="mailto:leela.polushin@ised-isde.gc.ca">leela.polushin@ised-isde.gc.ca</a></p> 
+<p>Taous Ait<br> Deputy Director, Media Relations<br> Office of the Minister of Industry and Minister responsible for Canada Economic Development for Quebec Regions<br><a href="mailto:taous.ait@ised-isde.gc.ca">taous.ait@ised-isde.gc.ca</a></p> 
+<p>Media Relations<br> Innovation, Science and Economic Development Canada<br><a href="mailto:media@ised-isde.gc.ca">media@ised-isde.gc.ca</a></p> 
+<h2><strong>Stay connected</strong></h2> 
+<p>Find more services and information on the <a href="https://ised-isde.canada.ca/site/ised/en">Innovation, Science and Economic Development Canada</a> website.</p> 
+<p>Follow Innovation, Science and Economic Development Canada on social media.<br><a href="https://x.com/ISED_CA">X (Twitter): @ISED_CA</a> | <a href="https://www.facebook.com/CanadianInnovation">Facebook: Canadian Innovation</a> | <a href="https://www.instagram.com/cdninnovation/">Instagram: @cdninnovation</a> | <a href="https://www.linkedin.com/company/ised-isde">LinkedIn: Innovation, Science and Economic Development Canada</a></p> 
+<p>For easy access to government programs for businesses, download the <a href="https://ised-isde.canada.ca/site/ised/en/canada-business-app?utm_campaign=ised-isde-cba-24-25&amp;utm_medium=website&amp;utm_source=newsreleases&amp;utm_content=weblink-en-240422">Canada Business app</a>.</p>
+    
+
+
+
+
+    
+
+    
+
+    
+	<div class="mrgn-tp-lg">
+    	<div class="news-tags" id="dtmnewsribk">
+    <span>Search for related information by keyword:</span>
+    
+        
+        <span>
+            
+           		<a href="https://www.canada.ca/en/sr/srb/sra.html?_charset_=UTF-8&allq=Economics%20and%20Industry&exctq=&anyq=&noneq=&fqupdate=&dmn=&fqocct=#wb-land">Economics and Industry</a>
+           
+        </span>
+    
+        <span> | </span>
+        <span>
+            
+           		<a href="https://www.canada.ca/en/sr/srb/sra.html?_charset_=UTF-8&allq=Innovation,%20Science%20and%20Economic%20Development%20Canada&exctq=&anyq=&noneq=&fqupdate=&dmn=&fqocct=#wb-land">Innovation, Science and Economic Development Canada</a>
+           
+        </span>
+    
+        <span> | </span>
+        <span>
+            
+           		<a href="https://www.canada.ca/en/sr/srb/sra.html?_charset_=UTF-8&allq=Canada&exctq=&anyq=&noneq=&fqupdate=&dmn=&fqocct=#wb-land">Canada</a>
+           
+        </span>
+    
+        <span> | </span>
+        <span>
+            
+           		<a href="https://www.canada.ca/en/sr/srb/sra.html?_charset_=UTF-8&allq=Business%20and%20industry&exctq=&anyq=&noneq=&fqupdate=&dmn=&fqocct=#wb-land">Business and industry</a>
+           
+        </span>
+    
+        <span> | </span>
+        <span>
+            
+           		<a href="https://www.canada.ca/en/sr/srb/sra.html?_charset_=UTF-8&allq=general%20public&exctq=&anyq=&noneq=&fqupdate=&dmn=&fqocct=#wb-land">general public</a>
+           
+        </span>
+    
+        <span> | </span>
+        <span>
+            
+           		<a href="https://www.canada.ca/en/sr/srb/sra.html?_charset_=UTF-8&allq=news%20releases&exctq=&anyq=&noneq=&fqupdate=&dmn=&fqocct=#wb-land">news releases</a>
+           
+        </span>
+    
+        <span> | </span>
+        <span>
+            
+           		<a href="https://www.canada.ca/en/sr/srb/sra.html?_charset_=UTF-8&allq=Hon.%20Evan%20Solomon&exctq=&anyq=&noneq=&fqupdate=&dmn=&fqocct=#wb-land">Hon. Evan Solomon</a>
+           
+        </span>
+    
+        <span> | </span>
+        <span>
+            
+           		<a href="https://www.canada.ca/en/sr/srb/sra.html?_charset_=UTF-8&allq=Hon.%20M%C3%A9lanie%20Joly&exctq=&anyq=&noneq=&fqupdate=&dmn=&fqocct=#wb-land">Hon. Mélanie Joly</a>
+           
+        </span>
+    
+</div>
+    </div>
+</div>
+
+
+</div>
+
+    
+</div>
+</div>
+        <section class="pagedetails">
+    <h2 class="wb-inv">Page details</h2>
+    
+        <gcds-date-modified>
+	2026-12-21
+</gcds-date-modified>
+
+</section>
+
+    </main>
+
+
+
+    
+
+
+
+
+    
+        
+        
+        <div class="newpar new section">
+
+</div>
+
+    
+        
+        
+        <div class="par iparys_inherited">
+
+    
+    
+    
+    
+
+</div>
+
+    
+
+
+
+
+    
+
+
+
+
+    
+        
+        
+        <div class="newpar new section">
+
+</div>
+
+    
+        
+        
+        <div class="par iparys_inherited">
+
+    
+    
+    
+    
+        
+        
+        <div class="global-footer">
+    <footer id="wb-info">
+	    <h2 class="wb-inv">About this site</h2>
+    		
+        <div class="gc-main-footer">
+			<div class="container">
+	<nav>
+	<h3 class="toc-ignore">Government of Canada</h3>
+	<ul class="list-col-xs-1 list-col-sm-2 list-col-md-3">
+		<li><a href="/en/contact.html">All contacts</a></li>
+		<li><a href="/en/government/dept.html">Departments and agencies</a></li>
+		<li><a href="/en/government/system.html">About government</a></li>
+	</ul>
+	<h4 class="toc-ignore"><span class="wb-inv">Themes and topics</span></h4>
+	<ul class="list-unstyled colcount-sm-2 colcount-md-3">			
+		<li><a href="/en/services/jobs.html">Jobs</a></li>
+		<li><a href="/en/services/immigration-citizenship.html">Immigration and citizenship</a></li>
+		<li><a href="https://travel.gc.ca/">Travel and tourism</a></li>
+		<li><a href="/en/services/business.html">Business</a></li>
+		<li><a href="/en/services/benefits.html">Benefits</a></li>
+		<li><a href="/en/services/health.html">Health</a></li>
+		<li><a href="/en/services/taxes.html">Taxes</a></li>
+		<li><a href="/en/services/environment.html">Environment and natural resources</a></li>
+		<li><a href="/en/services/defence.html">National security and defence</a></li>
+		<li><a href="/en/services/culture.html">Culture, history and sport</a></li>
+		<li><a href="/en/services/policing.html">Policing, justice and emergencies</a></li>
+		<li><a href="/en/services/transport.html">Transport and infrastructure</a></li>
+		<li><a href="https://www.international.gc.ca/world-monde/index.aspx?lang=eng">Canada and the world</a></li>
+		<li><a href="/en/services/finance.html">Money and finances</a></li>
+		<li><a href="/en/services/science.html">Science and innovation</a></li>
+		<li><a href="/en/services/indigenous-peoples.html">Indigenous Peoples</a></li>
+		<li><a href="/en/services/veterans-military.html">Veterans and military</a></li>
+		<li><a href="/en/services/youth.html">Youth</a></li>
+		<li><a href="/en/services/life-events.html">Manage life events</a></li>		
+	</ul>
+	</nav>
+</div>
+	
+        </div>
+        <div class="gc-sub-footer">
+            <div class="container d-flex align-items-center">
+            <nav>
+                <h3 class="wb-inv">Government of Canada Corporate</h3>
+                <ul>
+                
+                    		<li><a href="https://www.canada.ca/en/social.html">Social media</a></li>
+		<li><a href="https://www.canada.ca/en/mobile.html">Mobile applications</a></li>
+		<li><a href="https://www.canada.ca/en/government/about-canada-ca.html">About Canada.ca</a></li>
+                
+                <li><a href="/en/transparency/terms.html">Terms and conditions</a></li>
+                <li><a href="/en/transparency/privacy.html">Privacy</a></li>
+                </ul>
+            </nav>
+                <div class="wtrmrk align-self-end">
+                    <img src="/etc/designs/canada/wet-boew/assets/wmms-blk.svg" alt="Symbol of the Government of Canada"/>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</div>
+
+    
+
+</div>
+
+    
+
+
+
+
+    
+
+
+
+
+
+
+
+    <script type="text/javascript">_satellite.pageBottom();</script>
+
+
+
+
+
+
+<script src="//ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js" integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44=" crossorigin="anonymous"></script>
+<script src="/etc/designs/canada/wet-boew/js/ep-pp.min.js"></script>
+<script src="/etc/designs/canada/wet-boew/js/wet-boew.min.js"></script>
+<script src="/etc/designs/canada/wet-boew/js/theme.min.js"></script>
+
+
+
+
+</body>
+</html>
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:affd051e-a6be-4f5a-8daf-7816337a5f38>
+WARC-Warcinfo-ID: <urn:uuid:f48cfdf1-5c30-4e79-8bdf-1888d8822efe>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-21T17:40:18Z
+WARC-Block-Digest: sha1:ZWRSMLHEBOVYAOPGQM7DKB64MYREZIL5
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:f48cfdf1-5c30-4e79-8bdf-1888d8822efe>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:36fe7475-0f65-45ee-bdf6-379180b1efd2>
+WARC-Warcinfo-ID: <urn:uuid:f48cfdf1-5c30-4e79-8bdf-1888d8822efe>
+WARC-Concurrent-To: <urn:uuid:affd051e-a6be-4f5a-8daf-7816337a5f38>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-21T17:40:18Z
+WARC-Block-Digest: sha1:G7XHFL7GNUBSJDGIR42XGVTWGL4PKCXP
+Content-Type: text/plain
+Content-Length: 386
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html" 
+
+

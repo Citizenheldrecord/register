@@ -1,0 +1,20 @@
+{
+  "tried_at_cst": "2026-12-21 11:40 CST",
+  "witnesses": [
+    {
+      "witness": "wayback",
+      "held": false,
+      "status": "UNCONFIRMED",
+      "url": "",
+      "unconfirmed_address": "https://web.archive.org/web/20261221174054/https://ised-isde.canada.ca/site/ised/en/programs-and-initiatives/quantum-canada/canadian-quantum-champions-program",
+      "note": "UNCONFIRMED: save returned an address that did not confirm (check_archive_link UNVERIFIED: HTTP 503 server error)"
+    },
+    {
+      "witness": "archive.today",
+      "held": false,
+      "status": "FAILED",
+      "url": "",
+      "note": "no capture (curl rc=35) curl: (35) Send failure: Broken pipe"
+    }
+  ]
+}
