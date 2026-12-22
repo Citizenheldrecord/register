@@ -1,0 +1,883 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-22T14:30:11Z
+WARC-Record-ID: <urn:uuid:caa4f7a0-06a4-47e4-a85f-2025d567dcc9>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:B53PCKSAOHL5W65XILOLGNWP3SZVLNJK
+Content-Length: 580
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.canada.ca/en/transport-canada/news/2026/12/the-government-of-canada-announces-an-investment-to-expand-the-capacity-of-the-port-of-quebec-through-the-trade-diversification-corridors-fund.html" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://www.canada.ca/en/transport-canada/news/2026/12/the-government-of-canada-announces-an-investment-to-expand-the-capacity-of-the-port-of-quebec-through-the-trade-diversification-corridors-fund.html>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-22T14:30:11Z
+WARC-Record-ID: <urn:uuid:dd58be96-a943-49dd-8192-48f74a83f447>
+WARC-IP-Address: 198.18.128.8
+WARC-Warcinfo-ID: <urn:uuid:caa4f7a0-06a4-47e4-a85f-2025d567dcc9>
+WARC-Block-Digest: sha1:NQUUJHXOOO3NV5UOYOSLYKMXZVZF3XOP
+Content-Length: 370
+
+GET /en/transport-canada/news/2026/12/the-government-of-canada-announces-an-investment-to-expand-the-capacity-of-the-port-of-quebec-through-the-trade-diversification-corridors-fund.html HTTP/1.1
+Host: www.canada.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:ebefb586-55eb-405f-9510-380a5390c966>
+WARC-Warcinfo-ID: <urn:uuid:caa4f7a0-06a4-47e4-a85f-2025d567dcc9>
+WARC-Concurrent-To: <urn:uuid:dd58be96-a943-49dd-8192-48f74a83f447>
+WARC-Target-URI: <https://www.canada.ca/en/transport-canada/news/2026/12/the-government-of-canada-announces-an-investment-to-expand-the-capacity-of-the-port-of-quebec-through-the-trade-diversification-corridors-fund.html>
+WARC-Date: 2026-12-22T14:30:11Z
+WARC-IP-Address: 198.18.128.8
+WARC-Block-Digest: sha1:COFOJANSRP45SQD7LM3FLUDE2IBNRUY6
+WARC-Payload-Digest: sha1:VEAYP4BXEJJILADSDVGQCIQZHIEFFNPO
+Content-Type: application/http;msgtype=response
+Content-Length: 39167
+
+HTTP/1.1 200 OK
+Content-Type: text/html;charset=utf-8
+Server: Apache
+X-Dispatcher: dispatcher2cacentral1-29958880
+X-Vhost: publish
+X-Content-Type-Options: nosniff
+Last-Modified: Tue, 22 Dec 2026 02:28:53 GMT
+X-Akamai-Transformed: 9 8785 0 pmb=mRUM,1
+Vary: Accept-Encoding
+Date: Tue, 22 Dec 2026 14:30:11 GMT
+Content-Length: 37837
+Connection: keep-alive
+Set-Cookie: aka-ca-site-token=8a15d617bb85000073892a6b0503000087970d00; path=/; secure
+Server-Timing: cdn-cache; desc=HIT
+Server-Timing: edge; dur=63
+Alt-Svc: h3=":443"; ma=93600
+Access-Control-Allow-Origin: *
+X-Frame-Options: DENY
+Strict-Transport-Security: max-age=31536000
+Akamai-GRN: 0.8a15d617.1797949811.982d6257
+Set-Cookie: ak_bmsc=88344302343040F753A16F17587E4981~000000000000000000000000000000~YAAQihXWF07rPomiAQAAPewongJpM35cuCtOeEEccrKzo2uZ5HhIXz12k6goZNrbYLKzYD4OiESEtJYmWYF6c8q9ZEUnzE+OKPGH3a97kv6tlo567Fnfkq2ZEhngBSgzoS1YWL7CcWjiYix/zkSvOhQy7Qi0dmyrGw60KZ/k2GCiHHJA5H769snpR7zNdW2wzO0jlzNG9yZWPaVBpwPjUgSCtTz3a/drBTPM+JqlBeBYKJiZJKdjlCJXC5i0NX15SUJzsRHm/TXrx/izWLubMVtmj4aHHNLjN6jq5WrAnUc5QYk0G1Q0AvgPKl2uTrwiVjkOy5pAy4xznOb1EGnEme5WFni7ocBVDPKUGHDj04Ni60Supr6h; Domain=.canada.ca; Path=/; Expires=Tue, 22 Dec 2026 16:30:11 GMT; Max-Age=7200; HttpOnly
+Server-Timing: ak_p; desc="1797949811608_399906186_2553111127_6287_13791_4_87_-";dur=1
+
+<!doctype html>
+
+<!--[if lt IE 9]>
+<html class="no-js lt-ie9" dir="ltr" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" dir="ltr" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<!--<![endif]-->
+<head>
+    
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta charset="utf-8"/>
+<title>The Government of Canada announces an investment to expand the capacity of the Port of Québec through the Trade Diversification Corridors Fund - Canada.ca</title>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+
+
+	<meta name="content-page-ref" content="qDXvbDLVz6dqE3VkUsNuO2WlSrCCMf-2NoTKe0mFm4WkQa5X6M26W6xPTyk-psDjQBE0ga6dAG9z7PzUtPi2sDwlHBb9PZMMLfYuRiWdqCGNfLmlzyVdx2Yvg1rSZHVJS8grZ29GakywaR0dVmigwcKPL40cexYXqThAUWNRaLlA8yZ7B9jv9Fy3nQZGoL-xLVcX0OLbUExLiyD9kJEwKE8cW85Szd2X7vA2N06vgGUuQkc0hu7Semf1seQghBU80iPwkoyRr33sdL_SA47pLuKE0c9smmp4zd5FJ15EBc8">
+<link rel="schema.dcterms" href="http://purl.org/dc/terms/"/>
+	<link rel="canonical" href="https://www.canada.ca/en/transport-canada/news/2026/12/the-government-of-canada-announces-an-investment-to-expand-the-capacity-of-the-port-of-quebec-through-the-trade-diversification-corridors-fund.html"/>
+    <link rel="alternate" hreflang="en" href="https://www.canada.ca/en/transport-canada/news/2026/12/the-government-of-canada-announces-an-investment-to-expand-the-capacity-of-the-port-of-quebec-through-the-trade-diversification-corridors-fund.html"/>
+	<link rel="alternate" hreflang="fr" href="https://www.canada.ca/fr/transports-canada/nouvelles/2026/12/le-gouvernement-du-canada-annonce-un-investissement-afin-de-renforcer-les-capacites-du-port-de-quebec-dans-le-cadre-du-fonds-pour-la-diversificatio.html"/>
+	<meta name="description" content="Today, the Honourable Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons, joined by the Honorable Joël Lightbound, Minister of Government Transformation, Public Works and Procurement and Quebec Lieutenant, announced an investment of up to $299.6 million through the Trade Diversification Corridors Fund to support the modernization of the Port of Québec, in partnership with the Government of Québec, Parrish &amp; Heimbecker, and QSL International Ltd. This investment will improve port infrastructure, support future trade growth and expand access to international markets. "/>
+  	<meta name="keywords" content="Transport,Transport Canada,Québec,Transport and infrastructure,general public,news releases,Hon. Joël Lightbound,Hon. Steven MacKinnon"/>
+	<meta name="author" content="Transport Canada"/>
+	<meta name="dcterms.title" content="The Government of Canada announces an investment to expand the capacity of the Port of Québec through the Trade Diversification Corridors Fund"/>
+	<meta name="dcterms.description" content="Today, the Honourable Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons, joined by the Honorable Joël Lightbound, Minister of Government Transformation, Public Works and Procurement and Quebec Lieutenant, announced an investment of up to $299.6 million through the Trade Diversification Corridors Fund to support the modernization of the Port of Québec, in partnership with the Government of Québec, Parrish &amp; Heimbecker, and QSL International Ltd. This investment will improve port infrastructure, support future trade growth and expand access to international markets. "/>
+	<meta name="dcterms.creator" content="Transport Canada"/>
+	
+	<meta name="dcterms.language" title="ISO639-2/T" content="eng"/>
+	<meta name="dcterms.subject" title="gccore" content="Transport"/>
+	
+	
+	<meta name="dcterms.issued" title="W3CDTF" content="2026-12-15"/>
+	<meta name="dcterms.modified" title="W3CDTF" content="2026-12-15"/>
+	<meta name="dcterms.audience" content="general public"/>
+	<meta name="dcterms.spatial" content="Canada;Quebec;Québec"/>
+  	<meta name="dcterms.type" content="news releases"/>
+	
+	
+	<meta name="dcterms.identifier" content="Transport_Canada"/>
+	<meta name="generator" content="gcnews"/>
+ 	
+	    <meta name="twitter:card" content="summary_large_image"/>
+        <meta name="twitter:title" content="The Government of Canada announces an investment to expand the capacity of the Port of Québec through the Trade Diversification Corridors Fund"/>
+        <meta name="twitter:image" content="https://www.canada.ca/content/dam/tc/webcards/21-22(21)-MO-10-MINO_GENERIC_WEB_CARDS_TEMPLATE_NEWS-RELEASE-TITLE_EN.jpg"/>
+        
+        <meta name="twitter:description" content="Today, the Honourable Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons, joined by the Honorable Joël Lightbound, Minister of Government Transformation, Public Works and Procurement and Quebec Lieutenant, announced an investment of up to $299.6 million through the Trade Diversification Corridors Fund to support the modernization of the Port of Québec, in partnership with the Government of Québec, Parrish &amp; Heimbecker, and QSL International Ltd. This investment will improve port infrastructure, support future trade growth and expand access to international markets. "/>
+		<meta property="og:title" content="The Government of Canada announces an investment to expand the capacity of the Port of Québec through the Trade Diversification Corridors Fund"/>
+        <meta property="og:type" content="website"/>
+        <meta property="og:url" content="https://www.canada.ca/en/transport-canada/news/2026/12/the-government-of-canada-announces-an-investment-to-expand-the-capacity-of-the-port-of-quebec-through-the-trade-diversification-corridors-fund.html"/>
+        <meta property="og:image" content="https://www.canada.ca/content/dam/tc/webcards/21-22(21)-MO-10-MINO_GENERIC_WEB_CARDS_TEMPLATE_NEWS-RELEASE-TITLE_EN.jpg"/> 
+        
+    	<meta property="og:description" content="Today, the Honourable Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons, joined by the Honorable Joël Lightbound, Minister of Government Transformation, Public Works and Procurement and Quebec Lieutenant, announced an investment of up to $299.6 million through the Trade Diversification Corridors Fund to support the modernization of the Port of Québec, in partnership with the Government of Québec, Parrish &amp; Heimbecker, and QSL International Ltd. This investment will improve port infrastructure, support future trade growth and expand access to international markets. "/>
+    
+	
+
+
+
+	<meta prefix="fb: https://www.facebook.com/2008/fbml" property="fb:pages" content="378967748836213, 160339344047502, 184605778338568, 237796269600506, 10860597051, 14498271095, 209857686718, 160504807323251, 111156792247197, 113429762015861, 502566449790031, 312292485564363, 1471831713076413, 22724568071, 17294463927, 1442463402719857, 247990812241506, 730097607131117, 1142481292546228, 1765602380419601, 131514060764735, 307780276294187, 427238637642566, 525934210910141, 1016214671785090, 192657607776229, 586856208161152, 1146080748799944, 408143085978521, 490290084411688, 163828286987751, 565688503775086, 460123390028, 318424514044, 632493333805962, 370233926766473, 173004244677, 1562729973959056, 362400293941960, 769857139754987, 167891083224996, 466882737009651, 126404198009505, 135409166525475, 664638680273646, 169011506491295, 217171551640146, 182842831756930, 1464645710444681, 218822426028, 218740415905, 123326971154939, 125058490980757, 1062292210514762, 1768389106741505, 310939332270090, 285960408117397, 985916134909087, 655533774808209, 1522633664630497, 686814348097821, 230798677012118, 320520588000085, 103201203106202, 273375356172196, 61263506236, 353102841161, 1061339807224729, 1090791104267764, 395867780593657, 1597876400459657, 388427768185631, 937815283021844, 207409132619743, 1952090675003143, 206529629372368, 218566908564369, 175257766291975, 118472908172897, 767088219985590, 478573952173735, 465264530180856, 317418191615817, 428040827230778, 222493134493922, 196833853688656, 194633827256676, 252002641498535, 398018420213195, 265626156847421, 202442683196210, 384350631577399, 385499078129720, 178433945604162, 398240836869162, 326182960762584, 354672164565195, 375081249171867, 333050716732105, 118996871563050, 240349086055056, 119579301504003, 185184131584797, 333647780005544, 306255172770146, 369589566399283, 117461228379000, 349774478396157, 201995959908210, 307017162692056, 145928592172074, 122656527842056">
+
+
+	
+
+
+    
+
+
+	<script src="//assets.adobedtm.com/be5dfd287373/abb618326704/launch-3eac5e076135.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" integrity="sha256-mUZM63G8m73Mcidfrv5E+Y61y7a12O5mW4ezU3bxqW4=" crossorigin="anonymous"/>
+<script blocking="render" src="/etc/designs/canada/wet-boew/js/gcdsloader.min.js"></script>
+<link rel="stylesheet" href="/etc/designs/canada/wet-boew/css/theme.min.css"/>
+<link href="/etc/designs/canada/wet-boew/assets/favicon.ico" rel="icon" type="image/x-icon"/>
+<noscript><link rel="stylesheet" href="/etc/designs/canada/wet-boew/css/noscript.min.css"/></noscript>
+
+
+
+
+
+
+    <meta name="dcterms.minister" content="Hon. Joël Lightbound,Hon. Steven MacKinnon"/>
+    
+    
+    
+
+    
+    
+
+
+
+    
+         
+
+                                <script>!function(a){var e="https://s.go-mpulse.net/boomerang/",t="addEventListener";if("False"=="True")a.BOOMR_config=a.BOOMR_config||{},a.BOOMR_config.PageParams=a.BOOMR_config.PageParams||{},a.BOOMR_config.PageParams.pci=!0,e="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="KBFUZ-C9D7G-RB8SX-GRGEN-HGMC9",function(){function n(e){a.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!a.BOOMR||!a.BOOMR.version&&!a.BOOMR.snippetExecuted){a.BOOMR=a.BOOMR||{},a.BOOMR.snippetExecuted=!0;var i,_,o,r=document.createElement("iframe");if(a[t])a[t]("load",n,!1);else if(a.attachEvent)a.attachEvent("onload",n);r.src="javascript:void(0)",r.title="",r.role="presentation",(r.frameElement||r).style.cssText="width:0;height:0;border:0;display:none;",o=document.getElementsByTagName("script")[0],o.parentNode.insertBefore(r,o);try{_=r.contentWindow.document}catch(O){i=document.domain,r.src="javascript:var d=document.open();d.domain='"+i+"';void(0);",_=r.contentWindow.document}_.open()._l=function(){var a=this.createElement("script");if(i)this.domain=i;a.id="boomr-if-as",a.src=e+"KBFUZ-C9D7G-RB8SX-GRGEN-HGMC9",BOOMR_lstart=(new Date).getTime(),this.body.appendChild(a)},_.write("<bo"+'dy onload="document._l();">'),_.close()}}(),"".length>0)if(a&&"performance"in a&&a.performance&&"function"==typeof a.performance.setResourceTimingBufferSize)a.performance.setResourceTimingBufferSize();!function(){if(BOOMR=a.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var e=""=="true"?1:0,t="",n="eycvtr5aaadgwjqacqcraaabqzvsvclt-f-6143e028a-clienttons-s.akamaihd.net",i="false"=="true"?2:1,_={"ak.v":"41","ak.cp":"368225","ak.ai":parseInt("231651",10),"ak.ol":"0","ak.cr":4,"ak.ipv":6,"ak.proto":"http/1.1","ak.rid":"982d6257","ak.r":53691,"ak.a2":e,"ak.m":"dscb","ak.n":"essl","ak.cport":62742,"ak.gh":"23.214.21.138","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1797949811","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==y3Mj/7Fo/RqTMU5LjLFmIgh5Erw2nsjuspeYD5xnjNBLpeJwzNMc4GTppLiJzhWvn5CDBjPo3XesZLlskIJGBC7iAiXbCvIChg1oOu9zpAzbrvFhtxmGV8KqVfVO1TNcpOmwffKaeoVuPCZTzePfgPT+UDmuKHP0e6XYll0brMVnKIoEJj7JS2kpUn7E4sbtYCSiLA27lWdFj5H/Xr5Sb5deHc+MFCQhMWRt6N0cQX7WdFChesS5h1db1JZMxBf05hGJlUw8+hrMrjt+Qlv+W17rv2XoPHAComlMvLnyUYgdjugFnilI9sX18FoIWz30nZCRmsprmc2o82ljV6M50mCrycAXfLiivE7cJNht+0OsL84WQmgrp0y+JyUYhrhZv5jymU/WFrI3DcfnNtquSWQGgzOQwv8RZWLgsEkHikM=","ak.pv":"853","ak.dpoabenc":"","ak.tf":i};if(""!==t)_["ak.ruds"]=t;var o={i:!1,av:function(e){var t="http.initiator";if(e&&(!e[t]||"spa_hard"===e[t]))_["ak.feo"]=void 0!==a.aFeoApplied?1:0,BOOMR.addVar(_)},rv:function(){var a=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(a)}};BOOMR.plugins.AK={akVars:_,akDNSPreFetchDomain:n,init:function(){if(!o.i){var a=BOOMR.subscribe;a("before_beacon",o.av,null,null),a("onbeacon",o.rv,null,null),o.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+
+<body vocab="http://schema.org/" resource="#wb-webpage" typeof="WebPage">
+
+<script type="application/ld+json">
+{
+        "@context": "http://schema.org",
+        "@type": "NewsArticle",
+		"@id": "#json-ld",
+		"mainEntityOfPage":{
+                    "@type":"WebPageElement",
+                    "@id":"#mainContent"
+        },
+		"sameAs": "#mainContent",
+        "headline": "The Government of Canada announces an investment to expand the capacity of the Port of Québec through the T...",
+        "datePublished": "2026-12-15T10:03:28",
+        "dateModified": "2026-12-15T10:03:28",
+        "description": "Today, the Honourable Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons, joined by the Honorable Joël Lightbound, Minister of Government Transformation, Public Works and Procurement and Quebec Lieutenant, announced an investment of up to $299.6 million through the Trade Diversification Corridors Fund to support the modernization of the Port of Québec, in partnership with the Government of Québec, Parrish & Heimbecker, and QSL International Ltd. This investment will improve port infrastructure, support future trade growth and expand access to international markets. ",
+        "author": {
+          "@type": "GovernmentOrganization",
+          "name": "Transport Canada",
+		  "parentOrganization": {
+                "@type": "GovernmentOrganization",
+                "name": "Government of Canada",
+				"@id":"#publisher"
+           }
+        },
+        "publisher": {
+          "@type": "GovernmentOrganization",
+          "name": "Government of Canada",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.canada.ca/etc/designs/canada/wet-boew/assets/sig-blk-en.png"
+          },
+		  "parentOrganization": { "@id": "#publisher" }
+        },
+        "image": "https://www.canada.ca/content/dam/canada/bck-srh.jpg",
+		"speakable": {
+                    "@type": "SpeakableSpecification",
+                    "cssSelector": [
+                    "h1",
+                    ".teaser"
+                    ]
+        }
+}
+
+</script>
+
+
+    
+
+
+
+
+    
+        
+        
+        <div class="newpar new section">
+
+</div>
+
+    
+        
+        
+        <div class="par iparys_inherited">
+
+    
+    
+    
+    
+        
+        
+        <div class="global-header"><nav><ul id="wb-tphp">
+	<li class="wb-slc"><a class="wb-sl" href="#wb-cont">Skip to main content</a></li>
+	<li class="wb-slc"><a class="wb-sl" href="#wb-info">Skip to &#34;About government&#34;</a></li>
+	
+</ul></nav>
+
+<header>
+	<div id="wb-bnr" class="container">
+		<div class="row">
+			
+			<section id="wb-lng" class="col-xs-3 col-sm-12 pull-right text-right">
+    <h2 class="wb-inv">Language selection</h2>
+    <div class="row">
+        <div class="col-md-12">
+            <ul class="list-inline mrgn-bttm-0">
+                <li>
+                    <a lang="fr" href="/fr/transports-canada/nouvelles/2026/12/le-gouvernement-du-canada-annonce-un-investissement-afin-de-renforcer-les-capacites-du-port-de-quebec-dans-le-cadre-du-fonds-pour-la-diversificatio.html">
+                        
+                            <span class="hidden-xs" translate="no">Fran&ccedil;ais</span>
+                            <abbr title="Fran&ccedil;ais" class="visible-xs h3 mrgn-tp-sm mrgn-bttm-0 text-uppercase" translate="no">fr</abbr>
+                        
+                        
+                    </a>
+                </li>
+                
+                
+            </ul>
+        </div>
+    </div>
+</section>
+				<div class="brand col-xs-9 col-sm-5 col-md-4" property="publisher" resource="#wb-publisher" typeof="GovernmentOrganization">
+					
+                    
+					
+						
+						<a href="/en.html" property="url">
+							<img src="/etc/designs/canada/wet-boew/assets/sig-blk-en.svg" alt="Government of Canada" property="logo"/>
+							<span class="wb-inv"> /
+								
+								<span lang="fr">Gouvernement du Canada</span>
+							</span>
+						</a>
+					
+					<meta property="name" content="Government of Canada"/>
+					<meta property="areaServed" typeof="Country" content="Canada"/>
+					<link property="logo" href="/etc/designs/canada/wet-boew/assets/wmms-blk.svg"/>
+				</div>
+				<section id="wb-srch" class="col-lg-offset-4 col-md-offset-4 col-sm-offset-2 col-xs-12 col-sm-5 col-md-4">
+					<h2>Search</h2>
+					
+<form action="/en/sr/srb.html" method="get" name="cse-search-box" role="search">
+	<div class="form-group wb-srch-qry">
+		
+		    <label for="wb-srch-q" class="wb-inv">Search Canada.ca</label>
+			<input id="wb-srch-q" list="wb-srch-q-ac" class="wb-srch-q form-control" name="q" type="search" value="" size="34" maxlength="170" placeholder="Search Canada.ca"/>
+		    
+		
+
+		<datalist id="wb-srch-q-ac">
+		</datalist>
+	</div>
+	<div class="form-group submit">
+	<button type="submit" id="wb-srch-sub" class="btn btn-primary btn-small" name="wb-srch-sub"><span class="glyphicon-search glyphicon"></span><span class="wb-inv">Search</span></button>
+	</div>
+</form>
+
+				</section>
+		</div>
+	</div>
+	<hr/>
+	
+	<div class="container"><div class="row">
+		
+        <div class="col-md-8">
+        <nav class="gcweb-menu" typeof="SiteNavigationElement">
+		<h2 class="wb-inv">Menu</h2>
+		<button type="button" aria-haspopup="true" aria-expanded="false"><span class="wb-inv">Main </span>Menu <span class="expicon glyphicon glyphicon-chevron-down"></span></button>
+<ul role="menu" aria-orientation="vertical" data-ajax-replace="/content/dam/canada/sitemenu/sitemenu-v2-en.html">
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/jobs.html">Jobs and the workplace</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/immigration-citizenship.html">Immigration and citizenship</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://travel.gc.ca/">Travel and tourism</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/business.html">Business and industry</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/benefits.html">Benefits</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/health.html">Health</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/taxes.html">Taxes</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/environment.html">Environment and natural resources</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/defence.html">National security and defence</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/culture.html">Culture, history and sport</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/policing.html">Policing, justice and emergencies</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/transport.html">Transport and infrastructure</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.international.gc.ca/world-monde/index.aspx?lang=eng">Canada and the world</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/finance.html">Money and finances</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/science.html">Science and innovation</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/life-events.html">Manage life events</a></li>
+</ul>
+
+		
+        </nav>   
+        </div>
+		
+		
+		
+    </div></div>
+	
+		<nav id="wb-bc" property="breadcrumb"><h2 class="wb-inv">You are here:</h2><div class="container"><ol class="breadcrumb">
+<li><a href='/en.html'>Canada.ca</a></li>
+<li><a href='/en/transport-canada.html'>Transport Canada</a></li>
+</ol></div></nav>
+
+
+	
+
+  
+</header>
+</div>
+
+    
+
+</div>
+
+    
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+<!--/* Hide Nav; Hide Right Rail /*-->
+
+    <main role="main" property="mainContentOfPage" typeof="WebPageElement" resource="#wb-main" class="container">
+        <div>
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="news-release-container base-content-container parbase aem-GridColumn aem-GridColumn--default--12">
+
+<div id="news-release-container">
+
+    <!-- News Release -->
+    <div>
+
+    
+        <hgroup id="wb-cont">
+            <h1 property="name headline"><strong>The Government of Canada announces an investment to expand the capacity of the Port of Québec through the Trade Diversification Corridors Fund</strong></h1>
+            <p class="gc-byline">From:
+                <a href="/en/transport-canada.html">Transport Canada</a>
+            </p>
+        </hgroup>
+    
+    
+</div>
+    <div>
+
+    
+    
+        <h2>News release</h2>
+    
+</div>
+    <p class="teaser hidden">Today, the Honourable Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons, joined by the Honorable Joël Lightbound, Minister of Government Transformation, Public Works and Procurement and Quebec Lieutenant, announced an investment of up to $299.6 million through the Trade Diversification Corridors Fund to support the modernization of the Port of Québec, in partnership with the Government of Québec, Parrish &amp; Heimbecker, and QSL International Ltd. This investment will improve port infrastructure, support future trade growth and expand access to international markets. </p>
+
+    <div class="mrgn-bttm-md">
+
+<div class="row"> 
+
+	
+    
+        <div class="col-md-auto">
+<div class="cmp-text">
+    <p>December 15, 2026&nbsp; &nbsp; &nbsp; &nbsp;Québec City, Quebec&nbsp; &nbsp; &nbsp; Transport Canada</p> 
+<p>Canada’s economic success depends on transportation networks that keep goods moving efficiently and connect businesses to new markets across Canada and around the world. Strengthening Canada’s transportation system is key to building more resilient supply chains, improving connectivity, diversifying trade and moving Canadian goods more efficiently across the country and to international markets.</p> 
+<p>Today, the Honourable Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons, joined by the Honorable Joël Lightbound, Minister of Government Transformation, Public Works and Procurement and Quebec Lieutenant, announced an investment of<strong> </strong>up to $299.6 million<strong> </strong>through the Trade Diversification Corridors Fund to support the modernization of the Port of Québec, in partnership with the Government of Québec, Parrish &amp; Heimbecker, and QSL International Ltd. This investment will improve port infrastructure, support future trade growth and expand access to international markets.</p> 
+<p>This modernization project will upgrade five wharves across two sectors of the port, enhancing its ability to support growing trade volumes through safer, more efficient, reliable and resilient infrastructure. The project is expected to support an estimated 15 per cent increase in capacity, strengthening the port’s strategic role as the last deep-water port in the St. Lawrence River corridor before the Great Lakes.</p> 
+<p>The investment announced today will support: </p> 
+<ul> 
+ <li>The renewal and modernization of three wharves in the Anse-au-Foulon sector to improve the port’s long-term competitiveness and allow the annual export of more than 1 million tonnes of Canadian grain to non-US global markets.</li> 
+ <li>Upgrades and improvements to two wharves, access roads, and the terminal in the Beauport sector, the port’s largest industrial hub and a major gateway for solid bulk, liquid bulk, and heavy industrial materials. The improvements in both sectors are expected to be completed by 2030.</li> 
+</ul> 
+<p>Introduced in Budget 2025, the $5 billion Trade Diversification Corridors Fund aims to strengthen Canada’s trade corridors and support long-term economic growth. Through this investment, this project will improve system reliability and help Canadian goods move efficiently to global markets. These improvements will deliver lasting benefits for businesses, workers, and communities by strengthening supply chains, reducing bottlenecks, and improving access to international trade opportunities. </p>
+</div>
+
+    
+
+</div>
+	
+</div></div>
+
+    
+
+    
+        
+        
+
+        <div>
+
+    
+    
+        <h2>Quotes</h2>
+    
+</div>
+        
+
+        
+
+
+        
+    
+
+    
+    
+        
+            
+        
+				
+                    
+    			
+                
+                
+                    <blockquote data-emptytext="Blockquote">
+                        <p>“Through the Trade Diversification Corridors Fund, we are making a critical investment in the Port of Québec, a key gateway in connecting Canadian businesses and producers to global markets. This investment will modernize critical infrastructure, strengthen the resilience and efficiency of our supply chains, and create opportunities for Canadian exporters. By working with our partners, we are supporting Québec’s long-term economic growth, trade diversification across Canada, and building a transportation system that can meet the demands of the future.”</p> 
+<p>The Honourable Steven MacKinnon<br> Minister of Transport and Leader of the Government in the House of Commons</p>
+                    </blockquote>
+                
+            
+        
+				
+                    
+    			
+                
+                
+                    <blockquote data-emptytext="Blockquote">
+                        <p>“The Port of Québec is the oldest port in Canada. By investing in its critical infrastructure, our government is helping to diversify our trade, strengthen our supply chains, and build a stronger, more resilient economy. The modernization of five wharves and the expansion of the Port of Québec’s capacity will help consolidate its strategic role in the St. Lawrence Corridor. This financial support demonstrates our confidence in our region’s unique maritime expertise and is fully in line with our ambition to build a world-class maritime hub in Québec City.”</p> 
+<p>The Honourable Joël Lightbound <br> Minister of Government Transformation, Public Works and Procurement and Quebec Lieutenant</p>
+                    </blockquote>
+                
+            
+        
+
+        
+    
+ 
+
+        
+    
+        <div>
+
+    
+    
+        <h2>Quick facts</h2>
+    
+</div>
+        
+
+        
+
+
+        
+    
+
+    
+    
+        
+            
+
+    
+
+            <ul>
+                <li>
+                	
+              			
+						
+                			<p>Introduced in Budget 2025, the $5 billion <a href="https://tc.canada.ca/en/programs/funding-programs/trade-diversification-corridors-fund">Trade Diversification Corridors Fund</a> will strengthen Canada’s trade corridors and support long-term economic growth. Investments through the Trade Diversification Corridors Fund will help address critical bottlenecks, expand capacity, and ensure Canada’s goods reach new markets.</p>
+						
+                		
+                    	
+                <li>
+                	
+              			
+						
+                			<p>The Government of Canada is committed to engaging Indigenous groups and upholding its duty to consult and, where appropriate, accommodate, consistent with section 35 of the <em>Constitution Act, 1982.</em></p>
+						
+                		
+                    	
+                <li>
+                	
+              			
+						
+                			<p>Maritime shipping carries approximately 20 per cent of Canada’s imports and exports. </p>
+						
+                		
+                    	
+                <li>
+                	
+              			
+						
+                			<p>In 2025, Canada's 17 Port Authorities handled 374 million tonnes of total cargo. </p>
+						
+                		
+                    	
+	    	</li>
+            </ul>
+                
+                
+	
+
+        
+    
+ 
+
+        
+
+        
+
+        
+
+
+    
+
+    <section class="lnkbx well">
+        <h2 class="mrgn-tp-0">Associated links</h2>
+
+        <ul>
+            
+                <li>
+                    <a href="https://tc.canada.ca/en/programs/funding-programs/trade-diversification-corridors-fund" title="Trade Diversification Corridors Fund – Webpage">Trade Diversification Corridors Fund – Webpage</a>
+                </li>
+            
+                <li>
+                    <a href="https://secweb.tc.canada.ca/secure/tdcf-fdcc" title="Trade Diversification Corridors Fund Applicant Portal (Streams 1, 2, and 3)">Trade Diversification Corridors Fund Applicant Portal (Streams 1, 2, and 3)</a>
+                </li>
+            
+                <li>
+                    <a href="https://tc.canada.ca/en/programs/funding-programs/trade-diversification-corridors-fund/trade-diversification-corridors-fund-applicant-guide" title="Trade Diversification Corridors Fund Applicant’s Guide">Trade Diversification Corridors Fund Applicant’s Guide</a>
+                </li>
+            
+        </ul>
+
+        
+    </section>
+
+
+
+
+    
+        <div>
+
+    
+    
+        <h2>Contacts</h2>
+    
+</div>
+        
+    
+
+    
+        <p><strong>Matthieu Perrotin&nbsp;</strong><br> Director of Communications&nbsp;<br> Office of the Honourable Steven MacKinnon&nbsp;<br> Minister of Transport and Leader of the Government in the House of Commons&nbsp;<br><a href="mailto:matthieu.perrotin@tc.gc.ca">matthieu.perrotin@tc.gc.ca</a>&nbsp;<br><br><strong>Laurence Gagnon</strong><br> Director of Communications and Issues<br> Office of the Québec Lieutenant<br> 343-597-6142<br><a href="mailto:Laurence.gagnon@lieutenant.canada.ca">Laurence.gagnon@lieutenant.canada.ca</a><br><br><strong>Media relations</strong><br> Transport Canada, Ottawa<br> 613-993-0055<br><a href="mailto:media@tc.gc.ca">media@tc.gc.ca</a><br><br><strong>Alternative formats</strong><br><a href="mailto:TC.CommsMinisterialServices-ServicesMinisterielsComms.TC@tc.gc.ca">Contact us</a> for an alternative format of this news release.</p>
+    
+
+
+
+
+    
+
+    
+
+    
+	<div class="mrgn-tp-lg">
+    	<div class="news-tags" id="dtmnewsribk">
+    <span>Search for related information by keyword:</span>
+    
+        
+        <span>
+            
+           		<a href="https://www.canada.ca/en/sr/srb/sra.html?_charset_=UTF-8&allq=Transport&exctq=&anyq=&noneq=&fqupdate=&dmn=&fqocct=#wb-land">Transport</a>
+           
+        </span>
+    
+        <span> | </span>
+        <span>
+            
+           		<a href="https://www.canada.ca/en/sr/srb/sra.html?_charset_=UTF-8&allq=Transport%20Canada&exctq=&anyq=&noneq=&fqupdate=&dmn=&fqocct=#wb-land">Transport Canada</a>
+           
+        </span>
+    
+        <span> | </span>
+        <span>
+            
+           		<a href="https://www.canada.ca/en/sr/srb/sra.html?_charset_=UTF-8&allq=Qu%C3%A9bec&exctq=&anyq=&noneq=&fqupdate=&dmn=&fqocct=#wb-land">Québec</a>
+           
+        </span>
+    
+        <span> | </span>
+        <span>
+            
+           		<a href="https://www.canada.ca/en/sr/srb/sra.html?_charset_=UTF-8&allq=Transport%20and%20infrastructure&exctq=&anyq=&noneq=&fqupdate=&dmn=&fqocct=#wb-land">Transport and infrastructure</a>
+           
+        </span>
+    
+        <span> | </span>
+        <span>
+            
+           		<a href="https://www.canada.ca/en/sr/srb/sra.html?_charset_=UTF-8&allq=general%20public&exctq=&anyq=&noneq=&fqupdate=&dmn=&fqocct=#wb-land">general public</a>
+           
+        </span>
+    
+        <span> | </span>
+        <span>
+            
+           		<a href="https://www.canada.ca/en/sr/srb/sra.html?_charset_=UTF-8&allq=news%20releases&exctq=&anyq=&noneq=&fqupdate=&dmn=&fqocct=#wb-land">news releases</a>
+           
+        </span>
+    
+        <span> | </span>
+        <span>
+            
+           		<a href="https://www.canada.ca/en/sr/srb/sra.html?_charset_=UTF-8&allq=Hon.%20Jo%C3%ABl%20Lightbound&exctq=&anyq=&noneq=&fqupdate=&dmn=&fqocct=#wb-land">Hon. Joël Lightbound</a>
+           
+        </span>
+    
+        <span> | </span>
+        <span>
+            
+           		<a href="https://www.canada.ca/en/sr/srb/sra.html?_charset_=UTF-8&allq=Hon.%20Steven%20MacKinnon&exctq=&anyq=&noneq=&fqupdate=&dmn=&fqocct=#wb-land">Hon. Steven MacKinnon</a>
+           
+        </span>
+    
+</div>
+    </div>
+</div>
+
+
+</div>
+
+    
+</div>
+</div>
+        <section class="pagedetails">
+    <h2 class="wb-inv">Page details</h2>
+    
+        <gcds-date-modified>
+	2026-12-15
+</gcds-date-modified>
+
+</section>
+
+    </main>
+
+
+
+    
+
+
+
+
+    
+        
+        
+        <div class="newpar new section">
+
+</div>
+
+    
+        
+        
+        <div class="par iparys_inherited">
+
+    
+    
+    
+    
+
+</div>
+
+    
+
+
+
+
+    
+
+
+
+
+    
+        
+        
+        <div class="newpar new section">
+
+</div>
+
+    
+        
+        
+        <div class="par iparys_inherited">
+
+    
+    
+    
+    
+        
+        
+        <div class="global-footer">
+    <footer id="wb-info">
+	    <h2 class="wb-inv">About this site</h2>
+    		
+        <div class="gc-main-footer">
+			<div class="container">
+	<nav>
+	<h3 class="toc-ignore">Government of Canada</h3>
+	<ul class="list-col-xs-1 list-col-sm-2 list-col-md-3">
+		<li><a href="/en/contact.html">All contacts</a></li>
+		<li><a href="/en/government/dept.html">Departments and agencies</a></li>
+		<li><a href="/en/government/system.html">About government</a></li>
+	</ul>
+	<h4 class="toc-ignore"><span class="wb-inv">Themes and topics</span></h4>
+	<ul class="list-unstyled colcount-sm-2 colcount-md-3">			
+		<li><a href="/en/services/jobs.html">Jobs</a></li>
+		<li><a href="/en/services/immigration-citizenship.html">Immigration and citizenship</a></li>
+		<li><a href="https://travel.gc.ca/">Travel and tourism</a></li>
+		<li><a href="/en/services/business.html">Business</a></li>
+		<li><a href="/en/services/benefits.html">Benefits</a></li>
+		<li><a href="/en/services/health.html">Health</a></li>
+		<li><a href="/en/services/taxes.html">Taxes</a></li>
+		<li><a href="/en/services/environment.html">Environment and natural resources</a></li>
+		<li><a href="/en/services/defence.html">National security and defence</a></li>
+		<li><a href="/en/services/culture.html">Culture, history and sport</a></li>
+		<li><a href="/en/services/policing.html">Policing, justice and emergencies</a></li>
+		<li><a href="/en/services/transport.html">Transport and infrastructure</a></li>
+		<li><a href="https://www.international.gc.ca/world-monde/index.aspx?lang=eng">Canada and the world</a></li>
+		<li><a href="/en/services/finance.html">Money and finances</a></li>
+		<li><a href="/en/services/science.html">Science and innovation</a></li>
+		<li><a href="/en/services/indigenous-peoples.html">Indigenous Peoples</a></li>
+		<li><a href="/en/services/veterans-military.html">Veterans and military</a></li>
+		<li><a href="/en/services/youth.html">Youth</a></li>
+		<li><a href="/en/services/life-events.html">Manage life events</a></li>		
+	</ul>
+	</nav>
+</div>
+	
+        </div>
+        <div class="gc-sub-footer">
+            <div class="container d-flex align-items-center">
+            <nav>
+                <h3 class="wb-inv">Government of Canada Corporate</h3>
+                <ul>
+                
+                    		<li><a href="https://www.canada.ca/en/social.html">Social media</a></li>
+		<li><a href="https://www.canada.ca/en/mobile.html">Mobile applications</a></li>
+		<li><a href="https://www.canada.ca/en/government/about-canada-ca.html">About Canada.ca</a></li>
+                
+                <li><a href="/en/transparency/terms.html">Terms and conditions</a></li>
+                <li><a href="/en/transparency/privacy.html">Privacy</a></li>
+                </ul>
+            </nav>
+                <div class="wtrmrk align-self-end">
+                    <img src="/etc/designs/canada/wet-boew/assets/wmms-blk.svg" alt="Symbol of the Government of Canada"/>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</div>
+
+    
+
+</div>
+
+    
+
+
+
+
+    
+
+
+
+
+
+
+
+    <script type="text/javascript">_satellite.pageBottom();</script>
+
+
+
+
+
+
+<script src="//ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js" integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44=" crossorigin="anonymous"></script>
+<script src="/etc/designs/canada/wet-boew/js/ep-pp.min.js"></script>
+<script src="/etc/designs/canada/wet-boew/js/wet-boew.min.js"></script>
+<script src="/etc/designs/canada/wet-boew/js/theme.min.js"></script>
+
+
+
+
+</body>
+</html>
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:0205457c-4f1c-4187-ac51-642603929e46>
+WARC-Warcinfo-ID: <urn:uuid:caa4f7a0-06a4-47e4-a85f-2025d567dcc9>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-22T14:30:11Z
+WARC-Block-Digest: sha1:YF63ONGLZBKVNVJ6IU6D6LJHBMEHLRCP
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:caa4f7a0-06a4-47e4-a85f-2025d567dcc9>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:a2f1fbb3-5ffe-4d84-b56d-008271a61ab0>
+WARC-Warcinfo-ID: <urn:uuid:caa4f7a0-06a4-47e4-a85f-2025d567dcc9>
+WARC-Concurrent-To: <urn:uuid:0205457c-4f1c-4187-ac51-642603929e46>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-22T14:30:11Z
+WARC-Block-Digest: sha1:ERWDRI2J54Z7VOAHP3UYHNTEUHCF3NMB
+Content-Type: text/plain
+Content-Length: 400
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.canada.ca/en/transport-canada/news/2026/12/the-government-of-canada-announces-an-investment-to-expand-the-capacity-of-the-port-of-quebec-through-the-trade-diversification-corridors-fund.html" 
+
+

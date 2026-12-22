@@ -1,0 +1,15 @@
+{
+  "url": "https://www.canada.ca/en/transport-canada/news/2026/12/the-government-of-canada-announces-an-investment-to-expand-the-capacity-of-the-port-of-quebec-through-the-trade-diversification-corridors-fund.html",
+  "row_id": "TC-QUEBEC-PORT-2030",
+  "read_time_cst": "2026-12-22 08:30 CST",
+  "read_time_utc": "2026-12-22T14:30:11Z",
+  "http_status": "200",
+  "tools": {
+    "wget": "GNU Wget 1.25.0 built on linux-gnu.",
+    "chrome": "Google Chrome 157.0.8103.78",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "screenshot": "1280 px wide, top 6000 px of the page",
+  "notes": [],
+  "made_by": "tools/archive_self.py, Citizen Held Record desk (AS-347, Barry go t4571u)"
+}
