@@ -15,6 +15,10 @@ ROOT = Path(__file__).resolve().parents[1]
 DESK = Path("/workspace/sovereign-realism")
 sys.path.insert(0, str(DESK / "tools"))
 import check_public_page_counts as counts
+sys.path.insert(0, str(ROOT / "scripts"))
+import score_by_section  # noqa: E402  (Barry go t5731u, 23 December 2026)
+import questions_memory  # noqa: E402  (Barry go t5731u, 23 December 2026)
+import recent_results  # noqa: E402  (Barry go t5731u, 23 December 2026)
 
 DOORWAY_PAGES = (
     "what.html",
@@ -54,7 +58,100 @@ def _sub(text, pat, repl, flags=0, required=True, name=""):
     return new, n
 
 
-def stamp_page(name: str, text: str, live: dict, built: str, update_id: str = '') -> str:
+
+# ---------------------------------------------------------------------------
+# "What's coming up" lists, rebuilt from data/entries.csv on every stamp
+# (Barry go t5731u, 23 December 2026). Until now the stamp rewrote only the
+# heading count and the window date on coming-up.html; the lists themselves
+# were written once, on 21 November 2026, and stayed frozen, so scored
+# promises stayed on the page. Display only: never writes entries.csv.
+# ---------------------------------------------------------------------------
+
+ISO_DAY = r"\d{4}-\d{2}-\d{2}"
+
+
+def _esc(s):
+    return (str(s if s is not None else "").replace("&", "&amp;").replace("<", "&lt;")
+            .replace(">", "&gt;").replace('"', "&quot;").replace("'", "&#39;"))
+
+
+def _short_date(iso):
+    d = dt.date.fromisoformat(iso)
+    return "%d %s %d" % (d.day, counts.MONTHS_SHORT[d.month - 1], d.year)
+
+
+def coming_up_sets(root: Path, today: str):
+    """(overdue, soon, ten) rows, using the same states as the front page counts."""
+    rows = counts.read_csv(root / "data" / "entries.csv")
+    state = counts.count_states(rows, today)["state"]
+    byid = {r["id"]: r for r in rows}
+    end = (dt.date.fromisoformat(today) + dt.timedelta(days=30)).isoformat()
+    key = lambda r: (r.get("sort_date") or "", r["id"])
+    overdue = sorted((byid[i] for i, v in state.items() if v == "Due"), key=key)
+    soon = sorted((byid[i] for i, v in state.items()
+                   if v == "Open" and today <= (byid[i].get("sort_date") or "") <= end), key=key)
+    ten = []
+    pe = root / "plain-english.html"
+    if pe.is_file():
+        m = re.search(r"<h2>Ten to watch</h2>(.*?)</ol>", pe.read_text(encoding="utf-8"), re.S)
+        if m:
+            for rid in re.findall(r'data-id="([^"]+)"', m.group(1)):
+                if rid in byid and state.get(rid) == "Open":
+                    ten.append(byid[rid])
+    return overdue, soon, ten
+
+
+def _coming_item(r):
+    watch = ", an outside file we watch" if r.get("section") == "WATCH" else ""
+    return ('<li>%s\n<span class="meta"><a href="index.html#row-%s">%s</a>%s. Owner: %s.</span></li>'
+            % (_esc(r.get("test", "").strip()), _esc(r["id"]), _esc(r["id"]), watch,
+               _esc((r.get("owner") or "").strip().rstrip("."))))
+
+
+def _by_date(rows):
+    if not rows:
+        return "<p>None.</p>"
+    out, cur = [], None
+    for r in rows:
+        d = r.get("sort_date") or ""
+        if d != cur:
+            if cur is not None:
+                out.append("</ul>")
+            out.append('<p class="date">%s</p><ul class="list">' % _esc(counts.long_date(d)))
+            cur = d
+        out.append(_coming_item(r))
+    out.append("</ul>")
+    return "\n".join(out)
+
+
+def _ten_item(r):
+    d = r.get("sort_date") or ""
+    ok = re.fullmatch(ISO_DAY, d) and not d.startswith("9999")
+    when = ("Scored on %s. " % _esc(counts.long_date(d))) if ok else ""
+    return ('<li><span class="tag open">open</span>%s\n<span class="meta">%s<a href="index.html#row-%s">%s</a>. '
+            'Owner: %s.</span></li>' % (_esc(r.get("test", "").strip()), when, _esc(r["id"]), _esc(r["id"]),
+                                       _esc((r.get("owner") or "").strip().rstrip("."))))
+
+
+def rebuild_coming_up(text: str, root: Path, today: str) -> str:
+    overdue, soon, ten = coming_up_sets(root, today)
+    if overdue:
+        past = "<p>" + ", ".join('%s (<a href="index.html#row-%s">%s</a>)' % (
+            _esc(_short_date(r["sort_date"])), _esc(r["id"]), _esc(r["id"])) for r in overdue) + ".</p>"
+    else:
+        past = "<p>None.</p>"
+    text, _ = _sub(text, r"(<h2>Past their date, not yet scored</h2>\n).*?(\n<h2>Next 30 days \(\d+\)</h2>)",
+                   lambda m: m.group(1) + past + m.group(2), flags=re.S, name="past-date list on coming-up.html")
+    text, _ = _sub(text, r"(<h2>Next 30 days \(\d+\)</h2>\n).*?(\n<h2>Ten to watch</h2>)",
+                   lambda m: m.group(1) + _by_date(soon) + m.group(2), flags=re.S, name="next-30 list on coming-up.html")
+    if ten:
+        text, _ = _sub(text, r'(<h2>Ten to watch</h2>.*?<ol class="list">\n).*?(\n</ol>)',
+                       lambda m: m.group(1) + "\n".join(_ten_item(r) for r in ten) + m.group(2),
+                       flags=re.S, name="ten to watch on coming-up.html")
+    return text
+
+
+def stamp_page(name: str, text: str, live: dict, built: str, update_id: str = '', root: Path = ROOT) -> str:
     sha = live["file_sha"]
     n = live["total"]
     letter = " (update %s)" % update_id if update_id else ""
@@ -116,6 +213,7 @@ def stamp_page(name: str, text: str, live: dict, built: str, update_id: str = ''
         text = new
 
     if name == "coming-up.html":
+        text = rebuild_coming_up(text, Path(root), live["iso"])
         text, _ = _sub(
             text,
             r"These are the promises due to be scored in the next 30 days, to [^,]+, in date order\.",
@@ -160,6 +258,14 @@ def stamp_page(name: str, text: str, live: dict, built: str, update_id: str = ''
             % (live["short"], live["method_total"]),
             name="method counts-on-this-page line",
         )
+    if name == "scored.html":
+        # "20 most recent results" list (Barry go t5731u): rebuilt from
+        # data/entries.csv on every stamp, before the section table is placed.
+        text = recent_results.apply(text, Path(root), live["iso"])
+    if name == "scored.html":
+        # Score by section (Barry go t5731u): kept current on every stamp.
+        block, _, _ = score_by_section.table(counts.read_csv(Path(root) / "data" / "entries.csv"), live["iso"])
+        text = score_by_section.apply(text, block)
     return text
 
 
@@ -190,7 +296,22 @@ def stamp_tree(root: Path, today: str, built: str, dry=False, force=False, updat
                 needle not in (root / name).read_text(encoding="utf-8")
                 for name in DOORWAY_PAGES if (root / name).is_file()
             )
-        if not existing and not letter_missing:
+        coming_stale = False
+        cu = root / "coming-up.html"
+        if cu.is_file():
+            cur = cu.read_text(encoding="utf-8")
+            coming_stale = rebuild_coming_up(cur, root, today) != cur
+        q_stale = False
+        qp = root / "questions.html"
+        if qp.is_file():
+            qcur = qp.read_text(encoding="utf-8")
+            q_stale = questions_memory.apply(qcur, questions_memory.build(root, today, questions_memory.SHIP_LOG)[0]) != qcur
+        rr_stale = False
+        sp = root / "scored.html"
+        if sp.is_file():
+            scur = sp.read_text(encoding="utf-8")
+            rr_stale = recent_results.apply(scur, root, today) != scur
+        if not existing and not letter_missing and not coming_stale and not q_stale and not rr_stale:
             return live, []
     written = []
     for name in DOORWAY_PAGES:
@@ -198,11 +319,21 @@ def stamp_tree(root: Path, today: str, built: str, dry=False, force=False, updat
         if not path.is_file():
             raise SystemExit("stamp_doorway_pages: missing %s" % path)
         old = path.read_text(encoding="utf-8")
-        new = stamp_page(name, old, live, built, update_id=update_id)
+        new = stamp_page(name, old, live, built, update_id=update_id, root=root)
         if new != old:
             if not dry:
                 path.write_text(new, encoding="utf-8")
             written.append(name)
+    # Questions memory on questions.html (Barry go t5731u): refreshed on every stamp.
+    qp = root / "questions.html"
+    if qp.is_file():
+        qold = qp.read_text(encoding="utf-8")
+        qblock, _, _ = questions_memory.build(root, today, questions_memory.SHIP_LOG)
+        qnew = questions_memory.apply(qold, qblock)
+        if qnew != qold:
+            if not dry:
+                qp.write_text(qnew, encoding="utf-8")
+            written.append("questions.html")
     return live, written
 
 
