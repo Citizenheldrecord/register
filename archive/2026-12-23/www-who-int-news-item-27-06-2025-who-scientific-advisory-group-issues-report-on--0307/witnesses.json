@@ -1,0 +1,19 @@
+{
+  "tried_at_cst": "2026-12-23 03:07 CST",
+  "witnesses": [
+    {
+      "witness": "wayback",
+      "held": true,
+      "status": "CONFIRMED",
+      "url": "https://web.archive.org/web/20261223090745/https://www.who.int/news/item/27-06-2025-who-scientific-advisory-group-issues-report-on-origins-of-covid-19",
+      "note": "saved and OPENED, same capture"
+    },
+    {
+      "witness": "archive.today",
+      "held": false,
+      "status": "FAILED",
+      "url": "",
+      "note": "no capture (curl rc=35) curl: (35) Send failure: Broken pipe"
+    }
+  ]
+}

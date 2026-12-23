@@ -1,0 +1,15 @@
+{
+  "url": "https://web.archive.org/web/20261204070206/https://www.ipcc.ch/2026/12/04/ipcc-65-agrees-on-2027-activities-and-budget/",
+  "row_id": "IPCC-AR7-TIMELINE-20270331",
+  "read_time_cst": "2026-12-23 03:08 CST",
+  "read_time_utc": "2026-12-23T09:08:34Z",
+  "http_status": "200",
+  "tools": {
+    "wget": "GNU Wget 1.25.0 built on linux-gnu.",
+    "chrome": "Google Chrome 157.0.8103.78",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "screenshot": "1280 px wide, top 6000 px of the page",
+  "notes": [],
+  "made_by": "tools/archive_self.py, Citizen Held Record desk (AS-347, Barry go t4571u)"
+}
