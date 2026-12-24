@@ -1,0 +1,812 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-24T22:48:36Z
+WARC-Record-ID: <urn:uuid:e57765c3-4ef7-425c-bd15-ce3e998577cf>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:2YRXBMIIISEH6KWOV6RVJB3EY72TYIOC
+Content-Length: 515
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.canada.ca/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines.html" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://www.canada.ca/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines.html>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-24T22:48:37Z
+WARC-Record-ID: <urn:uuid:45b69752-2f44-4e97-b875-0cb39299aef2>
+WARC-IP-Address: 198.18.128.37
+WARC-Warcinfo-ID: <urn:uuid:e57765c3-4ef7-425c-bd15-ce3e998577cf>
+WARC-Block-Digest: sha1:5MLCO7DDUZQ53Z2UPZXWVUQFFRO4BLDT
+Content-Length: 305
+
+GET /en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines.html HTTP/1.1
+Host: www.canada.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:69d1f728-8647-4cc1-b7ed-de7ac747e5b4>
+WARC-Warcinfo-ID: <urn:uuid:e57765c3-4ef7-425c-bd15-ce3e998577cf>
+WARC-Concurrent-To: <urn:uuid:45b69752-2f44-4e97-b875-0cb39299aef2>
+WARC-Target-URI: <https://www.canada.ca/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines.html>
+WARC-Date: 2026-12-24T22:48:37Z
+WARC-IP-Address: 198.18.128.37
+WARC-Block-Digest: sha1:JLWMUF5OQLCIB6NXNGPWIUFXFPZHKJYO
+WARC-Payload-Digest: sha1:UXJOWBULVKUNEJCZBE4J7J7OCLCANHDR
+Content-Type: application/http;msgtype=response
+Content-Length: 43037
+
+HTTP/1.1 200 OK
+Content-Type: text/html;charset=utf-8
+Server: Apache
+X-Dispatcher: dispatcher2cacentral1-29958880
+X-Vhost: publish
+X-Content-Type-Options: nosniff
+Last-Modified: Thu, 24 Dec 2026 21:15:03 GMT
+X-Akamai-Transformed: 9 10796 0 pmb=mRUM,1
+Vary: Accept-Encoding
+Date: Thu, 24 Dec 2026 22:48:37 GMT
+Content-Length: 41676
+Connection: keep-alive
+Set-Cookie: aka-ca-site-token=8a15d617bb85000045a12d6b6b0000009b251300; path=/; secure
+Server-Timing: cdn-cache; desc=HIT
+Server-Timing: edge; dur=40
+Server-Timing: origin; dur=0
+Alt-Svc: h3=":443"; ma=93600
+Access-Control-Allow-Origin: *
+X-Frame-Options: DENY
+Strict-Transport-Security: max-age=31536000
+Akamai-GRN: 0.8a15d617.1798152517.c59efbc8
+Set-Cookie: ak_bmsc=8B79A35E0ECC5341D4D3B9868BFD0AF3~000000000000000000000000000000~YAAQihXWF6TBl4+iAQAA8/U9qgJCZDyd1FdNTS8UZSW5olU/ksI8c0islC0FG8U5N8jUMOyyDvelTwXYrM/0QuW+AHO5blPln5UGHdXn/z9X2X1+kPD7D1yTKzp86mAmlUBEav0S5o8GeWZQzptKMp4vyFDxv+xoX7F82SqvKFSqa23sXY+Qpv0w1C/2SyqIoeADNSPFXUgn8MpbN1pVXe9TWKWe54P2xKCfBMSyRt48wDQ/kbv8WR9IjUtpdSYV3RTNl8XWYBmkZ77Tr14MC2rYWmzupQZswewEn307yqVJGF76nY+mTeMiko8GY13lvrBotNa90yn53GKeKl6//IXlUNtflJLlh8DFcHgxHEygiJr7ono=; Domain=.canada.ca; Path=/; Expires=Fri, 25 Dec 2026 00:48:37 GMT; Max-Age=7200; HttpOnly
+Server-Timing: ak_p; desc="1798152516980_399906186_3315530696_3969_25346_5_51_-";dur=1
+
+<!doctype html>
+
+
+<html class="no-js" dir="ltr" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+
+<head prefix="og: http://ogp.me/ns#">
+    
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta charset="utf-8"/>
+<title>NORAD modernization project timelines - Canada.ca</title>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+
+
+	<meta name="content-page-ref" content="qDXvbDLVz6dqE3VkUsNuO94lkias0I1IrRbUDve6cl69eliV5NZB0hP3-c2eLU_lBZ26BJ_UlKILh__FLtPMiWHTxNkTGirbO-LSARhKWlk6X3Aa8wzap7eht7hQ2Uje9cXLP0mq2udcYx2v7eKCHl0DN6IoezCfQFqAUnzNXvBGcOPHcMourtOjMDXozm07ha0tA2DRuPfS_5s4dQBvnQ">
+<link rel="schema.dcterms" href="http://purl.org/dc/terms/"/>
+	<link rel="canonical" href="https://www.canada.ca/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines.html"/>
+    <link rel="alternate" hreflang="en" href="https://www.canada.ca/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines.html"/>
+	<link rel="alternate" hreflang="fr" href="https://www.canada.ca/fr/ministere-defense-nationale/services/operations/allies-partenaires/norad/echeanciers-projet-modernisation-norad.html"/>
+	<meta name="description" content="NORAD modernization is a long-term project and these multiple areas of investment will support NORAD and the Canadian Armed Forces’ ability to protect Canadians against new and emerging military threats to Canada and North America more broadly. "/>
+  	<meta name="keywords" content="factsheet, funding, NORAD modernization, continental defence capabilities, area of investment"/>
+	<meta name="author" content="National Defence"/>
+	<meta name="dcterms.title" content="NORAD modernization project timelines"/>
+	<meta name="dcterms.description" content="NORAD modernization is a long-term project and these multiple areas of investment will support NORAD and the Canadian Armed Forces’ ability to protect Canadians against new and emerging military threats to Canada and North America more broadly. "/>
+	<meta name="dcterms.creator" content="National Defence"/>
+	
+	<meta name="dcterms.language" title="ISO639-2/T" content="eng"/>
+	
+	
+	
+	<meta name="dcterms.issued" title="W3CDTF" content="2023-03-24"/>
+	<meta name="dcterms.modified" title="W3CDTF" content="2024-11-22"/>
+	
+	<meta name="dcterms.spatial" content="Canada"/>
+  	
+	
+	<meta name="dcterms.license" content="Open Government Licence"/>
+	<meta name="dcterms.identifier" content="National_Defence"/>
+	
+ 	
+	
+
+
+
+	<meta prefix="fb: https://www.facebook.com/2008/fbml" property="fb:pages" content="378967748836213, 160339344047502, 184605778338568, 237796269600506, 10860597051, 14498271095, 209857686718, 160504807323251, 111156792247197, 113429762015861, 502566449790031, 312292485564363, 1471831713076413, 22724568071, 17294463927, 1442463402719857, 247990812241506, 730097607131117, 1142481292546228, 1765602380419601, 131514060764735, 307780276294187, 427238637642566, 525934210910141, 1016214671785090, 192657607776229, 586856208161152, 1146080748799944, 408143085978521, 490290084411688, 163828286987751, 565688503775086, 460123390028, 318424514044, 632493333805962, 370233926766473, 173004244677, 1562729973959056, 362400293941960, 769857139754987, 167891083224996, 466882737009651, 126404198009505, 135409166525475, 664638680273646, 169011506491295, 217171551640146, 182842831756930, 1464645710444681, 218822426028, 218740415905, 123326971154939, 125058490980757, 1062292210514762, 1768389106741505, 310939332270090, 285960408117397, 985916134909087, 655533774808209, 1522633664630497, 686814348097821, 230798677012118, 320520588000085, 103201203106202, 273375356172196, 61263506236, 353102841161, 1061339807224729, 1090791104267764, 395867780593657, 1597876400459657, 388427768185631, 937815283021844, 207409132619743, 1952090675003143, 206529629372368, 218566908564369, 175257766291975, 118472908172897, 767088219985590, 478573952173735, 465264530180856, 317418191615817, 428040827230778, 222493134493922, 196833853688656, 194633827256676, 252002641498535, 398018420213195, 265626156847421, 202442683196210, 384350631577399, 385499078129720, 178433945604162, 398240836869162, 326182960762584, 354672164565195, 375081249171867, 333050716732105, 118996871563050, 240349086055056, 119579301504003, 185184131584797, 333647780005544, 306255172770146, 369589566399283, 117461228379000, 349774478396157, 201995959908210, 307017162692056, 145928592172074, 122656527842056">
+
+
+	
+
+
+    
+
+
+	<script src="//assets.adobedtm.com/be5dfd287373/abb618326704/launch-3eac5e076135.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" integrity="sha256-mUZM63G8m73Mcidfrv5E+Y61y7a12O5mW4ezU3bxqW4=" crossorigin="anonymous"/>
+<script blocking="render" src="/etc/designs/canada/wet-boew/js/gcdsloader.min.js"></script>
+<link rel="stylesheet" href="/etc/designs/canada/wet-boew/css/theme.min.css"/>
+<link href="/etc/designs/canada/wet-boew/assets/favicon.ico" rel="icon" type="image/x-icon"/>
+<noscript><link rel="stylesheet" href="/etc/designs/canada/wet-boew/css/noscript.min.css"/></noscript>
+
+
+
+
+
+
+
+                                <script>!function(a){var e="https://s.go-mpulse.net/boomerang/",t="addEventListener";if("False"=="True")a.BOOMR_config=a.BOOMR_config||{},a.BOOMR_config.PageParams=a.BOOMR_config.PageParams||{},a.BOOMR_config.PageParams.pci=!0,e="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="KBFUZ-C9D7G-RB8SX-GRGEN-HGMC9",function(){function n(e){a.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!a.BOOMR||!a.BOOMR.version&&!a.BOOMR.snippetExecuted){a.BOOMR=a.BOOMR||{},a.BOOMR.snippetExecuted=!0;var i,_,o,r=document.createElement("iframe");if(a[t])a[t]("load",n,!1);else if(a.attachEvent)a.attachEvent("onload",n);r.src="javascript:void(0)",r.title="",r.role="presentation",(r.frameElement||r).style.cssText="width:0;height:0;border:0;display:none;",o=document.getElementsByTagName("script")[0],o.parentNode.insertBefore(r,o);try{_=r.contentWindow.document}catch(O){i=document.domain,r.src="javascript:var d=document.open();d.domain='"+i+"';void(0);",_=r.contentWindow.document}_.open()._l=function(){var a=this.createElement("script");if(i)this.domain=i;a.id="boomr-if-as",a.src=e+"KBFUZ-C9D7G-RB8SX-GRGEN-HGMC9",BOOMR_lstart=(new Date).getTime(),this.body.appendChild(a)},_.write("<bo"+'dy onload="document._l();">'),_.close()}}(),"".length>0)if(a&&"performance"in a&&a.performance&&"function"==typeof a.performance.setResourceTimingBufferSize)a.performance.setResourceTimingBufferSize();!function(){if(BOOMR=a.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var e=""=="true"?1:0,t="",n="fie3vqiu4aabajqacqcraaabqzvs3ikf-f-c81e05820-clienttons-s.akamaihd.net",i="false"=="true"?2:1,_={"ak.v":"41","ak.cp":"368225","ak.ai":parseInt("231651",10),"ak.ol":"0","ak.cr":5,"ak.ipv":6,"ak.proto":"http/1.1","ak.rid":"c59efbc8","ak.r":53691,"ak.a2":e,"ak.m":"dscb","ak.n":"essl","ak.cport":33740,"ak.gh":"23.214.21.138","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1798152517","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==mZSFMmb84THe7ROyCwJzsK+cmeDgcUDgNFl2TLienlyTVAfPg8Yz4P+60ukalqGzZw5287FICssTj/esew3yp6KvhMpkoNM4oX/xVxXix4xsCITot9sWwDhu9wo7Ib7P7jASE8S1VcUwgqCbM1ujSAGlLN5q/CVmW4Fq/DtyKOmd5zbdNi+nS24XNJEHumTS5KasdfC+29KSKEr46kUaPCPtAP9uc85m6UTWgLsNhYRp0ZV9o7jlVkNdNEB6qzR4H7U18WRIYh/Kw205hPFAx91OM7My6xqESz0WLPF3hwS+PelhqPicjXnO8tWYuguiuQFrbPjT5fGNaEKSDeKv/8ySHlOth3rs7t6PgUHH9FP6Y7JczLfLP8PaUKuShJbKO42w2XT+4eMREpgLWfGRPezEbIgmM3ux6FsDnPrgIic=","ak.pv":"853","ak.dpoabenc":"","ak.tf":i};if(""!==t)_["ak.ruds"]=t;var o={i:!1,av:function(e){var t="http.initiator";if(e&&(!e[t]||"spa_hard"===e[t]))_["ak.feo"]=void 0!==a.aFeoApplied?1:0,BOOMR.addVar(_)},rv:function(){var a=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(a)}};BOOMR.plugins.AK={akVars:_,akDNSPreFetchDomain:n,init:function(){if(!o.i){var a=BOOMR.subscribe;a("before_beacon",o.av,null,null),a("onbeacon",o.rv,null,null),o.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+
+<body vocab="http://schema.org/" typeof="WebPage" resource="#wb-webpage" class="">
+
+    
+
+
+
+
+    
+        
+        
+        <div class="newpar new section">
+
+</div>
+
+    
+        
+        
+        <div class="par iparys_inherited">
+
+    
+    
+    
+    
+        
+        
+        <div class="global-header"><nav><ul id="wb-tphp">
+	<li class="wb-slc"><a class="wb-sl" href="#wb-cont">Skip to main content</a></li>
+	<li class="wb-slc"><a class="wb-sl" href="#wb-info">Skip to &#34;About government&#34;</a></li>
+	
+</ul></nav>
+
+<header>
+	<div id="wb-bnr" class="container">
+		<div class="row">
+			
+			<section id="wb-lng" class="col-xs-3 col-sm-12 pull-right text-right">
+    <h2 class="wb-inv">Language selection</h2>
+    <div class="row">
+        <div class="col-md-12">
+            <ul class="list-inline mrgn-bttm-0">
+                <li>
+                    <a lang="fr" href="/fr/ministere-defense-nationale/services/operations/allies-partenaires/norad/echeanciers-projet-modernisation-norad.html">
+                        
+                            <span class="hidden-xs" translate="no">Fran&ccedil;ais</span>
+                            <abbr title="Fran&ccedil;ais" class="visible-xs h3 mrgn-tp-sm mrgn-bttm-0 text-uppercase" translate="no">fr</abbr>
+                        
+                        
+                    </a>
+                </li>
+                
+                
+            </ul>
+        </div>
+    </div>
+</section>
+				<div class="brand col-xs-9 col-sm-5 col-md-4" property="publisher" resource="#wb-publisher" typeof="GovernmentOrganization">
+					
+                    
+					
+						
+						<a href="/en.html" property="url">
+							<img src="/etc/designs/canada/wet-boew/assets/sig-blk-en.svg" alt="Government of Canada" property="logo"/>
+							<span class="wb-inv"> /
+								
+								<span lang="fr">Gouvernement du Canada</span>
+							</span>
+						</a>
+					
+					<meta property="name" content="Government of Canada"/>
+					<meta property="areaServed" typeof="Country" content="Canada"/>
+					<link property="logo" href="/etc/designs/canada/wet-boew/assets/wmms-blk.svg"/>
+				</div>
+				<section id="wb-srch" class="col-lg-offset-4 col-md-offset-4 col-sm-offset-2 col-xs-12 col-sm-5 col-md-4">
+					<h2>Search</h2>
+					
+<form action="/en/department-national-defence/search.html" method="get" name="cse-search-box" role="search">
+	<div class="form-group wb-srch-qry">
+		    
+		
+		    <label for="wb-srch-q" class="wb-inv">Search National Defence</label>
+			<input id="wb-srch-q" list="wb-srch-q-ac" class="wb-srch-q form-control" name="q" type="search" value="" size="34" maxlength="170" placeholder="Search National Defence"/>
+		
+
+		<datalist id="wb-srch-q-ac">
+		</datalist>
+	</div>
+	<div class="form-group submit">
+	<button type="submit" id="wb-srch-sub" class="btn btn-primary btn-small" name="wb-srch-sub"><span class="glyphicon-search glyphicon"></span><span class="wb-inv">Search</span></button>
+	</div>
+</form>
+
+				</section>
+		</div>
+	</div>
+	<hr/>
+	
+	<div class="container"><div class="row">
+		
+        <div class="col-md-8">
+        <nav class="gcweb-menu" typeof="SiteNavigationElement">
+		<h2 class="wb-inv">Menu</h2>
+		<button type="button" aria-haspopup="true" aria-expanded="false"><span class="wb-inv">Main </span>Menu <span class="expicon glyphicon glyphicon-chevron-down"></span></button>
+<ul role="menu" aria-orientation="vertical" data-ajax-replace="/content/dam/canada/sitemenu/sitemenu-v2-en.html">
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/jobs.html">Jobs and the workplace</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/immigration-citizenship.html">Immigration and citizenship</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://travel.gc.ca/">Travel and tourism</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/business.html">Business and industry</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/benefits.html">Benefits</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/health.html">Health</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/taxes.html">Taxes</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/environment.html">Environment and natural resources</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/defence.html">National security and defence</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/culture.html">Culture, history and sport</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/policing.html">Policing, justice and emergencies</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/transport.html">Transport and infrastructure</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.international.gc.ca/world-monde/index.aspx?lang=eng">Canada and the world</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/finance.html">Money and finances</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/science.html">Science and innovation</a></li>
+	<li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.canada.ca/en/services/life-events.html">Manage life events</a></li>
+</ul>
+
+		
+        </nav>   
+        </div>
+		
+		
+		
+    </div></div>
+	
+		<nav id="wb-bc" property="breadcrumb"><h2 class="wb-inv">You are here:</h2><div class="container"><ol class="breadcrumb">
+<li><a href='/en.html'>Canada.ca</a></li>
+<li><a href='/en/services/defence.html'>National security and defence</a></li>
+<li><a href='/en/services/defence/caf.html'>Canadian Armed Forces</a></li>
+<li><a href='/en/department-national-defence/services/operations.html'>Operations and partners</a></li>
+<li><a href='/en/department-national-defence/services/operations/allies-partners.html'>Allies and government partners</a></li>
+<li><a href='/en/department-national-defence/services/operations/allies-partners/norad.html'>North American Aerospace Defense Command (NORAD)</a></li>
+</ol></div></nav>
+
+
+	
+
+  
+</header>
+</div>
+
+    
+
+</div>
+
+    
+
+
+
+
+	
+
+
+
+    
+    
+
+    
+    
+        <main property="mainContentOfPage" resource="#wb-main" typeof="WebPageElement" class="container">
+            
+            <div class="mwstitle section">
+
+    <h1 property="name" id="wb-cont" dir="ltr">NORAD modernization project timelines</h1>
+	</div>
+<div class="mwsbodytext text parbase section">
+    
+
+    
+        <h2>Fact sheet: NORAD modernization project timelines</h2>
+<p>In June&nbsp;2022, Defence Minister Anita Anand announced Canada's <a href="/en/department-national-defence/services/operations/allies-partners/norad/facesheet-funding-norad-modernization.html">$38.6&nbsp;billion plan to modernize North American Aerospace Defense Command (NORAD)</a> over the next two decades. This is the largest investment in Canada's NORAD capabilities in a generation.</p>
+<p>This $38.6 billion of funding over twenty years on an accrual basis for NORAD modernization is broken down into five inter-related areas of investment:</p>
+<ul>
+<li>Bolstering our ability to detect threats earlier and more precisely by modernizing our surveillance systems;</li>
+<li>Improving our ability to understand and communicate threats to decision-makers in a timely manner through investments in modern technology;</li>
+<li>Strengthening our ability to deter and defeat aerospace threats by modernizing our air weapons systems;</li>
+<li>Ensuring the Canadian Armed Forces can sustain a strong military presence across the country, including in Canada’s North, through investments in new infrastructure and support capabilities; and</li>
+<li>Future-proofing our capabilities to defend North America through investments in science and technology.</li>
+</ul>
+<p>These areas of investment build upon the priorities identified in the 2021 <strong>Joint Statement on NORAD Modernization</strong> issued by the Minister of National Defence and the United States Secretary of Defense.</p>
+<p>The majority of projects will reach Initial Operational Capability within the next decade. Project timelines are available in the following table:</p>
+
+    
+
+
+</div>
+<div class="mwsbodytext text parbase section">
+    
+
+    
+        <table class="table table-striped table-hover table-bordered table-responsive">
+<caption class="text-left">Area of investment: Modernizing our surveillance systems</caption>
+<thead><tr class="bg-primary"><th style="width: 55%;" scope="col">Area of investment: Modernizing our surveillance systems</th>
+<th style="width: 15%;" scope="col">Scheduled for Definition Phase</th>
+<th style="width: 15%;" scope="col">Scheduled for Initial Operational Capability</th>
+<th style="width: 15%;" scope="col">Scheduled for Full Operational Capability</th>
+</tr></thead><tbody><tr><td><p><strong>Arctic Over the Horizon Radar (A-OTHR)</strong></p>
+<p>Surveillance&nbsp;will include an Arctic Over-the-Horizon Radar system to provide early warning radar coverage and threat tracking from the Canada-United States border to the Arctic circle.</p>
+</td>
+<td class="text-center">2024</td>
+<td class="text-center">2028</td>
+<td class="text-center">2031</td>
+</tr><tr><td><p><strong>Polar Over the Horizon Radar (P-OTHR)</strong></p>
+<p>Surveillance&nbsp;will also include a Polar Over-the-Horizon Radar system to provide early warning radar coverage over and beyond the northernmost approaches to North America, including the Canadian Arctic Archipelago.</p>
+</td>
+<td class="text-center">2029</td>
+<td class="text-center">2032</td>
+<td class="text-center">2033</td>
+</tr><tr><td><p><strong>Crossbow</strong></p>
+<p>Finally, to establish surveillance, National Defence will also work with the United States to develop a complementary network of sensors with classified capabilities, distributed across Northern Canada, as another layer of detection.</p>
+</td>
+<td class="text-center">2025</td>
+<td class="text-center">2029</td>
+<td class="text-center">2030</td>
+</tr><tr><td><p><strong>Defence Enhanced Surveillance from Space (DESSP)</strong></p>
+<p>We will also strengthen the Canadian Armed Forces’ space-based surveillance capabilities, including of Canadian territory and maritime approaches, by investing additional funds to complete and augment the new state-of-the-art, space-based surveillance project announced in Canada’s 2017 defence policy, Strong, Secure, Engaged.</p>
+</td>
+<td class="text-center">2024</td>
+<td class="text-center">2035</td>
+<td class="text-center">2036</td>
+</tr></tbody></table>
+<table class="table table-striped table-hover table-bordered table-responsive">
+<caption class="text-left">Area of investment: Technology-enabled decision making</caption>
+<thead><tr class="bg-primary"><th style="width: 55%;" scope="col">Area of investment: Technology-enabled decision making</th>
+<th style="width: 15%;" scope="col">Scheduled for Definition Phase</th>
+<th style="width: 15%;" scope="col">Scheduled for Initial Operational Capability</th>
+<th style="width: 15%;" scope="col">Scheduled for Full Operational Capability</th>
+</tr></thead><tbody><tr><td><p><strong>Modernized Command and Control Information Systems (MC2IS)</strong></p>
+<p>We will modernize key Canadian Armed Forces’ command, control and communications capabilities and systems.</p>
+</td>
+<td class="text-center">2025</td>
+<td class="text-center">2032</td>
+<td class="text-center">2034</td>
+</tr><tr><td><p><strong>Future Combined Aerospace Operations Centre (FCC)</strong></p>
+<p>We will modernize the Canadian Combined Air Operations Centre by delivering an advanced, defended airpower Command and Control (C2) system. C2 will consist of personnel, process and equipment to plan, direct, monitor, control and coordinate domestic, continental and global operations 24/7/365.</p>
+</td>
+<td class="text-center">2027</td>
+<td class="text-center">2030</td>
+<td class="text-center">2032</td>
+</tr><tr><td><p><strong>Air Navigation Aid Systems Replacement (AirNAS)</strong></p>
+<p>We will also advance work on a new Positioning, Navigation, and Timing capability to assist with air navigation in remote areas by integrating an air navigation capability that does not rely solely on Global Positioning System (GPS).</p>
+</td>
+<td class="text-center">2025</td>
+<td class="text-center">2030</td>
+<td class="text-center">2032</td>
+</tr><tr><td><p><strong>High Frequency/Low Frequency Communications (HFLF)</strong></p>
+<p>We will upgrade the Canadian Armed Forces’ high and low frequency radio capabilities that provide essential command control capabilities for the Canadian Armed Forces and ensure they are maintained and renewed on a continual basis.</p>
+</td>
+<td class="text-center">2026</td>
+<td class="text-center">2029</td>
+<td class="text-center">2038</td>
+</tr><tr><td><p><strong>Enhanced Satellite Communication – Polar (ESCP-P)</strong></p>
+<p>We will enhance satellite communications in the Arctic through additional funding to complete and augment the polar communications project announced in Strong, Secure, Engaged.</p>
+</td>
+<td class="text-center">2025</td>
+<td class="text-center">2036</td>
+<td class="text-center">2040</td>
+</tr><tr><td><p><strong>RCAF Air Weapons Control Coverage Expansion (RACE)</strong></p>
+<p>We will replace and expand digital radio coverage to continue to provide Air Traffic Service Ground-Air-Ground communication for operators at both NAV CANADA control centres and as a priority service to the Canadian Air Defence Sectors.</p>
+</td>
+<td class="text-center">2026</td>
+<td class="text-center">2031</td>
+<td class="text-center">2032</td>
+</tr><tr><td><p><strong>NORAD Cloud-Based Command and Control (CBC2)</strong></p>
+<p>We will also work with the United States to expand support for the NORAD CBC2 system formerly known as the Pathfinder initiative. This project will take advantage of cloud-based computing and machine learning to ensure that NORAD commanders can make informed, rapid decisions.</p>
+</td>
+<td class="text-hide">-</td>
+<td class="text-center">2023</td>
+<td class="text-center">2025</td>
+</tr></tbody></table>
+<table class="table table-striped table-hover table-bordered table-responsive">
+<caption class="text-left">Area of investment: Modernizing air weapons</caption>
+<thead><tr class="bg-primary"><th style="width: 55%;" scope="col">Area of investment: Modernizing air weapons</th>
+<th style="width: 15%;" scope="col">Scheduled for Definition Phase</th>
+<th style="width: 15%;" scope="col">Scheduled for Initial Operational Capability</th>
+<th style="width: 15%;" scope="col">Scheduled for Full Operational Capability</th>
+</tr></thead><tbody><tr><td><p><strong>Advanced Short Range Missile (ASRM)</strong></p>
+<p>We will procure new, advanced air-to-air missiles to ensure Canada’s fighter aircraft maintain the ability to engage threats from short ranges.</p>
+</td>
+<td class="text-center">2023</td>
+<td class="text-center">2028</td>
+<td class="text-center">2030</td>
+</tr><tr><td><p><strong>Medium Range Air-to-Air Missile (MRAAM)</strong></p>
+<p>We will procure new, advanced air-to-air missiles to ensure Canada’s fighter aircraft maintain the ability to engage threats from medium ranges.</p>
+</td>
+<td class="text-center">2023</td>
+<td class="text-center">2027</td>
+<td class="text-center">2031</td>
+</tr><tr><td><p><strong>Long Range Air-to-Air Missile (LRAAM)</strong></p>
+<p>We will procure new, advanced air-to-air missiles to ensure Canada’s fighter aircraft maintain the ability to engage threats from long ranges.</p>
+</td>
+<td class="text-center">2026</td>
+<td class="text-center">2030</td>
+<td class="text-center">2035</td>
+</tr></tbody></table>
+<table class="table table-striped table-hover table-bordered table-responsive">
+<caption class="text-left">Area of investment: Infrastructure and support capabilities</caption>
+<thead><tr class="bg-primary"><th style="width: 55%;" scope="col">Area of investment: Infrastructure and support capabilities</th>
+<th style="width: 15%;" scope="col">Scheduled for Definition Phase</th>
+<th style="width: 15%;" scope="col">Scheduled for Initial Operational Capability</th>
+<th style="width: 15%;" scope="col">Scheduled for Full Operational Capability</th>
+</tr></thead><tbody><tr><td><p><strong>Additional Air-to-Air Refuelling (AAR+/STTC+)</strong></p>
+<p>We will acquire additional air-to-air refueling aircraft. Additional funding will expand the number and scope of tanker aircraft to be acquired through an already mature Air–to-Air Refueling/Strategic Tanker Transport Capability (STTC) project, announced in Strong, Secure Engaged. The STTC project will replace the existing Canadian Armed Forces capability to conduct strategic airlift and air-to-air refueling.</p>
+</td>
+<td class="text-center">2023</td>
+<td class="text-center">2029</td>
+<td class="text-center">2033</td>
+</tr><tr><td><p><strong>Defence of Canada Fighter Infrastructure Project (DCFI)</strong></p>
+<p>We will upgrade fighter infrastructure and NORAD Quick Reaction Alert capabilities at bases across Canada to support the arrival of our new fleet of F-35 fighter jets and United States NORAD capabilities.</p>
+</td>
+<td class="text-center">2022</td>
+<td class="text-center">2029</td>
+<td class="text-center">2032</td>
+</tr><tr><td><p><strong>Northern Basing Infrastructure</strong></p>
+<p>We will upgrade Canadian Armed Forces’ infrastructure at four Forward Operating Locations in Canada’s North (Inuvik, Yellowknife, Iqaluit, and Goose Bay).</p>
+<p>The planning process is underway to ensure that this infrastructure will meet NORAD and broader Canadian Armed Forces military requirements, and we will consider multi-purpose opportunities where practical through engagement with Indigenous and Northern governments and partners.</p>
+</td>
+<td class="text-center">2027</td>
+<td class="text-center">2034</td>
+<td class="text-center">2039</td>
+</tr><tr><td><p><strong>Operational Training Infrastructure Enterprise Modernization (OTIEM)</strong></p>
+<p>We will modernize the Canadian Armed Forces’ air operational training infrastructure.</p>
+</td>
+<td class="text-center">2026</td>
+<td class="text-center">2029</td>
+<td class="text-center">2032</td>
+</tr></tbody></table>
+
+    
+
+
+</div>
+<div class="mwsbodytext text parbase section">
+    
+
+    
+        <table class="table table-striped table-hover table-bordered table-responsive">
+<caption class="text-left">Area of investment: <a href="/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines/research-development.html">Research, development and innovation</a></caption>
+<thead><tr class="bg-primary"><th style="width: 55%;" scope="col">Area of investment: Research, development and innovation</th>
+<th style="width: 30%;" scope="col">Projects</th>
+<th style="width: 15%;" scope="col">Estimated timeline</th>
+</tr></thead><tbody><tr><td rowspan="3"><p><a href="/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines/research-development.html#toc3">Space systems R&amp;D</a></p>
+<p>Develop novel satellite communication capabilities, and enhance space-based surveillance and space domain awareness.</p>
+</td>
+<td>Space domain awareness – Redwing microsatellite</td>
+<td class="text-center">2023-2028</td>
+</tr><tr><td>Resilient next generation high-resolution digital space-based radar</td>
+<td class="text-center">2022-2028</td>
+</tr><tr><td>Space low-earth orbit (LEO) architectures for defence</td>
+<td class="text-center">2024-2027</td>
+</tr><tr><td rowspan="2"><p><a href="/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines/research-development.html#toc4">Integrated air and missile defence (IAMD) R&amp;D</a></p>
+<p>Conduct research to:</p>
+<ul>
+<li>understand emerging missile threats;</li>
+<li>enable integrated air and missile defence by developing detection, monitoring, targeting and countermeasure technologies;</li>
+<li>continue research on a <span class="nowrap">system-of-systems</span> approach to provide effective, layered, and timely response to <span class="nowrap">all-domain</span> threats to Canada and North America.</li>
+</ul>
+</td>
+<td>Emerging missile threats</td>
+<td class="text-center">2022-2028</td>
+</tr><tr><td>Integrated systems for all domain operations</td>
+<td class="text-center">2022-2028</td>
+</tr><tr><td><p><a href="/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines/research-development.html#toc5">Autonomy R&amp;D</a></p>
+<p>Conduct R&amp;D on semi-autonomous systems for air, land, maritime and sub-maritime operations, including human-machine teaming, integration of semi-autonomous systems, and support to experimentation.</p>
+</td>
+<td>Semi-autonomous systems</td>
+<td class="text-center">2024-2028</td>
+</tr><tr><td><p><a href="/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines/research-development.html#toc6">Counter uncrewed aerial systems (UAS) R&amp;D</a></p>
+<p>Research and develop anti-drone countermeasures and sensor technologies including a prototype system to detect and engage drones and drone swarms, and methods for multi-agency situational awareness and response.</p>
+</td>
+<td>Counter uncrewed aerial systems</td>
+<td class="text-center">2024-2028</td>
+</tr><tr><td><p><a href="/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines/research-development.html#toc7">Cyber R&amp;D</a></p>
+<p>Advance research to better understand cyber vulnerabilities and develop and deliver cyber capabilities and automated tools for the Canadian Cyber Force.</p>
+</td>
+<td>Cyber intelligence and operations</td>
+<td class="text-center">2024-2028</td>
+</tr><tr><td><p><a href="/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines/research-development.html#toc8">Quantum-enabled defence capabilities R&amp;D</a></p>
+<p>Advance research on quantum technologies, specifically focusing on:</p>
+<ul>
+<li>communications and networking;</li>
+<li>quantum enabled sensing, such as radar and lidar;</li>
+<li>quantum-enabled alternative position, navigation and timing; and</li>
+<li>harnessing the power of emergent quantum computers to explore new materials and medical countermeasures.</li>
+</ul>
+</td>
+<td>Quantum-enabled defence capabilities</td>
+<td class="text-center">2024-2028</td>
+</tr><tr><td><p><a href="/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines/research-development.html#toc9">Arctic R&amp;D</a></p>
+<p>Conduct research and development focused on improved force readiness, forward presence, and situational awareness of Northern approaches, as well as mitigating the environmental footprint of a larger military presence in the region.</p>
+<p>DRDC will conduct research on the military implications of climate change, human performance and protection in the Arctic, advanced technologies for military operations and powering the North.</p>
+</td>
+<td>Enabling Arctic defence research and development</td>
+<td class="text-center">2024-2028</td>
+</tr><tr><td rowspan="2"><p><a href="/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines/research-development.html#toc10">Over-the-horizon radar (OTHR) R&amp;D</a></p>
+<p>Investigate over-the horizon radar technology that:</p>
+<ul>
+<li>enhances detection and tracking of airborne threats; and</li>
+<li>expands capabilities including embedded long-distance communication applications.</li>
+</ul>
+</td>
+<td>Over-the-horizon radar range enhancement</td>
+<td class="text-center">2022-2028</td>
+</tr><tr><td>Over-the-horizon radar capability expansion</td>
+<td class="text-center">2027-2028</td>
+</tr></tbody></table>
+
+    
+
+
+</div>
+<div class="mwsbodytext text parbase section">
+    
+
+    
+        <p><strong>The $38.6&nbsp;billion investment also includes $1.18&nbsp;billion for internal services.</strong></p>
+<p><strong>Note:</strong> Figures may not add due to rounding.</p>
+<p>In the context of a significantly changing global security environment, further demonstrated by Russia’s unprovoked, unjustifiable and illegal invasion of Ukraine, and with climate change increasingly impacting our defence and security, as well as the rapid development of new weapons technology such as hypersonic weapons and advanced cruise missiles, there is a pressing need to modernize Canada’s NORAD capabilities, and Canada’s NORAD modernization plan will ensure that this occurs.</p>
+<p>In January&nbsp;2023, Minister Anand also <a href="https://www.canada.ca/en/public-services-procurement/news/2023/01/canada-finalizes-agreement-to-purchase-new-fighter-jets-for-royal-canadian-air-force.html">announced that Canada has finalized an agreement</a> with the United States government and Lockheed Martin with Pratt &amp; Whitney for the acquisition of F-35 fighter jets for the Royal Canadian Air Force (RCAF). The acquisition of 88&nbsp;state-of-the-art fighter jets is the largest investment in the RCAF in the past 30&nbsp;years.</p>
+<p>Taken together, these investments will <strong>bolster NORAD and CAF's ability to protect Canadians</strong> against new and emerging military threats to North America.</p>
+<p>Long term investments will also strengthen Canada's innovation and industrial sectors, while generating significant economic and job creation benefits across the country, and they will offer meaningful new opportunities to deepen National Defence's strong Northern, territorial, and Indigenous partnerships as we work together to advance shared objectives.</p>
+<p><strong>Since the release of Canada's NORAD Modernization Plan in June&nbsp;2022, Canada has also been undertaking the following work to modernize our continental defences:</strong></p>
+<ul>
+<li>Deepening bilateral planning and collaboration with the United States, for example, on Over-The-Horizon Radar, to maximize strategic impact for the defence of our shared continent;</li>
+<li>Preliminary exploration of possible locations for Over-The-Horizon Radar sites;</li>
+<li>Engagements with Indigenous and territorial partners on shared priorities, including early discussions on Forward Operating Location (FOL) site plans; and</li>
+<li>Establishing new internal services capacity to ensure the institution's ability to deliver these projects for Canadians.</li>
+</ul>
+<p>NORAD remains the model of a successful defence partnership and a symbol of our enduring and mutually beneficial cross-border relationship with the United States. NORAD has evolved to keep North America safe from modern aerospace and maritime threats, and with these additional investments, will continue to uphold its mandate well into the future.</p>
+<h2>Quick Facts:</h2>
+<ul>
+<li>In 1958, against the backdrop of the Cold War and threat of Soviet air attack, Canada and the United States formally established what is now the NORAD, which is responsible for the shared monitoring and defence of North American aerospace and maritime warning, and thereby reinforcing, NATO's western flank.</li>
+<li>NORAD's enduring importance to Canadians and Americans alike remains evident. This includes NORAD's role in detecting, identifying and responding to China's high-altitude surveillance balloon that recently violated American and Canadian airspace and international law. Cooperation between Canada and the United States, including through NORAD, ensures the security and defence of North America – and NORAD modernization is therefore a pressing mutual priority.</li>
+</ul>
+
+    
+
+
+</div>
+<div class="mwsbodytext text parbase section">
+    
+
+    
+        <p class="text-right"><a href="#wb-cont">Back to top</a></p>
+
+    
+
+
+</div>
+
+
+            <section class="pagedetails">
+    <h2 class="wb-inv">Page details</h2>
+
+    
+
+    
+    
+<gcds-date-modified>
+	2024-11-22
+</gcds-date-modified>
+
+
+</section>
+        </main>
+    
+
+
+
+    
+
+
+
+
+    
+        
+        
+        <div class="newpar new section">
+
+</div>
+
+    
+        
+        
+        <div class="par iparys_inherited">
+
+    
+    
+    
+    
+
+</div>
+
+    
+
+
+
+
+    
+
+
+
+
+    
+        
+        
+        <div class="newpar new section">
+
+</div>
+
+    
+        
+        
+        <div class="par iparys_inherited">
+
+    
+    
+    
+    
+        
+        
+        <div class="global-footer">
+    <footer id="wb-info">
+	    <h2 class="wb-inv">About this site</h2>
+    	<div class="gc-contextual"><div class="container">
+    <nav>
+        <h3>National Defence</h3>
+        <ul class="list-col-xs-1 list-col-sm-2 list-col-md-3">
+            <li><a href="/en/department-national-defence/services/contact-us.html">Contact us</a></li>
+        
+            <li><a href="/en/department-national-defence/corporate/news.html">News</a></li>
+        
+            <li><a href="/en/department-national-defence/corporate/job-opportunities.html">Jobs</a></li>
+        </ul>
+    </nav>
+</div></div>	
+        <div class="gc-main-footer">
+			<div class="container">
+	<nav>
+	<h3 class="toc-ignore">Government of Canada</h3>
+	<ul class="list-col-xs-1 list-col-sm-2 list-col-md-3">
+		<li><a href="/en/contact.html">All contacts</a></li>
+		<li><a href="/en/government/dept.html">Departments and agencies</a></li>
+		<li><a href="/en/government/system.html">About government</a></li>
+	</ul>
+	<h4 class="toc-ignore"><span class="wb-inv">Themes and topics</span></h4>
+	<ul class="list-unstyled colcount-sm-2 colcount-md-3">			
+		<li><a href="/en/services/jobs.html">Jobs</a></li>
+		<li><a href="/en/services/immigration-citizenship.html">Immigration and citizenship</a></li>
+		<li><a href="https://travel.gc.ca/">Travel and tourism</a></li>
+		<li><a href="/en/services/business.html">Business</a></li>
+		<li><a href="/en/services/benefits.html">Benefits</a></li>
+		<li><a href="/en/services/health.html">Health</a></li>
+		<li><a href="/en/services/taxes.html">Taxes</a></li>
+		<li><a href="/en/services/environment.html">Environment and natural resources</a></li>
+		<li><a href="/en/services/defence.html">National security and defence</a></li>
+		<li><a href="/en/services/culture.html">Culture, history and sport</a></li>
+		<li><a href="/en/services/policing.html">Policing, justice and emergencies</a></li>
+		<li><a href="/en/services/transport.html">Transport and infrastructure</a></li>
+		<li><a href="https://www.international.gc.ca/world-monde/index.aspx?lang=eng">Canada and the world</a></li>
+		<li><a href="/en/services/finance.html">Money and finances</a></li>
+		<li><a href="/en/services/science.html">Science and innovation</a></li>
+		<li><a href="/en/services/indigenous-peoples.html">Indigenous Peoples</a></li>
+		<li><a href="/en/services/veterans-military.html">Veterans and military</a></li>
+		<li><a href="/en/services/youth.html">Youth</a></li>
+		<li><a href="/en/services/life-events.html">Manage life events</a></li>		
+	</ul>
+	</nav>
+</div>
+	
+        </div>
+        <div class="gc-sub-footer">
+            <div class="container d-flex align-items-center">
+            <nav>
+                <h3 class="wb-inv">Government of Canada Corporate</h3>
+                <ul>
+                
+                    		<li><a href="https://www.canada.ca/en/social.html">Social media</a></li>
+		<li><a href="https://www.canada.ca/en/mobile.html">Mobile applications</a></li>
+		<li><a href="https://www.canada.ca/en/government/about-canada-ca.html">About Canada.ca</a></li>
+                
+                <li><a href="/en/department-national-defence/services/terms-conditions.html">Terms and conditions</a></li>
+                <li><a href="/en/department-national-defence/services/privacy.html">Privacy</a></li>
+                </ul>
+            </nav>
+                <div class="wtrmrk align-self-end">
+                    <img src="/etc/designs/canada/wet-boew/assets/wmms-blk.svg" alt="Symbol of the Government of Canada"/>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</div>
+
+    
+
+</div>
+
+    
+
+
+
+
+    
+
+
+
+
+
+
+
+    <script type="text/javascript">_satellite.pageBottom();</script>
+
+
+
+
+
+
+<script src="//ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js" integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44=" crossorigin="anonymous"></script>
+<script src="/etc/designs/canada/wet-boew/js/ep-pp.min.js"></script>
+<script src="/etc/designs/canada/wet-boew/js/wet-boew.min.js"></script>
+<script src="/etc/designs/canada/wet-boew/js/theme.min.js"></script>
+
+
+
+
+</body>
+</html>
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:bd7c6cc5-900a-418c-8976-c57471b45992>
+WARC-Warcinfo-ID: <urn:uuid:e57765c3-4ef7-425c-bd15-ce3e998577cf>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-24T22:48:37Z
+WARC-Block-Digest: sha1:UP4IICURLR3THDZLM4FI3HB3BWVCHJJN
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:e57765c3-4ef7-425c-bd15-ce3e998577cf>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:52602180-0e09-4582-910a-1035e5406164>
+WARC-Warcinfo-ID: <urn:uuid:e57765c3-4ef7-425c-bd15-ce3e998577cf>
+WARC-Concurrent-To: <urn:uuid:bd7c6cc5-900a-418c-8976-c57471b45992>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-24T22:48:37Z
+WARC-Block-Digest: sha1:7ZPJJWYKGDBPU27BU55T6HHGO3BGL4TI
+Content-Type: text/plain
+Content-Length: 335
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.canada.ca/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines.html" 
+
+

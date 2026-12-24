@@ -667,3 +667,4 @@ MI-LOWRATIO-2027,2026-12-23,not recorded (existing row; method side-file bootstr
 TC-QUEBEC-PORT-2030,2026-12-23,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 IPCC-AR7-TIMELINE-20270331,2026-12-23,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 WHO-COVID-ORIGINS-DATA-20271231,2026-12-23,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+NNBI-3SITES-RFP-20280630,2026-12-24,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
