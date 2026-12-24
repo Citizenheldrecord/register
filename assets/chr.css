@@ -764,7 +764,7 @@ a.gv-line:hover .gv-p { text-decoration: underline; }
 .gv-foot { margin: 14px 0 0; font-size: 14px; line-height: 1.7; }
 details.every-entry { margin: 0 0 1.2rem; }
 details.every-entry > summary { cursor: pointer; font-weight: 700; padding: 10px 0; }
-[data-theme="dark"] .gv-n { background: var(--navy); }
+[data-theme="dark"] .gv-n { background: var(--navy); color: #12151c; }
 
 /* Phone: with every group closed, the score, the seven groups and the full-record links fit on one screen. */
 @media (max-width: 800px) {
