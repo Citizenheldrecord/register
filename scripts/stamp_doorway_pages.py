@@ -311,7 +311,11 @@ def stamp_tree(root: Path, today: str, built: str, dry=False, force=False, updat
         if sp.is_file():
             scur = sp.read_text(encoding="utf-8")
             rr_stale = recent_results.apply(scur, root, today) != scur
-        if not existing and not letter_missing and not coming_stale and not q_stale and not rr_stale:
+        fd_stale = False
+        if (root / "start" / "index.html").is_file():
+            import front_door_score
+            fd_stale = bool(front_door_score.refresh(root, today, dry=True))
+        if not existing and not letter_missing and not coming_stale and not q_stale and not rr_stale and not fd_stale:
             return live, []
     written = []
     for name in DOORWAY_PAGES:
@@ -334,6 +338,13 @@ def stamp_tree(root: Path, today: str, built: str, dry=False, force=False, updat
             if not dry:
                 qp.write_text(qnew, encoding="utf-8")
             written.append("questions.html")
+    # Front door score lines on start/index.html (Barry t5753u, 24 December 2026): rewritten on
+    # every stamp from data/entries.csv as at the update date, so the front door never keeps an
+    # earlier count date. Display only.
+    if (root / "start" / "index.html").is_file():
+        import front_door_score
+        if front_door_score.refresh(root, today, dry=dry):
+            written.append("start/index.html")
     return live, written
 
 

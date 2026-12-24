@@ -513,6 +513,43 @@ function openFromHash() {
   if (DATA.rows.some(r => r.id === id)) openDetail(id, false);
 }
 
+// Grouped view (Barry accepted t5753u, 24 December 2026): the full 668-row list sits in a closed
+// <details id="every-entry">. Links to it, the Search, Section and Owner chips, and any link to
+// #entries or #tools open it first.
+function openEveryEntry(focusId) {
+  const d = $("every-entry");
+  if (d && !d.open) d.open = true;
+  if (focusId && $(focusId)) { try { $(focusId).focus({ preventScroll: true }); } catch (e) { $(focusId).focus(); } }
+}
+function bindGroupedView() {
+  document.querySelectorAll("[data-gv-open]").forEach(a => a.addEventListener("click", (ev) => {
+    ev.preventDefault();
+    openEveryEntry(a.dataset.gvOpen || "");
+    const d = $("every-entry");
+    if (d) d.scrollIntoView({ block: "start", behavior: "instant" });
+  }));
+  document.querySelectorAll("[data-gv-dl]").forEach(a => a.addEventListener("click", (ev) => {
+    ev.preventDefault();
+    const b = $(a.dataset.gvDl);
+    if (b) b.click();
+  }));
+  document.addEventListener("click", (ev) => {
+    const a = ev.target.closest && ev.target.closest('a[href^="#"]');
+    if (!a || a.hasAttribute("data-gv-open")) return;
+    const h = a.getAttribute("href");
+    const d = $("every-entry");
+    if (!d) return;
+    if (h === "#entries" || h === "#tools") { openEveryEntry(""); return; }
+    if (h.length > 1) {
+      let el = null;
+      try { el = document.getElementById(decodeURIComponent(h.slice(1))); } catch (e) { el = document.getElementById(h.slice(1)); }
+      if (el && d.contains(el)) openEveryEntry("");
+    }
+  });
+  const cards = $("summary-cards");
+  if (cards) cards.addEventListener("click", (ev) => { if (ev.target.closest && ev.target.closest(".stat")) openEveryEntry(""); });
+}
+
 async function main() {
   themeMode = C.initTheme();
   $("theme-toggle").textContent = C.themeLabel(themeMode);
@@ -532,6 +569,7 @@ async function main() {
   renderFilters();
   bind();
   renderAll();
+  bindGroupedView();
   renderEssays();
   renderNotes();
   renderFailLog();

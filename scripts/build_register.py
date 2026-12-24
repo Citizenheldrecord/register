@@ -105,6 +105,11 @@ def render_fetch_index(tpl, rows, csv_name, json_name, csv_sha, iso):
     blk = backlog_block(iso)
     t = upsert_mark(t, "BACKLOG", "<!-- BACKLOG -->%s<!-- /BACKLOG -->" % md_to_html(blk))
     t = upsert_mark(t, "STATUS-SUMMARY", ra.status_summary(rows, iso))
+    # Grouped view (Barry accepted t5753u, 24 December 2026): seven closed groups, one line per
+    # promise, rebuilt from data/entries.csv on every build. Display only.
+    import grouped_view as gv
+    t = upsert_mark(t, "GROUPED-VIEW", gv.block(rows, iso, ROOT)[0])
+    t = re.sub(r'(<summary>Show every entry as it is today, all )\d+( rows</summary>)', lambda m: m.group(1) + str(len(rows)) + m.group(2), t, count=1)
     t = upsert_mark(t, "NEXT-ON-CLOCK", next_on_clock(rows, iso))
     uid = csv_name[len("public-live-rows-"):-4] if csv_name.startswith("public-live-rows-") else STAMP["uid"]
     t = upsert_mark(t, "COPIES", copies_line(uid))
