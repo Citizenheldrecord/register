@@ -35,8 +35,41 @@ function testLine(r) {
   return r.test || "";
 }
 
+
+function bindStaticCiteButtons() {
+  document.addEventListener("click", (ev) => {
+    const btn = ev.target.closest && ev.target.closest("[data-cite-text]");
+    if (!btn) return;
+    const text = btn.getAttribute("data-cite-text") || "";
+    if (!text) return;
+    const done = () => {
+      const prev = btn.dataset.origLabel || btn.textContent;
+      btn.dataset.origLabel = prev;
+      btn.textContent = "Copied";
+      btn.classList.add("copied");
+      setTimeout(() => { btn.textContent = prev; btn.classList.remove("copied"); }, 1800);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(() => {
+        const ta = document.createElement("textarea");
+        ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand("copy"); } catch (e) {}
+        ta.remove(); done();
+      });
+    } else {
+      const ta = document.createElement("textarea");
+      ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); } catch (e) {}
+      ta.remove(); done();
+    }
+  });
+}
+
 async function boot() {
   headerTheme(document.getElementById("theme-toggle"));
+  bindStaticCiteButtons();
   const page = document.body.dataset.page;
   if (!page || page === "static") return;
   let data;

@@ -205,10 +205,49 @@ function renderFilters() {
   ownerSel.value = cur;
 }
 
+
+function citationText(r) {
+  const raw = (r.test || "").replace(/\s+/g, " ").trim();
+  const clean = raw.replace(/^PASS[^:]{0,20}:\s*/, "").replace(/\s*FAILED:.*$/, "").replace(/\u2014/g, ", ").replace(/\u2013/g, " to ").trim().replace(/\.$/, "");
+  const shortTest = clean.length > 140 ? clean.slice(0, 137).replace(/[\s,;:-]+$/, "") + "..." : clean;
+  const due = r.scoring_date || "TBD";
+  const owner = (r.owner || "unspecified").replace(/\u2014/g, ", ").replace(/\u2013/g, " to ").trim();
+  return r.id + " | " + shortTest + " (scores " + due + "; owner: " + owner + ") | https://register.sovereignrealism.ca/#" + encodeURIComponent(r.id);
+}
+
+function copyText(text, btn) {
+  const done = () => {
+    if (!btn) return;
+    const prev = btn.dataset.origLabel || btn.textContent;
+    btn.dataset.origLabel = prev;
+    btn.textContent = "Copied";
+    btn.classList.add("copied");
+    setTimeout(() => { btn.textContent = prev; btn.classList.remove("copied"); }, 1800);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+  } else {
+    fallbackCopy(text, done);
+  }
+}
+
+function fallbackCopy(text, done) {
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  ta.setAttribute("readonly", "");
+  ta.style.position = "fixed";
+  ta.style.opacity = "0";
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand("copy"); } catch (e) {}
+  ta.remove();
+  done();
+}
+
 function rowTR(r) {
   const info = C.pillInfo(r, COUNTS, CLOSED, REPLACED);
   return '<tr tabindex="0" data-id="' + C.esc(r.id) + '" id="row-' + C.esc(r.id) + '">' +
-    '<td class="col-id">' + C.esc(r.id) + "</td>" +
+    '<td class="col-id"><div>' + C.esc(r.id) + '</div><button type="button" class="cite-btn" data-cite="' + C.esc(r.id) + '">Copy citation</button></td>' +
     '<td class="col-test">' + C.esc(testPreview(r.test, 200)) + "</td>" +
     "<td>" + C.pillHTML(info) + "</td>" +
     '<td class="col-owner">' + C.esc(ownerOf(r)) + "</td>" +
@@ -221,7 +260,7 @@ function rowCard(r) {
   return '<article class="row-card" tabindex="0" data-id="' + C.esc(r.id) + '" id="card-' + C.esc(r.id) + '">' +
     "<header><span class=\"rid\">" + C.esc(r.id) + "</span>" + C.pillHTML(info) + "</header>" +
     '<p class="test">' + C.esc(testPreview(r.test, 240)) + "</p>" +
-    '<div class="foot">' + C.esc(ownerOf(r)) + " · " + C.esc(r.scoring_date) + "</div></article>";
+    '<div class="foot"><span>' + C.esc(ownerOf(r)) + " · " + C.esc(r.scoring_date) + '</span> <button type="button" class="cite-btn" data-cite="' + C.esc(r.id) + '">Copy citation</button></div></article>';
 }
 
 function essayHay(e) {
@@ -273,7 +312,7 @@ function renderList() {
   const open = (ev) => {
     const el = ev.target.closest("[data-id]");
     if (!el) return;
-    if (ev.target.closest("a")) return;
+    if (ev.target.closest("a, button")) return;
     openDetail(el.dataset.id, true);
   };
   $("rows").onclick = open;
@@ -334,7 +373,7 @@ function openDetail(id, push) {
     if (meth.source) parts.push(field("Method source", C.linkify(meth.source)));
     if (meth.note_date) parts.push(field("Method note date", C.esc(meth.note_date)));
   }
-  parts.push(field("Permalink", '<a class="permalink" href="#row-' + C.esc(encodeURIComponent(r.id)) + '">#row-' + C.esc(r.id) + "</a>"));
+  parts.push(field("Permalink", '<a class="permalink" href="#row-' + C.esc(encodeURIComponent(r.id)) + '">#row-' + C.esc(r.id) + '</a> <button type="button" class="cite-btn" data-cite="' + C.esc(r.id) + '">Copy citation</button>'));
 
   $("drawer-title").textContent = r.id;
   $("drawer-body").innerHTML = '<div class="field-list">' + parts.join("") + "</div>";
@@ -500,6 +539,13 @@ function bind() {
     if (ev.key === "Escape" && !$("drawer-root").hidden) closeDetail(true);
   });
   window.addEventListener("hashchange", () => openFromHash());
+  document.addEventListener("click", (ev) => {
+    const btn = ev.target.closest && ev.target.closest("[data-cite]");
+    if (!btn) return;
+    ev.stopPropagation();
+    const row = DATA.rows.find(x => x.id === btn.dataset.cite);
+    if (row) copyText(citationText(row), btn);
+  });
   $("theme-toggle").onclick = () => {
     themeMode = C.cycleTheme(themeMode);
     $("theme-toggle").textContent = C.themeLabel(themeMode);
@@ -568,6 +614,12 @@ async function main() {
   $("page-count").textContent = String(DATA.rows.length);
   renderFilters();
   bind();
+  const qp = new URLSearchParams(location.search).get("q");
+  if (qp) {
+    $("q").value = qp;
+    readFilters();
+    openEveryEntry("");
+  }
   renderAll();
   bindGroupedView();
   renderEssays();

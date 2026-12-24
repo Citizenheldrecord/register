@@ -19,6 +19,9 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import score_by_section  # noqa: E402  (Barry go t5731u, 23 December 2026)
 import questions_memory  # noqa: E402  (Barry go t5731u, 23 December 2026)
 import recent_results  # noqa: E402  (Barry go t5731u, 23 December 2026)
+import score_by_owner  # noqa: E402  (Barry go t5823u, 24 December 2026)
+import front_door_wire  # noqa: E402  (Barry go t5823u, 24 December 2026)
+import beats_page  # noqa: E402  (Barry go t5823u, 24 December 2026)
 
 DOORWAY_PAGES = (
     "what.html",
@@ -264,8 +267,11 @@ def stamp_page(name: str, text: str, live: dict, built: str, update_id: str = ''
         text = recent_results.apply(text, Path(root), live["iso"])
     if name == "scored.html":
         # Score by section (Barry go t5731u): kept current on every stamp.
-        block, _, _ = score_by_section.table(counts.read_csv(Path(root) / "data" / "entries.csv"), live["iso"])
+        _srows = counts.read_csv(Path(root) / "data" / "entries.csv")
+        block, _, _ = score_by_section.table(_srows, live["iso"])
         text = score_by_section.apply(text, block)
+        oblock, _, _, _ = score_by_owner.table(_srows, live["iso"])
+        text = score_by_owner.apply(text, oblock)
     return text
 
 
@@ -311,10 +317,13 @@ def stamp_tree(root: Path, today: str, built: str, dry=False, force=False, updat
         if sp.is_file():
             scur = sp.read_text(encoding="utf-8")
             rr_stale = recent_results.apply(scur, root, today) != scur
+            _ob, _, _, _ = score_by_owner.table(counts.read_csv(root / "data" / "entries.csv"), today)
+            sbo_stale = score_by_owner.apply(scur, _ob) != scur
+            rr_stale = rr_stale or sbo_stale
         fd_stale = False
         if (root / "start" / "index.html").is_file():
             import front_door_score
-            fd_stale = bool(front_door_score.refresh(root, today, dry=True))
+            fd_stale = bool(front_door_score.refresh(root, today, dry=True)) or bool(front_door_wire.refresh(root, today, dry=True)) or not (root / "beats.html").is_file()
         if not existing and not letter_missing and not coming_stale and not q_stale and not rr_stale and not fd_stale:
             return live, []
     written = []
@@ -343,8 +352,13 @@ def stamp_tree(root: Path, today: str, built: str, dry=False, force=False, updat
     # earlier count date. Display only.
     if (root / "start" / "index.html").is_file():
         import front_door_score
-        if front_door_score.refresh(root, today, dry=dry):
+        fd_changed = front_door_score.refresh(root, today, dry=dry)
+        fw_changed = front_door_wire.refresh(root, today, dry=dry)
+        if fd_changed or fw_changed:
             written.append("start/index.html")
+    beats_changed, _ = beats_page.refresh(root, today, built=built, update_id=update_id, dry=dry)
+    if beats_changed:
+        written.append("beats.html")
     return live, written
 
 
