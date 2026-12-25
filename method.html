@@ -56,9 +56,10 @@ document.documentElement.setAttribute("data-theme", d?"dark":"light");}catch(e){
 <p>That's what this is.</p>
 <p>The register is a ledger of public commitments and whether they were kept by the date they were tested. This page sets out how a promise gets in, how its test is set, how its scoring date is chosen, how hard cases are ruled, and how the register relates to the desk's essays.</p>
 <h2>(a) Entry rule</h2>
-<p>A promise qualifies when all three hold:</p>
-<ol><li>It is announced by a minister or the Prime Minister&#x27;s Office.</li><li>It carries a public commitment with a figure or a date.</li><li>It falls within a stated scope of the register. The Canadian files cover commitments by Canadian governments. A commitment by a non-Canadian actor (for example a UK public body) is never entered as a Canadian file: where the desk tracks it in public, it sits under Outside files we watch, labelled with its owner, and some are kept off the public register altogether.</li></ol>
-<p>Every row records why it qualified.</p>
+<p>A candidate enters the register only when all five requirements are met from an official primary source opened and archived by the desk. This is the same entry rule as the <a href="intake.html">intake page</a>:</p>
+<ol><li><b>Holder's own words:</b> the commitment as the government, official body or company wrote or spoke it.</li><li><b>Official primary source:</b> a statute, Gazette notice, Order in Council, court docket, parliamentary record, ministerial release, regulator filing or official feed. Press coverage alone is treated as a lead only and never enters the register without its primary source.</li><li><b>Named owner:</b> the minister, department, court, regulator or company answerable for delivery.</li><li><b>Binary delivery test:</b> a plain-English PASS or FAILED condition written before the result is known.</li><li><b>Dated scoring clock:</b> an outside deadline where the source gives one, or a clearly labelled register benchmark date where the promise left the clock open.</li></ol>
+<p>The Canadian files cover commitments by Canadian governments. A commitment by a non-Canadian actor (for example a UK public body) is never entered as a Canadian file: where the desk tracks it in public, it sits under Outside files we watch, labelled with its owner, and some are kept off the public register altogether.</p>
+<p>The method side-file, data/row-method.csv, records the entry reason as not recorded for existing rows.</p>
 <p>Each quarter the desk also adds a sample of routine commitments from outside its usual themes, including ones that look likely to pass. This is a check on the desk's own selection: if the register only held promises the desk expected to fail, its failure count would say more about the desk than about the government.</p>
 <p>The register is not a census of all promises. It is a record of the commitments the desk chose to test, under the rule above, and every score should be read that way.</p>
 <h2>(b) Test design</h2>
@@ -69,7 +70,7 @@ document.documentElement.setAttribute("data-theme", d?"dark":"light");}catch(e){
 <p>The scoring date is chosen in this order:</p>
 <ol><li>The government&#x27;s own date, if it gave one.</li><li>Otherwise, a date set in statute.</li><li>Otherwise, 12 months from the announcement.</li></ol>
 <p>Any exception to that order is justified in writing on the row.</p>
-<p>Where the dates come from now. Of the 669 rows in the method side-file on 25 Dec 2026, 364 (54.4 per cent) carry a desk-default date, 195 (29.1 per cent) a government date, 47 (7.0 per cent) a statutory date, and 63 (9.4 per cent) a date basis that is not recorded. These counts come from each row&#x27;s date_basis label in data/row-method.csv, which is built mechanically from the date source on the row. Five of the 262 desk dates in this file carry a date_basis_reason: UK-EXCL-PAGE-20270520, UK-YES-TERMS-20271231, UK-SPS-EXPORTS-20290331, ACAFTA-SIGN-2027 and BC-FIN-REVIEW.</p>
+<p>Where the dates come from now. Of the 669 rows in the method side-file on 25 Dec 2026, 364 (54.4 per cent) carry a desk-default date, 195 (29.1 per cent) a government date, 47 (7.0 per cent) a statutory date, and 63 (9.4 per cent) a date basis that is not recorded. These counts come from each row&#x27;s date_basis label in data/row-method.csv, which is built mechanically from the date source on the row. None of the 364 desk dates in this file are marked as an exception to the 12-month default: no row in data/row-method.csv carries a date_basis_reason.</p>
 <h2>(d) Precedents</h2>
 <p>When a case falls between the rules, the desk makes a ruling. Each ruling is logged once, in a public precedents log, with its date and the rows it was first applied to, and is applied the same way every time after.</p>
 <p>A change to a ruling goes in as a new dated entry. It is never applied quietly to old rows: rows already scored keep the score they were given under the ruling in force at the time, and any later view is added as a dated note.</p>
@@ -92,4 +93,4 @@ document.documentElement.setAttribute("data-theme", d?"dark":"light");}catch(e){
 </body>
 </html>
 
-<p class="small">Built 2026-12-25 11:02 CST (update 2026-12-25j) from the register's data file, https://register.sovereignrealism.ca/data/entries.csv (669 rows, sha256 e3897878558723ae08607655347f41f52230ea1c72d2598ae08c11c558a4dbba), as at 25 December 2026. Display only: it changes no entry.</p>
+<p class="small">Built 2026-12-25 13:54 CST (update 2026-12-25k) from the register's data file, https://register.sovereignrealism.ca/data/entries.csv (669 rows, sha256 e3897878558723ae08607655347f41f52230ea1c72d2598ae08c11c558a4dbba), as at 25 December 2026. Display only: it changes no entry.</p>

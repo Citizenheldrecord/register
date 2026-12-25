@@ -6,8 +6,8 @@ start/index.html was written once, on 23 December 2026, by a one-off script outs
 build (/workspace/cos447/build_front_door.py, TODAY = 2026-12-23). No build or stamp step
 rewrote it afterwards, so its score line kept "As at 23 December 2026" after the
 24 December upload. This script rewrites only the two score lines, from data/entries.csv,
-as at the update date, with the same counts the register front page uses. The essay list
-and its "Essays read from the Substack feed on ..." line are left as they are.
+as at the update date, with the same counts the register front page uses. The essay list and its "Essays read from the Substack feed on ..." line are
+refreshed from the dated Substack archive snapshot (Barry go t5925u, 25 December 2026).
 Display only: never writes entries.csv.
 
 The same page is served at https://sovereignrealism.ca/ from the separate repository
@@ -33,6 +33,62 @@ COUNTED = re.compile(
     r"https://register\.sovereignrealism\.ca/data/entries\.csv \(\d+ rows, sha256 [0-9a-f]{64}\)\.")
 
 
+
+def _straight(s):
+    return (s or "").replace("\u2018", "'").replace("\u2019", "'").replace("\u201c", '"').replace("\u201d", '"')
+
+
+def refresh_essays(text, today):
+    """Rewrite Newest essays from the Substack archive snapshot, newest first."""
+    import json, datetime as _dt
+    snap = Path("/workspace/sovereign-realism/data/substack-archive-snapshot.json")
+    if not snap.is_file():
+        return text
+    data = json.loads(snap.read_text(encoding="utf-8"))
+    posts = list(data.get("posts") or [])
+    posts.sort(key=lambda p: p.get("post_date") or "", reverse=True)
+    cst = _dt.timezone(_dt.timedelta(hours=-6))
+    items = []
+    for p in posts[:8]:
+        slug = p.get("slug") or ""
+        title = _straight(p.get("title") or slug)
+        raw = p.get("post_date") or ""
+        try:
+            when = _dt.datetime.fromisoformat(raw.replace("Z", "+00:00")).astimezone(cst)
+            day = "%d %s %d" % (when.day, when.strftime("%B"), when.year)
+        except ValueError:
+            day = today
+        items.append(
+            '<li><a href="https://barryesharp.substack.com/p/%s">%s</a><span class="meta" style="display:block">%s</span></li>'
+            % (slug, title.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"), day)
+        )
+    block = '<h2>Newest essays</h2>\n<ul class="list essays">\n' + "\n".join(items) + "\n</ul>"
+    text2, n = re.subn(
+        r"<h2>Newest essays</h2>\s*<ul class=\"list essays\">.*?</ul>",
+        block,
+        text,
+        count=1,
+        flags=re.S,
+    )
+    if n != 1:
+        raise SystemExit("front_door_score: Newest essays list not found exactly once")
+    long = None
+    try:
+        d = _dt.date.fromisoformat(today[:10])
+        long = "%d %s %d" % (d.day, d.strftime("%B"), d.year)
+    except ValueError:
+        long = today
+    text2, n2 = re.subn(
+        r"Essays read from the Substack feed on \d{1,2} [A-Z][a-z]+ \d{4}\.",
+        "Essays read from the Substack feed on %s." % long,
+        text2,
+        count=1,
+    )
+    if n2 != 1:
+        raise SystemExit("front_door_score: essays-read stamp not found exactly once")
+    return text2
+
+
 def refresh(root: Path, today: str, dry: bool = False):
     page = root / "start" / "index.html"
     if not page.is_file():
@@ -50,6 +106,7 @@ def refresh(root: Path, today: str, dry: bool = False):
     counted = ("Score counted %s from the register's data file, https://register.sovereignrealism.ca/data/entries.csv "
                "(%d rows, sha256 %s)." % (live["long"], live["total"], sha))
     old = page.read_text(encoding="utf-8")
+    old_for_essays = old
     new, n1 = SCORE.subn(lambda m: score, old, count=1)
     new, n2 = COUNTED.subn(lambda m: counted, new, count=1)
     if n1 != 1 or n2 != 1:
@@ -57,6 +114,7 @@ def refresh(root: Path, today: str, dry: bool = False):
     sys.path.insert(0, str(ROOT / "scripts"))
     import visual_charts
     new = visual_charts.apply_front_door(new, rows, today)
+    new = refresh_essays(new, today)
     changed = new != old
     if changed and not dry:
         page.write_text(new, encoding="utf-8")

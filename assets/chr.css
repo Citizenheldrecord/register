@@ -1441,3 +1441,40 @@ section.ed-charts-grid {
   color: var(--muted);
   margin: 8px 0 0;
 }
+
+
+/* COS-492 dark suggest and mobile nav (Barry go t5925u, 25 December 2026) */
+[data-theme="dark"] a.btn-primary,
+[data-theme="dark"] button.btn-primary,
+[data-theme="dark"] .btn-primary {
+  background: #e8edf6;
+  border-color: #e8edf6;
+  color: #12151c !important;
+}
+[data-theme="dark"] a.btn-primary:hover,
+[data-theme="dark"] button.btn-primary:hover,
+[data-theme="dark"] .btn-primary:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #12151c !important;
+}
+@media (max-width: 800px) {
+  .bar {
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .brand {
+    padding-right: 0;
+    flex: 1 1 auto;
+  }
+  .header-actions {
+    position: static;
+    margin-left: auto;
+    right: auto;
+    top: auto;
+  }
+  nav.pages {
+    flex: 1 1 100%;
+    order: 3;
+  }
+}

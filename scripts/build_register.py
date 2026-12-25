@@ -198,7 +198,7 @@ def parse_overlap_noted(s):
     return None
 
 
-def overlaps_md(rows):
+def overlaps_md(rows, closed_form_only=False):
     """Display only: overlaps box from data/display-notes.csv, grouped by whether a later note closed the review.
 
     A pair with a closing note goes under 'Overlaps reviewed (closed)'. A pair with no closing note
@@ -231,6 +231,8 @@ def overlaps_md(rows):
         return out
     open_notes = group_notes(lambda k: k not in closed_pairs)
     closed_notes = group_notes(lambda k: k in closed_pairs)
+    if closed_form_only:
+        closed_notes = [n for n in closed_notes if is_closing_overlap_note(n)]
     out = []
     if open_notes:
         out += ["## Possible overlaps under review", "",
@@ -1028,7 +1030,7 @@ def build(uid, out_dir, source, allow_overwrite=False):
     if plain is not None:
         plain = ensure_canonical(plain, "plain-english.html")
     if plain is not None:
-        ov = overlaps_md(rows)
+        ov = overlaps_md(rows, closed_form_only=True)
         if ov:
             ob = '<!-- OVERLAPS --><section class="overlaps">%s</section><!-- /OVERLAPS -->\n' % md_to_html(ov)
             if "<!-- OVERLAPS -->" in plain:

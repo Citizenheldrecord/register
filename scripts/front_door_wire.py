@@ -68,13 +68,18 @@ def wire_items(root: Path, today: str, n_scored: int = 4, n_added: int = 4):
             continue
         tag_cls = "pass" if x["kind"] in ("pass", "late") else "failed"
         tag_lab = "Passed" if x["kind"] == "pass" else ("Late pass" if x["kind"] == "late" else "Failed")
-        ann = anns.get(x["pid"], {})
-        desc = short_summary(ann.get("summary") or x["test"])
+        # Use the scored result text, not the annotation summary. The summary is
+        # built from the original row and can still say "scored on <future date>.
+        # Status: LIVE" beside a Failed verdict (O3, scored early on 18 December 2026).
+        desc = short_summary(x["test"])
+        sid = x.get("sid") or ""
+        if sid:
+            desc = (desc + ". Scored in " + sid) if desc else ("Scored in " + sid)
         scored.append({
             "id": x["pid"],
             "tag_cls": tag_cls,
             "tag_lab": tag_lab,
-            "date": counts.long_date(x["date"]),
+            "date": "scored " + counts.long_date(x["date"]),
             "desc": desc,
             "href": REG_BASE + "#" + x["pid"],
         })

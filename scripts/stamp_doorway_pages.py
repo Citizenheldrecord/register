@@ -34,6 +34,7 @@ DOORWAY_PAGES = (
     "scored.html",
     "register.html",
     "method.html",
+    "plain-english.html",
 )
 
 CST = dt.timezone(dt.timedelta(hours=-6), "CST")
