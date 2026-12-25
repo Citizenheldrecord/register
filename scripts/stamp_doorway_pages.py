@@ -296,6 +296,50 @@ def current_doorway_findings(root: Path, today: str):
     return door, live, sha
 
 
+
+SITEMAP_URLS = (
+    "",
+    "start/",
+    "what.html",
+    "how.html",
+    "coming-up.html",
+    "scored.html",
+    "beats.html",
+    "intake.html",
+    "register.html",
+    "method.html",
+    "questions.html",
+    "plain-english.html",
+    "simple-view/",
+    "feed.xml",
+    "scoring-dates.ics",
+)
+
+
+def refresh_sitemap(root: Path, today: str, dry: bool = False) -> bool:
+    """Keep sitemap.xml fresh with today's lastmod and all live pages and feeds."""
+    base = "https://register.sovereignrealism.ca/"
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ]
+    for rel in SITEMAP_URLS:
+        lines.extend([
+            "  <url>",
+            f"    <loc>{base}{rel}</loc>",
+            f"    <lastmod>{today[:10]}</lastmod>",
+            "  </url>",
+        ])
+    lines.append("</urlset>")
+    new_xml = "\n".join(lines) + "\n"
+    out = root / "sitemap.xml"
+    old_xml = out.read_text(encoding="utf-8") if out.is_file() else None
+    changed = new_xml != old_xml
+    if changed and not dry:
+        out.write_text(new_xml, encoding="utf-8")
+    return changed
+
+
 def stamp_tree(root: Path, today: str, built: str, dry=False, force=False, update_id: str = ''):
     live = load_live(root, today)
     if not force:
@@ -333,7 +377,12 @@ def stamp_tree(root: Path, today: str, built: str, dry=False, force=False, updat
             fd_stale = bool(front_door_score.refresh(root, today, dry=True)) or bool(front_door_wire.refresh(root, today, dry=True)) or not (root / "beats.html").is_file()
         extra_missing = not (root / "scoring-dates.ics").is_file() or not (root / "feed.xml").is_file() or not (root / "intake.html").is_file()
         if not existing and not letter_missing and not coming_stale and not q_stale and not rr_stale and not fd_stale and not extra_missing:
-            return live, []
+            quiet_written = []
+            feed_written, _, _ = build_feeds.refresh(root, today, dry=dry)
+            quiet_written.extend(feed_written)
+            if refresh_sitemap(root, today, dry=dry):
+                quiet_written.append("sitemap.xml")
+            return live, quiet_written
     written = []
     for name in DOORWAY_PAGES:
         path = root / name
@@ -372,6 +421,8 @@ def stamp_tree(root: Path, today: str, built: str, dry=False, force=False, updat
         written.append("intake.html")
     feed_written, _, _ = build_feeds.refresh(root, today, dry=dry)
     written.extend(feed_written)
+    if refresh_sitemap(root, today, dry=dry):
+        written.append("sitemap.xml")
     return live, written
 
 

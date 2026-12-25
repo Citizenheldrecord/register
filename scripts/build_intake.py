@@ -28,18 +28,64 @@ def esc(s):
             .replace(">", "&gt;").replace('"', "&quot;").replace("'", "&#39;"))
 
 
-def compute_monthly_stats(month_prefix: str = "2026-12"):
+def format_window_label(month_prefix: str, observed_dates: list[str], today: str | None = None) -> str:
+    """Build a plain-English window label dynamically from month_prefix and latest log date."""
+    y_str, m_str = month_prefix.split("-")[:2]
+    year, month = int(y_str), int(m_str)
+    first_day = dt.date(year, month, 1)
+    month_name = first_day.strftime("%B")
+
+    cap_day = None
+    if today:
+        try:
+            cap_day = dt.date.fromisoformat(today[:10])
+        except ValueError:
+            pass
+    candidates = []
+    for d_str in observed_dates:
+        if d_str.startswith(month_prefix + "-"):
+            try:
+                d_val = dt.date.fromisoformat(d_str[:10])
+                if cap_day is None or d_val <= cap_day:
+                    candidates.append(d_val)
+            except ValueError:
+                pass
+    if cap_day and today and today.startswith(month_prefix + "-"):
+        candidates.append(cap_day)
+
+    end_day = max(candidates) if candidates else first_day
+    start_label = f"1 {month_name} {year}"
+    end_label = f"{end_day.day} {month_name} {year}"
+    if end_day == first_day:
+        return start_label
+    return f"{start_label} to {end_label}"
+
+
+def compute_monthly_stats(month_prefix: str = "2026-12", today: str | None = None):
     """Compute real, verifiable intake, sweep, source-gate and discard counts from desk logs."""
+    y_str, m_str = month_prefix.split("-")[:2]
+    first_day = dt.date(int(y_str), int(m_str), 1)
+    short_m = first_day.strftime("%b")
+    full_m = first_day.strftime("%B")
+    year_s = str(first_day.year)
+    observed_dates: list[str] = []
+
     intake_files = sorted(glob.glob(str(DESK / "reports" / f"INTAKE-{month_prefix}-*.md")))
     n_intake_sweeps = len(intake_files)
+    for fp in intake_files:
+        m_d = re.search(rf"({re.escape(month_prefix)}-\d{{2}})", Path(fp).name)
+        if m_d:
+            observed_dates.append(m_d.group(1))
 
     npl_path = DESK / "NEWS_PATTERN_LOG.md"
     n_wire_sweeps = 0
     if npl_path.is_file():
         npl_txt = npl_path.read_text(encoding="utf-8")
         n_wire_sweeps = len(re.findall(
-            rf"(?m)^## .*?(?:{re.escape(month_prefix)}-|Dec 2026|December 2026).*", npl_txt
+            rf"(?m)^## .*?(?:{re.escape(month_prefix)}-|{re.escape(short_m)} {year_s}|{re.escape(full_m)} {year_s}).*", npl_txt
         ))
+        for m_d in re.finditer(rf"(?m)^## .*?({re.escape(month_prefix)}-\d{{2}})", npl_txt):
+            observed_dates.append(m_d.group(1))
 
     sgl_path = DESK / "SOURCE-GATE-LOG.md"
     nights = checked = passed = blocked = add_blocks = add_cleared = 0
@@ -48,6 +94,9 @@ def compute_monthly_stats(month_prefix: str = "2026-12"):
             s = line.strip()
             if not s.startswith(f"- {month_prefix}-"):
                 continue
+            m_d = re.match(rf"^- ({re.escape(month_prefix)}-\d{{2}})", s)
+            if m_d:
+                observed_dates.append(m_d.group(1))
             m = re.search(r"checked (\d+), passed (\d+), blocked (\d+)", s)
             if m:
                 nights += 1
@@ -68,6 +117,9 @@ def compute_monthly_stats(month_prefix: str = "2026-12"):
             s = line.strip()
             if not re.match(rf"^- {re.escape(month_prefix)}-", s):
                 continue
+            m_d = re.match(rf"^- ({re.escape(month_prefix)}-\d{{2}})", s)
+            if m_d:
+                observed_dates.append(m_d.group(1))
             m_id = re.search(r"CST\s+(?:ENTERED\s+)?([A-Z0-9][A-Z0-9/_-]{2,})", s)
             cid = m_id.group(1) if m_id else ""
             if "DROPPED" in s and cid:
@@ -96,7 +148,7 @@ def compute_monthly_stats(month_prefix: str = "2026-12"):
         reason_counts[r] = reason_counts.get(r, 0) + 1
 
     return {
-        "window_label": "1 December 2026 to 24 December 2026",
+        "window_label": format_window_label(month_prefix, observed_dates, today=today),
         "intake_sweeps": n_intake_sweeps,
         "wire_sweeps": n_wire_sweeps,
         "sgl_nights": nights,
@@ -120,7 +172,7 @@ def render_html(root: Path, today: str, built: str, update_id: str) -> str:
     sha = hashlib.sha256(raw).hexdigest()
     st = live["state"]
     long_date = live["long"]
-    stats = compute_monthly_stats(today[:7])
+    stats = compute_monthly_stats(today[:7], today=today)
 
     upd_str = f"update {update_id}, " if update_id else ""
 
@@ -202,7 +254,7 @@ document.documentElement.setAttribute("data-theme", d?"dark":"light");}}catch(e)
 
 <section id="reject-counts" class="panel">
 <h2>3. Verified intake and reject counts ({esc(stats['window_label'])})</h2>
-<p>Every count below is computed directly from the desk's dated logs for {esc(stats['window_label'])} (<code>reports/INTAKE-2026-12-*.md</code>, <code>NEWS_PATTERN_LOG.md</code>, <code>SOURCE-GATE-LOG.md</code> and <code>reports/CANDIDATES.md</code>). Nothing is estimated.</p>
+<p>Every count below is computed directly from the desk's dated logs for {esc(stats['window_label'])} (<code>reports/INTAKE-{esc(today[:7])}-*.md</code>, <code>NEWS_PATTERN_LOG.md</code>, <code>SOURCE-GATE-LOG.md</code> and <code>reports/CANDIDATES.md</code>). Nothing is estimated.</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Log metric ({esc(stats['window_label'])})</th><th class="num">Count</th></tr></thead>
 <tbody>
@@ -249,7 +301,6 @@ document.documentElement.setAttribute("data-theme", d?"dark":"light");}}catch(e)
 </main>
 
 <!-- COPYRIGHT --><footer class="copyright"><p>&copy; 2026 Barry Sharp, Sovereign Realism. Citizen Held Record register.</p></footer><!-- /COPYRIGHT -->
-<script src="assets/theme.js"></script>
 </body>
 </html>
 """
@@ -263,7 +314,7 @@ def refresh(root: Path, today: str, built: str = "", update_id: str = "", dry: b
     changed = html_text != old
     if changed and not dry:
         out.write_text(html_text, encoding="utf-8")
-    return changed, compute_monthly_stats(today[:7])
+    return changed, compute_monthly_stats(today[:7], today=today)
 
 
 def main(argv=None):
