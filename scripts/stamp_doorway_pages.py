@@ -22,6 +22,9 @@ import recent_results  # noqa: E402  (Barry go t5731u, 23 December 2026)
 import score_by_owner  # noqa: E402  (Barry go t5823u, 24 December 2026)
 import front_door_wire  # noqa: E402  (Barry go t5823u, 24 December 2026)
 import beats_page  # noqa: E402  (Barry go t5823u, 24 December 2026)
+import blocking_layer  # noqa: E402  (Barry go t5840u, 24 December 2026)
+import build_feeds  # noqa: E402  (Barry go t5840u, 24 December 2026)
+import build_intake  # noqa: E402  (Barry go t5840u, 24 December 2026)
 
 DOORWAY_PAGES = (
     "what.html",
@@ -272,6 +275,8 @@ def stamp_page(name: str, text: str, live: dict, built: str, update_id: str = ''
         text = score_by_section.apply(text, block)
         oblock, _, _, _ = score_by_owner.table(_srows, live["iso"])
         text = score_by_owner.apply(text, oblock)
+        bblock, _, _ = blocking_layer.table(_srows, live["iso"])
+        text = blocking_layer.apply(text, bblock)
     return text
 
 
@@ -319,12 +324,15 @@ def stamp_tree(root: Path, today: str, built: str, dry=False, force=False, updat
             rr_stale = recent_results.apply(scur, root, today) != scur
             _ob, _, _, _ = score_by_owner.table(counts.read_csv(root / "data" / "entries.csv"), today)
             sbo_stale = score_by_owner.apply(scur, _ob) != scur
-            rr_stale = rr_stale or sbo_stale
+            _bb, _, _ = blocking_layer.table(counts.read_csv(root / "data" / "entries.csv"), today)
+            bl_stale = blocking_layer.apply(scur, _bb) != scur
+            rr_stale = rr_stale or sbo_stale or bl_stale
         fd_stale = False
         if (root / "start" / "index.html").is_file():
             import front_door_score
             fd_stale = bool(front_door_score.refresh(root, today, dry=True)) or bool(front_door_wire.refresh(root, today, dry=True)) or not (root / "beats.html").is_file()
-        if not existing and not letter_missing and not coming_stale and not q_stale and not rr_stale and not fd_stale:
+        extra_missing = not (root / "scoring-dates.ics").is_file() or not (root / "feed.xml").is_file() or not (root / "intake.html").is_file()
+        if not existing and not letter_missing and not coming_stale and not q_stale and not rr_stale and not fd_stale and not extra_missing:
             return live, []
     written = []
     for name in DOORWAY_PAGES:
@@ -359,6 +367,11 @@ def stamp_tree(root: Path, today: str, built: str, dry=False, force=False, updat
     beats_changed, _ = beats_page.refresh(root, today, built=built, update_id=update_id, dry=dry)
     if beats_changed:
         written.append("beats.html")
+    intake_changed, _ = build_intake.refresh(root, today, built=built, update_id=update_id, dry=dry)
+    if intake_changed:
+        written.append("intake.html")
+    feed_written, _, _ = build_feeds.refresh(root, today, dry=dry)
+    written.extend(feed_written)
     return live, written
 
 

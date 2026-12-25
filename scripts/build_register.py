@@ -554,22 +554,52 @@ def render_readme(tpl, rows, csv_name, csv_sha, iso):
 
 
 def next_on_clock(rows, iso, n=5):
-    """Display only (rule entry R-2026-10-19-F): the n nearest LIVE entries not yet scored,
-    on or after the build date, plus one line naming entries past their date and not yet scored."""
+    """Display only (rule entry R-2026-10-19-F; upgraded Barry go t5840u, 24 December 2026):
+    the n nearest LIVE entries not yet scored (with plain-English test summaries),
+    paired beside the n most recent PASSes, plus the past-date line."""
     closers, replaced = rc.closed_by(rows), rc.replaced_by(rows)
+    fx = ra.display_fixes(rows)
+    c = rc.count_states(rows, iso)
+    byid = {r["id"]: r for r in rows}
     open_ = [r for r in rows if r["status"] == "LIVE" and r["id"] not in closers and r["id"] not in replaced and not rc.is_resolved(r)]
     nxt = sorted([r for r in open_ if r["sort_date"] >= iso], key=lambda r: (r["sort_date"], r["id"]))[:n]
     past = sorted([r for r in open_ if r["sort_date"] < iso], key=lambda r: (r["sort_date"], r["id"]))
-    cells = "".join("<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>" % (
-        html.escape(r["scoring_date"]), html.escape(r["id"]), html.escape(r["section"]), html.escape(ra.display_fixes([r]).get(r["id"], {}).get("owner", r["owner"]))) for r in nxt)
+    cells = "".join(
+        "<tr><td>%s</td><td><a href=\"#row-%s\">%s</a></td><td>%s</td><td>%s</td><td>%s</td></tr>"
+        % (html.escape(r["scoring_date"]), html.escape(r["id"]), html.escape(r["id"]),
+           html.escape(ra.short_test(r, 95)), html.escape(r["section"]),
+           html.escape(fx.get(r["id"], {}).get("owner", r["owner"])))
+        for r in nxt
+    )
     pd = ("Past their scoring date and not yet scored: %s." % ", ".join("%s (%s)" % (html.escape(r["id"]), html.escape(r["scoring_date"])) for r in past)) if past else "Past their scoring date and not yet scored: none."
-    return ('<!-- NEXT-ON-CLOCK --><h2>Next on the clock</h2><p>The five nearest entries still to be scored, by scoring date, as at %s.</p>'
-            '<table><thead><tr><th>Scoring date</th><th>ID</th><th>Section</th><th>Owner</th></tr></thead><tbody>%s</tbody></table><p>%s</p><!-- /NEXT-ON-CLOCK -->\n'
-            % (rc.long_date(iso), cells, pd))
+    passes = []
+    for rid, st in c["state"].items():
+        if st != "PASS":
+            continue
+        sc = closers.get(rid)
+        sc_row = byid[sc] if isinstance(sc, str) else (sc[-1] if isinstance(sc, list) else (sc if isinstance(sc, dict) else byid[rid]))
+        sd = (sc_row.get("sort_date") or byid[rid].get("sort_date") or "")
+        passes.append((sd, rid, byid[rid], sc_row))
+    passes.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    pass_trs = "".join(
+        "<tr><td>%s</td><td><a href=\"#row-%s\">%s</a></td><td>%s</td><td>%s</td></tr>"
+        % (html.escape(sc_row.get("scoring_date") or pr.get("scoring_date") or ""),
+           html.escape(rid), html.escape(rid),
+           html.escape(ra.short_test(pr, 95)),
+           html.escape(fx.get(rid, {}).get("owner", pr["owner"])))
+        for _, rid, pr, sc_row in passes[:n]
+    )
+    return ('<!-- NEXT-ON-CLOCK --><div class="clock-pass-grid">'
+            '<div class="clock-col"><h2>Next on the clock</h2><p>The five nearest entries still to be scored, by scoring date, as at %s.</p>'
+            '<div class="table-wrap"><table><thead><tr><th>Scoring date</th><th>ID</th><th>What is tested</th><th>Section</th><th>Owner</th></tr></thead><tbody>%s</tbody></table></div><p>%s</p></div>'
+            '<div class="pass-col"><h2>Five most recent PASSes</h2><p>Latest promises cleared against the official record (<a href="scored.html">all scored results</a>).</p>'
+            '<div class="table-wrap"><table><thead><tr><th>Scored</th><th>ID</th><th>What passed</th><th>Owner</th></tr></thead><tbody>%s</tbody></table></div></div>'
+            '</div><p class="small">Subscribe: <a href="scoring-dates.ics">scoring calendar (.ics)</a> · <a href="feed.xml">RSS feed of verdicts</a> · <a href="intake.html">source trawl, rejects and challenges</a>.</p><!-- /NEXT-ON-CLOCK -->\n'
+            % (rc.long_date(iso), cells or '<tr><td colspan="5" class="empty">None.</td></tr>', pd,
+               pass_trs or '<tr><td colspan="4" class="empty">None.</td></tr>'))
 
 
 MIRROR = "https://mirror.sovereignrealism.ca/"   # Cloudflare Pages mirror (Codeberg retired 21 December 2026, Barry go t5525u)
-
 
 def copies_line(uid):
     """Display only (rule entry R-2026-10-19-J): names the copies and the update the Cloudflare Pages mirror is refreshed to."""

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://register.sovereignrealism.ca/intake.html">
+<link rel="alternate" type="application/rss+xml" title="Sovereign Realism Register Verdicts (RSS)" href="https://register.sovereignrealism.ca/feed.xml">
+<title>Intake, rejects and challenges | Citizen Held Record</title>
+<link rel="stylesheet" href="assets/chr.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>
+(function(){try{var m=localStorage.getItem("chr-theme")||"auto";
+var d=m==="dark"||(m!=="light"&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);
+document.documentElement.setAttribute("data-theme", d?"dark":"light");}catch(e){}})();
+</script>
+</head>
+<body class="page-shell" data-page="static">
+<div class="top-stack">
+<div class="maple-bar" aria-hidden="true"></div>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html">
+      <span class="brand-kicker">Citizen Held Record</span>
+      <span class="brand-name">The Register</span>
+    </a>
+    <nav class="pages" aria-label="Pages">
+      <ol>
+        <li><a href="what.html">What this is</a></li><li><a href="how.html">How it works</a></li><li><a href="coming-up.html">What's coming up</a></li><li><a href="scored.html">What's been scored</a></li><li><a href="beats.html">Beats</a></li><li><a href="simple-view/index.html">Simple view</a></li><li><a href="index.html">The register</a></li><li><a href="method.html">Method</a></li><li><a href="intake.html" aria-current="page">Intake</a></li><li><a href="plain-english.html">Plain English</a></li>
+      </ol>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary suggest-nav" href="index.html#suggest-row">Suggest a row</a>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch colour theme">Theme: auto</button>
+    </div>
+  </div>
+</header>
+</div>
+
+<main class="page essay">
+<h1>Source trawl, intake rule and public challenges</h1>
+<p class="lead">This register is fed by a scheduled daily sweep of official primary sources, not selective clipping. This page lists every source swept, the exact rule that admits or rejects a promise, verified monthly reject counts from the desk logs, and how anyone can challenge a scored verdict.</p>
+<p class="small">Built 2026-12-24 22:01 CST (update 2026-12-24m, as at 24 December 2026) from <a href="data/entries.csv">data/entries.csv</a> (669 entries: 531 promises, 48 passed, 63 failed, 381 open, 2 past date; SHA-256 <code>e3897878558723ae08607655347f41f52230ea1c72d2598ae08c11c558a4dbba</code>).</p>
+
+<section id="intake-rule" class="panel">
+<h2>1. Intake qualification rule</h2>
+<p>A candidate enters the register only when all five requirements are met from an official primary source opened and archived by the desk:</p>
+<ol>
+  <li><b>Holder's own words:</b> the commitment as the government, official body or company wrote or spoke it.</li>
+  <li><b>Official primary source:</b> a statute, Gazette notice, Order in Council, court docket, parliamentary record, ministerial release, regulator filing or official feed. Press coverage alone is treated as a lead only and never enters the register without its primary source.</li>
+  <li><b>Named owner:</b> the minister, department, court, regulator or company answerable for delivery.</li>
+  <li><b>Binary delivery test:</b> a plain-English PASS or FAILED condition written before the result is known.</li>
+  <li><b>Dated scoring clock:</b> an outside deadline where the source gives one, or a clearly labelled register benchmark date where the promise left the clock open.</li>
+</ol>
+<p><b>What gets rejected:</b> leads with no official primary source, vague pledges with no checkable binary outcome, data readings without a pass/fail threshold, press chatter or opinion pieces, and duplicates of rows already tracked on the register.</p>
+</section>
+
+<section id="sources-swept" class="panel">
+<h2>2. Primary sources swept and cadence</h2>
+<p>The desk runs four scheduled passes every day (CST): the morning source run (about 07:30 to 07:45 CST), the evening wire (about 18:02 CST), the late pledge sweep (about 21:02 CST), and the nightly source-gate audit (about 23:45 to 00:05 CST).</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Source group</th><th>Primary feeds swept</th><th>Cadence</th></tr></thead>
+<tbody>
+  <tr><td>Federal executive and news</td><td>Prime Minister's Office RSS (pm.gc.ca), canada.ca official news API, Orders in Council, Major Projects Office national projects registry</td><td>Three times daily (morning, evening, late)</td></tr>
+  <tr><td>Statutes, Gazette and Parliament</td><td>Canada Gazette Parts I and II (regular and Extra issues), Justice Laws consolidated statutes, House of Commons and Senate Journals, LEGISinfo</td><td>Daily morning run and Gazette issue days</td></tr>
+  <tr><td>Finance, trade, customs and regulators</td><td>Department of Finance Canada, CBSA Customs Notices, Global Affairs trade agreements index and EICS China EV quota reports, OSFI, Statistics Canada The Daily, Parliamentary Budget Officer (PBO), IAAC, CER, CNSC</td><td>Daily morning run</td></tr>
+  <tr><td>Courts and provincial primaries</td><td>Supreme Court of Canada and Federal Court dockets, BC Gov News and Elections BC, Alberta Newsroom, Quebec official news, Ontario Newsroom RSS</td><td>Daily morning run</td></tr>
+  <tr><td>International primary sources</td><td>European Commission, European Council and ECB; White House, USTR and US Congress; GOV.UK; China MFA, MOFCOM and gov.cn; IAEA, NATO and WTO</td><td>Daily morning run and evening wire</td></tr>
+</tbody>
+</table></div>
+</section>
+
+<section id="reject-counts" class="panel">
+<h2>3. Verified intake and reject counts (1 December 2026 to 24 December 2026)</h2>
+<p>Every count below is computed directly from the desk's dated logs for 1 December 2026 to 24 December 2026 (<code>reports/INTAKE-2026-12-*.md</code>, <code>NEWS_PATTERN_LOG.md</code>, <code>SOURCE-GATE-LOG.md</code> and <code>reports/CANDIDATES.md</code>). Nothing is estimated.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Log metric (1 December 2026 to 24 December 2026)</th><th class="num">Count</th></tr></thead>
+<tbody>
+  <tr><td>Daily morning primary-source intake sweeps filed</td><td class="num">23</td></tr>
+  <tr><td>Total scheduled source and wire sweeps logged</td><td class="num">44</td></tr>
+  <tr><td>Nightly source-gate audits completed</td><td class="num">23</td></tr>
+  <tr><td>Nightly source-gate checks: passed / blocked (total checked: 141)</td><td class="num">130 passed / 11 blocked</td></tr>
+  <tr><td>Entry-step refusals for missing official primary or archive record (cleared after archiving: 2)</td><td class="num">5</td></tr>
+  <tr><td>Screened candidates entered into data/entries.csv</td><td class="num">8</td></tr>
+  <tr><td>Screened candidates dropped (rejected)</td><td class="num">7</td></tr>
+  <tr><td>Screened candidates held pending an official date</td><td class="num">1</td></tr>
+</tbody>
+</table></div>
+
+<h3>Dropped candidates by reason (1 December 2026 to 24 December 2026)</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>Rejection reason</th><th class="num">Dropped</th></tr></thead>
+<tbody>
+  <tr><td>Duplicate, already tracked or superseded</td><td class="num">4</td></tr><tr><td>Primary source did not support claimed date or commitment</td><td class="num">2</td></tr><tr><td>No binary PASS/FAILED threshold</td><td class="num">1</td></tr><tr><td>Press chatter or opinion without official primary</td><td class="num">0</td></tr>
+  <tr class="total-row"><td><b>Total distinct candidates dropped</b></td><td class="num"><b>7</b></td></tr>
+</tbody>
+</table></div>
+</section>
+
+<section id="challenge-row" class="panel">
+<h2>4. Challenge a scored row</h2>
+<p>Any reader, journalist, official or organisation can challenge a PASS or FAILED verdict on this register.</p>
+<ul>
+  <li><b>How to submit a challenge:</b> email <a href="mailto:sovereignrealism.register@gmail.com?subject=Register%20challenge">sovereignrealism.register@gmail.com</a> with subject <code>Register challenge: &lt;ROW-ID&gt;</code>, naming the exact row ID and linking or attaching the official primary source that contradicts the scored reading.</li>
+  <li><b>What evidence reopens a row:</b> only an official primary source dated on or before the row's scoring date showing that the factual reading was wrong (for example, a Gazette notice, court docket entry, statute or ministerial release that existed on the scoring date and was missed). Excuses, later extensions, re-announcements or press commentary never reopen a scored row.</li>
+  <li><b>How corrections are recorded:</b> the register is append-only. If a challenge succeeds, a new superseding scoring entry is added pointing to the primary source and the earlier entry remains in the record.</li>
+</ul>
+
+<h3>Public challenge log</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>Date received</th><th>Row ID</th><th>Ruling</th><th>Reason</th></tr></thead>
+<tbody>
+  <tr><td colspan="4">0 challenges received as at 24 December 2026. Every challenge received from this date forward is logged here with its ruling and primary-source reason.</td></tr>
+</tbody>
+</table></div>
+</section>
+
+<p class="small">Subscribe: <a href="scoring-dates.ics">Scoring calendar (.ics)</a> · <a href="feed.xml">RSS feed of verdicts (feed.xml)</a> · <a href="method.html">Full method and glossary</a> · <a href="index.html">Back to the register</a></p>
+</main>
+
+<!-- COPYRIGHT --><footer class="copyright"><p>&copy; 2026 Barry Sharp, Sovereign Realism. Citizen Held Record register.</p></footer><!-- /COPYRIGHT -->
+<script src="assets/theme.js"></script>
+</body>
+</html>

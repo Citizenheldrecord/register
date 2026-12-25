@@ -37,6 +37,19 @@ def _open(rows):
     return [r for r in rows if r["status"] == "LIVE" and r["id"] not in closers and not rc.is_resolved(r)], closers
 
 
+def short_test(r, limit=110):
+    s = (display_fixes([r]).get(r["id"], {}).get("test", r.get("test", "")) or "").strip()
+    s = re.sub(r"^(?:PASS|FAILED)\s*:\s*", "", s, flags=re.I)
+    s = s.replace("\u2014", " - ").replace("\u2013", " - ").replace("\u2018", "'").replace("\u2019", "'").replace("\u201c", '"').replace("\u201d", '"')
+    s = re.sub(r"\s+", " ", s).strip()
+    m = re.search(r"\s+FAILED\s*:", s)
+    if m and m.start() > 20:
+        s = s[:m.start()].rstrip(" .;,")
+    if len(s) > limit:
+        s = s[: limit - 3].rstrip(" ,;:") + "..."
+    return s
+
+
 def status_summary(rows, iso):
     c = rc.count_states(rows, iso)
     n = {k: sum(1 for v in c["state"].values() if v == k) for k in rc.STATE_ORDER}
@@ -51,7 +64,7 @@ def status_summary(rows, iso):
         p = rc.pending_reason(r["id"], iso)
         return "%s (%s%s)" % (a(r), E(r["scoring_date"]), ("; scoring pending, noted %s, read again by %s" % (E(rc.long_date(p["noted"])), E(rc.long_date(p["recheck_by"])))) if p else "")
     pastline = ", ".join(pl(r) for r in past) or "none"
-    soonrows = "".join("<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>" % (E(r["scoring_date"]), a(r), E(r["section"]), E(display_fixes([r]).get(r["id"], {}).get("owner", r["owner"]))) for r in soon)
+    soonrows = "".join("<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>" % (E(r["scoring_date"]), a(r), E(short_test(r)), E(r["section"]), E(display_fixes([r]).get(r["id"], {}).get("owner", r["owner"]))) for r in soon)
     basis = {}
     for r in rows:
         basis[date_basis(r)] = basis.get(date_basis(r), 0) + 1
@@ -62,17 +75,34 @@ def status_summary(rows, iso):
         split[date_basis(byid[rid])][st] += 1
     splitline = "; ".join("%s: %d promises, PASS %d, FAILED %d, open %d" % (lab, sum(split[k].values()), split[k]["PASS"], split[k]["FAILED"], split[k]["Open"])
                           for k, lab in (("desk", "Benchmark date set by the register"), ("mixed", "Outside date with a scoring window set by the register"), ("outside", "Date set by an outside source")))
+    desk_tot = sum(split["desk"].values())
+    desk_p, desk_f, desk_o = split["desk"]["PASS"], split["desk"]["FAILED"], split["desk"]["Open"]
+    desk_rate = (100.0 * desk_p / (desk_p + desk_f)) if (desk_p + desk_f) else 0.0
+    out_tot = sum(split["outside"].values()) + sum(split["mixed"].values())
+    out_p = split["outside"]["PASS"] + split["mixed"]["PASS"]
+    out_f = split["outside"]["FAILED"] + split["mixed"]["FAILED"]
+    out_o = split["outside"]["Open"] + split["mixed"]["Open"]
+    out_rate = (100.0 * out_p / (out_p + out_f)) if (out_p + out_f) else 0.0
+    split_box = (
+        '<ul class="split-box">'
+        '<li><b>Desk-set benchmark dates (%d promises):</b> PASS %d, FAILED %d (%.1f per cent pass rate), open %d.</li>'
+        '<li><b>Outside-source dates (%d promises, including %d with register-set windows):</b> PASS %d, FAILED %d (%.1f per cent pass rate), open %d.</li>'
+        '</ul>'
+        % (desk_tot, desk_p, desk_f, desk_rate, desk_o,
+           out_tot, sum(split["mixed"].values()), out_p, out_f, out_rate, out_o)
+    )
     return ('<!-- STATUS-SUMMARY --><div class="panel summary"><b>Status at a glance, as at %s</b>'
             '<p>%d entries = %d promises + %d scoring entries. Of the %d promises: PASS %d, FAILED %d, recorded as fact %d, open %d, due %d, replaced %d, proposed %d, repeating %d. The same numbers, with their definitions, are in the count block on this page.</p>'
+            '%s'
             '<p>By section: %s.</p>'
             '<p>Date basis: %d entries have a benchmark date set by the register, %d an outside date with a scoring window set by the register, %d a date set by an outside source. Each row is labelled in its date source cell.</p>'
             '<p>Promises by date basis (of the %d promises): %s. Open counts promises not yet scored whose scoring date is on or after the count date; the other promises in each group are recorded as fact, due, replaced, proposed or repeating.</p>'
             '<p><b>Past their scoring date and not yet scored: %s.</b></p>'
-            '<details><summary>Due in the next 30 days (%d), to %s</summary><table><thead><tr><th>Scoring date</th><th>ID</th><th>Section</th><th>Owner</th></tr></thead><tbody>%s</tbody></table></details>'
+            '<details><summary>Due in the next 30 days (%d), to %s</summary><div class="table-wrap"><table><thead><tr><th>Scoring date</th><th>ID</th><th>What is tested</th><th>Section</th><th>Owner</th></tr></thead><tbody>%s</tbody></table></div></details>'
             '<p class="small">Built from data/entries.csv each update. Display only: it changes no entry.</p></div><!-- /STATUS-SUMMARY -->\n'
             % (rc.long_date(iso), c["total"], c["promises"], c["scoring_entries"], c["promises"], n["PASS"], n["FAILED"], n["Recorded"], n["Open"], n["Due"],
-               n["Replaced"], n["Proposed"], n["Repeating"], secs, basis.get("desk", 0), basis.get("mixed", 0), basis.get("outside", 0),
-               c["promises"], splitline, pastline, len(soon), rc.long_date(end), soonrows or '<tr><td colspan="4" class="empty">None.</td></tr>'))
+               n["Replaced"], n["Proposed"], n["Repeating"], split_box, secs, basis.get("desk", 0), basis.get("mixed", 0), basis.get("outside", 0),
+               c["promises"], splitline, pastline, len(soon), rc.long_date(end), soonrows or '<tr><td colspan="5" class="empty">None.</td></tr>'))
 
 
 def how_to_read(rows, links):
