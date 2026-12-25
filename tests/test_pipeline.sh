@@ -335,4 +335,178 @@ new.update({'id': 'AI4-X', 'status': 'SCORED 9 May 2027: PASS', 'cost_to_date': 
 errs = rc.validate(h, rows + [new]); print('\n'.join(errs)); sys.exit(1 if errs else 0)
 PY4
 
+# 24 Dec 2026 (Barry go t5848u, GO-1248): prevention for the three bugs the red audit found in update 2026-12-24m.
+# Each check reads the scratch copy only; the real files are never touched. "Today" is the box-local America/Resolute date.
+CHECK_TODAY=$(TZ=America/Resolute date +%F)
+check_assets(){ python3 - <<'PYA'
+import os, sys
+from html.parser import HTMLParser
+from urllib.parse import urlsplit
+# Public register pages: the root, start/ and simple-view/. archive/ holds saved copies of outside source pages,
+# scripts/ holds prevention fixtures, and local/ and .guard/ are desk-only, so none of those are public pages.
+SKIP_DIRS = {"local", ".git", ".guard", "archive", "scripts", "sources", "data", "manifest", "methods", "tests", "assets", "CORRECTIONS"}
+EXTERNAL = ("http://", "https://", "mailto:", "#", "data:", "//", "javascript:", "tel:")
+class Refs(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True); self.refs = []
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "script" and a.get("src"): self.refs.append(("script src", a["src"]))
+        if tag == "link" and a.get("href"): self.refs.append(("link href", a["href"]))
+pages = []
+for dp, dn, fn in os.walk("."):
+    dn[:] = [d for d in dn if not (dp == "." and (d in SKIP_DIRS or d.startswith(".")))]
+    pages += [os.path.join(dp, f) for f in fn if f.endswith(".html")]
+pages.sort()
+problems, checked = [], 0
+for p in pages:
+    r = Refs(); r.feed(open(p, encoding="utf-8", errors="replace").read())
+    for kind, ref in r.refs:
+        ref = ref.strip()
+        if not ref or ref.lower().startswith(EXTERNAL): continue
+        path = urlsplit(ref).path
+        if not path: continue
+        target = os.path.normpath(os.path.join(".", path.lstrip("/")) if path.startswith("/") else os.path.join(os.path.dirname(p), path))
+        checked += 1
+        if not os.path.isfile(target):
+            problems.append("MISSING LOCAL ASSET %s: %s=\"%s\" (no file %s)" % (os.path.normpath(p), kind, ref, target))
+if not pages: problems.append("MISSING LOCAL ASSET: no public HTML pages found")
+if problems:
+    print("\n".join(problems)); sys.exit(1)
+print("local assets: %d pages, %d local script/link references, all present" % (len(pages), checked))
+PYA
+}
+check_feed(){ python3 - "$CHECK_TODAY" <<'PYF'
+import sys, datetime as dt
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+today = dt.date.fromisoformat(sys.argv[1])
+CST = dt.timezone(dt.timedelta(hours=-6))
+problems = []
+try:
+    root = ET.parse("feed.xml").getroot()
+except Exception as e:
+    print("FEED INVALID: feed.xml does not parse as XML: %s" % e); sys.exit(1)
+if root.tag != "rss" or root.get("version") != "2.0":
+    problems.append("FEED INVALID: root is <%s version=%s>, expected <rss version=\"2.0\">" % (root.tag, root.get("version")))
+if root.find("channel") is None:
+    problems.append("FEED INVALID: no <channel>")
+items = root.findall("./channel/item")
+if not items:
+    problems.append("FEED INVALID: no <item> in feed.xml")
+latest = None
+for n, it in enumerate(items, 1):
+    title = (it.findtext("title") or "").strip()[:60]
+    raw = it.findtext("pubDate")
+    if raw is None or not raw.strip():
+        problems.append("FEED INVALID: item %d (%s) has no pubDate" % (n, title)); continue
+    try:
+        d = parsedate_to_datetime(raw.strip())
+    except Exception:
+        problems.append("FEED INVALID: item %d (%s) pubDate %r is not an RFC 822 date" % (n, title, raw)); continue
+    day = (d.astimezone(CST) if d.tzinfo else d).date()
+    latest = day if latest is None or day > latest else latest
+    if day > today:
+        problems.append("FEED FUTURE DATE: item %d (%s) pubDate %s is after today %s" % (n, title, day.isoformat(), today.isoformat()))
+if problems:
+    print("\n".join(problems)); sys.exit(1)
+print("feed.xml: RSS 2.0, %d items, latest pubDate %s, none after today %s" % (len(items), latest.isoformat(), today.isoformat()))
+PYF
+}
+check_ics(){ python3 - "$CHECK_TODAY" <<'PYI'
+import sys, re, csv, io
+sys.path.insert(0, "scripts")
+import regcore as rc
+today = sys.argv[1]
+problems = []
+try:
+    text = open("scoring-dates.ics", encoding="utf-8", newline="").read()
+except OSError as e:
+    print("ICS INVALID: %s" % e); sys.exit(1)
+lines = [l for l in re.sub(r"\r?\n[ \t]", "", text.replace("\r\n", "\n")).split("\n") if l != ""]
+if not lines or lines[0] != "BEGIN:VCALENDAR" or lines[-1] != "END:VCALENDAR":
+    problems.append("ICS INVALID: scoring-dates.ics must start with BEGIN:VCALENDAR and end with END:VCALENDAR")
+events, cur = [], None
+for l in lines:
+    if l == "BEGIN:VEVENT": cur = []
+    elif l == "END:VEVENT":
+        if cur is None: problems.append("ICS INVALID: END:VEVENT without BEGIN:VEVENT")
+        else: events.append(cur)
+        cur = None
+    elif cur is not None: cur.append(l)
+if cur is not None: problems.append("ICS INVALID: VEVENT not closed")
+uids = []
+for n, ev in enumerate(events, 1):
+    u = [l[4:] for l in ev if l.startswith("UID:")]
+    if len(u) != 1: problems.append("ICS INVALID: VEVENT %d has %d UID lines" % (n, len(u))); continue
+    uids.append(u[0].split("@", 1)[0])
+dups = sorted({u for u in uids if uids.count(u) > 1})
+if dups: problems.append("ICS DUPLICATE UID: %s" % ", ".join(dups))
+# Expected set: the same classification build_feeds.py uses (regcore.count_states; Open or Due, valid sort_date,
+# and Due or sort_date on or after today). Computed here from data/entries.csv, not by calling the generator.
+rows = list(csv.DictReader(io.StringIO(open("data/entries.csv", encoding="utf-8-sig").read())))
+state = rc.count_states(rows, today)["state"]
+byid = {r["id"]: r for r in rows}
+safe = lambda rid: re.sub(r"[^A-Za-z0-9._-]", "_", rid)
+expected, due = set(), set()
+for rid, st in state.items():
+    if st not in ("Open", "Due"): continue
+    sd = (byid[rid].get("sort_date") or "").strip()
+    if not re.match(r"^\d{4}-\d{2}-\d{2}$", sd): continue
+    if st == "Due" or sd >= today:
+        expected.add(safe(rid))
+        if st == "Due": due.add(safe(rid))
+have = set(uids)
+if len(events) != len(expected):
+    problems.append("ICS COUNT: %d VEVENTs, expected %d Open and Due rows with a scoring date on %s" % (len(events), len(expected), today))
+missing_due = sorted(due - have)
+if missing_due: problems.append("ICS MISSING DUE: %s" % ", ".join(missing_due))
+missing = sorted(expected - have - due)
+if missing: problems.append("ICS MISSING OPEN: %s" % ", ".join(missing))
+extra = sorted(have - expected)
+if extra: problems.append("ICS UNEXPECTED EVENT: %s" % ", ".join(extra))
+if problems:
+    print("\n".join(problems)); sys.exit(1)
+print("scoring-dates.ics: %d VEVENTs, unique UIDs, matches %d Open and Due rows including %d Due (%s) on %s" % (len(events), len(expected), len(due), ", ".join(sorted(due)), today))
+PYI
+}
+
+echo "21. local HTML assets: every script src and link href on the public pages points to a file that exists (red audit 24 Dec 2026, Barry go t5848u)"
+fresh; check_assets >/tmp/pl.out 2>&1 && ok "$(cat /tmp/pl.out)" || { bad "missing local asset on a public page"; cat /tmp/pl.out; }
+fresh; sed -i 's#</head>#<script src="assets/theme.js"><\/script>\n</head>#' intake.html
+PATTERN="MISSING LOCAL ASSET intake.html" expect_fail "script src assets/theme.js on intake.html caught" check_assets
+fresh; sed -i 's#href="../assets/chr.css"#href="../assets/chr-missing.css"#' simple-view/index.html
+PATTERN="MISSING LOCAL ASSET simple-view/index.html" expect_fail "missing stylesheet in simple-view caught" check_assets
+
+echo "22. feed.xml: valid RSS 2.0 with at least one item, and no item pubDate later than today ($CHECK_TODAY) (red audit 24 Dec 2026, Barry go t5848u)"
+fresh; check_feed >/tmp/pl.out 2>&1 && ok "$(cat /tmp/pl.out)" || { bad "feed.xml check"; cat /tmp/pl.out; }
+fresh; python3 - <<'PY'
+import datetime as dt
+from email.utils import format_datetime
+p = "feed.xml"; s = open(p, encoding="utf-8").read()
+future = format_datetime(dt.datetime(2027, 6, 30, 12, 0, 0, tzinfo=dt.timezone(dt.timedelta(hours=-6))))
+i = s.index("<pubDate>") + len("<pubDate>"); j = s.index("</pubDate>", i)
+open(p, "w", encoding="utf-8").write(s[:i] + future + s[j:])
+PY
+PATTERN="FEED FUTURE DATE" expect_fail "future pubDate in feed.xml caught" check_feed
+
+echo "23. scoring-dates.ics: valid calendar, unique UIDs, and one VEVENT for every Open and Due row with a scoring date, including every Due row (red audit 24 Dec 2026, Barry go t5848u)"
+fresh; check_ics >/tmp/pl.out 2>&1 && ok "$(cat /tmp/pl.out)" || { bad "scoring-dates.ics check"; cat /tmp/pl.out; }
+fresh; python3 - <<'PY'
+import re
+p = "scoring-dates.ics"; s = open(p, encoding="utf-8", newline="").read()
+s2 = re.sub(r"BEGIN:VEVENT\r\nUID:DSL2@.*?END:VEVENT\r\n", "", s, count=1, flags=re.S)
+assert s2 != s, "fixture: DSL2 event not found"
+open(p, "w", encoding="utf-8", newline="").write(s2)
+PY
+PATTERN="ICS MISSING DUE: DSL2" expect_fail "dropped Due row DSL2 in scoring-dates.ics caught" check_ics
+fresh; python3 - <<'PY'
+import re
+p = "scoring-dates.ics"; s = open(p, encoding="utf-8", newline="").read()
+s2 = re.sub(r"BEGIN:VEVENT\r\nUID:DSRB-SIGN-2026@.*?END:VEVENT\r\n", "", s, count=1, flags=re.S)
+assert s2 != s, "fixture: DSRB-SIGN-2026 event not found"
+open(p, "w", encoding="utf-8", newline="").write(s2)
+PY
+PATTERN="ICS MISSING DUE: DSRB-SIGN-2026" expect_fail "dropped Due row DSRB-SIGN-2026 in scoring-dates.ics caught" check_ics
+
 echo; [ $fails -eq 0 ] && echo "PIPELINE TESTS: ALL PASSED" || echo "PIPELINE TESTS: $fails FAILED"; exit $fails

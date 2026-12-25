@@ -25,6 +25,7 @@ import beats_page  # noqa: E402  (Barry go t5823u, 24 December 2026)
 import blocking_layer  # noqa: E402  (Barry go t5840u, 24 December 2026)
 import build_feeds  # noqa: E402  (Barry go t5840u, 24 December 2026)
 import build_intake  # noqa: E402  (Barry go t5840u, 24 December 2026)
+import visual_charts  # noqa: E402  (Barry go t5859u, 24 December 2026)
 
 DOORWAY_PAGES = (
     "what.html",
@@ -220,6 +221,8 @@ def stamp_page(name: str, text: str, live: dict, built: str, update_id: str = ''
 
     if name == "coming-up.html":
         text = rebuild_coming_up(text, Path(root), live["iso"])
+        _crows = counts.read_csv(Path(root) / "data" / "entries.csv")
+        text = visual_charts.apply_coming_up_timeline(text, _crows, live["iso"])
         text, _ = _sub(
             text,
             r"These are the promises due to be scored in the next 30 days, to [^,]+, in date order\.",
@@ -277,6 +280,7 @@ def stamp_page(name: str, text: str, live: dict, built: str, update_id: str = ''
         text = score_by_owner.apply(text, oblock)
         bblock, _, _ = blocking_layer.table(_srows, live["iso"])
         text = blocking_layer.apply(text, bblock)
+        text = visual_charts.apply_scored_charts(text, _srows, live["iso"])
     return text
 
 
@@ -356,6 +360,8 @@ def stamp_tree(root: Path, today: str, built: str, dry=False, force=False, updat
         if cu.is_file():
             cur = cu.read_text(encoding="utf-8")
             coming_stale = rebuild_coming_up(cur, root, today) != cur
+            _crows_chk = counts.read_csv(root / "data" / "entries.csv")
+            coming_stale = coming_stale or (visual_charts.apply_coming_up_timeline(cur, _crows_chk, today) != cur)
         q_stale = False
         qp = root / "questions.html"
         if qp.is_file():
@@ -370,7 +376,8 @@ def stamp_tree(root: Path, today: str, built: str, dry=False, force=False, updat
             sbo_stale = score_by_owner.apply(scur, _ob) != scur
             _bb, _, _ = blocking_layer.table(counts.read_csv(root / "data" / "entries.csv"), today)
             bl_stale = blocking_layer.apply(scur, _bb) != scur
-            rr_stale = rr_stale or sbo_stale or bl_stale
+            _vc_stale = visual_charts.apply_scored_charts(scur, counts.read_csv(root / "data" / "entries.csv"), today) != scur
+            rr_stale = rr_stale or sbo_stale or bl_stale or _vc_stale
         fd_stale = False
         if (root / "start" / "index.html").is_file():
             import front_door_score

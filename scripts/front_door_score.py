@@ -54,6 +54,9 @@ def refresh(root: Path, today: str, dry: bool = False):
     new, n2 = COUNTED.subn(lambda m: counted, new, count=1)
     if n1 != 1 or n2 != 1:
         raise SystemExit("front_door_score: score line not found exactly once in start/index.html (score=%d, counted=%d)" % (n1, n2))
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import visual_charts
+    new = visual_charts.apply_front_door(new, rows, today)
     changed = new != old
     if changed and not dry:
         page.write_text(new, encoding="utf-8")

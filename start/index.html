@@ -37,10 +37,62 @@ document.documentElement.setAttribute("data-theme", d?"dark":"light");}catch(e){
 </header>
 </div>
 <main class="page essay">
+<p class="ed-kicker">Citizen Held Record · Public Scoreboard</p>
 <h1>Sovereign Realism</h1>
 <p class="lead">Sovereign Realism is Barry Sharp's publication. It reads what governments promise, writes each promise down as a dated test before the result is known, and scores it passed or failed against the official record on its date.</p>
 <h2>The register today</h2>
 <p>As at 24 December 2026 the register holds 531 promises. 48 passed, 63 failed and 381 are waiting for their date. 2 are past their date and not yet scored.</p>
+<!-- ED-VISUAL-KPI -->
+<section aria-label="Register score overview">
+  <div class="ed-kpi-grid">
+    <div class="ed-kpi">
+      <span class="ed-kpi-label">Promises tracked</span>
+      <span class="ed-kpi-val">531</span>
+      <span class="ed-kpi-sub">669 rows with scoring logs</span>
+    </div>
+    <div class="ed-kpi kpi-pass">
+      <span class="ed-kpi-label">Passed</span>
+      <span class="ed-kpi-val">48</span>
+      <span class="ed-kpi-sub">43.2 per cent of 111 scored</span>
+    </div>
+    <div class="ed-kpi kpi-fail">
+      <span class="ed-kpi-label">Failed</span>
+      <span class="ed-kpi-val">63</span>
+      <span class="ed-kpi-sub">56.8 per cent of 111 scored</span>
+    </div>
+    <div class="ed-kpi kpi-open">
+      <span class="ed-kpi-label">Open on the clock</span>
+      <span class="ed-kpi-val">381</span>
+      <span class="ed-kpi-sub">64 due in next 30 days</span>
+    </div>
+    <div class="ed-kpi kpi-due">
+      <span class="ed-kpi-label">Past date, unscored</span>
+      <span class="ed-kpi-val">2</span>
+      <span class="ed-kpi-sub">DSL2, DSRB-SIGN-2026</span>
+    </div>
+  </div>
+  <div class="ed-score-card">
+    <div class="ed-score-head">
+      <span class="ed-score-title">All 531 promises by current status, as at 24 December 2026</span>
+      <span class="ed-score-rate">Scored pass rate: <strong>43.2 per cent</strong> (48 of 111)</span>
+    </div>
+    <div class="ed-bar-track" role="img" aria-label="Proportional status bar: 48 passed, 63 failed, 2 past due, 381 open, 37 recorded or other">
+      <div class="ed-seg ed-seg-pass" style="width:9.04%"></div>
+      <div class="ed-seg ed-seg-fail" style="width:11.86%"></div>
+      <div class="ed-seg ed-seg-due" style="width:0.38%"></div>
+      <div class="ed-seg ed-seg-open" style="width:71.75%"></div>
+      <div class="ed-seg ed-seg-other" style="width:6.97%"></div>
+    </div>
+    <ul class="ed-legend">
+      <li><span class="ed-dot ed-dot-pass"></span>Passed: 48</li>
+      <li><span class="ed-dot ed-dot-fail"></span>Failed: 63</li>
+      <li><span class="ed-dot ed-dot-due"></span>Past date: 2</li>
+      <li><span class="ed-dot ed-dot-open"></span>Open: 381</li>
+      <li><span class="ed-dot ed-dot-other"></span>Recorded as fact or other: 37</li>
+    </ul>
+  </div>
+</section>
+<!-- /ED-VISUAL-KPI -->
 <p class="small"><a href="https://register.sovereignrealism.ca/intake.html">Source trawl, reject counts and challenge protocol</a> · <a href="https://register.sovereignrealism.ca/scoring-dates.ics">Subscribe to scoring calendar (.ics)</a> · <a href="https://register.sovereignrealism.ca/feed.xml">RSS feed of verdicts</a></p>
 <!-- FRONT-DOOR-WIRE --><section class="wire-box" id="what-moved" aria-label="What moved this week">
 <h3>What moved this week</h3>

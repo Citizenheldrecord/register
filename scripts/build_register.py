@@ -104,6 +104,8 @@ def render_fetch_index(tpl, rows, csv_name, json_name, csv_sha, iso):
         t = new
     blk = backlog_block(iso)
     t = upsert_mark(t, "BACKLOG", "<!-- BACKLOG -->%s<!-- /BACKLOG -->" % md_to_html(blk))
+    import visual_charts as vc
+    t = vc.apply_main_register(t, rows, iso)
     t = upsert_mark(t, "STATUS-SUMMARY", ra.status_summary(rows, iso))
     # Grouped view (Barry accepted t5753u, 24 December 2026): seven closed groups, one line per
     # promise, rebuilt from data/entries.csv on every build. Display only.
