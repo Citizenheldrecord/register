@@ -78,6 +78,58 @@ def _ensure_kicker(text, h1_needle, kicker_text):
     return text.replace(h1_needle, kicker_html + "\n" + h1_needle, 1)
 
 
+SECTION_ORDER = [
+    ("CANADA", "Canada"),
+    ("WATCH", "Watch"),
+    ("DESK", "Desk"),
+    ("RECORDED", "Recorded"),
+]
+
+
+def section_breakdown(rows, iso, csv_href="data/entries.csv"):
+    """Compact passed and failed counts for each register section (Barry go t5882u, 25 December 2026).
+
+    Uses the same promise states as the headline score (rc.count_states), so the four
+    sections add up to the headline passed and failed counts. Computed from the rows,
+    never hardcoded. Stops the build if a section is not listed or the sums differ.
+    """
+    c = rc.count_states(rows, iso)
+    state = c["state"]
+    byid = {r["id"]: r for r in rows}
+    tab = collections.defaultdict(collections.Counter)
+    for rid, st in state.items():
+        tab[(byid[rid].get("section") or "").strip()][st] += 1
+    unknown = sorted(set(tab) - {s for s, _ in SECTION_ORDER})
+    if unknown:
+        raise SystemExit("visual_charts: section values not listed: %s" % ", ".join(unknown))
+    n_pass = sum(1 for v in state.values() if v == "PASS")
+    n_fail = sum(1 for v in state.values() if v == "FAILED")
+    items = []
+    sum_p = sum_f = 0
+    for sec, lab in SECTION_ORDER:
+        p, f = tab[sec]["PASS"], tab[sec]["FAILED"]
+        sum_p += p
+        sum_f += f
+        items.append(
+            f'    <li><span class="ed-section-name">{_esc(lab)} ({sec})</span>'
+            f'<span class="ed-section-counts"><span class="ed-section-pass">{p} passed</span>, '
+            f'<span class="ed-section-fail">{f} failed</span> ({p + f} scored)</span></li>'
+        )
+    if (sum_p, sum_f) != (n_pass, n_fail):
+        raise SystemExit("visual_charts: section counts %d passed, %d failed do not add up to the headline %d passed, %d failed"
+                         % (sum_p, sum_f, n_pass, n_fail))
+    return f"""<div class="ed-section-breakdown" id="scored-by-register-section">
+  <div class="ed-section-head">
+    <span class="ed-section-title">The {n_pass + n_fail} scored promises, split into the register's four sections</span>
+    <span class="ed-section-total">{n_pass} passed, {n_fail} failed in all</span>
+  </div>
+  <ul class="ed-section-list">
+""" + "\n".join(items) + f"""
+  </ul>
+  <p class="ed-section-note">Each promise appears once, in its section in <a href="{csv_href}">data/entries.csv</a>, with the same counting rule as the headline score.</p>
+</div>"""
+
+
 def kpi_and_score_bar(rows, iso, include_split=False):
     """Build the 5-card KPI strip and proportional status bar from rows."""
     c = rc.count_states(rows, iso)
@@ -119,6 +171,8 @@ def kpi_and_score_bar(rows, iso, include_split=False):
     p_oth = 100.0 * n_other / denom
 
     long_date = rc.long_date(iso[:10])
+    section_html = section_breakdown(
+        rows, iso, "data/entries.csv" if include_split else "https://register.sovereignrealism.ca/data/entries.csv")
 
     split_html = ""
     if include_split:
@@ -214,7 +268,8 @@ def kpi_and_score_bar(rows, iso, include_split=False):
       <li><span class="ed-dot ed-dot-due"></span>Past date: {n_due}</li>
       <li><span class="ed-dot ed-dot-open"></span>Open: {n_open}</li>
       <li><span class="ed-dot ed-dot-other"></span>Recorded as fact or other: {n_other}</li>
-    </ul>{split_html}
+    </ul>
+  {section_html}{split_html}
   </div>
 </section>
 {KPI_END}"""
@@ -371,7 +426,9 @@ def scored_charts(rows, iso):
         )[:12]
 
     long_date = rc.long_date(iso[:10])
+    section_html = section_breakdown(rows, iso)
     return f"""{SCORED_START}
+{section_html}
 <section class="ed-charts-grid" aria-label="Visual breakdown of scored promises">
   <div class="ed-chart-card">
     <p class="ed-chart-kicker">Failure Anatomy · {total_failed} Failed Promises</p>
