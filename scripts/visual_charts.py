@@ -558,7 +558,9 @@ def coming_up_timeline(rows, iso):
         "later": "#7c8594",
     }
 
-    cur_label = buckets[1][0]
+    _MONTH_FULL = ("", "January", "February", "March", "April", "May", "June",
+                   "July", "August", "September", "October", "November", "December")
+    cur_label = f"{_MONTH_FULL[d0.month]} {d0.year}"
     cur_count = buckets[1][2]
     cur_end_label = f"{cur_month_end_day} {MONTH_SHORT[d0.month]}"
     cur_legend = (
@@ -577,14 +579,14 @@ def coming_up_timeline(rows, iso):
         '<style>text{font-family:"IBM Plex Sans",-apple-system,sans-serif;}</style>',
         f'<rect x="{pad_l}" y="6" width="10" height="10" rx="2" fill="#b45309" />',
         f'<text x="{pad_l + 15}" y="15" font-size="11.5" fill="#3f3f46">Past due ({buckets[0][2]})</text>',
-        f'<rect x="{pad_l + 102}" y="6" width="10" height="10" rx="2" fill="#a82424" />',
-        f'<text x="{pad_l + 117}" y="15" font-size="11.5" fill="#3f3f46">{_esc(cur_legend)}</text>',
-        f'<rect x="{pad_l + 345}" y="6" width="10" height="10" rx="2" fill="#142842" />',
-        f'<text x="{pad_l + 360}" y="15" font-size="11.5" fill="#3f3f46">{_esc(peak_legend)}</text>',
-        f'<rect x="{pad_l + 520}" y="6" width="10" height="10" rx="2" fill="#335c81" />',
-        f'<text x="{pad_l + 535}" y="15" font-size="11.5" fill="#3f3f46">Scheduled next 12m</text>',
-        f'<rect x="{pad_l + 662}" y="6" width="10" height="10" rx="2" fill="#7c8594" />',
-        f'<text x="{pad_l + 677}" y="15" font-size="11.5" fill="#3f3f46">{next_single_y} and beyond</text>',
+        f'<rect x="{pad_l + 96}" y="6" width="10" height="10" rx="2" fill="#a82424" />',
+        f'<text x="{pad_l + 111}" y="15" font-size="11.5" fill="#3f3f46">{_esc(cur_legend)}</text>',
+        f'<rect x="{pad_l + 388}" y="6" width="10" height="10" rx="2" fill="#142842" />',
+        f'<text x="{pad_l + 403}" y="15" font-size="11.5" fill="#3f3f46">{_esc(peak_legend)}</text>',
+        f'<rect x="{pad_l + 558}" y="6" width="10" height="10" rx="2" fill="#335c81" />',
+        f'<text x="{pad_l + 573}" y="15" font-size="11.5" fill="#3f3f46">Scheduled next 12m</text>',
+        f'<rect x="{pad_l + 706}" y="6" width="10" height="10" rx="2" fill="#7c8594" />',
+        f'<text x="{pad_l + 721}" y="15" font-size="11.5" fill="#3f3f46">{next_single_y} and beyond</text>',
     ]
 
     for tick in ticks:

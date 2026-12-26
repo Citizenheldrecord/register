@@ -26,6 +26,7 @@ import blocking_layer  # noqa: E402  (Barry go t5840u, 24 December 2026)
 import build_feeds  # noqa: E402  (Barry go t5840u, 24 December 2026)
 import build_intake  # noqa: E402  (Barry go t5840u, 24 December 2026)
 import visual_charts  # noqa: E402  (Barry go t5859u, 24 December 2026)
+import site_chrome  # noqa: E402  (Barry go t5968u, 26 December 2026)
 
 DOORWAY_PAGES = (
     "what.html",
@@ -384,7 +385,8 @@ def stamp_tree(root: Path, today: str, built: str, dry=False, force=False, updat
             import front_door_score
             fd_stale = bool(front_door_score.refresh(root, today, dry=True)) or bool(front_door_wire.refresh(root, today, dry=True)) or not (root / "beats.html").is_file()
         extra_missing = not (root / "scoring-dates.ics").is_file() or not (root / "feed.xml").is_file() or not (root / "intake.html").is_file()
-        if not existing and not letter_missing and not coming_stale and not q_stale and not rr_stale and not fd_stale and not extra_missing:
+        chrome_stale = bool(site_chrome.apply_all_chrome(root, today, dry=True))
+        if not existing and not letter_missing and not coming_stale and not q_stale and not rr_stale and not fd_stale and not extra_missing and not chrome_stale:
             quiet_written = []
             feed_written, _, _ = build_feeds.refresh(root, today, dry=dry)
             quiet_written.extend(feed_written)
@@ -431,6 +433,9 @@ def stamp_tree(root: Path, today: str, built: str, dry=False, force=False, updat
     written.extend(feed_written)
     if refresh_sitemap(root, today, dry=dry):
         written.append("sitemap.xml")
+    for rel in site_chrome.apply_all_chrome(root, today, dry=dry):
+        if rel not in written:
+            written.append(rel)
     return live, written
 
 
