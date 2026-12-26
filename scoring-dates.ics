@@ -4017,6 +4017,20 @@ DESCRIPTION:State: Open | Owner: Minister of National Defence | Section: CA
 URL:https://register.sovereignrealism.ca/#row-LASER-G1
 END:VEVENT
 BEGIN:VEVENT
+UID:MVH-BUILD-2027@register.sovereignrealism.ca
+DTSTAMP:20261226T180000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:MVH-BUILD-2027: by 31 Dec 2027\, a dated primary from the Governmen
+ t of the Northwest Territories\, the Mackenzie Valley Highway Projec...
+DESCRIPTION:State: Open | Owner: Government of the Northwest Territories (D
+ epartment of Infrastructure) | Section: CANADA | Test: by 31 Dec 2027\, a 
+ dated primary from the Government of the Northwest Territories\, the Macke
+ nzie Valley Highway Projec... | URL: https://register.sovereignrealism.ca/
+ #row-MVH-BUILD-2027
+URL:https://register.sovereignrealism.ca/#row-MVH-BUILD-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:N2@register.sovereignrealism.ca
 DTSTAMP:20261226T180000Z
 DTSTART;VALUE=DATE:20271231
