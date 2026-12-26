@@ -1,0 +1,96 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-26T21:46:31Z
+WARC-Record-ID: <urn:uuid:219654f1-7f56-4f17-968a-0f3d03d5ca51>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:AOHW2ZWQEVHSMDD2RGDCUZSRTPY6CSFB
+Content-Length: 505
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://news.ontario.ca/en/release/1007548/ontario-to-take-ownership-of-gardiner-expressway-and-don-valley-parkway-in-fall-2027" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://news.ontario.ca/en/release/1007548/ontario-to-take-ownership-of-gardiner-expressway-and-don-valley-parkway-in-fall-2027>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-26T21:46:32Z
+WARC-Record-ID: <urn:uuid:feff30f4-655c-4fbd-8cd0-84955e84b093>
+WARC-IP-Address: 198.18.128.67
+WARC-Warcinfo-ID: <urn:uuid:219654f1-7f56-4f17-968a-0f3d03d5ca51>
+WARC-Block-Digest: sha1:GR5YCLQX42IDHJVTDLUURLFHYSYQHGR3
+Content-Length: 295
+
+GET /en/release/1007548/ontario-to-take-ownership-of-gardiner-expressway-and-don-valley-parkway-in-fall-2027 HTTP/1.1
+Host: news.ontario.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:7be63e0b-aff3-4141-837a-a10072fec78a>
+WARC-Warcinfo-ID: <urn:uuid:219654f1-7f56-4f17-968a-0f3d03d5ca51>
+WARC-Concurrent-To: <urn:uuid:feff30f4-655c-4fbd-8cd0-84955e84b093>
+WARC-Target-URI: <https://news.ontario.ca/en/release/1007548/ontario-to-take-ownership-of-gardiner-expressway-and-don-valley-parkway-in-fall-2027>
+WARC-Date: 2026-12-26T21:46:32Z
+WARC-IP-Address: 198.18.128.67
+WARC-Block-Digest: sha1:U4REOJKGUQHIUZTXNHCSM4BNQ7WIN5HZ
+WARC-Payload-Digest: sha1:CAPJFMY76WP4UP67DYQPXUUIMNLY5JX5
+Content-Type: application/http;msgtype=response
+Content-Length: 1936
+
+HTTP/1.1 200 OK
+Content-Type: text/html
+Content-Length: 1505
+Connection: keep-alive
+Server: AmazonS3
+Last-Modified: Sat, 14 Nov 2026 15:38:34 GMT
+Date: Sat, 26 Dec 2026 21:46:33 GMT
+ETag: "b464f08b0cc0c73101e33316c2872c9d"
+X-Cache: Error from cloudfront
+Via: 1.1 8af7e76489ae9222af2304e63d2c0520.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: HIO52-P4
+X-Amz-Cf-Id: jBuzZUCtCu2DHieAcJ4NK7emzxQ8Okun4iST5ieI43vjh3jCZKRzMw==
+
+<!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1"><link rel=icon href=/favicon.png><title>Ontario Newsroom</title><script>window.dataLayer = window.dataLayer || [];</script><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-P7383B7');</script><link href=/css/app.cba04e63.css rel=preload as=style><link href=/css/chunk-vendors.a1839bfa.css rel=preload as=style><link href=/js/app.459d4f36.js rel=preload as=script><link href=/js/chunk-vendors.cae9c052.js rel=preload as=script><link href=/css/chunk-vendors.a1839bfa.css rel=stylesheet><link href=/css/app.cba04e63.css rel=stylesheet></head><body><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P7383B7" height=0 width=0 style=display:none;visibility:hidden title="Google Tag Manager" aria-hidden=true></iframe></noscript><noscript><strong>We're sorry but Ontario Newsroom doesn't work properly without JavaScript enabled. Please enable it to continue.</strong></noscript><div id=app></div><script src=/js/chunk-vendors.cae9c052.js></script><script src=/js/app.459d4f36.js></script></body></html>
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:6aabeb02-4fc9-4b5f-84f6-a90514224ab0>
+WARC-Warcinfo-ID: <urn:uuid:219654f1-7f56-4f17-968a-0f3d03d5ca51>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-26T21:46:32Z
+WARC-Block-Digest: sha1:NEGLW23P67TDIW3UKD4DRZXTGA4EX75Q
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:219654f1-7f56-4f17-968a-0f3d03d5ca51>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:5f6da75c-c0c6-4bcd-a4dc-06e58eec1cb1>
+WARC-Warcinfo-ID: <urn:uuid:219654f1-7f56-4f17-968a-0f3d03d5ca51>
+WARC-Concurrent-To: <urn:uuid:6aabeb02-4fc9-4b5f-84f6-a90514224ab0>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-26T21:46:32Z
+WARC-Block-Digest: sha1:4X5N6SKAN2VZ257FWDYMKDMUIMBXZ7MY
+Content-Type: text/plain
+Content-Length: 325
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://news.ontario.ca/en/release/1007548/ontario-to-take-ownership-of-gardiner-expressway-and-don-valley-parkway-in-fall-2027" 
+
+

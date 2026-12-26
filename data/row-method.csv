@@ -670,3 +670,14 @@ WHO-COVID-ORIGINS-DATA-20271231,2026-12-26,not recorded (existing row; method si
 NNBI-3SITES-RFP-20280630,2026-12-26,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
 MVH-REGISTRY-30D-SCORED-20261226,2026-12-26,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
 MVH-BUILD-2027,2026-12-26,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
+ON-GARDINER-DVP-20271221,2026-12-26,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+ON-DNNP-OUTLOOK-20270630,2026-12-26,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+ON-PRIMARYCARE-2029,2026-12-26,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+ON-BALANCE-202930,2026-12-26,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+QC-LHLF-TUNNEL-20270831,2026-12-26,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
+QC-VAUDREUIL-HOSP-20270831,2026-12-26,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
+QC-TOURTES-BRIDGE-20271231,2026-12-26,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
+QC-REM-YUL-20271231,2026-12-26,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+QC-A19-EXT-20271231,2026-12-26,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
+QC-OLYMPIC-ROOF-20271231,2026-12-26,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
+QC-BALANCE-202930,2026-12-26,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source

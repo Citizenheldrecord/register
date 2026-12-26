@@ -392,6 +392,7 @@ function closeDetail(clearHash) {
 }
 
 function renderStand() {
+  if (!$("stand-body")) return;
   const ids = (s) => Object.entries(COUNTS.state).filter(([,v]) => v === s).map(([i]) => i).sort();
   const n = (s) => ids(s).length;
   const dueParts = Object.entries(COUNTS.due_days).sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0]))

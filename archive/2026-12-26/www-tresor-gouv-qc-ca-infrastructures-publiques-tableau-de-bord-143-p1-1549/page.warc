@@ -1,0 +1,491 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-26T21:49:38Z
+WARC-Record-ID: <urn:uuid:e7adba4b-8ef5-4369-a248-cfcc50d23205>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:OXZLUY5WKK2BVRQINDEBAL6JZU4PC2IB
+Content-Length: 456
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.tresor.gouv.qc.ca/infrastructures-publiques/tableau-de-bord/143-p1" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://www.tresor.gouv.qc.ca/infrastructures-publiques/tableau-de-bord/143-p1>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-26T21:49:39Z
+WARC-Record-ID: <urn:uuid:2e43bf4a-2cbc-4a1f-82b5-1603f8ee40d3>
+WARC-IP-Address: 198.18.128.198
+WARC-Warcinfo-ID: <urn:uuid:e7adba4b-8ef5-4369-a248-cfcc50d23205>
+WARC-Block-Digest: sha1:QFUQ423HAOXJKNVXYMLRLFJ55LMCO5BQ
+Content-Length: 246
+
+GET /infrastructures-publiques/tableau-de-bord/143-p1 HTTP/1.1
+Host: www.tresor.gouv.qc.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:b3da79f1-4fca-44aa-995f-e4a2c3c2ee3f>
+WARC-Warcinfo-ID: <urn:uuid:e7adba4b-8ef5-4369-a248-cfcc50d23205>
+WARC-Concurrent-To: <urn:uuid:2e43bf4a-2cbc-4a1f-82b5-1603f8ee40d3>
+WARC-Target-URI: <https://www.tresor.gouv.qc.ca/infrastructures-publiques/tableau-de-bord/143-p1>
+WARC-Date: 2026-12-26T21:49:39Z
+WARC-IP-Address: 198.18.128.198
+WARC-Block-Digest: sha1:BW5FOTBOTT5VCKNM5TQCGI4ORBTWURTE
+WARC-Payload-Digest: sha1:M6VRTC7EAWZNSOH3ZOVQNF4LTSULONXW
+Content-Type: application/http;msgtype=response
+Content-Length: 13302
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Sat, 26 Dec 2026 21:49:39 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 12909
+Connection: keep-alive
+Content-Language: ab
+Cache-Control: max-age=0
+Expires: Sat, 26 Dec 2026 21:49:39 GMT
+Vary: Accept-Encoding
+X-UA-Compatible: IE=edge
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=15768000 ; includeSubDomains
+
+<!DOCTYPE html
+    PUBLIC "-//W3C//DTD XHTML 1.1//EN"
+    "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xml:lang="en-US" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<!-- 
+	This website is powered by TYPO3 - inspiring people to share!
+	TYPO3 is a free open source Content Management Framework initially created by Kasper Skaarhoj and licensed under GNU/GPL.
+	TYPO3 is copyright 1998-2026 of Kasper Skaarhoj. Extensions are copyright of their respective owners.
+	Information and contribution at https://typo3.org/
+-->
+
+<base href="https://www.tresor.gouv.qc.ca/" />
+
+
+<meta name="generator" content="TYPO3 CMS" />
+<meta name="twitter:card" content="summary" />
+<meta name="language" content="fr-CA" />
+
+
+<link rel="stylesheet" href="/typo3temp/assets/css/447aeefe47af9a2f7cf2985db70f5b0a.css?1756126687" media="all" />
+<link rel="stylesheet" href="/typo3conf/ext/sf_register/Resources/Public/Stylesheets/sf_register.min.css?1643832696" media="all" />
+<link rel="stylesheet" href="fileadmin/templates/css/all.css?1710255838" media="all" />
+<link rel="stylesheet" href="fileadmin/css/styles.css?1796071980" media="all" />
+<link rel="stylesheet" href="/typo3conf/ext/sct_core/Resources/Public/Css/sct_core.css?1661348042" media="all" />
+<link rel="stylesheet" href="fileadmin/css/blog.css?1680103927" media="all" />
+<link rel="stylesheet" href="fileadmin/css/ligneTemps.css?1561062265" media="all" />
+<link rel="stylesheet" href="fileadmin/css/recherche.css?1680103954" media="all" />
+<link rel="stylesheet" href="fileadmin/css/fonts.css?1795788080" media="all" />
+<link rel="stylesheet" href="fileadmin/css/printTableau.css?1531402279" media="all" />
+<link rel="stylesheet" href="fileadmin/css/tableauDeBord.css?1796673543" media="all" />
+<link rel="stylesheet" href="fileadmin/css/lightbox.min.css?1531400043" media="all" />
+<link rel="stylesheet" href="fileadmin/css/rte.css?1795788411" media="all" />
+
+
+
+
+<script src="fileadmin/templates/scripts/jquery-1.12.0.min.js?1666720524" type="text/javascript"></script>
+<script src="fileadmin/templates/scripts/jquery.iframeResizer.min.js?1467729594" type="text/javascript"></script>
+<script src="fileadmin/templates/scripts/main.js?1710256050" type="text/javascript"></script>
+<script src="fileadmin/templates/scripts/lightbox.min.js?1531400313" type="text/javascript"></script>
+<script src="https://kit.fontawesome.com/91b4ac7152.js" type="text/javascript"></script>
+
+
+
+<title>Tableau de bord des projets d'infrastructure&nbsp;-&nbsp;Secrétariat du Conseil du trésor</title><link rel="alternate" type="application/rss+xml" title="RSS-Feed" href="/rss.xml" /><link rel="stylesheet" type="text/css" href="fileadmin/css/print.css" media="print" title="Impression" />
+
+</head>
+<body style="font-size: 100%;">
+<section id="PIV">  
+  <div class="contenu-fluide piv">
+        <div class="contenu-fixe">
+            <div class="ligne" id="entetePiv">
+                <div class="d-flex align-items-center zone1">
+                    <a tabindex="5" target="_blank" href="http://quebec.ca">
+                      <img alt="Logo du gouvernement du Québec." src="/fileadmin/templates/images/QUEBEC_blanc.svg" width="256" height="72" />
+                  </a>
+                </div>
+                <div class="d-flex align-items-center zone2" lang="fr">
+                    <div class="identite desktop" ><a href="/">Secrétariat du Conseil du trésor</a></div>
+                </div>
+                <div class="d-flex justify-content-end align-items-center zone3">
+
+                    <div class="zoneMenu">
+                        <div class="toggle_btn">
+                            <span></span>
+                        </div>
+                        <div class="menu_mobile nav">
+                            <ul class="menu_mobile--piv">
+                              
+                              
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>           
+        </div>
+     </div>    
+   </section>   
+<img id="tableau-de-bord-image" src="/fileadmin/images/tableau_de_bord/img_accueil.jpg" width="4167" height="542" alt="" />  
+<div id="MainContainer">
+     <div id="MainContent">
+        <div id="ContentContainerTableau">                 
+            <div id="PageContentTableau">
+                 <span class="lien-retour">
+                 	<a href="#"><i class="fas fa-arrow-left"></i> Retour à la page Infrastructures publiques</a>
+                 </span>
+                
+    
+
+            <div id="c4575" class="frame frame-default frame-type-list frame-layout-0">
+                
+                
+                    
+
+
+
+                
+                
+                    
+
+
+
+                
+                
+
+    
+        
+	<div class="tx-tdbpip">
+		
+<i class="fa-solid fa-arrow-left"></i><a class="link-back" href="/infrastructures-publiques/tableau-de-bord/resultats/page1?cHash=54c62523573c7228c9cde4d16c5fcf04">Retour à la page Infrastructures publiques</a><br />
+	
+	<h1 id="tableau-de-bord-titre">Autoroute 19 (Papineau) entre Laval et Bois-des-Filion – Construction</h1>
+	
+	
+<div id="show-projet">
+	<div class="projet-haut">
+		<div class="image-projet">
+			
+					
+						<a class="link-image" href="143">
+							<img src="/fileadmin/images/tableau_de_bord/images_projets/143_A-19_A-440_A-640.jpg" width="300" height="165" alt="0" title="0" />
+						</a>
+					
+				
+		</div>
+		<div class="infos-projet">
+			<table>
+				
+					<tr>
+						
+								<td>Ministre</td>
+							
+						<td>
+							
+								<span class="ministere">Ministre des Transports et de la Mobilité durable</span>
+							
+						</td>
+					</tr>
+				
+				
+					<tr>
+						
+								<td>Organisme</td>
+							
+						<td>
+							
+								<span class="ministere">Ministère des Transports et de la Mobilité durable</span>
+							
+						</td>
+					</tr>
+				
+				
+					<tr>
+						
+								<td>Gestionnaire du projet</td>
+							
+						<td>
+							
+								<span class="ministere">Ministère des Transports et de la Mobilité durable</span>
+							
+						</td>
+					</tr>
+				
+				
+					<tr>
+						
+								<td>Secteur d'activité</td>
+							
+						<td>
+							
+								<span class="ministere">Réseau routier</span>
+							
+						</td>
+					</tr>
+				
+				
+					<tr>
+						
+								<td>Régions</td>
+							
+						<td>
+							
+								<span class="ministere">13 – Laval</span>
+							
+								<span class="ministere">14 – Lanaudière</span>
+							
+								<span class="ministere">15 – Laurentides</span>
+							
+						</td>
+					</tr>
+				
+				<tr>
+					<td>
+						Numéro du projet
+					</td>
+					<td class="align-center">
+						143
+					</td>
+				</tr>
+			</table>
+		</div>
+	</div>
+	<div class="description">
+		<p>Le projet consiste à prolonger sur&nbsp;11,8&nbsp;km l’autoroute&nbsp;19&nbsp;(Papineau) dans l’axe de l’actuelle route&nbsp;335&nbsp;afin d’améliorer les conditions de déplacement et la sécurité routière, tout en offrant des aménagements performants en transport collectif. Il comprend la construction d’une autoroute urbaine à trois voies par direction avec des voies réservées pour le transport collectif, le covoiturage et les véhicules électriques entre les boulevards Saint-Martin Est, à Laval, et Industriel, à Bois-des-Filion; la construction d’un nouveau pont adjacent au pont Athanase-David; la construction de quatre échangeurs; le réaménagement de l’échangeur à l’intersection des autoroutes&nbsp;19&nbsp;et&nbsp;640; l’aménagement d’un stationnement incitatif et d’un terminus d’autobus; la construction de bretelles exclusives aux autobus; le réaménagement et le prolongement de la piste polyvalente; la mise en place d’un système de gestion dynamique des voies; et l’ajout de voies de circulation sur l’autoroute&nbsp;640&nbsp;entre le boulevard De Gaulle, à Lorraine, et l’avenue Urbanova, à Terrebonne.</p>
+	</div>
+	<h2>État d'avancement du projet</h2>
+	
+	<div class="etat-avancement">
+		<img src="/fileadmin/images/tableau_de_bord/3.svg" width="620" height="50" alt="" />
+		<!--  -->
+	</div>
+	
+		<h2>Paramètres approuvés</h2>
+		<div class="info-complementaire">
+			<div class="gauche">
+				
+						
+							<div class="label-show">
+								<label>Mise en service complète prévue</label>
+								<span>décembre 2027</span>
+							</div>
+						
+					
+				
+				<!--  -->
+			</div>
+			<div class="droite">
+				
+					
+						<div>
+							<label>Coût</label>
+							<span>899,4 M$</span>
+						</div>
+							
+				
+				
+					
+						<div>
+							<label>Contribution du Québec</label>
+							<span>639,0 M$</span>
+						</div>
+					
+				
+				
+					
+						<div>
+							<label>Contribution des partenaires</label>
+							<span>260,4 M$</span>
+						</div>
+						
+					
+			</div>
+		</div>
+	
+	<h2>Suivi des modifications du projet</h2>
+	<div id="modif-cadre">
+		
+				<p class="date-modif">Juin&nbsp;2022</p>
+<p>Le projet a été autorisé à l’étape « En réalisation ».
+</p>
+<p class="date-modif">Mars&nbsp;2018</p>
+<p>Le projet a été autorisé à l’étape « En planification ».
+</p>
+<p class="date-modif">Mars&nbsp;2015</p>
+<p>Le projet a été autorisé à l’étape « À l’étude ».</p>
+			
+	</div>
+	<div class="bouton-carte">
+		<a class="bouton-do" target="_blank" href="/fileadmin/infrastructures-publiques/carte-interactive/?center=-73.727657,45.633781&zoom=15">Visualiser sur la carte</a>
+	</div>
+	<!--<div class="info-complementaire2">
+		
+				
+					<div class="label-show">
+						<label>Mise en service prévue</label>
+						<span>décembre 2027</span>
+					</div>
+				
+			
+		
+			<div>
+				<label>Coût</label>
+				<span>899.4 M$</span>
+			</div>		
+		
+		
+		
+			<div>
+				<label>Contribution du Québec</label>
+				<span>639 M$</span>
+			</div>
+		
+		
+		
+			<div>
+				<label>Contribution des partenaires</label>
+				<span>260.4 M$</span>
+			</div>	
+			
+	</div> -->
+</div>
+
+	<p class="mention-tdb">Mis à jour le
+		
+				18 mars 2026
+			
+	</p>
+
+	</div>
+
+    
+
+
+                
+                    
+
+
+
+                
+                
+                    
+
+
+
+                
+            </div>
+
+        
+
+
+            </div>
+            <div id="ContentShadow"></div> 
+        </div>
+        <br class="clear" /> 
+    </div>
+    <br class="clear" />
+  <footer>
+  <div class="pivFooter" class="clearfix">
+      <div class="contenu contenu-fixe">
+        <div id="personnaliser">
+            <ul><li><a href="https://www.quebec.ca/gouvernement/ministere/cybersecurite-numerique/publications/standard-accessibilite-sites-web">Accessibilité</a></li><li class="last"><a href="https://www.quebec.ca/politique-confidentialite">Politique de confidentialité</a></li>
+                    
+          </ul>
+
+        </div>
+        <div id="logo">
+            <a href="#" target="_blank">
+                <!--Changer la source de l'image pour votre signature gouvernementale-->
+                <!--Modifiez le ALT en conséquence.-->
+                <img alt="Logo du gouvernement du Québec." src="/fileadmin/templates/images/SCT_couleur.svg" width="208" height="72" />
+            </a>
+        </div>
+        <div id="credits">
+            <small><a href="https://www.quebec.ca/droit-auteur" target="_blank">© Gouvernement du Québec, 2009</a></small>
+        </div>
+    </div>
+  </div>
+</footer>
+
+ <!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-7M7BCTQS94"></script> <script>   window.dataLayer = window.dataLayer || [];   function gtag(){dataLayer.push(arguments);}   gtag('js', new Date());   gtag('config', 'G-7M7BCTQS94'); </script>
+  <div id="LeftShadow"></div>
+  <div id="MenuShadowHidden"></div>
+</div>
+<div id="BlackShadowLayer"></div>
+<div id="JwPlayer" class="jwplayer"></div>
+<script type="text/javascript" src="fileadmin/templates/scripts/prototype.js"></script>
+<script type="text/javascript" src="fileadmin/flash/swfobject.js"></script> 
+<script type="text/javascript" src="fileadmin/jscript/sct.js"></script>
+
+<script src="/typo3conf/ext/sf_register/Resources/Public/JavaScript/sf_register.min.js?1643832696" type="text/javascript"></script>
+
+
+
+   
+      <!-- Matomo custom Code -->
+<script type="text/javascript">
+	var _paq = _paq || [];
+	_paq.push(['trackPageView']);
+	_paq.push(['enableLinkTracking']);
+	(function() {
+		var u="https://analytique.tresor.gouv.qc.ca/";
+		_paq.push(['setTrackerUrl', u+'piwik.php']);
+		var idsite="15";
+		_paq.push(['setSiteId', idsite]);
+		var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+		g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'piwik.js'; s.parentNode.insertBefore(g,s);
+	})();
+</script>
+			
+<!-- End Matomo Code -->
+   		
+
+
+
+</body>
+</html>
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:8350529c-4ad6-47cd-9de4-42a95543a450>
+WARC-Warcinfo-ID: <urn:uuid:e7adba4b-8ef5-4369-a248-cfcc50d23205>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-26T21:49:39Z
+WARC-Block-Digest: sha1:63QF22BFAHOLP5DFQGZL3X5SCNLGLFJA
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:e7adba4b-8ef5-4369-a248-cfcc50d23205>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:1d0930f3-c6d6-4377-8ef9-96a3d1466896>
+WARC-Warcinfo-ID: <urn:uuid:e7adba4b-8ef5-4369-a248-cfcc50d23205>
+WARC-Concurrent-To: <urn:uuid:8350529c-4ad6-47cd-9de4-42a95543a450>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-26T21:49:39Z
+WARC-Block-Digest: sha1:4TNPFW7ZYASP5AKY42XSNGRN7R3CLOQU
+Content-Type: text/plain
+Content-Length: 276
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.tresor.gouv.qc.ca/infrastructures-publiques/tableau-de-bord/143-p1" 
+
+

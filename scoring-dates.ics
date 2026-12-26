@@ -3002,6 +3002,20 @@ DESCRIPTION:State: Open | Owner: Parks Canada / NRCan | Section: CANADA | T
 URL:https://register.sovereignrealism.ca/#row-N1
 END:VEVENT
 BEGIN:VEVENT
+UID:ON-DNNP-OUTLOOK-20270630@register.sovereignrealism.ca
+DTSTAMP:20261226T180000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:ON-DNNP-OUTLOOK-20270630: by 30 Jun 2027 Ontario Power Generation p
+ ublishes a revised commercial operation date and a revised cost estimate f
+ or...
+DESCRIPTION:State: Open | Owner: Ontario Power Generation (OPG) | Section: 
+ CANADA | Test: by 30 Jun 2027 Ontario Power Generation publishes a revised
+  commercial operation date and a revised cost estimate for... | URL: https
+ ://register.sovereignrealism.ca/#row-ON-DNNP-OUTLOOK-20270630
+URL:https://register.sovereignrealism.ca/#row-ON-DNNP-OUTLOOK-20270630
+END:VEVENT
+BEGIN:VEVENT
 UID:PSPC-BUY-STEEL-20270630@register.sovereignrealism.ca
 DTSTAMP:20261226T180000Z
 DTSTART;VALUE=DATE:20270630
@@ -3247,6 +3261,36 @@ DESCRIPTION:State: Open | Owner: BC Office of the Comptroller General (Mini
  al Treaty A... | URL: https://register.sovereignrealism.ca/#row-PA-NOTE28-
  27
 URL:https://register.sovereignrealism.ca/#row-PA-NOTE28-27
+END:VEVENT
+BEGIN:VEVENT
+UID:QC-LHLF-TUNNEL-20270831@register.sovereignrealism.ca
+DTSTAMP:20261226T180000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:QC-LHLF-TUNNEL-20270831: by 31 Aug 2027 the Quebec infrastructure d
+ ashboard lists project 114 as En service\, or a Quebec primary states that
+  t...
+DESCRIPTION:State: Open | Owner: Ministere des Transports et de la Mobilite
+  durable\, with the Societe quebecoise des infrastructures | Section: CANA
+ DA | Test: by 31 Aug 2027 the Quebec infrastructure dashboard lists projec
+ t 114 as En service\, or a Quebec primary states that t... | URL: https://
+ register.sovereignrealism.ca/#row-QC-LHLF-TUNNEL-20270831
+URL:https://register.sovereignrealism.ca/#row-QC-LHLF-TUNNEL-20270831
+END:VEVENT
+BEGIN:VEVENT
+UID:QC-VAUDREUIL-HOSP-20270831@register.sovereignrealism.ca
+DTSTAMP:20261226T180000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:QC-VAUDREUIL-HOSP-20270831: by 31 Aug 2027 the Quebec infrastructur
+ e dashboard lists project 92 as En service\, or a Quebec or Sante Quebec p
+ rimar...
+DESCRIPTION:State: Open | Owner: Sante Quebec Monteregie-Ouest (Minister of
+  Health)\, managed by the Societe quebecoise des infrastructures | Section
+ : CANADA | Test: by 31 Aug 2027 the Quebec infrastructure dashboard lists 
+ project 92 as En service\, or a Quebec or Sante Quebec primar... | URL: ht
+ tps://register.sovereignrealism.ca/#row-QC-VAUDREUIL-HOSP-20270831
+URL:https://register.sovereignrealism.ca/#row-QC-VAUDREUIL-HOSP-20270831
 END:VEVENT
 BEGIN:VEVENT
 UID:CLFNS-JR@register.sovereignrealism.ca
@@ -3596,6 +3640,21 @@ DESCRIPTION:State: Open | Owner: Governor in Council\; Minister of Public S
  2-CIF-20271216
 URL:https://register.sovereignrealism.ca/#row-C22-LAWFUL-ACCESS-P2-CIF-2027
  1216
+END:VEVENT
+BEGIN:VEVENT
+UID:ON-GARDINER-DVP-20271221@register.sovereignrealism.ca
+DTSTAMP:20261226T180000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:ON-GARDINER-DVP-20271221: by 21 Dec 2027 an Ontario primary (news.o
+ ntario.ca\, ontario.ca or the Ministry of Transportation) or a City of Tor
+ ont...
+DESCRIPTION:State: Open | Owner: Ontario Ministry of Transportation (Office
+  of the Premier announcement) | Section: CANADA | Test: by 21 Dec 2027 an 
+ Ontario primary (news.ontario.ca\, ontario.ca or the Ministry of Transport
+ ation) or a City of Toront... | URL: https://register.sovereignrealism.ca/
+ #row-ON-GARDINER-DVP-20271221
+URL:https://register.sovereignrealism.ca/#row-ON-GARDINER-DVP-20271221
 END:VEVENT
 BEGIN:VEVENT
 UID:STBL-REGISTRY@register.sovereignrealism.ca
@@ -4097,6 +4156,50 @@ DESCRIPTION:State: Open | Owner: Parliament of Canada / Privy Council Offic
 URL:https://register.sovereignrealism.ca/#row-PUB-REGISTER
 END:VEVENT
 BEGIN:VEVENT
+UID:QC-A19-EXT-20271231@register.sovereignrealism.ca
+DTSTAMP:20261226T180000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:QC-A19-EXT-20271231: by 31 Dec 2027 the Quebec infrastructure dashb
+ oard lists project 143 as En service\, or a Quebec primary states that t..
+ .
+DESCRIPTION:State: Open | Owner: Ministere des Transports et de la Mobilite
+  durable | Section: CANADA | Test: by 31 Dec 2027 the Quebec infrastructur
+ e dashboard lists project 143 as En service\, or a Quebec primary states t
+ hat t... | URL: https://register.sovereignrealism.ca/#row-QC-A19-EXT-20271
+ 231
+URL:https://register.sovereignrealism.ca/#row-QC-A19-EXT-20271231
+END:VEVENT
+BEGIN:VEVENT
+UID:QC-OLYMPIC-ROOF-20271231@register.sovereignrealism.ca
+DTSTAMP:20261226T180000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:QC-OLYMPIC-ROOF-20271231: by 31 Dec 2027 the Quebec infrastructure 
+ dashboard lists project 53 as En service\, or a Quebec or Parc olympique p
+ rim...
+DESCRIPTION:State: Open | Owner: Parc olympique (Minister of Tourism)\, in 
+ association with the Societe quebecoise des infrastructures | Section: CAN
+ ADA | Test: by 31 Dec 2027 the Quebec infrastructure dashboard lists proje
+ ct 53 as En service\, or a Quebec or Parc olympique prim... | URL: https:/
+ /register.sovereignrealism.ca/#row-QC-OLYMPIC-ROOF-20271231
+URL:https://register.sovereignrealism.ca/#row-QC-OLYMPIC-ROOF-20271231
+END:VEVENT
+BEGIN:VEVENT
+UID:QC-REM-YUL-20271231@register.sovereignrealism.ca
+DTSTAMP:20261226T180000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:QC-REM-YUL-20271231: by 31 Dec 2027 a REM\, CDPQ Infra or ARTM prim
+ ary states that the airport branch to Montreal-Trudeau International Air..
+ .
+DESCRIPTION:State: Open | Owner: CDPQ Infra (principal contractor for the R
+ EM) | Section: CANADA | Test: by 31 Dec 2027 a REM\, CDPQ Infra or ARTM pr
+ imary states that the airport branch to Montreal-Trudeau International Air
+ ... | URL: https://register.sovereignrealism.ca/#row-QC-REM-YUL-20271231
+URL:https://register.sovereignrealism.ca/#row-QC-REM-YUL-20271231
+END:VEVENT
+BEGIN:VEVENT
 UID:QC-STANDARD@register.sovereignrealism.ca
 DTSTAMP:20261226T180000Z
 DTSTART;VALUE=DATE:20271231
@@ -4109,6 +4212,21 @@ DESCRIPTION:State: Open | Owner: Parliament of Canada / Minister of Immigra
  evels-plan narrative) sets a published\, numeric... | URL: https://registe
  r.sovereignrealism.ca/#row-QC-STANDARD
 URL:https://register.sovereignrealism.ca/#row-QC-STANDARD
+END:VEVENT
+BEGIN:VEVENT
+UID:QC-TOURTES-BRIDGE-20271231@register.sovereignrealism.ca
+DTSTAMP:20261226T180000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:QC-TOURTES-BRIDGE-20271231: by 31 Dec 2027 the Quebec infrastructur
+ e dashboard lists project 99 as En service\, or a Quebec primary states th
+ at th...
+DESCRIPTION:State: Open | Owner: Ministere des Transports et de la Mobilite
+  durable\, with the Societe quebecoise des infrastructures | Section: CANA
+ DA | Test: by 31 Dec 2027 the Quebec infrastructure dashboard lists projec
+ t 99 as En service\, or a Quebec primary states that th... | URL: https://
+ register.sovereignrealism.ca/#row-QC-TOURTES-BRIDGE-20271231
+URL:https://register.sovereignrealism.ca/#row-QC-TOURTES-BRIDGE-20271231
 END:VEVENT
 BEGIN:VEVENT
 UID:TIGER-UKMFG@register.sovereignrealism.ca
@@ -4896,6 +5014,19 @@ DESCRIPTION:State: Open | Owner: Minister of Finance | Section: CANADA | Te
 URL:https://register.sovereignrealism.ca/#row-MEGA-TEST
 END:VEVENT
 BEGIN:VEVENT
+UID:ON-PRIMARYCARE-2029@register.sovereignrealism.ca
+DTSTAMP:20261226T180000Z
+DTSTART;VALUE=DATE:20291231
+DTEND;VALUE=DATE:20300101
+SUMMARY:ON-PRIMARYCARE-2029: by 31 Dec 2029 an Ontario Ministry of Health o
+ r news.ontario.ca primary states that every person in Ontario is connec...
+DESCRIPTION:State: Open | Owner: Ontario Ministry of Health | Section: CANA
+ DA | Test: by 31 Dec 2029 an Ontario Ministry of Health or news.ontario.ca
+  primary states that every person in Ontario is connec... | URL: https://r
+ egister.sovereignrealism.ca/#row-ON-PRIMARYCARE-2029
+URL:https://register.sovereignrealism.ca/#row-ON-PRIMARYCARE-2029
+END:VEVENT
+BEGIN:VEVENT
 UID:US-TOMAHAWK-2029@register.sovereignrealism.ca
 DTSTAMP:20261226T180000Z
 DTSTART;VALUE=DATE:20291231
@@ -5044,6 +5175,31 @@ DESCRIPTION:State: Open | Owner: Minister of the Environment\, Climate Chan
  ainability... | URL: https://register.sovereignrealism.ca/#row-NATURE-30X3
  0-OCEAN-2030
 URL:https://register.sovereignrealism.ca/#row-NATURE-30X30-OCEAN-2030
+END:VEVENT
+BEGIN:VEVENT
+UID:ON-BALANCE-202930@register.sovereignrealism.ca
+DTSTAMP:20261226T180000Z
+DTSTART;VALUE=DATE:20301231
+DTEND;VALUE=DATE:20310101
+SUMMARY:ON-BALANCE-202930: the Public Accounts of Ontario 2029-30 report a 
+ surplus for 2029-30
+DESCRIPTION:State: Open | Owner: Ontario Ministry of Finance | Section: CAN
+ ADA | Test: the Public Accounts of Ontario 2029-30 report a surplus for 20
+ 29-30 | URL: https://register.sovereignrealism.ca/#row-ON-BALANCE-202930
+URL:https://register.sovereignrealism.ca/#row-ON-BALANCE-202930
+END:VEVENT
+BEGIN:VEVENT
+UID:QC-BALANCE-202930@register.sovereignrealism.ca
+DTSTAMP:20261226T180000Z
+DTSTART;VALUE=DATE:20301231
+DTEND;VALUE=DATE:20310101
+SUMMARY:QC-BALANCE-202930: the Quebec Public Accounts 2029-30 report a bala
+ nced budget or surplus for 2029-30 after deposits to the Generations...
+DESCRIPTION:State: Open | Owner: Ministere des Finances du Quebec | Section
+ : CANADA | Test: the Quebec Public Accounts 2029-30 report a balanced budg
+ et or surplus for 2029-30 after deposits to the Generations... | URL: http
+ s://register.sovereignrealism.ca/#row-QC-BALANCE-202930
+URL:https://register.sovereignrealism.ca/#row-QC-BALANCE-202930
 END:VEVENT
 BEGIN:VEVENT
 UID:TC-QUEBEC-PORT-2030@register.sovereignrealism.ca

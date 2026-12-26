@@ -1,0 +1,466 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-26T21:50:55Z
+WARC-Record-ID: <urn:uuid:3203caa8-ddd4-4b89-8b7f-735d5b720a27>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:HKMMZICBPOQCD4KUXIPTMGAWYQOGWQ73
+Content-Length: 444
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://budget.ontario.ca/2026/fallstatement/chapter-1b-build.html" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://budget.ontario.ca/2026/fallstatement/chapter-1b-build.html>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-26T21:50:55Z
+WARC-Record-ID: <urn:uuid:e06fa463-2878-40e8-9068-14f88dcf3aa6>
+WARC-IP-Address: 198.18.128.173
+WARC-Warcinfo-ID: <urn:uuid:3203caa8-ddd4-4b89-8b7f-735d5b720a27>
+WARC-Block-Digest: sha1:TVAC4PVRC4YOHCACCTECCJ4FKVBJVFJ3
+Content-Length: 234
+
+GET /2026/fallstatement/chapter-1b-build.html HTTP/1.1
+Host: budget.ontario.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:884ee405-7081-4a9a-82be-5253e8d80538>
+WARC-Warcinfo-ID: <urn:uuid:3203caa8-ddd4-4b89-8b7f-735d5b720a27>
+WARC-Concurrent-To: <urn:uuid:e06fa463-2878-40e8-9068-14f88dcf3aa6>
+WARC-Target-URI: <https://budget.ontario.ca/2026/fallstatement/chapter-1b-build.html>
+WARC-Date: 2026-12-26T21:50:55Z
+WARC-IP-Address: 198.18.128.173
+WARC-Block-Digest: sha1:UCFLAITY6LSPZOX5GMY7ZP7JDJONGCJ2
+WARC-Payload-Digest: sha1:7WPSVVYQ4LLGV75ZCU4CW75HTENLE6P7
+Content-Type: application/http;msgtype=response
+Content-Length: 53097
+
+HTTP/1.1 200 OK
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: keep-alive
+Set-Cookie: __uzma=229cd6d7-e8bc-4f3f-8e2a-2913872ad63b; HttpOnly; path=/; Expires=Sat, 26-Jun-27 21:50:55 GMT; Max-Age=15724800; SameSite=Lax
+Set-Cookie: __uzmb=1798321855; HttpOnly; path=/; Expires=Sat, 26-Jun-27 21:50:55 GMT; Max-Age=15724800; SameSite=Lax
+Set-Cookie: __uzme=6047; HttpOnly; path=/; Expires=Sat, 26-Jun-27 21:50:55 GMT; Max-Age=15724800; SameSite=Lax
+Set-Cookie: __uzmc=302911071647; HttpOnly; path=/; Expires=Sat, 26-Jun-27 21:50:55 GMT; Max-Age=15724800; SameSite=Lax
+Set-Cookie: __uzmd=1798321855; HttpOnly; path=/; Expires=Sat, 26-Jun-27 21:50:55 GMT; Max-Age=15724800; SameSite=Lax
+Date: Sat, 26 Dec 2026 21:50:56 GMT
+Content-MD5: VxShV56EU2jpGgvwsDykWg==
+Accept-Ranges: bytes
+x-ms-request-id: c0bffa6a-701e-00c8-7b83-95ac90000000
+x-ms-version: 2018-03-28
+Strict-Transport-Security: max-age=31536000
+
+cbb8
+<!doctype html>
+<html class="no-js" lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="2026 Ontario Economic Outlook and Fiscal Review: A Plan to Protect Ontario">
+<title>2026 Fall Statement | Chapter 1B</title>
+<link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+<link rel="shortcut icon" href="/img/favicon.ico" type="image/x-icon">
+<link rel="stylesheet" media="screen" href="/css/styles26.css">
+<link rel="stylesheet" media="screen" href="/css/custom-brief.css">
+<link rel="stylesheet" media="print" href="/css/print.css">
+<!-- call toc-generator --> 
+<script src="/js/toc-generator.js"></script> 
+
+<!-- choose custom style
+		<link rel="stylesheet" media="screen" href="/css/custom-brief.css"> --> 
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-21003310-8"></script> 
+
+<!-- Google Tag Manager --> 
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-MNPBK2B');</script> 
+<!-- End Google Tag Manager --> 
+
+<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+	 
+		gtag('config', 'UA-21003310-8');
+		</script>
+<link class="hreflang" rel="alternate" hreflang="en" href="https://budget.ontario.ca/2026/fallstatement/chapter-1b-build.html">
+<link class="hreflang-alt" rel="alternate" hreflang="fr" href="https://budget.ontario.ca/fr/2026/fallstatement/chapter-1b-build.html">
+<script>var __uzdbm_1 = "229cd6d7-e8bc-4f3f-8e2a-2913872ad63b";var __uzdbm_2 = "NWE4NGE3NzEtZGF0cS00ODdkLWJiNTAtNThlY2M0NmJhNmE5JDEwNC4yOC4yNDMuMjU0";var __uzdbm_3 = "";var __uzdbm_4 = "false";var __uzdbm_5 = "";var __uzdbm_6 = "";var __uzdbm_7 = "";</script> <script>   (function (w, d, e, u, c, g, a, b) {     w["SSJSConnectorObj"] = w["SSJSConnectorObj"] || {       ss_cid: c,       domain_info: "auto",     };     w[g] = function (i, j) {       w["SSJSConnectorObj"][i] = j;     };     a = d.createElement(e);     a.async = true;     if (       navigator.userAgent.indexOf('MSIE') !== -1 ||       navigator.appVersion.indexOf('Trident/') > -1     ) {       u = u.replace("/advanced/", "/advanced/ie/");     }     a.src = u;     b = d.getElementsByTagName(e)[0];     b.parentNode.insertBefore(a, b);   })(     window, document, "script", "https://budget.ontario.ca/18f5227b-e27b-445a-a53f-f845fbe69b40/stormcaster.js", "dats", "ssConf"   );   ssConf("c1", "https://budget.ontario.ca");   ssConf("c3", "c99a4269-161c-4242-a3f0-28d44fa6ce24");   ssConf("au", "budget.ontario.ca");   ssConf("cu", "validate.perfdrive.com, ssc"); </script></head>
+
+<body>
+<header>
+ <div class="row"> 
+  
+  <!-- logo -->
+  <div class="small-6 columns"> <a href="https://ontario.ca/page/government-ontario"> <span class="logo-ontario" aria-hidden="true"></span> <span class="visually-hidden"> Government of Ontario home page </span> </a> </div>
+  <div class="small-6 columns"> 
+   
+   <!-- language toggle small --> 
+   <a href="/fr/2026/fallstatement/chapter-1b-build.html" class="show-for-medium-down header-link right small" lang="fr" hreflang="fr" rel="alternate"> <abbr title="français">FR</abbr> </a> 
+   <!-- language toggle medium up --> 
+   <a href="/fr/2026/fallstatement/chapter-1b-build.html" class="show-for-large-up header-link right small" lang="fr" hreflang="fr" rel="alternate"> français </a> </div>
+ </div>
+</header>
+
+<!-- breadcrumb -->
+<div class="row bottom-margin top-margin">
+ <div class="small-12 columns">
+  <nav role="navigation" aria-label="Breadcrumb">
+   <ul class="breadcrumbs no-margin">
+ <li><a href="index.html">2026 Fall Statement</a></li>
+ <li><a href="contents.html">Table of Contents</a></li>
+ <li>Chapter 1: A Plan to Protect Ontario</li>
+ <li>Section B: Protect Ontario: Build Ontario for Growth</li>
+   </ul>
+  </nav>
+ </div>
+</div>
+<main> 
+ 
+ <!-- main title -->
+ <div class="row intro no-top-margin">
+  <div class="small-12 columns end"> 
+   
+   <!-- chapter title -->
+   <h1>Chapter 1, Section B: Build Ontario for Growth</h1>
+   
+   <!-- summary --> 
+   
+  </div>
+ </div>
+ 
+ <!-- download pdf -->
+ <div class="row">
+  <div class="small-12 columns">
+   <p><a href="pdf/2026-fall-statement-en.pdf" class="button download-button fes24-dark-blue" onclick="ga('send', 'event', 'PDF', 'Download');">Download <abbr title="Portable document format">PDF</abbr></a></p>
+  </div>
+ </div>
+ 
+ <!-- page nexter -->
+ <div class="row">
+  <div class="small-12 columns">
+   <nav class="row pager"> 
+ 
+ <!-- previous -->
+ <div direction="previous" class="small-4 medium-3 text-left no-right-padding columns"> <a href="chapter-1b-alcohol.html"><span class="icon-chevronLeft right-margin-half"></span> Previous</a> </div>
+ 
+ <!-- table of contents -->
+ <div class="small-4 medium-6 text-center no-padding columns"> <a href="contents.html"><span class="fi-list-thumbnails"></span> Table of Contents</a> </div>
+ 
+ <!-- next -->
+ <div direction="next" class="small-4 medium-3 text-right no-left-padding columns"> <a href="chapter-1b-safety.html">Next <span class="icon-chevronRight left-margin-half"></span></a> </div>
+   </nav>
+  </div>
+ </div>
+ 
+ <!-- main content area -->
+ <div class="row">
+  <div class="main-content small-12 columns"> 
+   <!-- on this page -->
+   <div split-threshold="5" col-number="2" class="" style="">
+ <div class="row collapse">
+  <div id="toc" class="small-12 column"></div>
+  <hr class="thick" id="toc-end">
+ </div>
+   </div>
+   
+   <!-- page body -->
+   <div id="pagebody">
+	   
+	   <p>The government is advancing the largest capital plan in Ontario&rsquo;s history, with planned investments of more than $210&nbsp;billion over 10 years beginning in 2026–27. By keeping shovels in the ground, investments in highways, transit and community infrastructure are supporting jobs, driving economic growth and building stronger communities across the province.</p>
+<h2 id="section-0">Building Highways</h2>
+<p>The costs of congestion are real. Time stuck in traffic is one of the least productive parts of people&rsquo;s day-to-day lives. It keeps people away from their families and delays the movement of goods for businesses. The Canadian Centre for Economic Analysis estimates that the impact of congestion in Ontario was $56.4&nbsp;billion in 2024. If congestion levels remain unchanged, the annual cost to Ontario could reach $108&nbsp;billion by 2044.<sup><a title="link to footnote" id="n1" href="#f1">1</a></sup>
+</p>
+
+<h3>Building Highway 413 </h3>
+<p>To solidify the province&rsquo;s position as a leader in moving people and goods efficiently, Ontario has started construction on Highway 413, a new 52-kilometre, 400-series highway, to better connect the transportation network across Halton, Peel and York regions, and shorten travel times by up to 30 minutes per trip. The corridor will extend from Highway 400 in the east to the Highway 401/407 express toll route (<abbr>ETR</abbr>) interchange in the west. This will include a six-lane, 400-series highway and protection for a dedicated future transitway.</p>
+<p> The province is delivering Highway 413 and advancing procurement and construction activities across the corridor. In September 2026, Ontario awarded a construction manager contract for the 9.1‑kilometre Highway 413 Central Extension, which will connect Highway 410 directly to the future Highway 413 corridor, and issued a notice of procurement for the design and construction of the eastern section of Highway 413 and the Highway 427 extension, representing approximately one‑third of the overall corridor. This progress builds on the major milestones that Ontario has reached for this project, including completion of the preliminary design and awarding the first two construction contracts to start construction of Highway 413. </p>
+<p>The construction of the broader highway will support an average of 6,000 jobs per year and contribute up to $1&nbsp;billion to Ontario&rsquo;s annual gross domestic product (<abbr>GDP</abbr>).</p>
+<figure class="large-image"> <img src="images/fes26-chart1-7-en.jpg" alt="Chart 1.7: Highway 413 Project Route" id="c1-7" width="100%">
+<figcaption> <a title="link to text version of image" href="#c7">Accessible description of Chart 1.7</a> </figcaption>
+</figure>
+<h3>Building Highway 425: Advancing Work on the Bradford Bypass</h3>
+<p>Ontario is helping prepare York Region and Simcoe County for rapid population growth by building the Bradford Bypass, which will be designated Highway 425 upon completion. The new 16‑kilometre, four-lane highway will connect Highways 400 and 404, relieve gridlock, save commuters time and keep goods moving across the Greater Golden Horseshoe (<abbr>GGH</abbr>).</p>
+<p> In May 2026, Ontario reached a significant milestone by beginning major construction on the west section of the Bradford Bypass. The province has completed tree clearing along the west section and built a temporary detour at 10 Sideroad to support construction of the new bridge and interchange. Crews have now broken ground at 10 Sideroad and are advancing construction of the divided highway between Highway 400 and west of Artesian Industrial Parkway. Work includes building interchanges at 10 Sideroad and County Road 4, replacing the bridge at Highway 400 and Line 9, and constructing a new freeway-to-freeway interchange connecting the Bradford Bypass to Highway 400.</p>
+<p> Once complete, the Bradford Bypass will save drivers an estimated 35 minutes of travel time compared to using local roads. During construction, the project is expected to create up to 2,200&nbsp;jobs per year and contribute up to $286 million to the province&rsquo;s <abbr title="gross domestic product">GDP</abbr>.</p>
+<figure class="large-image"> <img src="images/fes26-chart1-8-en.jpg" alt="Chart 1.8: Highway 425: Bradford Bypass Project Route" id="c1-8" width="100%">
+<figcaption> <a title="link to text version of image" href="#c8">Accessible description of Chart 1.8</a> </figcaption>
+</figure>
+<h3>Building the Highway 401 Tunnel Expressway </h3>
+<p>The government is exploring innovative options to tackle congestion. This is why the government is undertaking a feasibility study of a new vehicle and transit tunnel expressway under Highway 401. </p>
+<p> The study is reviewing tunnelling options to increase Highway 401 capacity, along with complementary approaches for congestion relief. The study will analyze the economic benefits both in the short and long term, as well as the project&rsquo;s impact on reducing congestion.</p>
+<h3>Building Highway 7</h3>
+<p>Construction of the new Highway 7 between Kitchener and Guelph will provide relief to the gridlocked Highway 401 and connect the fast‐growing urban centres of Kitchener, Waterloo and Guelph. The government is advancing this project by initiating the replacement of the Frederick Street Bridge in Kitchener, as well as environmental fieldwork and other engineering work to support construction of the remainder of the corridor.</p>
+<p> In addition, the province is undertaking planning and design work for the easterly expansion of Highway 7 from two to four lanes, from west of Reesor Road in Markham to Brock Road in Pickering, to support the development of the City of Pickering&rsquo;s Innovation Corridor. Highway 7 will therefore become a continuous four-lane highway from Markham to Pickering that supports the movement of goods and people in the region.</p>
+<h3>Improving Highway 3 </h3>
+<p>The government has started construction to expand Highway 3 in St. Thomas, marking another milestone in its plan to protect Ontario by improving road safety and increasing access to good‑paying jobs. </p>
+<p> The Highway 3 expansion project will provide a critical link to Volkswagen&rsquo;s new PowerCo electric vehicle (<abbr>EV</abbr>) gigafactory, currently under construction. The Volkswagen plant will create thousands of good-paying jobs for workers in Ontario&rsquo;s automotive sector, supporting the province&rsquo;s supply chain and broader economy.</p>
+
+<h3>Uploading the Gardiner Expressway and Don Valley Parkway</h3>
+<p>As part of the ongoing implementation of the provincial government&rsquo;s historic New Deal for Toronto, Ontario will upload ownership and maintenance of the Gardiner Expressway and Don Valley Parkway (<abbr>DVP</abbr>) effective fall 2027. This marks a major milestone in the province&rsquo;s plan to fight gridlock, keep people and goods moving across the Greater Toronto Area (<abbr>GTA</abbr>) and ensure these vital highways remain safe, reliable, toll-free and in good repair. To support the transition, the province is providing up to $353&nbsp;million to the City of Toronto to continue operating and maintaining both highways until the transfer is complete. During this transition, the province will help guide capital decisions to ensure that work on both highways aligns with applicable provincial standards.</p>
+<p> Since the New Deal for Toronto was announced in November 2023, the provincial government has provided over $431&nbsp;million in financial support for the City of Toronto to maintain and repair the two highways. This included $73&nbsp;million to accelerate repairs on the Gardiner Expressway, which led to the completion of repairs more than 18 months ahead of schedule. Accelerating repairs on the Gardiner Expressway saved Ontario&rsquo;s economy $273&nbsp;million and is continuing to save up to 22&nbsp;minutes per trip for the 140,000 drivers who use the highway each day. </p>
+<p> The upload of the Gardiner Expressway and <abbr title="Don Valley Parkway">DVP</abbr> will reduce financial pressures on the City of Toronto while supporting the province&rsquo;s broader plan to fight gridlock, strengthen key economic corridors and keep drivers moving across the <abbr title="Greater Toronto Area">GTA</abbr> and beyond.</p>
+
+<h3>Building Highways for Northern Ontario</h3>
+<p>The government is investing in highways in the North to improve road safety, connect communities, and unlock economic opportunities. Projects include the following:<strong> </strong></p>
+<ul>
+ <li>Advancing the replacement of the Little Current Swing Bridge on Highway 6 in the Town of Northeastern Manitoulin and the Islands. In September 2026, Ontario awarded a construction manager contract to support the design of a new two-lane bridge that will support local jobs, and provide reliable year-round access to the provincial highway network for residents, businesses and visitors;</li>
+ <li>Improving passing opportunities on highways in Northeastern Ontario through innovative designs such as 2+1 highways, which feature alternating centre passing lanes every two to five kilometres;</li>
+ <li>Expanding Highway 11/17 from two to four lanes between Thunder Bay and Nipigon, including two new sections that opened to traffic in fall 2025: Highway 587 to Pearl Lake for 14.4 kilometres, and Highway 582 to Coughlin Road for 8.3 kilometres. These two projects are part of a larger series of projects designed to widen the highway between Thunder Bay and Nipigon by more than 100&nbsp;kilometres. In September 2026, the province started construction to widen five kilometres of Highway 11/17 from McGuire Road to Coughlin Road, marking another milestone in the province&rsquo;s plan to improve road safety and support economic growth in Northern Ontario by twinning more than 107 kilometres of the Trans-Canada Highway between Thunder Bay and Nipigon;</li>
+ <li>Widening Highway 17 between Kenora and the Manitoba border from two to four lanes for approximately 40 kilometres. In June 2026, the government also began rehabilitating a 16.8‑kilometre section of Highway 17 between Echo Bay and Highway 548, including resurfacing the highway and rehabilitating or replacing several bridges and culverts. These improvements will enhance safety and strengthen a key section of the Trans-Canada Highway in Northern Ontario;</li>
+ <li>Building a new permanent bridge across the Berens River, in partnership with the Whitefeather Forest Community Resource Management Authority, Pikangikum First Nation and the Government of Canada. The project will provide year-round access to Pikangikum First Nation and eliminate the need for a winter road river crossing for other remote First Nation communities north of Red Lake;</li>
+ <li>Investing $81.3&nbsp;million in the Geraldton Main Street Rehabilitation Project, a critical road infrastructure project in the Municipality of Greenstone that will be the gateway to the Ring of Fire;</li>
+ <li>Advancing the widening of Highway 69 between Parry Sound and Sudbury from two to four lanes by introducing legislation to speed up permitting and approvals and get shovels in the ground up to five years earlier; and</li>
+ <li>Supporting ongoing partnerships with First Nations to build and improve highway infrastructure that will help connect more First Nation communities to the province&rsquo;s highway network. This work includes maintenance and upgrades to Highway 584 and Highway 11. </li>
+</ul>
+
+<h3>Recently Completed Highway Projects</h3>
+<p><strong>Northern</strong></p>
+<ul>
+ <li>Resurfacing Highway 72 from Highway 17 northerly to 3 kilometres north of Kathlyn Lake Road, south of Sioux Lookout;</li>
+ <li>Replacement of the Lyon Creek Culvert No. 1, east of Emo on Highway 602;</li>
+ <li>Highway 17 hazard rock removal, west of Schreiber and the Terrace Bay municipality limit; </li>
+ <li>Replacement of the Ontario Northland Railway (<abbr>ONR</abbr>) Bridge on Highway 11 at Earlton; </li>
+ <li>Resurfacing and paving shoulders of a section of Highway 11, Englehart River Bridge northerly to&nbsp;Highway 112, Englehart, including replacement of the Crocodile Creek Culvert; and </li>
+ <li>Resurfacing of a section of Highway 129, Highway 17 to Highway 554, Wharncliffe.</li>
+</ul>
+<p><strong>Eastern  </strong></p>
+<ul>
+ <li>Highway 401 eastbound/westbound, west of Moulinette Road to east of Boundary Road, resurfacing of structural and non-structural culverts;</li>
+ <li>Highway 417 Ottawa Midtown Bridge replacements (Bronson, Preston, Percy, Rochester, Booth) and noise barriers; and</li>
+ <li>Highway 35, new maintenance patrol yard at Glenarm Road.</li>
+</ul>
+<p><strong>Southwestern  </strong></p>
+<ul>
+ <li>Highway 401 and Highway 403 Bridge rehabilitations, Foldens Line (Oxford Road 6) underpass, Dodge Line underpass, Garden Avenue underpass, Johnson Road underpass, in Oxford County and County of Brant;</li>
+ <li>Highway 401 Bridge replacement, Roseville Road overpass, Regional Municipality of Waterloo; and</li>
+ <li>Highway 403, intersection and safety improvements, 2.1 kilometres west of Rest Acres Road to Garden Avenue, Brantford.</li>
+</ul>
+<p><strong>Central  </strong></p>
+<ul>
+ <li>Queen Elizabeth Way (<abbr>QEW</abbr>)/Burlington Bay James N. Allan Skyway Niagara-bound structure rehabilitation;</li>
+ <li>Advanced Highway 413 Contract: Highway 10 resurfacing from Highway 410 to 0.7 kilometres south of Peel Regional Road 11 (Forks of the Credit Road);</li>
+ <li>Highway 404 from 0.5 kilometres north of Stouffville Road to Mulock Drive, including rehabilitation of Canadian National Railway (<abbr>CNR</abbr>) overpasses;</li>
+ <li>Highway 410 and Derry Road structural rehabilitation;</li>
+ <li><abbr title="Queen Elizabeth Way">QEW</abbr> rehabilitation from Central Avenue to Gilmore Road; and</li>
+ <li>Rehabilitation of Highway 403/King Road underpass bridge.</li>
+</ul>
+
+<h3>Raising Speed Limits on Provincial Highways</h3>
+<p>The government delivered on its promise to raise speed limits to 110 km/hr on nearly 90&nbsp;per&nbsp;cent of&nbsp;the provincial highway network by the end of September 2026, so Ontario drivers can get where they need to go safely and quickly. This change builds on the safe and successful increase to speeds on 10 sections of provincial highways in 2024 and six sections of provincial highways in 2022, aligning with posted speed limits in other jurisdictions across Canada. </p>
+<p> With this new speed limit in place, drivers travelling from Sarnia to Toronto are saving nearly 20&nbsp;minutes, while those travelling from Toronto to Ottawa are saving nearly half an hour. Speed limit increases are implemented only on highways that have been designed and engineered to safely accommodate higher speeds following rigorous technical reviews and infrastructure improvements.</p>
+<h3>Restoring Vehicle Lanes on Toronto’s Busiest Streets</h3>
+<p>In September 2026, Ontario announced the next phase of its plan to fight gridlock by issuing a Request for Proposals (<abbr>RFP</abbr>) for the detail design of end-to-end roadway reconfigurations on key Toronto corridors, including sections of Bloor Street, Yonge Street, University Avenue, Queen&rsquo;s Park, Queen&rsquo;s Park Crescent and Avenue Road. To get drivers moving quickly, following a recent Ontario Court of Appeal ruling, the province also immediately began restoring motor vehicle lanes on Bloor Street West, building on lane restoration work completed in December&nbsp;2025. </p>
+<p> This will help improve traffic flow and reduce congestion on some of the city&rsquo;s busiest streets, while identifying options to retain or reconfigure cycling infrastructure where it makes sense and does not make gridlock worse, in line with Ontario&rsquo;s commitment to keep people and goods moving efficiently and save valuable time for commuters.</p>
+<h2 id="section-1">Building Transit</h2>
+<p>Historic transit investment has not kept up with growth, which is why the government is leading the largest expansion of public transit in North America. Building transit alongside new roads and highways is vital to support the province&rsquo;s economy and connect more people to jobs and housing.</p>
+<figure class="large-image"> <img src="images/fes26-chart1-9-en.jpg" alt="Chart 1.9: Building Transit in the Greater Golden Horseshoe" id="c1-9" width="100%">
+<figcaption> <a title="link to text version of image" href="#c9">Accessible description of Chart 1.9</a> </figcaption>
+</figure>
+<h3>Expanding GO Transit Services </h3>
+<p>To better connect growing communities across the <abbr title="Greater Golden Horseshoe">GGH</abbr>, the government is continuing to expand, integrate and build better GO train and GO bus services to make it easier and faster for people to get where they need to go. The government continues to deliver on GO Expansion, with Metrolinx rolling out incremental service increases, building new GO infrastructure, including new stations, and improving passenger and train capacity at Union Station.</p>
+<ul>
+ <li><strong>Bowmanville GO Extension:</strong> In January 2026, the province announced that it had broken ground on GO Transit&rsquo;s Bowmanville Extension. The project will extend the Lakeshore East GO line 18.7&nbsp;kilometres into Durham Region, accommodating 17,000 daily trips and 4.9&nbsp;million boardings annually by 2041. Once complete, the Bowmanville Extension will deliver two-way, all‑day service, saving commuters time and money, while bringing families closer to housing and putting 10,400 jobs within walking distance of transit. </li>
+ <li><strong>Kitchener GO Extension:</strong> In July 2026, GO Transit service was extended to Stratford, providing daily, year-round service on the Kitchener Line following an agreement between Ontario and VIA&nbsp;Rail. This significant milestone advances Ontario&rsquo;s plan to connect more people to jobs, education and tourism. This builds on previous milestones for the Kitchener GO Extension, including the October 2025 agreement-in-principle with <abbr title="Canadian National">CN</abbr> Rail to purchase land to construct dedicated GO tracks on the Kitchener Line. This also follows additional GO train service that was added to the Kitchener Line in November 2025, including 18 new weekend trips between Bramalea GO and Union Station, as well as the first-ever weekend service to Kitchener. </li>
+ <li><strong>Grimsby GO Station:</strong> Also in July 2026, Ontario began construction of the new Grimsby GO Station on the Lakeshore West line. The new station will feature a standardized design that helps to reduce construction costs, accelerate delivery timelines and provide a repeatable model for future GO Transit station projects. Once complete, the station will include a rail platform, approximately 220 parking spaces, a bus loop, and dedicated pick-up and drop-off areas, improving transit access for local residents and supporting future service expansion along the Lakeshore West corridor.</li>
+ <li><strong>Durham College Oshawa GO Station:</strong> In August 2026, Ontario started major construction to expand the Durham College Oshawa GO Station, marking another milestone in the province&rsquo;s plan to deliver faster, more frequent transit across Durham Region. The project includes the construction of two additional rail tracks to support future two-way, all-day service on the Lakeshore East line, along with infrastructure to support future electrification. Additional upgrades include a new north platform, an extended south platform, new pedestrian bridges and a redesigned bus loop to improve accessibility and increase station capacity. The project will&nbsp;help reduce gridlock, connect more people to housing, jobs and educational opportunities, and support future service growth, including the Bowmanville GO Extension.</li>
+ <li><strong>Woodbine GO:</strong> In September 2026, Ontario reached another significant milestone with the start of&nbsp;major construction at Woodbine GO Station. Crews are now building station platforms that will connect thousands of daily riders to the Kitchener GO Line, Union Pearson (<abbr>UP</abbr>) Express and transit services across the Greater Toronto and Hamilton Area (<abbr>GTHA</abbr>). The construction builds on early works completed over the past year, including site clearing, grading and excavation work, as well as the completion of a temporary track separation and two access bridges. Once complete, the new Woodbine GO Station will include island platforms serving GO Transit and <abbr title="Union Pearson">UP</abbr> Express trains, a&nbsp;bus loop connecting riders to local transit, dedicated GO parking, pedestrian bridges and fully accessible, barrier-free facilities. The project is expected to create over 300 good-paying jobs, and&nbsp;as part of its agreement with the provincial government, Woodbine Entertainment Group is providing up to $170 million to support the construction of the new station.</li>
+ <li><strong>Bloor GO/<abbr title="Union Pearson">UP</abbr> Station</strong>: In July 2026, Ontario completed major upgrades at Bloor GO/<abbr title="Union Pearson">UP</abbr> Station, marking another milestone in the province&rsquo;s plan to deliver faster, more reliable transit across the <abbr title="Greater Toronto Area">GTA</abbr>. The project includes 2.5 kilometres of new GO rail track, expanding the corridor to four tracks between Dupont Street and Lansdowne Avenue and supporting future capacity increases on the Kitchener Line. These upgrades will improve connectivity at one of Toronto&rsquo;s busiest transit hubs, linking GO Transit, <abbr title="Union Pearson">UP</abbr> Express, and the Toronto Transit Commission (<abbr>TTC</abbr>) while supporting increased service and accommodating future growth.</li>
+</ul>
+
+ <figure><img src="/img/2026/fes26-photo-1b-4.jpg" alt="A photo of a GO train beside a station platform."></figure>
+
+<h3>Bringing Back the Northlander </h3>
+<p>The government is investing more than $100&nbsp;million in rail infrastructure to support the return of Northlander passenger rail service to Northeastern Ontario. Work is underway along the corridor, including joint elimination, curve adjustments and improvements at rail crossings to deliver a smoother ride, enhance comfort and safety and reduce travel times for passengers. The Northlander will span more than 800 kilometres between Toronto and Cochrane, for a total of 16&nbsp;stops, and is part of the government&rsquo;s work to protect Ontario&rsquo;s economy by connecting Northern communities, creating good-paying jobs, supporting local industries and driving economic growth across the North. </p>
+<p> In 2026, the province completed the acquisition of more than 200 kilometres of rail corridor from <abbr title="Canadian National">CN</abbr>,&nbsp;between North Bay and Washago, a key milestone in restoring Northlander passenger service. The project has entered a critical testing and commissioning phase, including revenue service demonstration testing along the full corridor from Timmins and Cochrane to Toronto, as the province prepares the service for launch.</p>
+<p> In May 2026, the province launched a framework to improve first- and last-mile connections for passengers. This will support access to the Northlander by expanding rideshare options in communities along the corridor between Gravenhurst and Cochrane, as well as in Greater Sudbury. </p>
+<p>The rideshare framework will provide the tools to support local rideshare services, while helping inform a future provincewide approach.</p>
+<figure><img src="/img/2026/fes26-photo-1b-5.jpg" alt="A photo of a Northlander passenger train travelling through a forested landscape."></figure>
+<h3>Building Subways </h3>
+<p>Work is underway on Ontario&rsquo;s priority subway projects. The government is closer to providing better travel options, alleviating gridlock on roads and creating thousands of good, local jobs.</p>
+<aside class="bud26-blue no-border small-12 medium-12 large-12">
+<h3 class="h4">Making Progress on the Eglinton Crosstown West Extension </h3>
+<p>Ontario has achieved a significant milestone with the Eglinton Crosstown West Extension (<abbr>ECWE</abbr>) project, with all tunnelling now complete. In August 2026, crews completed the excavation of twin 500-metre tunnels from Mount Dennis Station to Jane Street for the eastern underground segment of the <abbr title="Eglinton Crosstown West Extension">ECWE</abbr>, following the completion of tunnelling for the&nbsp;western underground segment, running 6.3 kilometres from Scarlett Road to Renforth Drive, in June 2024. </p>
+<p><abbr title="Eglinton Crosstown West Extension">ECWE</abbr> will extend Line 5 Eglinton by 9.2 kilometres, creating a continuous rapid transit corridor from Scarborough to Mississauga. The extension will add seven new stations and provide connections to <abbr title="Union Pearson">UP</abbr> Express, GO Transit, Toronto Transit Commission (<abbr>TTC</abbr>) and MiWay services. Construction is supporting approximately 4,600 jobs annually, and once complete, the extension will improve access to employment opportunities, reduce travel times and help connect nearly 70,000 commuters to jobs across the Greater Toronto Area (<abbr>GTA</abbr>).</p>
+</aside>
+<ul>
+ <li><strong>Ontario Line: </strong>In April 2026, the government officially started tunnelling the Ontario Line at the Exhibition tunnel launch shaft site. Two tunnel boring machines are digging twin tunnels as deep as 40 metres below the surface from Exhibition Station toward the Don Yard near the Don Valley Parkway and Lakeshore Boulevard. At the Don Yard, Ontario Line trains will emerge from the tunnels and continue east above ground across the Lower Don Bridge. Once complete, the 15.6‑kilometre Ontario Line will run from Exhibition Place to the Eglinton Crosstown Light Rail Transit (<abbr>LRT</abbr>) at Don Mills Road, with 15 stations and more than 40 transit connections. This will put nearly 230,000 people within walking distance of modern rapid transit while connecting more people to jobs, relieving gridlock and cutting travel times across the <abbr title="Greater Toronto Area">GTA</abbr>.</li>
+ <li><strong>Yonge North Subway Extension:</strong> In July 2026, Ontario completed excavation of the tunnel launch shaft for the Yonge North Subway Extension, marking a major construction milestone in the province&rsquo;s plan to expand access to fast, affordable and reliable public transit across the <abbr title="Greater Toronto Area">GTA</abbr>. The launch shaft will serve as the starting point for two tunnel boring machines that will excavate the extension&rsquo;s twin tunnels. Once complete, the extension will bring <abbr title="Toronto Transit Commission">TTC</abbr> Line 1 service nearly eight kilometres north into Markham, Richmond Hill and Vaughan, add five new stations, support approximately 94,000 daily riders and put nearly 23,000 jobs within walking distance of transit. Construction of the project is expected to support 4,300 jobs annually while improving connections to housing, employment and regional transit services.</li>
+ <li><strong>Scarborough Subway Extension: </strong>In July 2026, major construction work began on the second of three stations for the Scarborough Subway Extension, marking another significant milestone in the province&rsquo;s plan to fight gridlock and bring rapid transit to tens of thousands of commuters across the <abbr title="Greater Toronto Area">GTA</abbr>. Crews have started piling and excavation work for the new station, which will provide a direct subway connection to Scarborough General Hospital. Once complete, the Scarborough Subway Extension is expected to bring 38,000 people within walking distance of transit, support approximately 105,000 daily trips, and connect residents to jobs, health care and&nbsp;other essential destinations across Toronto. </li>
+ <li><strong>Proposed Sheppard Subway Extension:</strong> The government is advancing analysis on options to extend rapid transit both east and west of the existing <abbr title="Toronto Transit Commission">TTC</abbr> Line 4, which would improve transit connections in Toronto&rsquo;s north end and make it easier and faster for people to get around Toronto and the <abbr title="Greater Toronto Area">GTA</abbr>.</li>
+</ul>
+<h3>Building Light Rail Transit </h3>
+<p>The government is bringing fast, reliable transit projects to the people of Ontario to help reduce travel times and create more transit options.</p>
+<aside class="bud26-blue no-border small-12 medium-12 large-12">
+<h3 class="h4">Opening of the Eglinton Crosstown Light Rail Transit</h3>
+<p>In February 2026, the Eglinton Crosstown Light Rail Transit (<abbr>LRT</abbr>) officially opened, delivering 19 kilometres of rapid transit, 10 kilometres of which is underground. </p>
+<p>The new Line 5 Eglinton links to 68 routes, three Toronto Transit Commission (<abbr>TTC</abbr>) subway stations and two GO lines, reducing travel times from Kennedy Station to Mount Dennis Station by nearly one hour, and will move more than 123,000 riders each weekday. Line 5 Eglinton has improved connectivity across midtown Toronto while providing faster, more reliable transit service for commuters.</p>
+</aside>
+<figure><img src="/img/2026/fes26-photo-1b-6.jpg" alt="A photo of an Eglinton Crosstown Light Rail Transit train parked at a station platform."></figure>
+<ul>
+ <li><strong>Finch West <abbr title="Light Rail Transit">LRT</abbr>:</strong> In December 2025, the Finch West <abbr title="Light Rail Transit">LRT</abbr> officially opened, servicing 18 stops across 10 kilometres of rail along Finch Avenue West from Keele Street to Highway 27 and south to the Humber College North Campus. The new Line 6 Finch West will move more than 51,000&nbsp;riders each weekday. It supports connections with other <abbr title="Toronto Transit Commission">TTC</abbr> lines, as well as connections to local transit services in Peel and York regions.&nbsp; </li>
+ <li><strong>Hazel McCallion Line <abbr title="Light Rail Transit">LRT</abbr>:</strong> The 18-kilometre Hazel McCallion Line <abbr title="Light Rail Transit">LRT</abbr> will provide key connections with GO stations at Port Credit and Cooksville, the Mississauga Transitway, Square One GO Bus Terminal, Brampton Gateway Terminal, and key Brampton Transit, Züm and MiWay routes. Construction of the Hazel McCallion Line <abbr title="Light Rail Transit">LRT</abbr> continues to advance across the corridor, with progress on stations, guideway infrastructure, trackwork and systems installation. In June 2026, the project reached a significant milestone as the overhead catenary system at the Operations, Maintenance and Storage Facility (<abbr>OMSF</abbr>) was energized and initial low-speed testing of the Light Rail Vehicles (<abbr>LRVs</abbr>) began in the operating yard. Ontario is also advancing the&nbsp;study of the Hazel McCallion Line <abbr title="Light Rail Transit">LRT</abbr> extensions into downtown Mississauga and Brampton.</li>
+ <li><strong>Hamilton <abbr title="Light Rail Transit">LRT</abbr>:</strong> In April 2026, Ontario awarded the first package of civil and utility work for the Hamilton <abbr title="Light Rail Transit">LRT</abbr>. This contract includes preparatory work along the <abbr title="Light Rail Transit">LRT</abbr> route, including utility relocations, grade separations, road reconstruction and upgraded sidewalks and traffic control systems. The contract will also advance design work to replace the bridge over Highway 403, build a new <abbr title="Light Rail Transit">LRT</abbr> underpass beneath the Canadian Pacific Kansas City (<abbr>CPKC</abbr>) Hamilton Subdivision near Gage Avenue and improve the Queenston Road bridge over the Red Hill Valley Parkway. The 14‑kilometre <abbr title="Light Rail Transit">LRT</abbr> will strengthen the local economy by creating approximately 6,000 jobs annually during construction and up to 1,000 permanent jobs to support operations and maintenance.</li>
+</ul>
+<h3>Investing in New Subway Cars </h3>
+<p>Ontario has partnered with the federal government to increase the Canadian content in the 55 new subway trains for Toronto&rsquo;s Line 2 to 55&nbsp;per&nbsp;cent. This will ensure Ontario tax dollars support Ontario companies in tariff-hit sectors such as steel and aluminum. This decision furthers the government&rsquo;s ongoing work to support a strong manufacturing sector in Ontario that will help the province withstand growing geopolitical and economic uncertainty around the world.</p>
+<p> The increase in Canadian content to 55&nbsp;per cent has led to an increased total provincial investment of&nbsp;nearly $1&nbsp;billion, which will be matched by the Government of Canada to contribute to the City of&nbsp;Toronto&rsquo;s purchase of the new subway trains.</p>
+<p>Funding for this project will support 946 good-paying Canadian jobs, including 285 at Alstom&rsquo;s Ontario facilities, with 240 in Thunder Bay, 15 in Kingston and 30 in Toronto. The current 30‑year‑old Line 2 trains are nearing the end of their expected life, which would significantly increase costs to maintain safety if they continue in operation.</p>
+<figure><img src="/img/2026/fes26-photo-1b-7.jpg" alt="A photo of a Thunder Bay plant production floor with assembly equipment."></figure>
+<h3>Investing in Transit in Rural Communities </h3>
+<p>Ontario is doubling its investment in the Ontario Transit Investment Fund (<abbr>OTIF</abbr>) to $30&nbsp;million over&nbsp;three years to support the startup and growth of transit services in rural communities. In September 2026, the province announced nearly $16&nbsp;million in funding for five additional projects benefiting 30 communities, including expanded transit services in South Temiskaming, Waterloo Region and Bradford West Gwillimbury, accessible transportation connections in Northwestern Ontario, and a new shuttle service connecting GO stations and key destinations in Niagara Region. This additional investment will help to provide safe, reliable transit services in unserved and underserved parts of the province, driving economic growth and connecting more people to communities, jobs and housing.</p>
+<aside class="bud26-blue no-border small-12 medium-12 large-12">
+<h3 class="h4">Investing in Indigenous Transportation Initiatives </h3>
+<p>Ontario is investing approximately $600,000 through the Indigenous Transportation Initiatives Fund (<abbr>ITIF</abbr>) to help support safety, economic development and community well‑being in Indigenous communities across the province. Successful projects span Northern, Eastern and Southern Ontario and include the purchase of vehicles and transportation equipment, the creation of transportation safety and operational capacity, improvements to&nbsp;road safety infrastructure, support for workforce development and enhanced access to essential services.</p>
+</aside>
+<h2 id="section-2">Advancing Infrastructure Projects with the Building Ontario Fund</h2>
+<p>The Building Ontario Fund (<abbr>BOF</abbr>) continues to advance critical infrastructure projects across Ontario by partnering with Canadian institutional investors to invest in projects in the priority areas of energy, affordable housing, long-term care, transportation, municipal and Indigenous community infrastructure, and critical minerals that serve the public interest. </p>
+<p> <abbr title="Building Ontario Fund">BOF</abbr> has invested in more new projects that add to Ontario&rsquo;s housing capacity and support&nbsp;affordability, including:</p>
+<ul>
+ <li>An up to $178 million investment, in partnership with Republic Developments and Harlo Capital, to support the construction of approximately 1,700 rental homes in Scarborough. The project will help advance the development of the Scarborough Junction transit-connected community and increase housing supply in the rapidly growing region; and</li>
+ <li>A $100 million investment, in partnership with Trent University, Healthcare of Ontario Pension Plan and Knightstone Capital Management, to support the development of two new student residences and new academic spaces in Peterborough. The project will add 1,400 student beds, helping to expand Trent&rsquo;s accessible and supportive living environment, while easing pressure on the local rental market.</li>
+</ul>
+<h2 id="section-3">Investing in the Community Sport and Recreation Infrastructure&nbsp;Fund</h2>
+<p>In the<cite> 2026 Ontario Budget</cite>, Ontario announced an additional $300&nbsp;million investment in the Community Sport and Recreation Infrastructure Fund (<abbr>CSRIF</abbr>) to help build and upgrade sport and recreation facilities across the province, for a total of $500&nbsp;million. <abbr title="Community Sport and Recreation Infrastructure Fund">CSRIF</abbr> funding is available to municipalities, Indigenous communities and organizations, non-profit organizations, and (for new builds only) for-profit organizations.</p>
+<p> <abbr title="Community Sport and Recreation Infrastructure Fund">CSRIF</abbr> supports the construction, expansion and repair of sport and recreation facilities across Ontario, helping communities build and revitalize spaces that promote active, healthy living, create good-paying jobs, strengthen local economies and expand access to recreational opportunities. Recent investments include:</p>
+<ul>
+ <li>$19.5&nbsp;million for the new Cambridge Recreation Complex;</li>
+ <li>$9.1&nbsp;million to support the renewal of the <abbr title="William James Henderson">W.J.</abbr> Henderson Community Centre in Loyalist Township; and </li>
+ <li>$6.3&nbsp;million for a new multi-season covered outdoor arena in Curve Lake First Nation.</li>
+</ul>
+<h2 id="section-4">Renewing Critical Public Infrastructure</h2>
+<p>To protect Ontario&rsquo;s economy and support jobs across the province, the government is investing an&nbsp;additional $110 million in 2026–27 to maintain and renew existing public infrastructure assets. This&nbsp;investment is expected to support more than 268 projects across 66 communities, primarily benefiting small and medium-sized construction businesses, with most projects located outside the&nbsp;<abbr title="Greater Toronto Area">GTA</abbr>. The investment is also expected to support approximately 600 jobs in 2026–27.</p>
+<p> The funding will help maintain the condition and reliability of critical public infrastructure, reduce asset risks and support the continued delivery of essential provincial services. Projects will include&nbsp;improvements to facilities such as courthouses, correctional facilities, Ontario Provincial Police detachments, provincial schools and government office buildings that serve communities across Ontario.</p>
+<!-- Chart Descriptions -->
+<h2 id="section-descriptions">Chart Descriptions</h2>
+<h3 id="c7">Chart 1.7: Highway 413 Project Route</h3>
+<p>Map showing the Highway 413 project, which includes the 52-kilometre (km) Highway 413 corridor, a 4 km extension to Highway 410, and a 3 km extension to Highway 427 (both facilitating connection to the Highway 413 corridor), for a total of 59 km of new infrastructure. Once completed, it will extend from Highway 400, between King Road and Kirby Road, to the 401/407 Express Toll Route (<abbr>ETR</abbr>) interchange in Mississauga, Milton and Halton Hills. The highway will have 11 interchanges at municipal roads. A legend identifies the Highway 413 route and interchanges. A north arrow is included.</p>
+<p>Source: Ontario Ministry of Transportation.</p>
+<p><a href="#c1-7">Return to Chart 1.7</a></p>
+<h3 id="c8">Chart 1.8: Highway 425: Bradford Bypass Project Route</h3>
+<p>Map of the Highway 425 corridor, the Bradford Bypass, showing the project divided into three sections: West, Central, and East. The proposed highway extends east-west between a freeway-to-freeway interchange with Highway 400 in Bradford West Gwillimbury and a freeway-to-freeway interchange with Highway 404 in East Gwillimbury. The map identifies proposed full interchanges at Sideroad 10, County Road 4 (Yonge Street), Bathurst Street, and 2nd Concession Road, as well as a partial interchange at Leslie Street. A legend identifies the Bradford Bypass alignment, section boundaries, structures, railways, and interchanges. A north arrow is included.</p>
+<p>Source: Ontario Ministry of Transportation.</p>
+<p><a href="#c1-8">Return to Chart 1.8</a></p>
+<h3 id="c9">Chart 1.9: Building Transit in the Greater Golden Horseshoe</h3>
+<p>The image shows a map of current and proposed major transit projects throughout the Greater Golden Horseshoe area.</p>
+<p>Source: Ontario Ministry of Transportation.</p>
+<p><a href="#c1-9">Return to Chart 1.9</a></p>
+
+<!-- Footnotes --> 
+<h2 id="section-footnote">Footnotes</h2>
+<p><a title="return to paragraph" id="f1" href="#n1">[1]</a> Canadian Centre for Economic Analysis (<abbr>CANCEA</abbr>), &ldquo;<cite>Impact of Congestion in the <abbr title="Greater Toronto and Hamilton Area">GTHA</abbr> and Ontario: Economic and Social Risks</cite>,&rdquo; Research Report (December 2024), https://www.cancea.ca/index.php/2024/12/09/impact-of-congestion-in-the-GTHA-and-ontario-economic-and-social-risks/</p>
+  
+   </div>
+   <!-- update, publish date -->
+   <div class="clearfix" language="en" text="Updated"> <small class="right"> <span class="" style=""> Updated: October 29, 2026 </span> </small> </div>
+   <div class="clearfix" language="en" text="Published"> <small class="right"> <span class="" style=""> Published: October 29, 2026 </span> </small> </div>
+ </div>
+  </div>
+  
+  <!-- page nexter -->
+  <div class="row bottom-margin">
+ <div class="small-12 columns main-content">
+   <nav class="row pager"> 
+  
+  <!-- previous -->
+  <div direction="previous" class="small-4 medium-3 text-left no-right-padding columns"> <a href="chapter-1b-alcohol.html"><span class="icon-chevronLeft right-margin-half"></span> Previous</a> </div>
+  
+  <!-- table of contents -->
+  <div class="small-4 medium-6 text-center no-padding columns"> <a href="contents.html"><span class="fi-list-thumbnails"></span> Table of Contents</a> </div>
+  
+  <!-- next -->
+  <div direction="next" class="small-4 medium-3 text-right no-left-padding columns"> <a href="chapter-1b-safety.html">Next <span class="icon-chevronRight left-margin-half"></span></a> </div>
+   </nav>
+ </div>
+  </div>
+  <scroll-to-bottom><!----></scroll-to-bottom>
+  <div class="row action-bar">
+ <div class="small-12 columns">
+   <hr>
+   <a id="back-to-top" href="#" class="back-to-top iconBacktotop" data-toggle="tooltip" data-placement="left" analytics-on="" analytics-category="Footer" analytics-event="Finance" analytics-label="Back to top"> <span class="iconRoundCorners"> <span class="icon-upArrow" aria-hidden="true"></span> <span class="show-for-sr">Back to top</span> </span> </a> </div>
+  </div>
+</main>
+<footer class="light-grey-bg bottom-padding">
+  <div class="row">
+ <div class="small-12 columns">
+   <h3 class="top-margin">Ministry of Finance</h3>
+		 <!--Protect Ontario Logo -->
+		<span class="protect-ontario-en"></span>
+		<!-- End Protect Ontario Logo -->
+   <p><a href="https://ontario.ca/fallstatement">Fall Statement</a></p>
+   <h3>Social Media</h3>
+   <ul class="no-bullet inline-list top-margin-double">
+  <li><a href="https://twitter.com/ONfinance" analytics-label="Twitter||#twitter"><span class="twitter"></span><span class="show-for-sr">Twitter:</span>&nbsp;@ONfinance</a></li>
+  <li><a href="https://www.facebook.com/FinanceON" analytics-label="Facebook||#facebook"><span class="facebook">&nbsp;</span><span class="show-for-sr">Facebook:</span>&nbsp;FinanceON</a></li>
+  <li><a href="https://www.linkedin.com/company/ontario-ministry-of-finance" analytics-label="Linkedin||#linkedin"><span class="linkedin">&nbsp;</span><span class="show-for-sr">&nbsp;LinkedIn:</span>&nbsp;LinkedIn</a></li>
+  <li><a href="https://www.instagram.com/ontariofinance/" analytics-label="Instagram||#instagram"><span class="instagram">&nbsp;</span><span class="show-for-sr">Instagram:</span>&nbsp;@ontariofinance</a></li>
+  <li><a href="https://www.youtube.com/user/ONgov"><span class="youtube" analytics-label="Youtube||#youtube">&nbsp;</span><span class="show-for-sr">Youtube:</span>&nbsp;ONgov</a></li>
+   </ul>
+   <h3 class="visually-hidden">Legal notices</h3>
+   <ul class="inline-list top-margin-double">
+  <li> <a href="https://ontario.ca/page/about-ontario" target="_blank" class="no-wrap"> about ontario <img src="/img/new-tab.png" alt="opens new window" /> </a> </li>
+  <li> <a href="https://www.ontario.ca/feedback/contact-us?id=24862&nid=99524" target="_blank" class="no-wrap"> contact us <img src="/img/new-tab.png" alt="opens new window" /> </a> </li>
+  <li> <a href="https://ontario.ca/page/accessibility" target="_blank"> accessibility <img src="/img/new-tab.png" alt="opens new window" /> </a> </li>
+  <li> <a href="https://news.ontario.ca/newsroom/en" target="_blank"> news <img src="/img/new-tab.png" alt="opens new window" /> </a> </li>
+  <li> <a href="https://ontario.ca/page/privacy-statement" target="_blank"> privacy <img src="/img/new-tab.png" alt="opens new window" /> </a> </li>
+  <li> <a href="https://ontario.ca/page/terms-use" target="_blank"> terms of use <img src="/img/new-tab.png" alt="opens new window" /> </a> </li>
+   </ul>
+   <p> <small> <a href="https://ontario.ca/page/copyright-information-c-queens-printer-ontario" target="_blank"> © King's Printer for Ontario, 2022-26 <img src="/img/new-tab.png" alt="opens new window" /> </a> </small> </p>
+ </div>
+  </div>
+</footer>
+<script src="/js/vendor/jquery.js"></script> 
+<script src="/js/vendor/what-input.js"></script> 
+<script src="/js/vendor/foundation.js"></script> 
+<script src="/js/app.js"></script>
+</body>
+</html>
+0
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:a1899898-e65e-4392-a3cc-2ebf6acbab6f>
+WARC-Warcinfo-ID: <urn:uuid:3203caa8-ddd4-4b89-8b7f-735d5b720a27>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-26T21:50:56Z
+WARC-Block-Digest: sha1:IKXTEHKSSAW3R52RPNN4Y6LLBQWJMST2
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:3203caa8-ddd4-4b89-8b7f-735d5b720a27>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:a340dd4f-a1d4-4358-a4c9-dd1c86965376>
+WARC-Warcinfo-ID: <urn:uuid:3203caa8-ddd4-4b89-8b7f-735d5b720a27>
+WARC-Concurrent-To: <urn:uuid:a1899898-e65e-4392-a3cc-2ebf6acbab6f>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-26T21:50:56Z
+WARC-Block-Digest: sha1:L2E3RIHRWQPTPJTW4NOLKVZZNNNW5PMZ
+Content-Type: text/plain
+Content-Length: 264
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://budget.ontario.ca/2026/fallstatement/chapter-1b-build.html" 
+
+

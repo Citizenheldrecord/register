@@ -1,0 +1,805 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-26T21:49:26Z
+WARC-Record-ID: <urn:uuid:8a6daa6f-aa87-4b9c-8250-893728559f4d>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:6RDSVJ55HMELE6M3LH745ZWA3XXPLYID
+Content-Length: 451
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://rem.info/en/travelling/travel-faq/when-will-the-rem-be-in-service" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://rem.info/en/travelling/travel-faq/when-will-the-rem-be-in-service>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-26T21:49:26Z
+WARC-Record-ID: <urn:uuid:7ebd702f-d4e5-461f-8c67-dfbc45a59954>
+WARC-IP-Address: 198.18.128.186
+WARC-Warcinfo-ID: <urn:uuid:8a6daa6f-aa87-4b9c-8250-893728559f4d>
+WARC-Block-Digest: sha1:QIY26RAJRYKB63IMTCS6O7HCXRTHRBWG
+Content-Length: 241
+
+GET /en/travelling/travel-faq/when-will-the-rem-be-in-service HTTP/1.1
+Host: rem.info
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:839f9b18-cb75-4de0-8b51-6b6f19e8e7c9>
+WARC-Warcinfo-ID: <urn:uuid:8a6daa6f-aa87-4b9c-8250-893728559f4d>
+WARC-Concurrent-To: <urn:uuid:7ebd702f-d4e5-461f-8c67-dfbc45a59954>
+WARC-Target-URI: <https://rem.info/en/travelling/travel-faq/when-will-the-rem-be-in-service>
+WARC-Date: 2026-12-26T21:49:26Z
+WARC-IP-Address: 198.18.128.186
+WARC-Block-Digest: sha1:4TYO4QGHXYPJVCGIDEIRTVH3MQB5BRQS
+WARC-Payload-Digest: sha1:X6MMS3VA3ZR5XACCJH23Q2OKMD65SQR7
+Content-Type: application/http;msgtype=response
+Content-Length: 39084
+
+HTTP/1.1 200 OK
+Date: Sat, 26 Dec 2026 21:49:26 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+content-language: en
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+expires: Sun, 19 Nov 1978 05:00:00 GMT
+vary: Cookie,Accept-Encoding
+content-security-policy: default-src 'none'; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: gap: bam.nr-data.net *.newrelic.com static.doubleclick.net *.azureedge.net *.google-analytics.com *.googletagmanager.com *.youtube.com *.gstatic.com *.google.com *.googleapis.com cdn.jsdelivr.net *.instagram.com *.twitter.com *.cookielaw.org *.onetrust.com *.facebook.net *.dialoginsight.com formui-usa1.mkt.dynamics.com; object-src 'none'; style-src 'unsafe-inline' 'self' *.googleapis.com hello.myfonts.net; img-src 'self' data: https: *.googletagmanager.com www.google-analytics.com; media-src 'self'; frame-src 'self' *.google.com *.svc.dynamics.com *.youtube.com *.facebook.com *.instagram.com *.twitter.com *.facebook.com *.doubleclick.net *.communications.rem.info *.googletagmanager.com; frame-ancestors 'self'; child-src 'self' *.google.com *.svc.dynamics.com *.youtube.com *.facebook.com *.instagram.com *.twitter.com; font-src 'self' data: fonts.gstatic.com; connect-src 'self' data: bam.nr-data.net *.svc.dynamics.com analytics.google.com *.google-analytics.com *.googleapis.com stats.g.doubleclick.net *.cookielaw.org *.onetrust.com *.google.com *.doubleclick.net *.dialoginsight.com *.google.ca https://www.google.com/ccm/collect https://browser-intake-datadoghq.com *.googletagmanager.com *.azureedge.net *.mkt.dynamics.com; report-uri /report-csp-violation
+strict-transport-security: max-age=31536000; includeSubDomains
+strict-transport-security: max-age=31536000; includeSubDomains
+referrer-policy: strict-origin-when-cross-origin
+last-modified: Sat, 26 Dec 2026 03:45:37 GMT
+x-varnish: 4294497 698568
+Age: 2290
+cf-cache-status: DYNAMIC
+env: 1
+x-cache: HIT
+x-cache-hits: 1
+Cache-Control: no-cache, must-revalidate
+cteonnt-length: 36749
+x-xss-protection: 1; mode=block
+Set-Cookie: NSC_jet-qspe-sfn-xfctjuf-xxx_iuuqt=ffffffffaf17ad1d45525d5f4f58455e445a4a42378b; Expires=Sat, 26-Dec-2026 23:49:26 GMT; Path=/; SameSite=Lax; Secure; HttpOnly
+Server: cloudflare
+CF-RAY: a7034b9e7d761319-PDX
+
+8f8d
+<!DOCTYPE html>
+<html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#">
+  <head>
+    <!-- user zoom -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- / -->
+    <meta charset="utf-8" />
+<meta name="description" content="Le Réseau express métropolitain est un important projet de transport collectif en construction dans le Grand Montréal." />
+<link rel="canonical" href="https://rem.info/en/travelling/travel-faq/when-will-the-rem-be-in-service" />
+<meta property="og:site_name" content="REM" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://rem.info/en/travelling/travel-faq/when-will-the-rem-be-in-service" />
+<meta property="og:title" content="When will the REM be fully operational?" />
+<meta property="og:description" content="Le Réseau express métropolitain est un important projet de transport collectif en construction dans le Grand Montréal." />
+<meta property="fb:app_id" content="148617462541193" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="Le Réseau express métropolitain est un important projet de transport collectif en construction dans le Grand Montréal." />
+<meta name="twitter:title" content="When will the REM be fully operational?" />
+<meta name="google-site-verification" content="eyL4KrqqwK-CUnjWwlSN6zVaKvnLL-9ugsTJYho9dtw" />
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "WebPage",
+            "breadcrumb": {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Home",
+                        "item": "https://rem.info/en"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Travelling using the REM",
+                        "item": "https://rem.info/en/travelling"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "Travel FAQ",
+                        "item": "https://rem.info/en/travelling/travel-faq"
+                    }
+                ]
+            }
+        }
+    ]
+}</script>
+<link rel="alternate" hreflang="fr-ca" href="https://rem.info/fr/se-deplacer/faq-sur-les-deplacements/quand-le-rem-sera-t-il-en-service" />
+<link rel="alternate" hreflang="en-ca" href="https://rem.info/en/travelling/travel-faq/when-will-the-rem-be-in-service" />
+<link rel="icon" href="/themes/custom/ram/favicon.ico" type="image/vnd.microsoft.icon" />
+
+    <title>When will the REM be fully operational? | REM</title>
+    <link rel="stylesheet" media="all" href="/sites/default/files/css/css_PpwsbxF_mT8dOKZny9d3q_6end_2GB0sk68RdZuFBtQ.css?delta=0&amp;language=en&amp;theme=ram&amp;include=eJxVyEEOgCAMAMEPoX0SKdIgWqhpa4K_14OJ8bazuOGILJhJAb-efVVJiTTQcK59h6zngTy_DIoNCktCnsyvZ5Wg1GIh8yo9LiJ7Jfgz2GVODRIa3SJqLzk" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_lc9lSjIxAGf8Z0HOhkVoeeOuHrdvEh9nlv3dUojKixY.css?delta=1&amp;language=en&amp;theme=ram&amp;include=eJxVyEEOgCAMAMEPoX0SKdIgWqhpa4K_14OJ8bazuOGILJhJAb-efVVJiTTQcK59h6zngTy_DIoNCktCnsyvZ5Wg1GIh8yo9LiJ7Jfgz2GVODRIa3SJqLzk" />
+
+    
+      <!-- Google Tag Manager -->
+      <script nonce='gtmjs'>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+          'https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');
+          n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-PHKBJQD');</script>
+      <!-- End Google Tag Manager -->
+
+      <!-- Début de la mention OneTrust de consentement aux cookies du domaine : rem.info -->
+              <script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" data-document-language="true" type="text/javascript" charset="UTF-8"
+                data-domain-script="0211da7c-3c4e-41c9-8fbd-b229fe72b289"></script>
+            <!-- Fin de la mention OneTrust de consentement aux cookies du domaine : rem.info -->
+
+      </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PHKBJQD"
+              height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+        <a href="#main-content" class="visually-hidden focusable">
+      Skip to main content
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+
+<div id="page-wrapper">
+      <div id="popup-language">
+      <div id="popup-language-close">&times;</div>
+      <div id="popup-language-content">
+        The Charter of the French language and its regulations govern the
+        <a href="https://www.quebec.ca/en/gouvernement/politiques-orientations/langue-francaise/modernization-charter-french-language#c214034" target="_blank">
+          consultation</a> of English-language content.
+      </div>
+    </div>
+  
+  <!-- Test DI -->
+  
+  <div id="page" class="page">
+    <header id="header" class="header" role="banner" aria-label="Site header">
+  <div class="header-inner">
+    <a href="https://rem.info/en" title="Link to homepage" class="logo">
+      <span class="visually-hidden">
+        Link to homepage
+      </span>
+      <svg class="rem_lite" width='105' height='66' xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25.43 15.7">
+  <path class="cls-1" d="M14.15,3.36H10.79v4h3.35a1.9,1.9,0,0,0,1.8-2A1.9,1.9,0,0,0,14.15,3.36Z"/><polygon class="cls-2" points="25.43 9.94 16.64 9.94 16.64 9.94 17.98 12.25 25.43 12.25 25.43 9.94"/><rect class="cls-3" x="7.2" y="12.25" width="3.59" height="3.46"/><polygon class="cls-2" points="12.82 9.94 0 9.94 0 12.25 14.14 12.25 12.82 9.94"/><path class="cls-3" d="M16.64,9.94a5.18,5.18,0,0,0,2.89-4.55A5.37,5.37,0,0,0,14.15,0H7.2V9.94h5.61l3.31,5.77H20L16.64,9.94h0M14.15,7.4H10.79v-4h3.35a1.9,1.9,0,0,1,1.8,2A1.9,1.9,0,0,1,14.15,7.4Z"/>
+</svg>    </a>
+    <div class="header--navigations">
+        <button type="button" id="nav-close" class="nav-close" title="Close navigation">Fermer</button>
+          <div class="header--primary-nav">
+  <div id="block-ram-main-menu">
+    
+                
+    
+
+          <div id="main" class="main-menu">
+    
+      <ul>
+                  <li>
+                        
+                                      
+            <a href="/en/travelling" aria-label="Travel" tabindex="0" role="button" aria-expanded="false" data-drupal-link-system-path="node/901">Travel</a>
+
+                                          
+    
+
+                      
+      <div id="main" class="sub-menu" data-expanded="false" aria-hidden="false">
+        <div class="sub-menu-inner">
+          <div class="sub-menu-image-wrapper">
+            <a id="main" data-expanded="false" aria-hidden="false" href="/en/node/901"
+              title="Travel" aria-label="Travel" tabindex="-1" >
+              <img src="/sites/default/files/menu_icons/REM_Icone-Se-deplacer_imageoptim.svg" alt="Travel">
+            </a>
+            <label>Travel</label>
+          </div>
+
+    
+      <ul>
+                  <li>
+                        
+            
+            <a href="/en/travelling/stations" aria-label="Stations" tabindex="-1" data-drupal-link-system-path="node/961">Stations</a>
+
+                      </li>
+                  <li>
+                        
+            
+            <a href="/en/travelling/hours-of-service" aria-label="Hours of service" tabindex="-1" data-drupal-link-system-path="node/1261">Hours of service</a>
+
+                      </li>
+                  <li>
+                        
+            
+            <a href="/en/travelling/rules-and-safety" aria-label="Rules and safety" tabindex="-1" data-drupal-link-system-path="node/966">Rules and safety</a>
+
+                      </li>
+                  <li>
+                        
+            
+            <a href="/en/travelling/transit-fares" aria-label="Transit fares" tabindex="-1" data-drupal-link-system-path="node/1301">Transit fares</a>
+
+                      </li>
+                  <li>
+                        
+            
+            <a href="/en/travelling/how-to-use-the-rem" aria-label="How to use the REM?" tabindex="-1" data-drupal-link-system-path="node/911">How to use the REM?</a>
+
+                      </li>
+                  <li>
+                        
+            
+            <a href="/en/travelling/your-rem-experience" aria-label="Your REM experience" tabindex="-1" data-drupal-link-system-path="node/1281">Your REM experience</a>
+
+                      </li>
+                  <li>
+                        
+            
+            <a href="/en/travelling/travel-faq" aria-label="Travel FAQ" tabindex="-1" data-drupal-link-system-path="node/916">Travel FAQ</a>
+
+                      </li>
+                  <li>
+                        
+            
+            <a href="/en/travelling/network-status" aria-label="Service status" tabindex="-1" data-drupal-link-system-path="node/2636">Service status</a>
+
+                      </li>
+              </ul>
+
+              <button type="button" data-close tabindex="-1" aria-label="close submenu Travel" >
+          <i class="fa fa-times" aria-hidden="true"></i>
+        </button>
+        </div>
+      
+    </div>
+
+  
+                      </li>
+                  <li>
+                        
+                                      
+            <a href="/en/under-construction" aria-label="The REM under construction" tabindex="0" role="button" aria-expanded="false" data-drupal-link-system-path="node/906">The REM under construction</a>
+
+                                          
+    
+
+                      
+      <div id="main" class="sub-menu" data-expanded="false" aria-hidden="false" href="/en/node/901">
+        <div class="sub-menu-inner">
+          <div class="sub-menu-image-wrapper">
+            <a id="main" data-expanded="false" aria-hidden="false" href="/en/node/906"
+              title="The REM under construction" aria-label="The REM under construction" tabindex="-1" >
+              <img src="/sites/default/files/menu_icons/REM_Icone-REM-construction.svg" alt="The REM under construction">
+            </a>
+            <label>The REM under construction</label>
+          </div>
+
+    
+      <ul>
+                  <li>
+                        
+            
+            <a href="/en/under-construction/work-schedule" aria-label="Work schedule" tabindex="-1" data-drupal-link-system-path="node/471">Work schedule</a>
+
+                      </li>
+                  <li>
+                        
+            
+            <a href="/en/under-construction/works-info" title="Works info" aria-label="Works info" tabindex="-1" data-drupal-link-system-path="node/141">Works info</a>
+
+                      </li>
+                  <li>
+                        
+            
+            <a href="/en/under-construction/noise-vibration-air" aria-label="Noise, vibrations and air quality" tabindex="-1" data-drupal-link-system-path="node/866">Noise, vibrations and air quality</a>
+
+                      </li>
+                  <li>
+                        
+            
+            <a href="/en/under-construction/photos-videos" title="Photo and videos" aria-label="Photos and videos" tabindex="-1" data-drupal-link-system-path="node/196">Photos and videos</a>
+
+                      </li>
+                  <li>
+                        
+            
+            <a href="/en/under-construction/commitments-charter" title="Commitments charter" aria-label="Commitments charter" tabindex="-1" data-drupal-link-system-path="node/211">Commitments charter</a>
+
+                      </li>
+                  <li>
+                        
+            
+            <a href="/en/under-construction/artistic-collaboration" title="REM as seen by Quebec artists" aria-label="Artistic collaborations" tabindex="-1" data-drupal-link-system-path="node/856">Artistic collaborations</a>
+
+                      </li>
+              </ul>
+
+              <button type="button" data-close tabindex="-1" aria-label="close submenu The REM under construction" >
+          <i class="fa fa-times" aria-hidden="true"></i>
+        </button>
+        </div>
+      
+    </div>
+
+  
+                      </li>
+                  <li>
+                        
+            
+            <a href="/en/map" aria-label="Network map" tabindex="0" data-drupal-link-system-path="node/1001">Network map</a>
+
+                      </li>
+              </ul>
+
+      
+    </div>
+
+  
+
+
+  </div>
+</div>
+<div class="header--secondary-nav">
+  <nav>
+  <ul>
+          <li>
+        <a href="/en/news" data-drupal-link-system-path="node/76">News</a>
+              </li>
+          <li>
+        <a href="/en/events" data-drupal-link-system-path="node/96">Events</a>
+              </li>
+          <li>
+        <a href="/en/contact-us" title="Contact us" data-drupal-link-system-path="node/1266">Contact us</a>
+              </li>
+        <li class="language-link--desktop" ><a title="Français" href="/fr/se-deplacer/faq-sur-les-deplacements/quand-le-rem-sera-t-il-en-service" lang="fr">Français</a></li>
+  </ul>
+</nav>
+</div>
+
+<div class="header--search">
+  <div id="block-exposedformacquia-searchpage" class="views-exposed-form block block-search container-inline" data-drupal-selector="views-exposed-form-acquia-search-page">
+    <button type="button" class="search-toggle-button" aria-pressed="false">
+      <span class="show visually-hidden">Show search</span>
+      <span class="hide visually-hidden">Hide search</span>
+    </button>
+    
+        
+          <form action="/en/search" method="get" id="views-exposed-form-acquia-search-page" accept-charset="UTF-8">
+  <div class="js-form-item form-item js-form-type-textfield form-item-search js-form-item-search">
+      
+  <label for="edit-search">Search</label>
+        <input placeholder="| Search" data-drupal-selector="edit-search" data-msg-maxlength="This field has a maximum length of 128." type="text" id="edit-search" name="search" value="" size="30" maxlength="128" class="form-text" />
+
+        </div>
+<div data-drupal-selector="edit-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-actions"><input data-drupal-selector="edit-submit-acquia-search" type="submit" id="edit-submit-acquia-search" value="Search" class="button js-form-submit form-submit" />
+</div>
+
+
+</form>
+
+      </div>
+</div>
+<div class="header--footer-nav header--footer-nav-top">
+  
+              <ul id="footer-mobile---first-column">
+              <li>
+        <a href="/en/reseau-express-metropolitain" data-drupal-link-system-path="node/1506">About the REM</a>
+              </li>
+          <li>
+        <a href="/en/newsletter" data-drupal-link-system-path="node/411">Newsletter</a>
+              </li>
+          <li>
+        <a href="/en/documentation" data-drupal-link-system-path="node/146">Documentation</a>
+              </li>
+          <li>
+        <a href="/en/media-room" data-drupal-link-system-path="node/156">Media room</a>
+              </li>
+        </ul>
+  
+
+
+</div>
+<div class="col social-links">
+  <h2>Social network</h2>
+  <label>Stay informed</label>
+  <div class="social-links_icons">
+          <a href="https://www.facebook.com/REMgrandmtl" title="REM Facebook link">
+                  <img src="/sites/default/files/menu_icons/facebook.svg" alt="REM Facebook link">
+              </a>
+          <a href="https://www.instagram.com/rem_metro/" title="REM Instagram link">
+                  <img src="/sites/default/files/menu_icons/instagram.svg" alt="REM Instagram link">
+              </a>
+          <a href="https://twitter.com/REMgrandmtl" title="REM Twitter link">
+                  <img src="/sites/default/files/menu_icons/logo_medias-sociaux-x-twitter.svg" alt="REM Twitter link">
+              </a>
+          <a href="https://www.youtube.com/channel/UCRulWJrtFo8KNxr-2FgILhQ" title="REM YouTube link">
+                  <img src="/sites/default/files/menu_icons/youtube.svg" alt="REM YouTube link">
+              </a>
+      </div>
+</div>
+<div class="header--footer-nav header--footer-nav-bottom">
+  
+              <ul id="footer-mobile---second-column">
+              <li>
+        <a href="/en/accessibility" data-drupal-link-system-path="node/311">Accessibility</a>
+              </li>
+          <li>
+        <a href="/en/editorial-policy" data-drupal-link-system-path="node/291">Editorial policy</a>
+              </li>
+          <li>
+        <a href="/en/privacy-policy" data-drupal-link-system-path="node/296">Privacy policy</a>
+              </li>
+          <li>
+        <a href="" class="ot-sdk-btn">Cookies Settings</a>
+              </li>
+          <li>
+        <a href="https://www.quebec.ca/en/gouvernement/politiques-orientations/langue-francaise/modernization-charter-french-language#c214034">Who can view this page?</a>
+              </li>
+          <li>
+        <a href="/en/sitemap" data-drupal-link-system-path="sitemap">Site map</a>
+              </li>
+        </ul>
+  
+
+
+</div>
+
+
+    </div>
+    <button type="button" id="nav-mobile-search" class="nav-mobile-search" title="Rechercher"><span class="visually-hidden">Rechercher</span></button>
+    <button type="button" id="nav-hamburger" class="nav-hamburger" title="Open navigation">Menu</button>
+    <div class="box-shadow"></div>
+  </div>
+</header>
+<!-- / -->
+      <div>
+    <div class="breadcrumbs">
+  <div class="layout">
+    <nav>
+        <ul>
+          <li class="">
+        
+                      <span><a href="/en">Home</a></span>
+          
+                        </li>
+          <li class="">
+        
+                      <span><a href="/en/travelling">Travel</a></span>
+          
+                        </li>
+          <li class="">
+        
+                      <span><a href="/en/travelling/travel-faq">Travel FAQ</a></span>
+          
+                        </li>
+          <li class="breadcrumbs-list-wrapper" >
+        
+                      <span tabindex="0" role="button" aria-expanded="false">When will the REM be fully operational?</span>
+          
+                      <ul class="breadcrumbs-siblings" aria-label="News list ordered by date" role="navigation">
+                              <li>
+                  <a href="/en/travelling/travel-faq/are-all-stations-equipped-with-elevators-and-escalators" aria-label="1 - Are all stations equipped with elevators and escalators?">Are all stations equipped with elevators and escalators?</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/are-there-any-commercial-spaces-available-for-rent" aria-label="2 - Are there any commercial spaces available for rent?">Are there any commercial spaces available for rent?</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/are-there-bike-racks-at-every-station" aria-label="3 - Are there bike racks...">Are there bike racks...</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/are-toilets-available-in-the-network" aria-label="4 - Are toilets available in the network?">Are toilets available in the network?</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/can-I-bring-my-bike-in-the-rem" aria-label="5 - Can I bring my bike in the REM?">Can I bring my bike in the REM?</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/can-i-park-overnight-or-for-two-or-more-consecutive-days" aria-label="6 - Can I park overnight...">Can I park overnight...</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/can-i-take-the-metro-train-or-bus-using-rem-transit-fares" aria-label="7 - Which fare for the REM? ">Which fare for the REM? </a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/can-i-take-the-rem-with-my-pet" aria-label="8 - Can I take the REM with my pet">Can I take the REM with my pet</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/electric-car-parking" aria-label="9 - Electric car parking">Electric car parking</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/free-travel-companion" aria-label="10 - Free companion ride">Free companion ride</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/how-do-I-plan-my-trip-and-determine-my-travel-time" aria-label="11 - How do I plan my trip and determine my travel time?">How do I plan my trip and determine my travel time?</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/how-does-rem-parking-work" aria-label="12 - How does REM parking work?">How does REM parking work?</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/how-much-does-taking-the-rem-cost" aria-label="13 - How much does taking the REM cost?">How much does taking the REM cost?</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/how-to-reserve-a-paid-parking-space" aria-label="14 - How to reserve a paid parking">How to reserve a paid parking</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/i-have-questions-about-paid-parking" aria-label="15 - I have questions about paid...">I have questions about paid...</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/i-only-want-to-use-the-REM-and-not-the-metro-train-or-bus" aria-label="16 - I only want to use the REM">I only want to use the REM</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/monthly-fare-credit-february-2025" aria-label="17 - Monthly pass February 2025">Monthly pass February 2025</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/monthly-fare-credit-march-2025" aria-label="18 - Monthly pass March 2025">Monthly pass March 2025</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/opus-subscription-program-credit-march-2025" aria-label="19 - OPUS subscription program">OPUS subscription program</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/paid-parking-november-2025-commissioning" aria-label="20 - Paid parking at new stations">Paid parking at new stations</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/special-bus-passes" aria-label="21 - Special bus passes">Special bus passes</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/tour-de-ile-2024" aria-label="22 - Tour de l&#039;Île 2024">Tour de l&#039;Île 2024</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/what-should-i-do-if-i-find-a-lost-item-in-the-rem" aria-label="23 - What should I do if I find a lost item in the REM?">What should I do if I find a lost item in the REM?</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/what-should-i-do-if-i-lose-something-in-the-rem" aria-label="24 - What should I do if I lose something in the REM?">What should I do if I lose something in the REM?</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/wheelchair-travel-with-the-rem" aria-label="25 - Wheelchairs">Wheelchairs</a>
+                </li>
+                              <li class="breadcrumbs-active">
+                  <a href="/en/travelling/travel-faq/when-will-the-rem-be-in-service" aria-label="26 - When will the REM be fully operational?" aria-current="page">When will the REM be fully operational?</a>
+                </li>
+                              <li>
+                  <a href="/en/travelling/travel-faq/where-can-i-purchase-transit-fares" aria-label="27 - Where can I purchase tickets?">Where can I purchase tickets?</a>
+                </li>
+                          </ul>
+                        </li>
+      </ul>
+
+    </nav>
+  </div>
+</div>
+
+
+  </div>
+
+
+    <!-- content -->
+    <div id="main-wrapper" class="layout-main-wrapper layout-layout clearfix">
+      <div id="main" class="layout-main clearfix">
+        <main id="content" class="column main-content" role="main">
+          <section class="section">
+            <a id="main-content" tabindex="-1"></a>
+
+                                        <div>
+        <div data-drupal-messages-fallback class="hidden"></div><div id="block-ram-content">
+  
+    
+      
+<div about="/en/travelling/travel-faq/when-will-the-rem-be-in-service" class="faq-responses">
+  <div class="layout">
+    <h2><span>When will the REM be fully operational?</span>
+</h2>
+    <p class="subtitle">  The REM network will be fully operational by 2027.
+</p>
+    <hr>
+    <div class="answer">
+        <p>The network is in service between Brossard, Anse-à-l'Orme and Deux-Montagnes stations.</p>
+<p>The commissioning of the Airport branch is scheduled in 2027. Visit the <a href="/en/under-construction/work-schedule" data-entity-type="node" data-entity-uuid="8ed9542b-0cc6-4f55-a8a9-8708e3aa99d3" data-entity-substitution="canonical" title="Work schedule">construction schedule</a> for more information.&nbsp;</p>
+
+
+    </div>
+    <div class="button--return">
+      <a href="javascript:void(0);" class="button--return_link" onclick="history.go(-1); return false;">
+        <i class="fa fa-angle-left" aria-hidden="true"></i>
+        Return      </a>
+    </div>
+  </div>
+</div>
+
+  </div>
+
+    </div>
+
+            
+
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <footer id="footer" class="footer">
+  <div class="footer--top">
+  <div class="partial--social">
+    <div class="row">
+      <div class="col">
+        <div class="partial--social--container">
+          <div class="layout">
+            <div class="row">
+              <div class="col social-links">
+  <h2>Social network</h2>
+  <label>Stay informed</label>
+  <div class="social-links_icons">
+          <a href="https://www.facebook.com/REMgrandmtl" title="REM Facebook link">
+                  <img src="/sites/default/files/menu_icons/facebook.svg" alt="REM Facebook link">
+              </a>
+          <a href="https://www.instagram.com/rem_metro/" title="REM Instagram link">
+                  <img src="/sites/default/files/menu_icons/instagram.svg" alt="REM Instagram link">
+              </a>
+          <a href="https://twitter.com/REMgrandmtl" title="REM Twitter link">
+                  <img src="/sites/default/files/menu_icons/logo_medias-sociaux-x-twitter.svg" alt="REM Twitter link">
+              </a>
+          <a href="https://www.youtube.com/channel/UCRulWJrtFo8KNxr-2FgILhQ" title="REM YouTube link">
+                  <img src="/sites/default/files/menu_icons/youtube.svg" alt="REM YouTube link">
+              </a>
+      </div>
+</div>
+<div class="col">
+  <ul>
+      <li>
+    <a href="/en/reseau-express-metropolitain" data-drupal-link-system-path="node/1506">About the REM</a>
+  </li>
+  <li>
+    <a href="/en/media-room" data-drupal-link-system-path="node/156">Media room</a>
+  </li>
+  <li>
+    <a href="/en/editorial-policy" data-drupal-link-system-path="node/291">Editorial policy</a>
+  </li>
+  <li>
+    <a href="/en/travelling/stations" data-drupal-link-system-path="node/961">Network stations</a>
+  </li>
+  <li>
+    <a href="/en/newsletter" data-drupal-link-system-path="node/411">Newsletter</a>
+  </li>
+
+  </ul>
+</div><div class="col">
+  <ul>
+      <li>
+    <a href="/en/careers" data-drupal-link-system-path="node/271">Careers</a>
+  </li>
+  <li>
+    <a href="/en/privacy-policy" data-drupal-link-system-path="node/296">Privacy policy</a>
+  </li>
+  <li>
+    <a href="/en/under-construction" data-drupal-link-system-path="node/906">The REM under construction</a>
+  </li>
+  <li>
+    <a href="/en/travelling/rules-and-safety" data-drupal-link-system-path="node/966">Rules and safety</a>
+  </li>
+  <li>
+    <a href="/en/sitemap" data-drupal-link-system-path="sitemap">Site map</a>
+  </li>
+
+  </ul>
+</div><div class="col col-right">
+  <ul>
+      <li>
+    <a href="/en/documentation" data-drupal-link-system-path="node/146">Documentation</a>
+  </li>
+  <li>
+    <a href="/en/accessibility" title="Accessibility" data-drupal-link-system-path="node/311">Accessibility</a>
+  </li>
+  <li>
+    <a href="/en/events" data-drupal-link-system-path="node/96">Events</a>
+  </li>
+  <li>
+    <a href="" class="ot-sdk-btn">Cookies Settings</a>
+  </li>
+  <li>
+    <a href="https://www.quebec.ca/en/gouvernement/politiques-orientations/langue-francaise/modernization-charter-french-language#c214034">Who can view this page?</a>
+  </li>
+<li class="language-link--desktop" ><a title="Français" href="/fr/se-deplacer/faq-sur-les-deplacements/quand-le-rem-sera-t-il-en-service" lang="fr">Français</a></li>
+
+  </ul>
+</div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <div class="footer--bottom">
+    <p class="footer--bottom_logo"><svg class="rem_lite" width='70' height='44' xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25.43 15.7">
+  <path class="cls-1" d="M14.15,3.36H10.79v4h3.35a1.9,1.9,0,0,0,1.8-2A1.9,1.9,0,0,0,14.15,3.36Z"/><polygon class="cls-2" points="25.43 9.94 16.64 9.94 16.64 9.94 17.98 12.25 25.43 12.25 25.43 9.94"/><rect class="cls-3" x="7.2" y="12.25" width="3.59" height="3.46"/><polygon class="cls-2" points="12.82 9.94 0 9.94 0 12.25 14.14 12.25 12.82 9.94"/><path class="cls-3" d="M16.64,9.94a5.18,5.18,0,0,0,2.89-4.55A5.37,5.37,0,0,0,14.15,0H7.2V9.94h5.61l3.31,5.77H20L16.64,9.94h0M14.15,7.4H10.79v-4h3.35a1.9,1.9,0,0,1,1.8,2A1.9,1.9,0,0,1,14.15,7.4Z"/>
+</svg>
+ </p>
+    <p class="footer--bottom_content">© Réseau express métropolitain, 2026</p>
+  </div>
+</footer>
+    
+<div class="partial--overlay" data-overlay="video" aria-hidden="true">
+  <div class="partial--overlay--curtain" ></div>
+  <div class="partial--overlay--content" >
+    <div class="partial--overlay--close" >X</div>
+      <div class="video-fluid" >
+        <iframe src="" width="1280" height="720" allowfullscreen title="Video"></iframe>
+      </div>
+  </div>
+</div>
+    
+
+  </div>
+</div>
+
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"en\/","currentPath":"node\/1276","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en","themeUrl":"themes\/custom\/ram"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJyNjVEOwiAQRC9Ey5HIAmOLXUB3aVNur8Emxj__5r2ZZOhOp-NKEWLpm-e2SvUeYgInlKYpwh3EKVJLtbj7c4d0G475k-Z0w7_Tq4PB2TiVzUbZH8TzhUYo24WrJ5609bdahsoo-5QplUH1gDB1HaAgCasRZLdAx2uodUuwv2i0a0O2nhQv5b5htA","theme":"ram","theme_token":null},"ajaxTrustedUrl":{"\/en\/search":true},"ajaxLoader":{"markup":"\u003Cdiv class=\u0022ajax-throbber sk-flow\u0022\u003E\n              \u003Cdiv class=\u0022sk-flow-dot\u0022\u003E\u003C\/div\u003E\n              \u003Cdiv class=\u0022sk-flow-dot\u0022\u003E\u003C\/div\u003E\n              \u003Cdiv class=\u0022sk-flow-dot\u0022\u003E\u003C\/div\u003E\n            \u003C\/div\u003E","hideAjaxMessage":false,"alwaysFullscreen":false,"throbberPosition":"body"},"clientside_validation_jquery":{"validate_all_ajax_forms":2,"force_validate_on_blur":false,"force_html5_validation":false,"messages":{"required":"This field is required.","remote":"Please fix this field.","email":"Please enter a valid email address.","url":"Please enter a valid URL.","date":"Please enter a valid date.","dateISO":"Please enter a valid date (ISO).","number":"Please enter a valid number.","digits":"Please enter only digits.","equalTo":"Please enter the same value again.","maxlength":"Please enter no more than {0} characters.","minlength":"Please enter at least {0} characters.","rangelength":"Please enter a value between {0} and {1} characters long.","range":"Please enter a value between {0} and {1}.","max":"Please enter a value less than or equal to {0}.","min":"Please enter a value greater than or equal to {0}.","step":"Please enter a multiple of {0}."}},"data":{"extlink":{"extTarget":true,"extTargetAppendNewWindowDisplay":true,"extTargetAppendNewWindowLabel":"(opens in a new window)","extTargetNoOverride":false,"extNofollow":false,"extTitleNoOverride":false,"extNoreferrer":false,"extFollowNoOverride":false,"extClass":"0","extLabel":"(link is external)","extImgClass":false,"extSubdomains":true,"extExclude":"","extInclude":"","extCssExclude":".partial--contact--content, .paragraph--alert-info-messages--item","extCssInclude":"","extCssExplicit":"","extAlert":false,"extAlertText":"This link will take you to an external web site. We are not responsible for their content.","extHideIcons":false,"mailtoClass":"0","telClass":"tel","mailtoLabel":"(link sends email)","telLabel":"(link is a phone number)","extUseFontAwesome":false,"extIconPlacement":"append","extPreventOrphan":false,"extFaLinkClasses":"fa fa-external-link","extFaMailtoClasses":"fa fa-envelope-o","extAdditionalLinkClasses":"","extAdditionalMailtoClasses":"","extAdditionalTelClasses":"","extFaTelClasses":"fa fa-phone","allowedDomains":null,"extExcludeNoreferrer":""}},"gestionCookie":{"blockTextVariable":"We are unable to display this content because you have refused the use of cookies on this website. To optimize your experience, please enable cookies in the \u003Ca class=\u0022optanon-toggle-display\u0022 href=\u0022#\u0022\u003Epreferences center.\u003C\/a\u003E","othersIframesReplaceEnableVariable":1,"blockLinksIframeVariable":"bc6ef721b7b64acf88e809fbcf023121.svc.dynamics.com|C0004\r\nwww.facebook.com\/plugins\/video.php|C0004\r\nplatform.twitter.com\/widgets\/widget_iframe.2b2d73daf636805223fb11d48f3e94f7.html|C0004","scriptReplaceEnableVariable":1,"blockLinksScriptVariable":"www.youtube.com\/iframe_api|C0002-C0003-C0004\r\nwww.youtube.com\/s\/player\/23604418\/www-widgetapi.vflset\/www-widgetapi.js|C0002-C0003-C0004\r\nwww.youtube.com\/s\/player\/71547d26\/www-widgetapi.vflset\/www-widgetapi.js|C0002-C0003-C0004"},"user":{"uid":0,"permissionsHash":"f455ec28f8a5525b2ad2eabdcc48c8c1f1c0ccd000a5bfa2784470353e18d765"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=4.0.0"></script>
+<script src="/sites/default/files/js/js_H1OVGN5PxaKWKD7PyBcGc8adRzIAj6sUx3z9UW2ZdFc.js?scope=footer&amp;delta=1&amp;language=en&amp;theme=ram&amp;include=eJyNjVEOgyAQRC-EcCSywlRXF2gXNHr7NmjS9K9_895MMrTQ4aVQhDr6ZttmLeMINUEYuVWO8DsJR2pcsl9eG_R0YbdXsvzAv9O7g8HRhPPqom5PEnujUUpukjKSDLWdHzV1lZC3IRHnTmWHCp21QwVpmI0i-Qm1v4ZSVob7xTdqvl0Z"></script>
+<script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.21.0/dist/jquery.validate.min.js"></script>
+<script src="/sites/default/files/js/js_I_Ge4pMOsq_5e524gvQENbPGO7g7sbFXnArjhLoTixs.js?scope=footer&amp;delta=3&amp;language=en&amp;theme=ram&amp;include=eJyNjVEOgyAQRC-EcCSywlRXF2gXNHr7NmjS9K9_895MMrTQ4aVQhDr6ZttmLeMINUEYuVWO8DsJR2pcsl9eG_R0YbdXsvzAv9O7g8HRhPPqom5PEnujUUpukjKSDLWdHzV1lZC3IRHnTmWHCp21QwVpmI0i-Qm1v4ZSVob7xTdqvl0Z"></script>
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBw4HuT6cai-zE7pmkRywa1p_0sbozvFDw"></script>
+<script src="/sites/default/files/js/js_lAeinaPW8qOOv9I5D-iXUhEI5urmMTsIppB1YsMm7dY.js?scope=footer&amp;delta=5&amp;language=en&amp;theme=ram&amp;include=eJyNjVEOgyAQRC-EcCSywlRXF2gXNHr7NmjS9K9_895MMrTQ4aVQhDr6ZttmLeMINUEYuVWO8DsJR2pcsl9eG_R0YbdXsvzAv9O7g8HRhPPqom5PEnujUUpukjKSDLWdHzV1lZC3IRHnTmWHCp21QwVpmI0i-Qm1v4ZSVob7xTdqvl0Z"></script>
+
+  </body>
+</html>
+
+0
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:0f7de526-44ce-4a33-94d1-2f536a319e60>
+WARC-Warcinfo-ID: <urn:uuid:8a6daa6f-aa87-4b9c-8250-893728559f4d>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-26T21:49:26Z
+WARC-Block-Digest: sha1:WABCH5KJ5C2SIXJ4AZFCZJUN372DX3RZ
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:8a6daa6f-aa87-4b9c-8250-893728559f4d>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:e04e887a-233c-46cc-9ebc-e410473d660c>
+WARC-Warcinfo-ID: <urn:uuid:8a6daa6f-aa87-4b9c-8250-893728559f4d>
+WARC-Concurrent-To: <urn:uuid:0f7de526-44ce-4a33-94d1-2f536a319e60>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-26T21:49:26Z
+WARC-Block-Digest: sha1:UBGYO5HJWFZC4WSE3I52BOZMK5LMILJA
+Content-Type: text/plain
+Content-Length: 271
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://rem.info/en/travelling/travel-faq/when-will-the-rem-be-in-service" 
+
+

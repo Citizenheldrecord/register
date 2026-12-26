@@ -582,7 +582,7 @@ body.drawer-open .tools { visibility: hidden; }
 .suggest-card ol { margin: 0.35rem 0 0.9rem; padding-left: 1.3rem; }
 .suggest-card li { margin: 0.35rem 0; }
 .suggest-card a[href^="mailto"] { font-weight: 700; }
-#suggest-row, #suggest-row-again, #start-here, #ways-eaten, #honest,
+#suggest-row, #start-here, #ways-eaten, #honest,
 #how-to-read, #the-rules, #rule-entries, #audit, #how-promises,
 #scored-entries, #stand, #essays, #overlaps, #related, #faillog, #keep-score {
   scroll-margin-top: 7.5rem;
@@ -615,7 +615,7 @@ section.panel > h2:first-child, .panel > h2:first-child { margin-top: 0; border:
 @media (max-width: 800px) {
   .suggest-bar { display: block; }
   .header-actions .suggest-nav { display: none; }
-  #suggest-row, #suggest-row-again, #start-here, #ways-eaten, #honest,
+  #suggest-row, #start-here, #ways-eaten, #honest,
   #how-to-read, #the-rules, #rule-entries, #audit, #how-promises,
   #scored-entries, #stand, #essays, #overlaps, #related, #faillog, #keep-score {
     scroll-margin-top: 16.5rem;
@@ -1547,3 +1547,10 @@ section.ed-charts-grid {
 .sv-essays a {
   overflow-wrap: anywhere;
 }
+
+/* Mobile horizontal overflow guard (Barry go t5984u, 26 Dec 2026) */
+html, body { max-width: 100%; overflow-x: clip; }
+.wrap, main, .suggest-card, .stand-box, .panel, .frontdoor, .page-jump { max-width: 100%; }
+.tally-wrap { overflow-x: auto; max-width: 100%; -webkit-overflow-scrolling: touch; }
+.page-jump a, .suggest-card a[href^="mailto"], pre, code { max-width: 100%; overflow-wrap: anywhere; }
+.stand-box > table { display: block; overflow-x: auto; max-width: 100%; -webkit-overflow-scrolling: touch; border-collapse: collapse; }

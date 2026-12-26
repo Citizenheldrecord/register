@@ -1,0 +1,514 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-26T21:51:22Z
+WARC-Record-ID: <urn:uuid:b117dee2-ae91-4854-9397-11bc82053ca8>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:3ZZFXEGAW4ZUQL3BBFBNN3R4BFNW4EZC
+Content-Length: 447
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://budget.ontario.ca/2026/fallstatement/chapter-1b-services.html" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://budget.ontario.ca/2026/fallstatement/chapter-1b-services.html>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-26T21:51:22Z
+WARC-Record-ID: <urn:uuid:c1198e3a-e8d1-4245-9918-836ddc74d3de>
+WARC-IP-Address: 198.18.128.173
+WARC-Warcinfo-ID: <urn:uuid:b117dee2-ae91-4854-9397-11bc82053ca8>
+WARC-Block-Digest: sha1:L4P4RFGBNMW2SVTOBD5DDPRQBKFPABB7
+Content-Length: 237
+
+GET /2026/fallstatement/chapter-1b-services.html HTTP/1.1
+Host: budget.ontario.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:fb47d367-8ee8-499c-a440-f33cbcc3179a>
+WARC-Warcinfo-ID: <urn:uuid:b117dee2-ae91-4854-9397-11bc82053ca8>
+WARC-Concurrent-To: <urn:uuid:c1198e3a-e8d1-4245-9918-836ddc74d3de>
+WARC-Target-URI: <https://budget.ontario.ca/2026/fallstatement/chapter-1b-services.html>
+WARC-Date: 2026-12-26T21:51:22Z
+WARC-IP-Address: 198.18.128.173
+WARC-Block-Digest: sha1:G43VL6FLGQYAHN4GXVZQ35EPS3GU6UBH
+WARC-Payload-Digest: sha1:2NPRPXR7E3HO5N6TD7RUAF5LN4HU6WK6
+Content-Type: application/http;msgtype=response
+Content-Length: 47861
+
+HTTP/1.1 200 OK
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: keep-alive
+Set-Cookie: __uzma=40680bdc-7e66-4d4e-b7a6-b6e7bbb759b5; HttpOnly; path=/; Expires=Sat, 26-Jun-27 21:51:22 GMT; Max-Age=15724800; SameSite=Lax
+Set-Cookie: __uzmb=1798321882; HttpOnly; path=/; Expires=Sat, 26-Jun-27 21:51:22 GMT; Max-Age=15724800; SameSite=Lax
+Set-Cookie: __uzme=6718; HttpOnly; path=/; Expires=Sat, 26-Jun-27 21:51:22 GMT; Max-Age=15724800; SameSite=Lax
+Set-Cookie: __uzmc=967761085623; HttpOnly; path=/; Expires=Sat, 26-Jun-27 21:51:22 GMT; Max-Age=15724800; SameSite=Lax
+Set-Cookie: __uzmd=1798321882; HttpOnly; path=/; Expires=Sat, 26-Jun-27 21:51:22 GMT; Max-Age=15724800; SameSite=Lax
+Date: Sat, 26 Dec 2026 21:51:22 GMT
+Content-MD5: gfunh5ok/VED9908SrL1Lg==
+Accept-Ranges: bytes
+x-ms-request-id: bb32a4a5-a01e-0000-5e83-954ea1000000
+x-ms-version: 2018-03-28
+Strict-Transport-Security: max-age=31536000
+
+b744
+<!doctype html>
+<html class="no-js" lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="2026 Ontario Economic Outlook and Fiscal Review: A Plan to Protect Ontario">
+<title>2026 Fall Statement | Chapter 1B</title>
+<link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+<link rel="shortcut icon" href="/img/favicon.ico" type="image/x-icon">
+<link rel="stylesheet" media="screen" href="/css/styles26.css">
+<link rel="stylesheet" media="screen" href="/css/custom-brief.css">
+<link rel="stylesheet" media="print" href="/css/print.css">
+<!-- call toc-generator --> 
+<script src="/js/toc-generator.js"></script> 
+
+<!-- choose custom style
+		<link rel="stylesheet" media="screen" href="/css/custom-brief.css"> --> 
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-21003310-8"></script> 
+
+<!-- Google Tag Manager --> 
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-MNPBK2B');</script> 
+<!-- End Google Tag Manager --> 
+
+<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+	 
+		gtag('config', 'UA-21003310-8');
+		</script>
+<link class="hreflang" rel="alternate" hreflang="en" href="https://budget.ontario.ca/2026/fallstatement/chapter-1b-services.html">
+<link class="hreflang-alt" rel="alternate" hreflang="fr" href="https://budget.ontario.ca/fr/2026/fallstatement/chapter-1b-services.html">
+<script>var __uzdbm_1 = "40680bdc-7e66-4d4e-b7a6-b6e7bbb759b5";var __uzdbm_2 = "NjE4OGNkMmMtZGF0cS00NTEyLTljZDktYjI5ZmQyNGUxOGJkJDEwNC4yOC4yMTIuNQ==";var __uzdbm_3 = "";var __uzdbm_4 = "false";var __uzdbm_5 = "";var __uzdbm_6 = "";var __uzdbm_7 = "";</script> <script>   (function (w, d, e, u, c, g, a, b) {     w["SSJSConnectorObj"] = w["SSJSConnectorObj"] || {       ss_cid: c,       domain_info: "auto",     };     w[g] = function (i, j) {       w["SSJSConnectorObj"][i] = j;     };     a = d.createElement(e);     a.async = true;     if (       navigator.userAgent.indexOf('MSIE') !== -1 ||       navigator.appVersion.indexOf('Trident/') > -1     ) {       u = u.replace("/advanced/", "/advanced/ie/");     }     a.src = u;     b = d.getElementsByTagName(e)[0];     b.parentNode.insertBefore(a, b);   })(     window, document, "script", "https://budget.ontario.ca/18f5227b-e27b-445a-a53f-f845fbe69b40/stormcaster.js", "dats", "ssConf"   );   ssConf("c1", "https://budget.ontario.ca");   ssConf("c3", "c99a4269-161c-4242-a3f0-28d44fa6ce24");   ssConf("au", "budget.ontario.ca");   ssConf("cu", "validate.perfdrive.com, ssc"); </script></head>
+
+<body>
+<header>
+ <div class="row"> 
+  
+  <!-- logo -->
+  <div class="small-6 columns"> <a href="https://ontario.ca/page/government-ontario"> <span class="logo-ontario" aria-hidden="true"></span> <span class="visually-hidden"> Government of Ontario home page </span> </a> </div>
+  <div class="small-6 columns"> 
+   
+   <!-- language toggle small --> 
+   <a href="/fr/2026/fallstatement/chapter-1b-services.html" class="show-for-medium-down header-link right small" lang="fr" hreflang="fr" rel="alternate"> <abbr title="français">FR</abbr> </a> 
+   <!-- language toggle medium up --> 
+   <a href="/fr/2026/fallstatement/chapter-1b-services.html" class="show-for-large-up header-link right small" lang="fr" hreflang="fr" rel="alternate"> français </a> </div>
+ </div>
+</header>
+
+<!-- breadcrumb -->
+<div class="row bottom-margin top-margin">
+ <div class="small-12 columns">
+  <nav role="navigation" aria-label="Breadcrumb">
+   <ul class="breadcrumbs no-margin">
+ <li><a href="index.html">2026 Fall Statement</a></li>
+ <li><a href="contents.html">Table of Contents</a></li>
+ <li>Chapter 1: A Plan to Protect Ontario</li>
+ <li>Section B: Protect Ontario: Build Ontario for Growth</li>
+   </ul>
+  </nav>
+ </div>
+</div>
+<main> 
+ 
+ <!-- main title -->
+ <div class="row intro no-top-margin">
+  <div class="small-12 columns end"> 
+   
+   <!-- chapter title -->
+   <h1>Chapter 1, Section B: Protect Ontario&rsquo;s Public Services</h1>
+   
+   <!-- summary --> 
+   
+  </div>
+ </div>
+ 
+ <!-- download pdf -->
+ <div class="row">
+  <div class="small-12 columns">
+   <p><a href="pdf/2026-fall-statement-en.pdf" class="button download-button fes24-dark-blue" onclick="ga('send', 'event', 'PDF', 'Download');">Download <abbr title="Portable document format">PDF</abbr></a></p>
+  </div>
+ </div>
+ 
+ <!-- page nexter -->
+ <div class="row">
+  <div class="small-12 columns">
+   <nav class="row pager"> 
+ 
+ <!-- previous -->
+ <div direction="previous" class="small-4 medium-3 text-left no-right-padding columns"> <a href="chapter-1b-safety.html"><span class="icon-chevronLeft right-margin-half"></span> Previous</a> </div>
+ 
+ <!-- table of contents -->
+ <div class="small-4 medium-6 text-center no-padding columns"> <a href="contents.html"><span class="fi-list-thumbnails"></span> Table of Contents</a> </div>
+ 
+ <!-- next -->
+ <div direction="next" class="small-4 medium-3 text-right no-left-padding columns"> <a href="chapter-2.html">Next <span class="icon-chevronRight left-margin-half"></span></a> </div>
+   </nav>
+  </div>
+ </div>
+ 
+ <!-- main content area -->
+ <div class="row">
+  <div class="main-content small-12 columns"> 
+   <!-- on this page -->
+   <div split-threshold="5" col-number="2" class="" style="">
+ <div class="row collapse">
+  <div id="toc" class="small-12 column"></div>
+  <hr class="thick" id="toc-end">
+ </div>
+   </div>
+   
+   <!-- page body -->
+   <div id="pagebody">
+	   <p>By maintaining a strong economic foundation, Ontario can continue making investments in health care, education and other essential services. Through these investments, Ontario is strengthening communities, supporting a skilled workforce and enhancing the services people rely on every day.
+</p>
+<h2 id="section-0">Connecting Everyone in Ontario to Primary Care</h2>
+<p>Ontario is building a primary care system that is comprehensive, convenient and connected for everyone in the province. This is why the government launched the Primary Care Action Plan. Through the <cite>2026 Budget</cite>, the government announced it is investing an additional $325&nbsp;million to&nbsp;further expand primary care and connect everyone in Ontario to a family doctor or primary care team by 2029, bringing the four-year investment to $3.4&nbsp;billion.</p>
+<p> As part of the plan, the government has launched a series of initiatives that aim to close the gap for&nbsp;people in need of primary care, including:</p>
+<ul>
+ <li>Creating and expanding more than 300 primary care teams to connect approximately two&nbsp;million people to primary care. This includes an investment of more than $250&nbsp;million in 2026–27 to establish and expand additional primary care teams across the province, which will connect 500,000&nbsp;more people to ongoing primary care this year; and</li>
+ <li>Investing in primary care teaching clinics across the province, including up to $300&nbsp;million to support the creation and expansion of 18 primary care teaching clinics, including two new clinics&nbsp;at Toronto Metropolitan University.</li>
+</ul>
+<p>Since the launch of Ontario&rsquo;s Primary Care Action Plan, 511,000&nbsp;people have been connected to&nbsp;primary care. As of October 2026, 99.7&nbsp;per&nbsp;cent of the Health Care Connect waitlist from January&nbsp;1, 2025, had been cleared. Ontario is also improving services by advancing a new provincewide Primary Care Medical Record system to integrate patient records, reduce administrative burden for family doctors or primary care providers, and improve the quality and&nbsp;coordination of care. With these investments, Ontario is on track to achieving its goal of connecting everyone to primary care by 2029, with 88.7&nbsp;per&nbsp;cent of the people of Ontario already&nbsp;assigned to a primary care provider.</p>
+<figure class="large-image"> <img src="images/fes26-chart1-10-en.jpg" alt="Chart 1.10: Progress to Date: More than Half a Million Ontarians Attached to Primary Care" id="c1-10" width="100%">
+<figcaption> <a title="link to text version of image" href="#c10">Accessible description of Chart 1.10</a> </figcaption>
+</figure>
+<aside class="bud26-blue no-border small-12 medium-12 large-12">
+<h3 class="h4">Expanding Primary Care Teams</h3>
+<p>As of August 2026, the government has approved 124&nbsp;applications for new and expanded primary care teams in 2026–27, bringing the total to 199&nbsp;successful applicants that are connecting 800,000&nbsp;more people to primary care across the province, through the first two&nbsp;funding rounds launched under Ontario&rsquo;s Primary Care Action Plan. The next call for proposals, which officially launched September&nbsp;29, 2026, will aim to connect&nbsp;600,000 more people to a family doctor or primary care provider. Examples of successful applicants from the 2025–26 call for proposals include:</p>
+<ul>
+ <li>In Thunder Bay, the Port Arthur Health Centre created a new Family Health Team, which connected nearly 10,000&nbsp;patients to primary care;</li>
+ <li>In Northeastern Ontario, Maamwesying North Shore Community Health Services connected over 1,000&nbsp;patients from Indigenous communities to primary care;</li>
+ <li>In Ottawa, the Montfort Academic Family Health Team connected over 1,500 patients to&nbsp;primary care, with a focus on the Francophone community;</li>
+ <li>In Niagara, the Niagara Falls Community Health Centre connected over 7,800 patients;</li>
+ <li>In Hamilton, the Hamilton Family Health Team connected nearly 2,900 patients; </li>
+ <li>In Chatham, Thamesview Family Health Team connected more than 7,000 patients; and</li>
+ <li>In Toronto, the Women&rsquo;s College Hospital Academic Family Health Team connected nearly&nbsp;9,000&nbsp;patients.</li>
+</ul>
+</aside>
+<h2 id="section-1">Training and Retaining Health Care Providers Across Ontario</h2>
+<p>The government is building a stronger and more resilient health care workforce throughout the province. Through the Ontario Learn and Stay Grant&nbsp;(<abbr>OLSG</abbr>), the government is supporting students with funding to cover the cost of tuition, books, and other direct educational expenses for eligible health-related programs in underserved and growing communities in Northern, Southwestern and Eastern Ontario. Since its launch in 2023, the government has provided more than $182&nbsp;million to support over&nbsp;13,000 future nurses, nurse practitioners, paramedics and medical lab technologists in&nbsp;high-need areas of the province.</p>
+<p>Starting in fall 2026 and based on an investment of $220&nbsp;million over four years, the government is&nbsp;expanding the <abbr title="Ontario Learn and Stay Grant">OLSG</abbr> to provide funding to medical students in postgraduate family medicine residency programs who commit to practising comprehensive primary care as a family medicine physician anywhere in Ontario for five years. This expansion will support more than 2,000 future family medicine physicians and help ensure people and their families have access to high-quality health care, close to home.</p>
+<figure><img src="/img/2026/fes26-photo-1b-9.jpg" alt="A photo of health care students and an instructor practising patient assessment in a clinical training setting."></figure>
+<h2 id="section-2">Supporting Access to Over-the-Counter Hearing Aids</h2>
+<p>Ontario is continuing to advance innovative solutions that improve patient care. The government is proposing changes that, if passed, would allow the sale and use of over-the-counter (<abbr>OTC</abbr>) hearing aids, providing an additional option for people with mild to moderate hearing loss.</p>
+<p> Currently, hearing aids in Ontario require a prescription from a regulated health professional. Under current regulations, companies that manufacture in-ear headphones and earbuds with built-in hearing aid capabilities (<abbr title="over-the-counter">OTC</abbr> hearing aids) are not permitted to activate those capabilities in Ontario. </p>
+<p> If the proposed changes are passed, <abbr title="over-the-counter">OTC</abbr> hearing aids would provide a distinct, prescription-free option for hearing support, offering people in Ontario greater choice and convenience. By reducing barriers to care for people with mild hearing loss, this initiative would help improve access to hearing support while advancing the adoption of innovative health technologies. These changes would have no impact on the province&rsquo;s current model of care, and people in Ontario would continue to be able to receive funding support from the Assistive Devices Program for prescribed hearing aids.</p>
+<h2 id="section-3">Calling for Fair and Sustainable Federal Funding for Health Care</h2>
+<p>Ontario welcomes the confirmation of ongoing funding for the National Strategy for Drugs for Rare Diseases announced on October 16, 2026 and looks forward to further discussions on long-term health care funding. The government also recognizes the federal government&rsquo;s one-year extension of the expiring 10-year agreement to support mental health and addictions programs and home and community care announced on October 14, 2026. While this temporary extension is a positive first step, sustainable and predictable federal funding is essential to sustaining public services.</p>
+<p> The current level of federal funding for health care does not adequately meet the needs of provincial and territorial health care systems. As shown in Chart 1.11, from 2017–18 to 2025–26, Ontario&rsquo;s health sector expense has increased by $38.5&nbsp;billion, while federal funding for health care&nbsp;has only grown by $8.8&nbsp;billion, creating a gap between Ontario&rsquo;s health sector needs and federal&nbsp;support.</p>
+<p> In the coming years, this gap could grow even larger. All provinces and territories, including Ontario, are projecting that health expenses will continue to grow above inflation. Meanwhile, if the federal government does not extend the estimated $2.4&nbsp;billion in annual health care funding set to expire by fiscal year 2028–29, this will create a fiscal cliff for provinces and territories, which would represent the largest federal health care funding cut in a generation.</p>
+<p> In Ontario, this means that hospitals, health care providers and families would be forced to contend with the impact of an almost $1&nbsp;billion annual cut in federal health care funding by 2028–29. Failing to&nbsp;extend this funding long-term would put critical health care programs and services at risk, including access to mental health services, supportive housing and mobile crisis response programs. It could also result in patients losing access to home care, job losses, and increased wait times and hospitalizations across Ontario.</p>
+<p> This is why Ontario, joined by other provinces and territories, is calling for the federal government to make permanent the 5&nbsp;per&nbsp;cent minimum growth rate guarantee for the Canada Health Transfer that is set to end after 2027–28 and provide long-term health care funding to support mental health and addictions programs, home and community care, long-term care, and other essential&nbsp;programs. </p>
+<p>The federal government must maintain its investments in health care and continue to work with&nbsp;provinces and territories to improve care, manage growing demand and ensure families in&nbsp;Ontario and across Canada are able to continue accessing the high-quality health care they expect and deserve.</p>
+<figure class="large-image"> <img src="images/fes26-chart1-11-en.jpg" alt="Chart 1.11: Growth in Ontario Health Sector Expense Compared to Federal Health Transfers" id="c1-11" width="100%">
+<figcaption> <a title="link to text version of image" href="#c11">Accessible description of Chart 1.11</a> </figcaption>
+</figure>
+<h2 id="section-4">Building and Expanding Hospitals</h2>
+<p>The government is investing approximately $64&nbsp;billion in health infrastructure, including nearly $50&nbsp;billion in capital grants over the next 10 years. This ambitious plan will support over 50 hospital projects and deliver approximately 3,000 new hospital beds to enhance access to quality care and build a connected, people-first health care system.</p>
+<p> Recent milestones include:</p>
+<ul>
+ <li><strong>Halton Healthcare Services – Regional Hub Investments</strong>: Construction began in 2026 on renovations that will add more than 110 inpatient beds and approximately 79,000 square feet of&nbsp;acute care space at Oakville Trafalgar Memorial Hospital. These investments will allow the hospitals to provide regional access to acute care beds, thereby connecting more patients and families in Halton and surrounding communities to faster, more convenient, high-quality acute care closer to home. The government is also supporting renovations at the Milton District Hospital, which, once completed, will make room for 12 additional inpatient beds;</li>
+ <li><strong>Hamilton Health Sciences – Hamilton General Hospital Emergency Department Expansion:</strong> The expanded emergency department, which broke ground in July 2026, will add 8,500 square feet of&nbsp;emergency care space, including an enhanced triage/rapid assessment and observation area and a&nbsp;larger ambulance off-loading area, which is expected to be completed by 2030;</li>
+ <li><strong>Unity Health Toronto – St. Michael&rsquo;s Hospital Ambulatory Care Centre:</strong> The new ambulatory care centre, opened in May 2026, will serve more than 70,000 walk-in patients annually and includes a&nbsp;dedicated walk-in entrance, private exam rooms, and a confidential discharge suite; </li>
+ <li><strong>Geraldton District Hospital – Upper Floor Redevelopment Project:</strong> Early planning is underway to redevelop and renovate the hospital&rsquo;s upper floor, supporting the future expansion of programs and services to better meet the growing needs of the community;</li>
+ <li><strong>Brant Community Healthcare System – Brantford General Hospital Emergency Department Expansion:</strong> Opened in September 2026, the new and expanded emergency department is over 7,000 square feet larger than the previous facility and includes expanded treatment rooms, mental health safe rooms, and an Indigenous Family Space, helping to reduce wait times and improve emergency care for more than 50,000 annual visits;</li>
+ <li><strong>Windsor Regional Hospital – Fancsy Family Hospital Project:</strong> The approximately two million‑square-foot, state-of-the-art facility will bring expanded acute care services together under one roof. The new hospital will deliver 100 additional beds, to bring the total to nearly 600, a new 24/7 emergency department and world-class cancer care. Ground was officially broken in July 2026; and</li>
+ <li><strong>University Health Network – West Park Reactivation Care Centre:</strong> Renovation and repurposing of the former West Park Healthcare Centre will expand reactivation care services and help relieve hospital bed pressures. Phase 1 was completed in summer 2024, which enabled the transfer of up to 94 patients, while phases 2 and 3 are expected to increase capacity to a total of 188 net new beds in fall 2026, allowing smoother transitions from hospital to community-based care.</li>
+</ul>
+<aside class="bud26-blue no-border small-12 medium-12 large-12">
+<h3 class="h4">New Emergency Department Action Team to Shorten Wait Times</h3>
+<p>The Ontario government is investing over $47&nbsp;million over four years to reduce wait times and improve the patient experience in emergency departments with the official launch of the Emergency Department Action Team (<abbr>EDAT</abbr>). This new team will help 26 hospitals across the province reduce wait times and get patients the care they need as quickly as possible. This team will also apply Lean methodologies to streamline processes, identify and address bottlenecks, and improve patient flow so people can receive timely, high-quality care when they need it the most.</p>
+<p><abbr title="Emergency Department Action Team">EDAT</abbr>&rsquo;s work over the past 10 months across five emergency departments identified practical changes that can help patients move more quickly through assessment, diagnostics, admission and discharge. These five original sites are implementing changes over the coming months to improve wait times.</p>
+</aside>
+<figure><img src="/img/2026/fes26-photo-1b-10.jpg" alt="A photo of a caregiver speaking with a senior using a wheelchair in a health care facility."></figure>
+<h2 id="section-5">Building Long-Term Care Homes</h2>
+<p>The government continues to make progress towards its commitment to build 58,000 new and upgraded beds to modern design standards across the province. As of July 2026, 165&nbsp;long-term care&nbsp;homes are either open, under construction, or are approved to start construction. This includes:</p>
+<ul>
+ <li>70 projects completed, representing 5,063 new beds and 5,170 beds upgraded to modern design standards; and</li>
+ <li>95 projects under construction or approved to start construction, representing 9,664 new beds and 6,524 beds being upgraded to modern design standards.</li>
+</ul>
+<p>In July 2025, the government launched a new construction funding support program to ensure long-term care operators and builders have additional flexibility and support to continue Ontario&rsquo;s historic level of construction. The 2025 Long-Term Care Home Capital Funding Program provides a&nbsp;funding framework that better reflects regional cost variations while addressing diverse operator needs across the sector. In total, the government enabled 121 long-term care homes to start construction between September 2022 and June 2026. Projects underway with support from the&nbsp;Capital Funding Program include:</p>
+<ul>
+ <li><strong>Carveth Care Centre</strong> – upgrading 104 beds in Gananoque;</li>
+ <li><strong>Maxville Manor</strong> – building 38 new beds and upgrading 122 beds in North Glengarry; </li>
+ <li><strong>Southbridge Ottawa <abbr title="Two">II</abbr></strong> – building 192 new beds in Ottawa;</li>
+ <li><strong><abbr>IOOF</abbr> Seniors Homes Inc.</strong> – building 64 new beds and upgrading 66 beds in Barrie; </li>
+ <li><strong>Carefirst Campus of Care York Region</strong> – building 124 new beds in Richmond Hill; </li>
+ <li><strong>Mon Sheong Richmond Hill Long-Term Care Centre</strong> – building 288 new beds in Richmond Hill; and</li>
+ <li><strong>Belmont House</strong> – building 168 new beds in Toronto.</li>
+</ul>
+<p>In addition, Ontario continues to leverage tools to support financing the development of long‑term care beds with the support of the Building Ontario Fund. This will stimulate and sustain more construction starts of long-term care homes across Ontario.</p>
+<p> Support for the long-term care sector has enabled significant new investments that will increase health system capacity and help address wait times for placement from the community and hospital&nbsp;settings.</p>
+<h2 id="section-6">Investing in Schools and Child Care Spaces</h2>
+<p>As part of the government&rsquo;s continued commitment to ensure growing communities are provided with healthy learning environments and modern spaces to help students achieve success, Ontario is&nbsp;investing about $30&nbsp;billion over the next 10 years, including approximately $22&nbsp;billion in capital grants, to build new and redeveloped schools and child care spaces.</p>
+<p> For the 2026–27 school year, 35 new schools and additions have opened, including six French‑language school projects, creating over 18,300 new student spaces and 1,130 licensed child&nbsp;care spaces. </p>
+    <h4 id="t1-1">
+ Table 1.1<br>
+ School Projects Opening for the 2026–27 School Year</h4>
+<div class="bud26-border-box no-border">
+  <div class="row flex-container">
+   <div class="columns small-12 medium-12 large-12">
+   <p><strong>Northern</strong></p>
+   <p>A new joint French and English junior  kindergarten to Grade 12 public school in <strong>Blind River</strong>, which will serve 72  French-language students, 381 English-language students and include 64&nbsp;new  licensed child care spaces. </p>
+   </div>
+   <div class="columns small-12 medium-12 large-12">
+   <p><strong>Eastern</strong></p>
+   <ul>
+     <li>A new French Catholic  elementary school in <strong>Orléans</strong>,<strong> </strong>which will serve 412 students and  include 49 new licensed child care spaces. </li>
+     <li>An addition to Earl of March  Secondary School in <strong>Ottawa</strong>, with 575 student spaces.</li>
+     <li>An addition to St. Philip  Catholic Elementary School in <strong>Ottawa</strong>, with 282 student spaces.</li>
+     <li>A new French public elementary  school in <strong>Stittsville</strong>, which will serve 475 students and include 49 new  licensed child care spaces.</li>
+    
+   </ul>
+   </div>
+  </div>
+  <div class="row flex-container">
+   <div class="columns small-12 medium-12 large-12">
+   <p><strong>Southwestern</strong></p>
+   <ul>
+     <li>A new English public elementary  school in <strong>London</strong>, which will serve 655 students and include 88&nbsp;new  licensed child care spaces. </li>
+     <li>A new English Catholic  secondary school in <strong>London</strong>, which will serve 700 students.</li>
+     <li>An addition to Glenwood Public  School in <strong>Windsor</strong>, with 184 student spaces. </li>
+     <li>An addition to Roseland Public School in <strong>Windsor</strong>,  with 184 student spaces.   </li>
+   </ul>
+   </div>
+   <div class="columns small-12 medium-12 large-12">
+   <p><strong>Central</strong></p>
+   <ul>
+     <li>A new English public elementary  school in <strong>Bowmanville</strong>, which will serve 769 students, and include 73 new  licensed child care spaces.</li>
+     <li>A new English Catholic  elementary school in <strong>Bradford</strong>, which will serve 516 students and include  49 new licensed child care spaces. </li>
+     <li>A new French Catholic  elementary school in <strong>Mississauga</strong>, which will serve 294 students and  include 73 new licensed child care spaces. </li>
+     <li>A new French public elementary  school in <strong>North York</strong>, which will serve 412 students and include 73 new  licensed child care spaces.</li>
+     <li>An addition to St. Kateri  Tekakwitha Catholic School in <strong>Oshawa</strong>, with 138 student spaces.</li>
+   </ul>
+   </div>
+  </div>
+  </div>
+    <p>Source:&nbsp;Ontario Ministry of Education.</p>
+    <h4 id="t1-2">
+ Table 1.2<br>
+ Continuing to Get Shovels in the Ground to Build More Schools</h4>
+<div class="bud26-border-box no-border">
+      <div class="row flex-container">
+        <div class="columns small-12 medium-12 large-12">
+          <p><strong>Northern</strong></p>
+          <ul>
+            <li>A new English public elementary school in <strong>Kenora</strong>, which will  serve 409 students and include 49&nbsp;new licensed child care spaces. </li>
+            <li>A new English public elementary school in <strong>Thessalon</strong>, which  will serve 222 students and include 64 new licensed child care spaces.        </li>
+          </ul>
+        </div>
+        <div class="columns small-12 medium-12 large-12">
+          <p><strong>Eastern</strong></p>
+          <ul>
+            <li>An addition to St. Gregory Catholic School in <strong>Carleton Place</strong>,  with 164 student spaces.</li>
+            <li>An addition to the Cambridge Public School in <strong>Embrun</strong>, with  427 student spaces. </li>
+            <li>A new French Catholic secondary school in <strong>Ottawa</strong>, which will  serve 826 students. </li>
+            <li>A new French public secondary school in <strong>Ottawa</strong>, which will  serve 713 students.</li>
+            <li>A new English Catholic elementary school in <strong>Picton</strong>, which  will serve 354 students.</li>
+            <li>A new French public elementary  school in <strong>Russell</strong>, which will serve 268 students and include 49&nbsp;new  licensed child care spaces. </li>
+          </ul>
+        </div>
+      </div>
+      <div class="row flex-container">
+        <div class="columns small-12 medium-12 large-12">
+          <p><strong>Southwestern</strong></p>
+          <ul>
+            <li>An addition to École élémentaire catholique  Sainte-Marguerite-Bourgeoys in <strong>Brantford</strong>, with 24&nbsp;new licensed  child care spaces. </li>
+            <li>A new English public elementary school in <strong>London</strong>, which will  serve 934 students and include 88&nbsp;new licensed child care spaces. </li>
+            <li>A new English Catholic elementary school in <strong>London</strong>, which  will serve 400 students and include 88 new licensed child care spaces. </li>
+            <li>A new English Catholic secondary school in <strong>Owen  Sound</strong>, which will serve 1,012 students.          </li>
+          </ul>
+        </div>
+        <div class="columns small-12 medium-12 large-12">
+          <p><strong>Central</strong></p>
+          <ul>
+            <li>An addition to Emma King Elementary School in <strong>Barrie</strong>, with  184 student spaces. </li>
+            <li>A new French Catholic elementary school in <strong>Cobourg</strong>, which  will serve 259 students and include 49 new licensed child care spaces.</li>
+            <li>An addition to École élémentaire catholique Saint-René-Goupil in <strong>Guelph</strong>,  with 138&nbsp;student&nbsp;spaces.</li>
+            <li>A new English Catholic elementary school in <strong>Toronto</strong>, which  will serve 600 students and include 88 new licensed child care spaces.</li>
+            <li>A new English public elementary school in <strong>Tottenham</strong>, which  will serve 426 students. </li>
+            <li>A new English Catholic secondary school in <strong>Wasaga  Beach</strong>, which will serve 1,008 students and include 49 new licensed child  care spaces.          </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <p>Source:&nbsp;Ontario Ministry of Education.</p>
+    
+    
+    
+    
+<aside class="bud26-blue no-border small-12 medium-12 large-12">
+<h3 class="h4">Supporting Child Care in Ontario </h3>
+<p>Ontario has signed a four-year extension with the federal government to continue delivering its Canada-wide Early Learning and Child Care (<abbr>CWELCC</abbr>) program beginning April 1, 2027, until March 31, 2031. This extension maintains current parent fee reductions until at least June 2027 and supports stability for families and the sector.</p>
+<p>While Ontario and Canada have made meaningful progress, Ontario remains focused on working with the federal government as it determines the next steps necessary to sustain and deliver its <abbr title="Canada-wide Early Learning and Child Care">CWELCC</abbr> program over the long term.</p>
+</aside>
+<h2 id="section-7">Expanding Services for Children and Youth with Autism</h2>
+<p>As announced in the <cite>2026 Budget</cite>, the government is taking further action to improve services for&nbsp;children and youth on the autism spectrum by providing $965&nbsp;million to the Ontario Autism Program in 2026–27, including $186&nbsp;million in new funding. </p>
+<p> This investment will enable more children and youth to access core clinical services while further strengthening sector capacity across the province. It also builds on the government&rsquo;s ongoing work to modernize and enhance the Ontario Autism Program to better meet the needs of families.</p>
+<h2 id="section-8">Respecting Taxpayer Dollars</h2>
+<p>Ontario has a plan to advance efficient and reliable public services while ensuring responsible stewardship of public resources. Efforts are focused on simplifying processes, reducing administrative burden, improving decision-making, strengthening oversight and ensuring government resources are directed to highest-value activities. </p>
+<p> Ontario has made progress in reviewing priority areas to identify efficiencies, manage cost pressures, and improve program and service delivery. For example, the government has made progress on:</p>
+<ul>
+ <li>Identifying opportunities to reduce incidents of error, waste, abuse and fraud across government-funded programs, while strengthening program integrity, oversight, and&nbsp;compliance;</li>
+ <li>To maintain affordability and ensure sustainability of the Ontario Electricity Rebate (<abbr>OER</abbr>), effective May&nbsp;1, 2027, the government&rsquo;s continued monthly credit will be capped at 1,200&nbsp;kilowatt-hours (<abbr title="kilowatt-hours">kWh</abbr>) for residential customers. The average residential consumer in Ontario uses approximately 700&nbsp;kWh&nbsp;per&nbsp;month. Small businesses and farms are excluded from&nbsp;this change. In addition, the government will continue to provide credits on top of the <abbr title="Ontario Electricity Rebate">OER</abbr>&nbsp;aimed at lowering energy costs for Northern and rural residents;  </li>
+ <li>Reviewing Ontario&rsquo;s business support programs to identify opportunities for greater efficiency, stronger investment outcomes, and improved value for taxpayer dollars; and </li>
+ <li>Continuing to work with sector partners to ensure accountable and improved service delivery, without impacting frontline workers. </li>
+</ul>
+<p>The progress made will reinforce momentum and support the long-term, sustainable delivery of public services.</p>
+<p>As well, since 2017, Ontario&rsquo;s public service has grown by only 1.6&nbsp;per&nbsp;cent, substantially lower than that of the federal government and other provinces and territories. Several jurisdictions that&nbsp;experienced rapid public-service growth over this period are now undertaking workforce reduction efforts.</p>
+<figure class="large-image"> <img src="images/fes26-chart1-12-en.jpg" alt="Chart 1.12: Comparative Cumulative Growth Rate of Public Sector Employees" id="c1-12" width="100%">
+<figcaption> <a title="link to text version of image" href="#c12">Accessible description of Chart 1.12</a> </figcaption>
+</figure>
+<p>Ontario has reduced the need for staffing increases by redeploying employees to support key government priorities that matter most to people in Ontario, including critical frontline services such as community safety, corrections, border security, capital project delivery, and other key government priorities, while improving efficiencies and shifting investments in the front line from 50&nbsp;per&nbsp;cent in 2019–20 to 60&nbsp;per&nbsp;cent in 2025–26.</p>
+<p> The government is always looking for efficiencies to improve service delivery. Prudent management is an ongoing effort, and Ontario continues to explore opportunities to create capacity to advance government priorities and manage growth pressures. </p>
+<p> In addition, the government has taken action to strengthen oversight and cost management across the provincial agency sector. These actions build on the provincial agency hiring freeze, which has helped stabilize staffing growth and avoid nearly $300&nbsp;million in costs. The province has launched reviews of nine key public agencies: Metrolinx, Workplace Safety and Insurance Board, Workplace Safety and Insurance Appeals Tribunal, Supply Ontario, Liquor Control Board of Ontario, Ontario Cannabis Retail Corporation, Legal Aid Ontario, Agricorp, and the Alcohol and Gaming Commission of Ontario to assess operational efficiency, financial performance and long-term sustainability. The reviews will focus on efficiency, governance and productivity to ensure value for taxpayer dollars, including optimizing digital modernization initiatives, reducing reliance on external consultants through greater use of internal capacity and expertise, and allocating more resources to improving core services for the people of Ontario. </p>
+<p> The government will also seek to further decrease and streamline political staff offices to encourage comparable savings across the enterprise. Earlier this year, the Premier&rsquo;s Office headcount was reduced by 10, resulting in annual savings of over $1&nbsp;million, and this same rigour will be implemented across political offices.</p>
+<p> The government will continue to demonstrate shared commitment to respecting&nbsp;taxpayer&nbsp;dollars.</p>
+<h2 id="section-9">Reducing Error, Waste and Abuse</h2>
+<p>Ontario operates in an increasingly complex risk environment. Organized fraud networks, cyber‑enabled criminal enterprises, and other threat actors are leveraging artificial intelligence, automation, synthetic identities, and advanced data tools to target vulnerabilities in payment, claims, and service delivery systems. As these capabilities evolve, governments and other large organizations face growing exposure to fraud, error, waste, abuse and improper payments. </p>
+<p> Ontario is strengthening its stewardship of public funds through a coordinated enterprise-wide approach to fraud, error, waste, abuse, and improper payments. Building on evidence from major expenditure and claims-based programs, the government is advancing stronger controls, risk-based oversight and modern technology-enabled capabilities to improve the detection, prevention, and management of payment integrity risks. Sustaining and expanding these efforts will require further targeted investments in data, technology, and specialized expertise.</p>
+<p> Initial efforts are focused on high-value programs where the greatest opportunities exist to strengthen accountability and value for money, with successful approaches designed for reuse across ministries over time. By shifting from a primarily recovery-focused model toward earlier detection and prevention, Ontario aims to improve program integrity, protect taxpayer dollars and create a sustainable enterprise capability that supports better outcomes and fiscal stewardship across the Ontario Public Service. </p>
+<p> Ontario administers approximately $50&nbsp;billion in annual payments across health, social assistance, and other major programs, representing hundreds of millions of transactions each year with continued growth in both health and social services expected. A strategic investment in enterprise integrity capabilities could conservatively prevent $500&nbsp;million to $1.25&nbsp;billion in losses annually within five years, while establishing the foundation for longer-term savings and cost avoidance. </p>
+<h2 id="section-10">Advancing Digital Credentials</h2>
+<p>The government is making life easier for people in Ontario by exploring digital credentials as part of&nbsp;its commitment to enhancing government services. Digital credentials would offer a modern, secure, private, convenient and optional way for people in Ontario to access and present identification while maintaining physical credentials for those who prefer them.</p>
+<p> By enabling individuals to securely store and present credentials on their mobile devices, digital credentials would provide greater user control of personal information, as well as flexibility and convenience, to support broader service enhancement efforts. </p>
+<!-- Chart Descriptions -->
+<h2 id="section-descriptions">Chart Descriptions</h2>
+<h3 id="c10">Chart 1.10: Progress to Date: More than Half a Million Ontarians Attached to Primary Care</h3>
+<p>Since the launch of the Primary Care Action Plan on January 1, 2025, over 511,000 Ontarians have been attached to a primary care provider. Starting from 13.7 million Ontarians attached to a primary care provider on December 1, 2024, this number has risen to approximately 14. 3 million, as of May 2026.</p>
+<p>Note: Attachment estimates are approximately one quarter behind due to data availability. The May 2026 figure is an interim estimate. Numbers may not add due to rounding. </p>
+<p>Source: Ontario Ministry of Health.&nbsp;</p>
+<p><a href="#c1-10">Return to Chart 1.10</a></p>
+<h3 id="c11">Chart 1.11: Growth in Ontario Health Sector Expense Compared to Federal Health Transfers</h3>
+<p>Since 2017–18, Ontario&rsquo;s health care expenses have grown by $38.5 billion as of 2025–26 and the total increase is expected to reach $47.2 billion by 2028–29, while federal transfers for health care have grown by $8.8 billion as of 2025–26 and the total increase is expected to reach $11.2 billion by&nbsp;2028–29. </p>
+<p>Note: Federal health transfers to Ontario include the Canada Health Transfer, Shared Health Priorities, Aging with Dignity, National Strategy for Drugs for Rare Diseases and other health-related agreements with the federal government. </p>
+<p>Source: Ontario Ministry of Finance.</p>
+<p><a href="#c1-11">Return to Chart 1.11</a></p>
+<h3 id="c12">Chart 1.12: Comparative Cumulative Growth Rate of Public Sector Employees</h3>
+<p>The line chart illustrates the cumulative growth since 2017 in the public service of Ontario as compared to the public services of the Government of Canada, British Columbia and Quebec. Since 2017, the Ontario Public Service has grown by 1.6&nbsp;per&nbsp;cent. In comparison, the Government of Canada has grown by 30.0&nbsp;per&nbsp;cent, British Columbia has grown by 63.2&nbsp;per&nbsp;cent and Quebec has grown by 31.0 per&nbsp;cent.</p>
+<p>Sources:&nbsp;Statistics Canada and Ontario Workforce Information Network.&nbsp;</p>
+<p>Note:&nbsp;Police services excluded for comparison purposes.</p>
+<p><a href="#c1-12">Return to Chart 1.12</a></p>
+
+  
+   </div>
+   <!-- update, publish date -->
+   <div class="clearfix" language="en" text="Updated"> <small class="right"> <span class="" style=""> Updated: October 29, 2026 </span> </small> </div>
+   <div class="clearfix" language="en" text="Published"> <small class="right"> <span class="" style=""> Published: October 29, 2026 </span> </small> </div>
+ </div>
+  </div>
+  
+  <!-- page nexter -->
+  <div class="row bottom-margin">
+ <div class="small-12 columns main-content">
+   <nav class="row pager"> 
+  
+  <!-- previous -->
+  <div direction="previous" class="small-4 medium-3 text-left no-right-padding columns"> <a href="chapter-1b-safety.html"><span class="icon-chevronLeft right-margin-half"></span> Previous</a> </div>
+  
+  <!-- table of contents -->
+  <div class="small-4 medium-6 text-center no-padding columns"> <a href="contents.html"><span class="fi-list-thumbnails"></span> Table of Contents</a> </div>
+  
+  <!-- next -->
+  <div direction="next" class="small-4 medium-3 text-right no-left-padding columns"> <a href="chapter-2.html">Next <span class="icon-chevronRight left-margin-half"></span></a> </div>
+   </nav>
+ </div>
+  </div>
+  <scroll-to-bottom><!----></scroll-to-bottom>
+  <div class="row action-bar">
+ <div class="small-12 columns">
+   <hr>
+   <a id="back-to-top" href="#" class="back-to-top iconBacktotop" data-toggle="tooltip" data-placement="left" analytics-on="" analytics-category="Footer" analytics-event="Finance" analytics-label="Back to top"> <span class="iconRoundCorners"> <span class="icon-upArrow" aria-hidden="true"></span> <span class="show-for-sr">Back to top</span> </span> </a> </div>
+  </div>
+</main>
+<footer class="light-grey-bg bottom-padding">
+  <div class="row">
+ <div class="small-12 columns">
+   <h3 class="top-margin">Ministry of Finance</h3>
+		 <!--Protect Ontario Logo -->
+		<span class="protect-ontario-en"></span>
+		<!-- End Protect Ontario Logo -->
+   <p><a href="https://ontario.ca/fallstatement">Fall Statement</a></p>
+   <h3>Social Media</h3>
+   <ul class="no-bullet inline-list top-margin-double">
+  <li><a href="https://twitter.com/ONfinance" analytics-label="Twitter||#twitter"><span class="twitter"></span><span class="show-for-sr">Twitter:</span>&nbsp;@ONfinance</a></li>
+  <li><a href="https://www.facebook.com/FinanceON" analytics-label="Facebook||#facebook"><span class="facebook">&nbsp;</span><span class="show-for-sr">Facebook:</span>&nbsp;FinanceON</a></li>
+  <li><a href="https://www.linkedin.com/company/ontario-ministry-of-finance" analytics-label="Linkedin||#linkedin"><span class="linkedin">&nbsp;</span><span class="show-for-sr">&nbsp;LinkedIn:</span>&nbsp;LinkedIn</a></li>
+  <li><a href="https://www.instagram.com/ontariofinance/" analytics-label="Instagram||#instagram"><span class="instagram">&nbsp;</span><span class="show-for-sr">Instagram:</span>&nbsp;@ontariofinance</a></li>
+  <li><a href="https://www.youtube.com/user/ONgov"><span class="youtube" analytics-label="Youtube||#youtube">&nbsp;</span><span class="show-for-sr">Youtube:</span>&nbsp;ONgov</a></li>
+   </ul>
+   <h3 class="visually-hidden">Legal notices</h3>
+   <ul class="inline-list top-margin-double">
+  <li> <a href="https://ontario.ca/page/about-ontario" target="_blank" class="no-wrap"> about ontario <img src="/img/new-tab.png" alt="opens new window" /> </a> </li>
+  <li> <a href="https://www.ontario.ca/feedback/contact-us?id=24862&nid=99524" target="_blank" class="no-wrap"> contact us <img src="/img/new-tab.png" alt="opens new window" /> </a> </li>
+  <li> <a href="https://ontario.ca/page/accessibility" target="_blank"> accessibility <img src="/img/new-tab.png" alt="opens new window" /> </a> </li>
+  <li> <a href="https://news.ontario.ca/newsroom/en" target="_blank"> news <img src="/img/new-tab.png" alt="opens new window" /> </a> </li>
+  <li> <a href="https://ontario.ca/page/privacy-statement" target="_blank"> privacy <img src="/img/new-tab.png" alt="opens new window" /> </a> </li>
+  <li> <a href="https://ontario.ca/page/terms-use" target="_blank"> terms of use <img src="/img/new-tab.png" alt="opens new window" /> </a> </li>
+   </ul>
+   <p> <small> <a href="https://ontario.ca/page/copyright-information-c-queens-printer-ontario" target="_blank"> © King's Printer for Ontario, 2022-26 <img src="/img/new-tab.png" alt="opens new window" /> </a> </small> </p>
+ </div>
+  </div>
+</footer>
+<script src="/js/vendor/jquery.js"></script> 
+<script src="/js/vendor/what-input.js"></script> 
+<script src="/js/vendor/foundation.js"></script> 
+<script src="/js/app.js"></script>
+</body>
+</html>
+0
+
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:1045ac06-b094-449a-972d-50001ac3325a>
+WARC-Warcinfo-ID: <urn:uuid:b117dee2-ae91-4854-9397-11bc82053ca8>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-26T21:51:23Z
+WARC-Block-Digest: sha1:Q57BCL36TDPLVUZYH3DNYJO4LYGAJWPD
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:b117dee2-ae91-4854-9397-11bc82053ca8>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:714c4d01-ae21-46c8-819b-84fdd18dbc58>
+WARC-Warcinfo-ID: <urn:uuid:b117dee2-ae91-4854-9397-11bc82053ca8>
+WARC-Concurrent-To: <urn:uuid:1045ac06-b094-449a-972d-50001ac3325a>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-26T21:51:23Z
+WARC-Block-Digest: sha1:K4NRTD3VVLXD2IF6FHVL6LNBN6LC7OKE
+Content-Type: text/plain
+Content-Length: 267
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://budget.ontario.ca/2026/fallstatement/chapter-1b-services.html" 
+
+
