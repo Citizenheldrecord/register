@@ -1,0 +1,19 @@
+{
+  "tried_at_cst": "2026-12-26 03:30 CST",
+  "witnesses": [
+    {
+      "witness": "wayback",
+      "held": true,
+      "status": "CONFIRMED",
+      "url": "https://web.archive.org/web/20261226093041/https://www.canada.ca/en/one-canadian-economy/services/building-canada-act-projects-national-interest/registry.html",
+      "note": "saved and OPENED, same capture"
+    },
+    {
+      "witness": "archive.today",
+      "held": false,
+      "status": "FAILED",
+      "url": "",
+      "note": "no capture (curl rc=35) curl: (35) Send failure: Broken pipe"
+    }
+  ]
+}

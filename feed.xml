@@ -6,7 +6,14 @@
     <atom:link href="https://register.sovereignrealism.ca/feed.xml" rel="self" type="application/rss+xml" />
     <description>Latest PASS and FAILED verdicts scored against the official record by the Citizen Held Record register.</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:00:00 -0600</lastBuildDate>
+    <item>
+      <title>[PASS] MVH-REGISTRY-30D - Mackenzie Valley Highway project information is posted on the Building Canada Act Project Registry by 25 Dec 2026 (30 days afte...</title>
+      <link>https://register.sovereignrealism.ca/#row-MVH-REGISTRY-30D</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-MVH-REGISTRY-30D</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 26 Dec 2026: PASS. Owner: Major Projects Office / Privy Council Office. Test: Mackenzie Valley Highway project information is posted on the Building Canada Act Project Registry by 25 Dec 2026 (30 days afte.... Primary source: https://www.canada.ca/en/one-canadian-economy/services/building-canada-act-projects-national-interest/registry/mackenzie.html</description>
+    </item>
     <item>
       <title>[FAILED] O3 - a killable pilot default clause in the next major statute</title>
       <link>https://register.sovereignrealism.ca/#row-O3</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-CN-XI-UA-READOUT-20261120</guid>
       <pubDate>Fri, 20 Nov 2026 12:00:00 -0600</pubDate>
       <description>Verdict: SCORED 20 Nov 2026: FAILED (blocking layer: PMO or GAC Shenzhen record of Ukraine or Russia's defence industrial base raised with Xi Jinping). Owner: Prime Minister (PMO) / Global Affairs Canada. Test: by 20 Nov 2026 a PMO or GAC readout or release from the Shenzhen visit records that the Prime Minister raised Russia's war in U.... Primary source: https://www.pm.gc.ca/en/news/readouts/2026/11/17/prime-minister-carney-meets-president-peoples-republic-china-xi-jinping</description>
-    </item>
-    <item>
-      <title>[FAILED] CN-XI-TEXT-20261120 - by 20 November 2026, a primary (a PMO or GAC release, a joint statement, or a Chinese government counterpart text) publishes a...</title>
-      <link>https://register.sovereignrealism.ca/#row-CN-XI-TEXT-20261120</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-CN-XI-TEXT-20261120</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 20 Nov 2026: FAILED (blocking layer: dated signed text from the Shenzhen visit). Owner: Prime Minister (PMO) / Global Affairs Canada. Test: by 20 November 2026, a primary (a PMO or GAC release, a joint statement, or a Chinese government counterpart text) publishes a.... Primary source: https://www.pm.gc.ca/en/news/news-releases/2026/11/17/prime-minister-carney-advances-canadas-strategic-partnership-china</description>
     </item>
   </channel>
 </rss>
