@@ -59,7 +59,7 @@ OWNER_RULES = [
         r"Immigration", r"\bIRCC\b", r"Citizenship", r"Border Services", r"\bCBSA\b",
     ], "Immigration"),
     ("Justice, Public Safety and Courts", [
-        r"Justice Canada", r"Attorney General of Canada", r"Public Safety",
+        r"Justice Canada", r"Attorneys? General of Canada", r"Public Safety",
         r"\bRCMP\b", r"\bCSIS\b", r"Foreign Influence", r"\bSCC\b",
         r"Supreme Court", r"Federal Court",
     ], "Justice"),
@@ -68,7 +68,7 @@ OWNER_RULES = [
         r"Innovation, Science", r"\bISED\b", r"\bESDC\b", r"Employment and Social",
         r"Health Canada", r"Heritage", r"\bCRTC\b", r"Competition Bureau",
         r"Statistics Canada", r"Indigenous Services", r"Crown-Indigenous",
-        r"Internal Trade",
+        r"Internal Trade", r"Fisheries and Oceans", r"Minister of Fisheries", r"\bDFO\b",
     ], "Treasury Board"),
     ("Alberta", [r"\bAlberta\b", r"\bAER\b"], "Alberta"),
     ("British Columbia", [
@@ -87,7 +87,7 @@ OWNER_RULES = [
     ("European Union and UK", [
         r"European Union", r"European Commission", r"European Council", r"\bEU\b",
         r"United Kingdom", r"\bUK\b", r"His Majesty", r"HM Treasury",
-        r"Westminster", r"Ofcom", r"Department of Health and Social Care",
+        r"Westminster", r"\bOfcom\b", r"Department of Health and Social Care",
         r"OLG Hamburg", r"Germany", r"France",
     ], "European"),
     ("China, Indo-Pacific and Other Foreign States", [
@@ -121,12 +121,22 @@ def esc(s):
 
 
 def classify_owner(owner: str) -> str:
+    """Group by the primary owner: the earliest named department, government or body.
+
+    Rule order breaks a tie at the same start position. Word boundaries keep
+    Ofcom from matching inside MOFCOM.
+    """
     o = (owner or "").strip()
-    for lab, rxs, _ in COMPILED:
+    best = None
+    for i, (lab, rxs, _) in enumerate(COMPILED):
         for rx in rxs:
-            if rx.search(o):
-                return lab
-    return OTHER_LABEL
+            m = rx.search(o)
+            if not m:
+                continue
+            key = (m.start(), i)
+            if best is None or key < best[0]:
+                best = (key, lab)
+    return best[1] if best else OTHER_LABEL
 
 
 def query_for(label: str) -> str:

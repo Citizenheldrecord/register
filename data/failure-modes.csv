@@ -1,0 +1,64 @@
+id,mode,basis
+AB1-PL,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+AI2,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+AI4,silence,"The required item was not published, issued or confirmed by the scoring date."
+ASEAN-FTA-1119,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+BC-PARCELS,silence,"The required item was not published, issued or confirmed by the scoring date."
+BC1,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+BNT122-DEATHS,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+C39-366,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+C39-366-STATUTE,docket_absence,The official court docket or parliamentary journal records that the step was not taken.
+C39-ASSENT,docket_absence,The official court docket or parliamentary journal records that the step was not taken.
+C39-D1,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+C39-REPORT,docket_absence,The official court docket or parliamentary journal records that the step was not taken.
+CF-GAP,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+CFR-GAZ-30OCT,missed_target,The published record missed a stated number or date.
+CN-XI-TEXT-20261120,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+CN-XI-UA-READOUT-20261120,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+COAL-EXPORT-2030,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+CROWN-LOAN-TABLE,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+DGR1,silence,"The required item was not published, issued or confirmed by the scoring date."
+DLV-ONLTC,missed_target,The published record missed a stated number or date.
+DNG-CAP,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+DSL1,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+DSRB-CAP,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+DSRB-TABLED-20261216,silence,"The required item was not published, issued or confirmed by the scoring date."
+EM-1,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+EU-ICSU-EUCO-20261127,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+EU-ICSU-EUCO-20261218,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+EU-WASTE-LIST-1121,silence,"The required item was not published, issued or confirmed by the scoring date."
+EV-W2-DEC15,missed_target,The published record missed a stated number or date.
+FA3-MVH-DEC,silence,"The required item was not published, issued or confirmed by the scoring date."
+FA3b,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+FIR1,missed_target,The published record missed a stated number or date.
+FIR2,docket_absence,The official court docket or parliamentary journal records that the step was not taken.
+GX-AGINT,docket_absence,The official court docket or parliamentary journal records that the step was not taken.
+GX-REPLY-1218,docket_absence,The official court docket or parliamentary journal records that the step was not taken.
+GX1b,docket_absence,The official court docket or parliamentary journal records that the step was not taken.
+IRV1,silence,"The required item was not published, issued or confirmed by the scoring date."
+LIM-ORIGIN-C20261022,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+MIL-QUESTURA-C20261022,silence,"The required item was not published, issued or confirmed by the scoring date."
+MRNA-ESMO-FULL,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+MTL-CLOSE,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+MTL-DIGID,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+O3,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+PATHWAYS-DA-20261124,silence,"The required item was not published, issued or confirmed by the scoring date."
+PAUSE-RECIP,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+PL-DEVFUND-B26,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+QC-OATH-OPEN-20261201,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+RBT2-CONSOL-20NOV,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+RBT2-FAA-OCT,silence,"The required item was not published, issued or confirmed by the scoring date."
+RWC-SHERRITT-2LIC,silence,"The required item was not published, issued or confirmed by the scoring date."
+S2,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+S7,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+SA1,silence,"The required item was not published, issued or confirmed by the scoring date."
+SEB-ASSENT-20261211,docket_absence,The official court docket or parliamentary journal records that the step was not taken.
+SPT-CLINIC,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+TEAM-RS-BONUS-PAY-20261207,silence,"The required item was not published, issued or confirmed by the scoring date."
+TR-CANDU,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+TR-DEF,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+TR-FTA-R1,silence,"The required item was not published, issued or confirmed by the scoring date."
+TR-OFFTAKE,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+TR-UA-PAGE,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+TR1,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
+TSAT-GEO-REFI-20261206,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."

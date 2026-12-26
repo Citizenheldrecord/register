@@ -12,6 +12,7 @@ Display only: never writes data/entries.csv.
 House style: plain English, straight quotes, no em or en dashes, "per cent" (never "%"
 in visible text), dates like "24 December 2026", never the banned word "ledger".
 """
+from pathlib import Path
 import collections
 import datetime as dt
 import html as html_lib
@@ -22,6 +23,7 @@ import blocking_layer
 import reading_aids as ra
 import regcore as rc
 import score_by_owner
+import failure_accountability
 
 KPI_START = "<!-- ED-VISUAL-KPI -->"
 KPI_END = "<!-- /ED-VISUAL-KPI -->"
@@ -174,6 +176,10 @@ def kpi_and_score_bar(rows, iso, include_split=False):
     section_html = section_breakdown(
         rows, iso, "data/entries.csv" if include_split else "https://register.sovereignrealism.ca/data/entries.csv")
 
+    accountability_html = ""
+    if include_split:
+        _fh, _fc, _fs = failure_accountability.block(rows, iso[:10], Path(__file__).resolve().parents[1])
+        accountability_html = chr(10) + failure_accountability.index_line(_fs).rstrip(chr(10))
     split_html = ""
     if include_split:
         split = {k: collections.Counter() for k in ("desk", "mixed", "outside")}
@@ -269,7 +275,7 @@ def kpi_and_score_bar(rows, iso, include_split=False):
       <li><span class="ed-dot ed-dot-open"></span>Open: {n_open}</li>
       <li><span class="ed-dot ed-dot-other"></span>Recorded as fact or other: {n_other}</li>
     </ul>
-  {section_html}{split_html}
+  {section_html}{accountability_html}{split_html}
   </div>
 </section>
 {KPI_END}"""

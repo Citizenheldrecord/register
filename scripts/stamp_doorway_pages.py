@@ -20,6 +20,7 @@ import score_by_section  # noqa: E402  (Barry go t5731u, 23 December 2026)
 import questions_memory  # noqa: E402  (Barry go t5731u, 23 December 2026)
 import recent_results  # noqa: E402  (Barry go t5731u, 23 December 2026)
 import score_by_owner  # noqa: E402  (Barry go t5823u, 24 December 2026)
+import failure_accountability  # noqa: E402
 import front_door_wire  # noqa: E402  (Barry go t5823u, 24 December 2026)
 import beats_page  # noqa: E402  (Barry go t5823u, 24 December 2026)
 import blocking_layer  # noqa: E402  (Barry go t5840u, 24 December 2026)
@@ -283,6 +284,8 @@ def stamp_page(name: str, text: str, live: dict, built: str, update_id: str = ''
         bblock, _, _ = blocking_layer.table(_srows, live["iso"])
         text = blocking_layer.apply(text, bblock)
         text = visual_charts.apply_scored_charts(text, _srows, live["iso"])
+        _fhtml, _fcsv, _fsum = failure_accountability.block(_srows, live["iso"], Path(root))
+        text = failure_accountability.apply_scored(text, _fhtml)
     return text
 
 
@@ -436,6 +439,22 @@ def stamp_tree(root: Path, today: str, built: str, dry=False, force=False, updat
     for rel in site_chrome.apply_all_chrome(root, today, dry=dry):
         if rel not in written:
             written.append(rel)
+    _frows = counts.read_csv(root / "data" / "entries.csv")
+    _fhtml, _fcsv, _fsum = failure_accountability.block(_frows, today, root)
+    _fpath = root / "data" / "failure-modes.csv"
+    _fold = _fpath.read_text(encoding="utf-8") if _fpath.is_file() else ""
+    if _fold != _fcsv:
+        if not dry:
+            _fpath.write_text(_fcsv, encoding="utf-8")
+        written.append("data/failure-modes.csv")
+    _ip = root / "index.html"
+    if _ip.is_file():
+        _iold = _ip.read_text(encoding="utf-8")
+        _inew = failure_accountability.apply_index(_iold, failure_accountability.index_line(_fsum))
+        if _inew != _iold:
+            if not dry:
+                _ip.write_text(_inew, encoding="utf-8")
+            written.append("index.html")
     return live, written
 
 
