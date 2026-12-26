@@ -115,6 +115,7 @@ function renderCards() {
     ["due30", "due", due30, "Due in the next 30 days", "Through " + C.longDate(C.addDaysISO(ISO, 30))]
   ];
   const box = $("summary-cards");
+  if (!box) return; // 2026-12-26i: duplicate count cards removed from index.html (Barry go t5987u)
   box.innerHTML = map.map(([id, kind, val, label, hint]) =>
     '<button type="button" class="stat ' + kind + '" data-card="' + id + '" aria-pressed="' + (FILTER.card === id) + '">' +
     '<span class="lbl">' + C.esc(label) + "</span>" +
@@ -134,6 +135,8 @@ function renderCards() {
 }
 
 function renderTally() {
+  // 2026-12-26i: the old JS tally table was removed from index.html (Barry go t5987u); skip when absent.
+  if (!$("tally-table") && !$("tally-lead") && !$("tally-foot") && !$("tally-heading")) return;
   const st = COUNTS.state;
   const bySet = {GOVERNMENT:{}, DESK:{}, MIXED:{}, UNCLEAR:{}};
   const blank = () => Object.fromEntries(C.STATE_ORDER.map(s => [s, 0]).concat([["promises", 0]]));
@@ -160,9 +163,9 @@ function renderTally() {
   const tbl = "<thead><tr>" + head.map(h => "<th>" + C.esc(h) + "</th>").join("") + "</tr></thead><tbody>" +
     rows.map(r => "<tr>" + r.map(c => "<td>" + c + "</td>").join("") + "</tr>").join("") +
     "<tr>" + ["<td><b>All promises</b></td>"].concat(all.map(c => "<td><b>" + c + "</b></td>")).join("") + "</tr></tbody>";
-  $("tally-table").innerHTML = tbl;
+  if ($("tally-table")) $("tally-table").innerHTML = tbl;
   const n = (s) => Object.values(st).filter(v => v === s).length;
-  $("tally-lead").innerHTML = COUNTS.total + " entries = " + COUNTS.promises + " promises + " + COUNTS.scoring_entries +
+  if ($("tally-lead")) $("tally-lead").innerHTML = COUNTS.total + " entries = " + COUNTS.promises + " promises + " + COUNTS.scoring_entries +
     " scoring entries. Of the " + COUNTS.promises + " promises: PASS " + n("PASS") + ", FAILED " + n("FAILED") +
     ", Recorded " + n("Recorded") + ", Open " + n("Open") + ", Due " + n("Due") + ", Replaced " + n("Replaced") +
     ", Proposed " + n("Proposed") + ", Repeating " + n("Repeating") + ".";
@@ -171,14 +174,16 @@ function renderTally() {
     const a = DATA.annotations[r.id];
     setCounts[(a && a.test_set_by) || "UNCLEAR"]++;
   }
-  $("tally-foot").innerHTML = "All " + COUNTS.total + " rows by who set the test: government " + setCounts.GOVERNMENT +
+  if ($("tally-foot")) $("tally-foot").innerHTML = "All " + COUNTS.total + " rows by who set the test: government " + setCounts.GOVERNMENT +
     ", desk " + setCounts.DESK + ", mixed " + setCounts.MIXED + ", unclear " + setCounts.UNCLEAR +
     ". Rows with a primary source link: " + primary + "; flagged with no primary link: " + flagged +
     '. Per-row detail is in <a href="data/row-annotations.csv">data/row-annotations.csv</a>, a display layer; the fingerprinted entries are not changed.';
-  $("tally-heading").textContent = "The tally, counted from data/entries.csv on " + C.longDate(ISO);
+  if ($("tally-heading")) $("tally-heading").textContent = "The tally, counted from data/entries.csv on " + C.longDate(ISO);
 }
 
 function renderTimeline() {
+  // 2026-12-26i: the old JS "Next on the clock" list was removed from index.html (Barry go t5987u).
+  if (!$("timeline-list") && !$("timeline-lead")) return;
   const overdue = DATA.rows.filter(r => COUNTS.state[r.id] === "Due")
     .sort((a,b) => (C.rowDateISO(a)||"").localeCompare(C.rowDateISO(b)||"") || a.id.localeCompare(b.id));
   const soon = C.dueSoonIds(DATA.rows, COUNTS, ISO, 30);
@@ -192,8 +197,8 @@ function renderTimeline() {
       '</div><div><a href="#row-' + C.esc(encodeURIComponent(r.id)) + '">' + C.esc(r.id) + "</a> · " +
       C.esc(ownerOf(r)) + "<div class=\"small\">" + C.esc(testPreview(r.test, 180)) + "</div></div></li>";
   }).join("") + "</ol>" : '<p class="empty">No open tests fall in the next 30 days, and none is past its date.</p>';
-  $("timeline-list").innerHTML = html;
-  $("timeline-lead").textContent = "Open tests due to be scored in the next 30 days, through " + C.longDate(C.addDaysISO(ISO, 30)) +
+  if ($("timeline-list")) $("timeline-list").innerHTML = html;
+  if ($("timeline-lead")) $("timeline-lead").textContent = "Open tests due to be scored in the next 30 days, through " + C.longDate(C.addDaysISO(ISO, 30)) +
     (overdue.length ? ", and " + overdue.length + " past their date." : ". None is past its date.");
 }
 
@@ -485,7 +490,7 @@ function renderFailLog() {
 function renderMeta() {
   $("row-total").textContent = DATA.rows.length;
   $("printed").textContent = DATA.hash;
-  $("last-checked-line").textContent = DATA.lastChecked || "Last checked: not found in data/last-checked.txt.";
+  if ($("last-checked-line")) $("last-checked-line").textContent = DATA.lastChecked || "Last checked: not found in data/last-checked.txt.";
   $("verify").textContent = "Checked in this browser: the SHA-256 of the loaded data/entries.csv is shown above.";
   const copies = $("copies-line");
   if (copies) copies.innerHTML = 'Copies of this record: the live site on <a href="https://register.sovereignrealism.ca/">GitHub Pages</a> and the mirror on Cloudflare Pages, <a href="https://mirror.sovereignrealism.ca/">https://mirror.sovereignrealism.ca/</a> (the desk refreshes it after each push and checks the checksum). This page is a live register and is not those sites.';
