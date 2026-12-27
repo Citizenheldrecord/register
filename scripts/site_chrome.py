@@ -271,52 +271,113 @@ def _primary_url_for_row(root: Path, row: dict) -> str:
     return ""
 
 
+CARD_RE = re.compile(r'<li id="q-([^"]+)">.*?(?=\n<li id="q-|\Z)', re.S)
+
+
+def _posted_x_urls(text: str, root: Path) -> dict[str, str]:
+    """{row id: X URL} from the questions memory block, else from the same source it uses (the desk ship log)."""
+    out: dict[str, str] = {}
+    for m in re.finditer(r'<span class="meta">Posted on X [^:]+: <a href="([^"]+)">.*?</a>\. Row: <a href="index\.html#row-([^"]+)">', text, re.S):
+        out.setdefault(m.group(2), m.group(1))
+    if out:
+        return out
+    try:
+        sys.path.insert(0, "/workspace/sovereign-realism/tools")
+        import check_question_cards as cqc  # noqa: E402
+        rows = list(csv.DictReader(open(root / "data" / "entries.csv", encoding="utf-8-sig", newline="")))
+        ids = cqc.base_ids({r["id"]: r for r in rows if r.get("id")})
+        ship = open("/workspace/sovereign-realism/reports/SHIP-LOG.csv", encoding="utf-8").read()
+        for p in cqc.question_posts(ship):
+            rid = cqc.resolve_row(p, ids, "/workspace/sovereign-realism")
+            if rid:
+                out.setdefault(rid, p["url"])
+    except Exception:
+        pass
+    return out
+
+
+def _scored_labels(root: Path) -> dict[str, str]:
+    out: dict[str, str] = {}
+    for r in csv.DictReader(open(root / "data" / "entries.csv", encoding="utf-8-sig", newline="")):
+        m = re.match(r"(.+)-SCORED-\d+$", (r.get("id") or "").strip())
+        sm = re.match(r"SCORED (\d{1,2} \w+ 20\d\d): (PASS|FAILED|RECORDED)", (r.get("status") or ""))
+        if m and sm:
+            out[m.group(1)] = "SCORED %s: %s" % (sm.group(1), sm.group(2))
+    return out
+
+
 def enrich_open_questions(text: str, root: Path) -> str:
-    """Ensure every open question card on questions.html has valid closing tags plus Owner, Date, and Primary."""
-    m = re.search(r'(<ol class="questions questions-open">\n)(.*?)(\n</ol>)', text, flags=re.S)
-    if not m:
+    """Ensure every question card on questions.html (open and scored lists) is closed and carries Owner, Date and
+    Primary, plus its Posted on X link when the question was posted. Values already on a card are kept as they are
+    (hand-chosen Owner, Date and Primary are never overwritten); missing ones are filled from the register and the
+    sources record. A card in the open list whose row is now scored moves to the scored list with its details."""
+    lists = {}
+    for name in ("questions-open", "questions-scored"):
+        m = re.search(r'(<ol class="questions ' + name + r'">\n)(.*?)(\n</ol>)', text, flags=re.S)
+        if m:
+            lists[name] = m
+    if not lists:
         return text
     rows = list(csv.DictReader(open(root / "data" / "entries.csv", encoding="utf-8-sig", newline="")))
     byid = {r["id"].strip(): r for r in rows}
+    xurls = _posted_x_urls(text, root)
+    scored = _scored_labels(root)
 
-    def _fix_line(line: str) -> str:
-        lm = re.match(r'^<li id="q-([^"]+)">(.*)$', line.strip())
-        if not lm:
-            return line
-        rid = lm.group(1)
-        body = lm.group(2)
+    def _fix_card(card: str, rid: str) -> str:
         row = byid.get(rid)
-        if not row:
-            return line
-        # Extract question <p><strong>...</strong></p>
+        body = card.strip()
         pm = re.search(r"(<p><strong>.*?</strong></p>)", body, flags=re.S)
         if not pm:
-            return line
+            return card
         q_html = pm.group(1)
-        # Preserve existing Row item text if present, else construct
         rm = re.search(r"<li>Row:.*?</li>", body)
         row_li = rm.group(0) if rm else f'<li>Row: <a href="index.html#row-{_esc(rid)}">{_esc(rid)}</a> (LIVE, not yet scored)</li>'
-        # Preserve existing Posted on X item if present
-        xm = re.search(r"<li>Posted on X:.*?</li>", body)
-        x_li = xm.group(0) if xm else ""
-        # Owner, Date, Primary from canonical register and sources record
-        owner = _clean_text(row.get("owner") or "")
-        sdate = _clean_text(row.get("scoring_date") or "")
-        purl = _primary_url_for_row(root, row)
         items = [row_li]
-        if owner:
-            items.append(f"<li>Owner: {_esc(owner)}</li>")
-        if sdate:
-            items.append(f"<li>Date: {_esc(sdate)}</li>")
-        if purl:
-            items.append(f'<li>Primary: <a href="{_esc(purl)}">{_esc(purl)}</a></li>')
-        if x_li:
-            items.append(x_li)
+        for key in ("Owner", "Date", "Primary"):
+            em = re.search(r"<li>" + key + r":.*?</li>", body)
+            if em:
+                items.append(em.group(0))
+            elif row:
+                if key == "Owner":
+                    owner = _clean_text(row.get("owner") or "")
+                    if owner:
+                        items.append(f"<li>Owner: {_esc(owner)}</li>")
+                elif key == "Date":
+                    sdate = _clean_text(row.get("scoring_date") or "")
+                    if sdate:
+                        items.append(f"<li>Date: {_esc(sdate)}</li>")
+                else:
+                    purl = _primary_url_for_row(root, row)
+                    if purl:
+                        items.append(f'<li>Primary: <a href="{_esc(purl)}">{_esc(purl)}</a></li>')
+        xm = re.search(r"<li>Posted on X:.*?</li>", body)
+        if xm:
+            items.append(xm.group(0))
+        elif rid in xurls:
+            items.append(f'<li>Posted on X: <a href="{_esc(xurls[rid])}">{_esc(xurls[rid])}</a></li>')
         return f'<li id="q-{_esc(rid)}">{q_html}<ul>' + "".join(items) + "</ul></li>"
 
-    new_lines = [_fix_line(ln) for ln in m.group(2).splitlines()]
-    new_block = m.group(1) + "\n".join(new_lines) + m.group(3)
-    return text[:m.start()] + new_block + text[m.end():]
+    fixed = {}
+    moved = []
+    for name, m in lists.items():
+        out = []
+        for cm in CARD_RE.finditer(m.group(2)):
+            rid = cm.group(1)
+            card = _fix_card(cm.group(0), rid)
+            if name == "questions-open" and "questions-scored" in lists and (rid in scored or "(SCORED " in card):
+                if rid in scored and "(LIVE, not yet scored)" in card:
+                    card = card.replace("(LIVE, not yet scored)", "(%s)" % scored[rid], 1)
+                moved.append(card)
+            else:
+                out.append(card)
+        fixed[name] = out
+    if moved:
+        fixed["questions-scored"].extend(moved)
+    # replace from the end so earlier offsets stay valid
+    for name, m in sorted(lists.items(), key=lambda kv: kv[1].start(), reverse=True):
+        block = m.group(1) + "\n".join(fixed[name]) + m.group(3)
+        text = text[:m.start()] + block + text[m.end():]
+    return text
 
 
 def apply_all_chrome(root: Path, today: str, dry: bool = False) -> list[str]:

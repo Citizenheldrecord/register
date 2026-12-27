@@ -119,11 +119,11 @@ def parse_questions(root: Path) -> dict[str, list[dict[str, str]]]:
     if not p.is_file():
         return out
     html = p.read_text(encoding="utf-8")
-    for m in re.finditer(r'<li id="(q-[^"]+)">(.*?)</li>(?=<li id="q-|</ol>)', html, re.S):
+    for m in re.finditer(r'<li id="(q-[^"]+)">(.*?)(?=<li id="q-|<\/ol>)', html, re.S):
         qid, body = m.group(1), m.group(2)
         qm = re.search(r"<p><strong>(.*?)</strong></p>", body, re.S)
-        rm = re.search(r'Row:s*<a href="index.html#row-([^"]+)">', body)
-        xm = re.search(r'Posted on X:s*<a href="([^"]+)">', body)
+        rm = re.search(r'Row:\s*<a href="index.html#row-([^"]+)">', body)
+        xm = re.search(r'Posted on X:\s*<a href="([^"]+)">', body)
         if qm and rm:
             qtext = clean_text(re.sub(r"<[^>]+>", "", qm.group(1)))
             rid = rm.group(1).strip()
@@ -188,6 +188,11 @@ def build_html(root: Path, today: str, built: str = "", update_id: str = "") -> 
                     essays_by_id[er["id"]].append(er)
 
     q_by_id = parse_questions(root)
+    # Fail loudly instead of silently dropping the "Questions on the board" blocks (GO-1242) when
+    # questions.html has question cards but none could be read (broken parser, 27 December 2026).
+    _qp = root / "questions.html"
+    if _qp.is_file() and not q_by_id and re.search(r'<li id="q-', _qp.read_text(encoding="utf-8")):
+        raise SystemExit("BEATS PAGE FAILED: questions.html has question cards but parse_questions read none; the Questions on the board blocks would be dropped")
 
     if not built:
         built = dt.datetime.now(CST).strftime("%Y-%m-%d %H:%M CST")
