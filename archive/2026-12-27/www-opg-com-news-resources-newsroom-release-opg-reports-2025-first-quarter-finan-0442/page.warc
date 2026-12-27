@@ -1,0 +1,101 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-27T10:42:26Z
+WARC-Record-ID: <urn:uuid:982024e4-455b-41cd-8040-c9d1c4991792>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:UISJFQN5WMCO4MEWSWUGQP2NFZN4A6WS
+Content-Length: 478
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.opg.com/news-resources/newsroom/release/opg-reports-2025-first-quarter-financial-results" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://www.opg.com/news-resources/newsroom/release/opg-reports-2025-first-quarter-financial-results>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-27T10:42:26Z
+WARC-Record-ID: <urn:uuid:29fe93f9-da29-4ad2-859c-ea3ba9e75a9f>
+WARC-IP-Address: 198.18.128.14
+WARC-Warcinfo-ID: <urn:uuid:982024e4-455b-41cd-8040-c9d1c4991792>
+WARC-Block-Digest: sha1:GYFOKZFQPCDBNLA2ZOGX52WMN7447RRQ
+Content-Length: 268
+
+GET /news-resources/newsroom/release/opg-reports-2025-first-quarter-financial-results HTTP/1.1
+Host: www.opg.com
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:b3be0fae-4430-4856-b482-cc0f83c9f1a8>
+WARC-Warcinfo-ID: <urn:uuid:982024e4-455b-41cd-8040-c9d1c4991792>
+WARC-Concurrent-To: <urn:uuid:29fe93f9-da29-4ad2-859c-ea3ba9e75a9f>
+WARC-Target-URI: <https://www.opg.com/news-resources/newsroom/release/opg-reports-2025-first-quarter-financial-results>
+WARC-Date: 2026-12-27T10:42:26Z
+WARC-IP-Address: 198.18.128.14
+WARC-Block-Digest: sha1:GW67EKZYRKNIM5X4LZURYXJBHEQYNYJR
+WARC-Payload-Digest: sha1:SE7JRW2WBFL2U2MAHPPVOJOKOKDI5V44
+Content-Type: application/http;msgtype=response
+Content-Length: 7741
+
+HTTP/1.1 403 Forbidden
+Date: Sun, 27 Dec 2026 10:42:26 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 5588
+Connection: close
+Accept-Ch: Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+Cf-Mitigated: challenge
+Content-Security-Policy: default-src 'none'; script-src 'nonce-1LKOCLAixBDylbqFA0iwAq' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'
+Server: cloudflare
+Critical-Ch: Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+Cross-Origin-Embedder-Policy: require-corp
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Origin-Agent-Cluster: ?1
+Permissions-Policy: accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*
+Referrer-Policy: same-origin
+Server-Timing: chlray;desc="a707b7f1ff6eef18"
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+set-cookie: __cf_bm=irk0X0m18gTajnf5IV734CV6Sl3erKrNxLInWaZ01IE-1798368146.2332194-1.0.1.1-1ZmrTHp.JXeQdkbVrYNZgSDDiVpJTrcCiKoXkfan6TRjbbjlCz4pMOX3O0cgHwbdp4NUXAH3W8meDPGhd_etpkEe1fhOLKd9mdKic2IVxUf5HbbUl4d5Ovca86ViOzCL; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=opg.com; Expires=Sun, 27 Dec 2026 11:12:26 GMT
+CF-RAY: a707b7f1ff6eef18-PDX
+
+<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="content-security-policy" content="default-src &#39;none&#39;; script-src &#39;nonce-1LKOCLAixBDylbqFA0iwAq&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv="refresh" content="360"></head><body><div class="main-wrapper" role="main"><div class="main-content"><noscript><div class="h2"><span id="challenge-error-text">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce="1LKOCLAixBDylbqFA0iwAq">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'ChyHLf95lLHcL4MnWQmlqQCBtd0S7fOrUksRMIV9V9cndg2gGqBX50JfBXM5k_Ea9GI9xFhtssruLWc1nAn518BhPjmlmOCngDFF7leubFmuC_R51weRiWMuZocNkURSLA',cITimeS: '1798368146',cN: '1LKOCLAixBDylbqFA0iwAq',cRay: 'a707b7f1ff6eef18',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:"/news-resources/newsroom/release/opg-reports-2025-first-quarter-financial-results?__cf_chl_tk=Cq8_4bUU4a9-cwaNnYZenWCZg6UbEJFjTyuT-B-cmsvjtIN74cp1JMDk6CNtHVfTr8bi2q_9ZAhivM3VhdWJGGLfb9rApJVzC0P1tZ4aCczquX74-1OJwhncV0EdTdvm3_VA8miY5iXHQCeleuDAPqxMVAOi1RqXlSSJwirB30Pw35EMj4B_RNo5VaS7SmxQ_w",cvId: '3',cZone: 'www.opg.com',fa:"/news-resources/newsroom/release/opg-reports-2025-first-quarter-financial-results?__cf_chl_f_tk=Cq8_4bUU4a9-cwaNnYZenWCZg6UbEJFjTyuT-B-cmsvjtIN74cp1JMDk6CNtHVfTr8bi2q_9ZAhivM3VhdWJGGLfb9rApJVzC0P1tZ4aCczquX74-1OJwhncV0EdTdvm3_VA8miY5iXHQCeleuDAPqxMVAOi1RqXlSSJwirB30Pw35EMj4B_RNo5VaS7SmxQ_w",md: 'CnY6pDU8C1uG3YHUaM9fuMyzo5243AsX5Rpss4c5awmy7EL3UAHR1LD8_W7r3o7Ig2Rr7ffqpgJgAeigICCWFNnmSD30eWc9ef9eUvb_76ho7i-uZt-cb2bqzpDgz6Nyslj0A4-H0_pIG4_sw_WUUvTu6_gMLiJ9FAX5HDIgb3UviZlSWaLiPdktbhJz2cKfxcnsVmZznryHGmi1PzvI4X9cNzz3CJU0dXwte2-YyvVczAvegJKreqPa2s-IzLDAzUNhOias3MdZ93Vv2ajxlJPNwxrjWxsoAXveb6m8z0rHWAhC1zAtSMabZ2rO9xn7Yh4Svp4uAj6-GdrORVJOFpYdTVkdGdVdHt0iCPHqXwL7k2biL6GnXZc41h6tf6_bOr3ablt0oGM3-PJD2zQo548VU6nYilgjDIGE6c9xNPaWQuQLJ0KjRLT4QTfkfMTyHDw_j2BFF3U5bON7pDdSxMgC8niNz-_1QzMRLQaycKd2U_7e4caJgAGs5DfZMFeHJ_-Ul88l6uza9Pt-kEbd0Hx8sGxOqLVyIePLURu--w3Urp9wsL0wBM4TGxY68aCZMXDHf7j01zlLPtGirNsJNAZsRmom7-nczy-0qPCGsTu0iAWe1eeJKC9dwfIix9BW3xJQ-Ri1DkY0dHE3zgITAer-YEiZKfG84OYeEImsJIKposaYJ9Zx5tYVXDmWrCJD5VXQXqXWF9K0zqkn0UV8BL7jNQj1hwxrdA',mdrd: 'CgDmJ5GbtskPBXOqYMcQqurr9IQnGipXlfsIlItBj_Qdy03jd68JbhhbGAJZVUw-eHVkWW8cmJ_KHIjCCKPVffZ-nsP_YrjCDuwHjechws134DYB0NeHWUF4jbQzxKYoJXYp5W6BcrbN-088noXH1L6_PNWDMTnCnc_2yJK9UFEHi8McYFGSBiQbmEx6_BEz46tvfboD1LyL8KVLB6Ox0ia_l_EFsorxU5e-RnQ_GAtzJpumEbpLsoyslbMt_kXsdzy_QovJqnaRlUub3htdfwGVGOrI2fcubdY84e0ZHYsw3hU8zszejx1FSpPlv69dyc4QBZTC3HtrnfHl44vtldjxArI_VdUOWADv7Mcd3gL3j3uoqPq1jM7d_G3UIef_3XfDu3VSDBrGhn0DxMko_8S4cx7jzWrfGGuq3Ug',};var a = document.createElement('script');a.nonce = '1LKOCLAixBDylbqFA0iwAq';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a707b7f1ff6eef18';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,"/news-resources/newsroom/release/opg-reports-2025-first-quarter-financial-results?__cf_chl_rt_tk=Cq8_4bUU4a9-cwaNnYZenWCZg6UbEJFjTyuT-B-cmsvjtIN74cp1JMDk6CNtHVfTr8bi2q_9ZAhivM3VhdWJGGLfb9rApJVzC0P1tZ4aCczquX74-1OJwhncV0EdTdvm3_VA8miY5iXHQCeleuDAPqxMVAOi1RqXlSSJwirB30Pw35EMj4B_RNo5VaS7SmxQ_w"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:d76c4c3c-d593-4c5c-aca7-65900d34fe6e>
+WARC-Warcinfo-ID: <urn:uuid:982024e4-455b-41cd-8040-c9d1c4991792>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-27T10:42:26Z
+WARC-Block-Digest: sha1:VLEL7OZUF6OINVAYOUEG4ALHR5OYDW3I
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:982024e4-455b-41cd-8040-c9d1c4991792>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:038471bb-6a26-4ca5-9f00-c2b305d713db>
+WARC-Warcinfo-ID: <urn:uuid:982024e4-455b-41cd-8040-c9d1c4991792>
+WARC-Concurrent-To: <urn:uuid:d76c4c3c-d593-4c5c-aca7-65900d34fe6e>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-27T10:42:26Z
+WARC-Block-Digest: sha1:MJI4VNG4VB3VD2KELMALKCOOTFKLYBUX
+Content-Type: text/plain
+Content-Length: 298
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://www.opg.com/news-resources/newsroom/release/opg-reports-2025-first-quarter-financial-results" 
+
+
