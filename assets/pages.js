@@ -147,7 +147,7 @@ async function boot() {
     const passed = [], failed = [], recorded = [];
     const { closed } = C.closersOf(data.rows);
     // Prefer the scoring entry itself when present; else the promise if it carries a SCORED status.
-    const scoredRows = data.rows.filter(r => /^SCORED/i.test(r.status || ""));
+    const scoredRows = C.currentResults(data.rows);
     const recent = scoredRows.slice().sort((a,b) => {
       const da = C.plainDateISO((a.status.match(/SCORED (\d{1,2} [A-Z][a-z]{2} \d{4})/)||[])[1] || "") || C.rowDateISO(a) || "";
       const db = C.plainDateISO((b.status.match(/SCORED (\d{1,2} [A-Z][a-z]{2} \d{4})/)||[])[1] || "") || C.rowDateISO(b) || "";
@@ -226,3 +226,4 @@ boot().catch(e => {
   const err = document.getElementById("load-error");
   if (err) { err.hidden = false; err.textContent = String(e && e.message ? e.message : e); }
 });
+// fix-pack-2026-12-29

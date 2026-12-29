@@ -70,9 +70,10 @@ def results(root: Path, today: str):
             for a in csv.DictReader(fh):
                 ann[a["id"]] = (a.get("primary_source_url") or "").strip()
     out = []
+    gone = {counts.corrects(r) for r in rows} - {""}
     for r in rows:
         st = (r.get("status") or "").strip()
-        if not st.upper().startswith("SCORED"):
+        if not st.upper().startswith("SCORED") or r["id"] in gone or counts.retired_for(r):
             continue
         pid = (r.get("supersedes_id") or "").strip() or (r.get("follows_id") or "").strip() or r["id"]
         p = by.get(pid, r)
@@ -164,3 +165,4 @@ def main(argv=None):
 
 if __name__ == "__main__":
     sys.exit(main())
+# fix-pack-2026-12-29 (go t6251s30746)

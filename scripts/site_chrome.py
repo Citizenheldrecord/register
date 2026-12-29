@@ -300,7 +300,7 @@ def _scored_labels(root: Path) -> dict[str, str]:
     out: dict[str, str] = {}
     for r in csv.DictReader(open(root / "data" / "entries.csv", encoding="utf-8-sig", newline="")):
         m = re.match(r"(.+)-SCORED-\d+$", (r.get("id") or "").strip())
-        sm = re.match(r"SCORED (\d{1,2} \w+ 20\d\d): (PASS|FAILED|RECORDED)", (r.get("status") or ""))
+        sm = re.match(r"SCORED (\d{1,2} \w+ 20\d\d): (PASS|FAILED|RECORDED|RETIRED)", (r.get("status") or ""))
         if m and sm:
             out[m.group(1)] = "SCORED %s: %s" % (sm.group(1), sm.group(2))
     return out
@@ -399,3 +399,4 @@ def apply_all_chrome(root: Path, today: str, dry: bool = False) -> list[str]:
                 p.write_text(new, encoding="utf-8")
             written.append(rel)
     return written
+# fix-pack-2026-12-29 (go t6251s30746)

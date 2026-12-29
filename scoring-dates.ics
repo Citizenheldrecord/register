@@ -845,21 +845,6 @@ DESCRIPTION:State: Open | Owner: Attorney General of BC (appellant)\; SCC R
 URL:https://register.sovereignrealism.ca/#row-NUCH-FACTUM
 END:VEVENT
 BEGIN:VEVENT
-UID:GX-ON-FACTUM-20270119@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:GX-ON-FACTUM-20270119: by 19 Jan 2027\, hearing day 1 of the appeal
-  in SCC file 42200\, the SCC 42200 docket shows the Attorney General of On
- t...
-DESCRIPTION:State: Open | Owner: Attorney General of Ontario (intervener)\;
-  SCC Registrar | Section: CANADA | Test: by 19 Jan 2027\, hearing day 1 of
-  the appeal in SCC file 42200\, the SCC 42200 docket shows the Attorney Ge
- neral of Ont... | URL: https://register.sovereignrealism.ca/#row-GX-ON-FAC
- TUM-20270119
-URL:https://register.sovereignrealism.ca/#row-GX-ON-FACTUM-20270119
-END:VEVENT
-BEGIN:VEVENT
 UID:UK-M6-RESP-2@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20270120
@@ -955,23 +940,6 @@ DESCRIPTION:State: Open | Owner: Foreign Influence Transparency Commissione
 URL:https://register.sovereignrealism.ca/#row-FIR1-C20261201
 END:VEVENT
 BEGIN:VEVENT
-UID:GEB-TOPUP-JAN2027@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:GEB-TOPUP-JAN2027: by 31 Jan 2027 Bill C-42 (or a successor Act car
- rying the same January 2027 payment) has royal assent\, shown by LEGIS...
-DESCRIPTION:State: Open | Owner: Government of Canada\; Bill C-42 sponsor t
- he Minister of Housing and Infrastructure and Minister responsible for Pac
- ific Economic Development Canada (as printed on the bill)\; Minister of Fi
- nance and National Revenue for the benefit\; Canada Revenue Agency pays\; 
- Parliament for royal assent | Section: CANADA | Test: by 31 Jan 2027 Bill 
- C-42 (or a successor Act carrying the same January 2027 payment) has royal
-  assent\, shown by LEGIS... | URL: https://register.sovereignrealism.ca/#r
- ow-GEB-TOPUP-JAN2027
-URL:https://register.sovereignrealism.ca/#row-GEB-TOPUP-JAN2027
-END:VEVENT
-BEGIN:VEVENT
 UID:GRAHAM-COUNTRIES@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20270131
@@ -1041,19 +1009,19 @@ DESCRIPTION:State: Open | Owner: China / Russia trade\; measure owner KSE I
 URL:https://register.sovereignrealism.ca/#row-TIGER-DU
 END:VEVENT
 BEGIN:VEVENT
-UID:US-EUR-POSTURE-2026@register.sovereignrealism.ca
+UID:US-EUR-POSTURE-2026-C20261229@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:US-EUR-POSTURE-2026: the NATO 3.0 Europe posture review outcome is 
- announced\, and any reduction below 76\,000 US forces in the EUCOM area c.
- ..
+SUMMARY:US-EUR-POSTURE-2026-C20261229: by 31 Jan 2027 the outcome of the US
+  Europe force posture review is announced\, and US forces in the EUCOM are
+ a have n...
 DESCRIPTION:State: Open | Owner: US Secretary of War\; Under Secretary of W
- ar for Policy\; Commander\, US European Command | Section: WATCH | Test: t
- he NATO 3.0 Europe posture review outcome is announced\, and any reduction
-  below 76\,000 US forces in the EUCOM area c... | URL: https://register.so
- vereignrealism.ca/#row-US-EUR-POSTURE-2026
-URL:https://register.sovereignrealism.ca/#row-US-EUR-POSTURE-2026
+ ar for Policy\; Commander\, US European Command | Section: WATCH | Test: b
+ y 31 Jan 2027 the outcome of the US Europe force posture review is announc
+ ed\, and US forces in the EUCOM area have n... | URL: https://register.sov
+ ereignrealism.ca/#row-US-EUR-POSTURE-2026-C20261229
+URL:https://register.sovereignrealism.ca/#row-US-EUR-POSTURE-2026-C20261229
 END:VEVENT
 BEGIN:VEVENT
 UID:MI-LOWRATIO-2027@register.sovereignrealism.ca
@@ -1069,19 +1037,20 @@ DESCRIPTION:State: Open | Owner: Minister of Finance (Department of Finance
 URL:https://register.sovereignrealism.ca/#row-MI-LOWRATIO-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:MI-MISSING-MIDDLE-2027@register.sovereignrealism.ca
+UID:MI-MISSING-MIDDLE-2027-C20261229@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-SUMMARY:MI-MISSING-MIDDLE-2027: by 1 Feb 2027 a Finance Canada\, CMHC or in
- surer primary shows lenders may submit applications under the published mu
- l...
+SUMMARY:MI-MISSING-MIDDLE-2027-C20261229: by 1 Feb 2027 a Finance Canada\, 
+ CMHC or insurer primary shows lenders may submit applications under the pu
+ blished mul...
 DESCRIPTION:State: Open | Owner: Minister of Finance (Department of Finance
   Canada) | Section: CANADA | Test: by 1 Feb 2027 a Finance Canada\, CMHC o
  r insurer primary shows lenders may submit applications under the publishe
  d mul... | URL: https://register.sovereignrealism.ca/#row-MI-MISSING-MIDDL
- E-2027
-URL:https://register.sovereignrealism.ca/#row-MI-MISSING-MIDDLE-2027
+ E-2027-C20261229
+URL:https://register.sovereignrealism.ca/#row-MI-MISSING-MIDDLE-2027-C20261
+ 229
 END:VEVENT
 BEGIN:VEVENT
 UID:US-REMIT-HZ-2027@register.sovereignrealism.ca
@@ -1111,17 +1080,15 @@ DESCRIPTION:State: Open | Owner: Finance Canada (direction) / CITT | Sectio
 URL:https://register.sovereignrealism.ca/#row-FIN-CANNED-VEG-CITT-20270201
 END:VEVENT
 BEGIN:VEVENT
-UID:MRNA-OS@register.sovereignrealism.ca
+UID:MRNA-OS-C20261229@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-SUMMARY:MRNA-OS: by Merck's fourth-quarter 2026 earnings call (2 Feb 2027) 
- Merck or Moderna reports an INTerpath-001 overall survival...
+SUMMARY:MRNA-OS-C20261229: RECORDED\, not scored as PASS or
 DESCRIPTION:State: Open | Owner: Merck & Co. and Moderna | Section: WATCH |
-  Test: by Merck's fourth-quarter 2026 earnings call (2 Feb 2027) Merck or 
- Moderna reports an INTerpath-001 overall survival... | URL: https://regist
- er.sovereignrealism.ca/#row-MRNA-OS
-URL:https://register.sovereignrealism.ca/#row-MRNA-OS
+  Test: RECORDED\, not scored as PASS or | URL: https://register.sovereignr
+ ealism.ca/#row-MRNA-OS-C20261229
+URL:https://register.sovereignrealism.ca/#row-MRNA-OS-C20261229
 END:VEVENT
 BEGIN:VEVENT
 UID:MRNA-REG-FILE@register.sovereignrealism.ca
@@ -1208,21 +1175,6 @@ DESCRIPTION:State: Open | Owner: Governor in Council / Minister of Health /
 URL:https://register.sovereignrealism.ca/#row-PHAC-EBOLA-ORDER-20270225
 END:VEVENT
 BEGIN:VEVENT
-UID:COVID-RESIDUE@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270227
-SUMMARY:COVID-RESIDUE: on 26 Feb 2027 a dated table covers every listed fed
- eral and Alberta COVID measure\, each with legal basis\, end date...
-DESCRIPTION:State: Open | Owner: Desk (the trace)\; answerable per measure:
-  Government of Canada (department per measure) and Government of Alberta (
- ministry per measure) | Section: DESK | Test: on 26 Feb 2027 a dated table
-  covers every listed federal and Alberta COVID measure\, each with legal b
- asis\, end date... | URL: https://register.sovereignrealism.ca/#row-COVID-
- RESIDUE
-URL:https://register.sovereignrealism.ca/#row-COVID-RESIDUE
-END:VEVENT
-BEGIN:VEVENT
 UID:COVID-RESIDUE-C20261024@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20270226
@@ -1251,19 +1203,6 @@ DESCRIPTION:State: Open | Owner: Premier Lorne Doerkson / Minister of Finan
   review of t... | URL: https://register.sovereignrealism.ca/#row-BC-FIN-RE
  VIEW
 URL:https://register.sovereignrealism.ca/#row-BC-FIN-REVIEW
-END:VEVENT
-BEGIN:VEVENT
-UID:C4-FILL@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
-SUMMARY:C4-FILL: GAC or CBSA publishes\, or confirms on the record\, total 
- year one EV units entered against the 49\,000 quota by 31 Mar...
-DESCRIPTION:State: Open | Owner: GAC (Trade Controls) / Finance | Section: 
- CANADA | Test: GAC or CBSA publishes\, or confirms on the record\, total y
- ear one EV units entered against the 49\,000 quota by 31 Mar... | URL: htt
- ps://register.sovereignrealism.ca/#row-C4-FILL
-URL:https://register.sovereignrealism.ca/#row-C4-FILL
 END:VEVENT
 BEGIN:VEVENT
 UID:CAN-SEED-RATE@register.sovereignrealism.ca
@@ -1336,22 +1275,6 @@ DESCRIPTION:State: Open | Owner: Minister of Canadian Identity and Culture
 URL:https://register.sovereignrealism.ca/#row-AV-600-FLOW-20270331
 END:VEVENT
 BEGIN:VEVENT
-UID:BDN-FID-2027@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:BDN-FID-2027: by 31 Mar 2027 Equinor\, Shell\, Natural Resources Ca
- nada or the Government of Newfoundland and Labrador announces a po...
-DESCRIPTION:State: Open | Owner: Minister of Energy and Natural Resources a
- nd Minister of Fisheries (Government of Canada)\, with the Premier and Min
- ister of Energy and Mines of Newfoundland and Labrador (joint approval)\; 
- the Final Investment Decision itself is Equinor's and Shell's | Section: C
- ANADA | Test: by 31 Mar 2027 Equinor\, Shell\, Natural Resources Canada or
-  the Government of Newfoundland and Labrador announces a po... | URL: http
- s://register.sovereignrealism.ca/#row-BDN-FID-2027
-URL:https://register.sovereignrealism.ca/#row-BDN-FID-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:BDN-FID-PETRONAS-2027@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20270331
@@ -1394,6 +1317,19 @@ DESCRIPTION:State: Open | Owner: Minister of Indigenous Services (Mandy Gul
  t\, 45-1) has been reported from committee and received royal assent on or
   befo... | URL: https://register.sovereignrealism.ca/#row-C37-CHAIN-2027
 URL:https://register.sovereignrealism.ca/#row-C37-CHAIN-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:C4-FILL-C20261229@register.sovereignrealism.ca
+DTSTAMP:20261229T180000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:C4-FILL-C20261229: GAC or CBSA publishes\, or confirms on the recor
+ d\, total year one EV units entered against the 49\,000 quota by 31 Mar...
+DESCRIPTION:State: Open | Owner: GAC (Trade Controls) / Finance | Section: 
+ CANADA | Test: GAC or CBSA publishes\, or confirms on the record\, total y
+ ear one EV units entered against the 49\,000 quota by 31 Mar... | URL: htt
+ ps://register.sovereignrealism.ca/#row-C4-FILL-C20261229
+URL:https://register.sovereignrealism.ca/#row-C4-FILL-C20261229
 END:VEVENT
 BEGIN:VEVENT
 UID:CA-PSOPS-IN2-DISCLOSE-20270331@register.sovereignrealism.ca
@@ -1947,20 +1883,6 @@ DESCRIPTION:State: Open | Owner: Desk (Barry Sharp) | Section: WATCH | Test
 URL:https://register.sovereignrealism.ca/#row-BND-TAR-90
 END:VEVENT
 BEGIN:VEVENT
-UID:CBSA-RACRIP-SUNSET-20270401@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20270401
-DTEND;VALUE=DATE:20270402
-SUMMARY:CBSA-RACRIP-SUNSET-20270401: by 1 Apr 2027 a CBSA primary states th
- at the Remote Areas Commercial Reporting Interim Program (RACRIP) has clos
- ed\, o...
-DESCRIPTION:State: Open | Owner: Canada Border Services Agency | Section: C
- ANADA | Test: by 1 Apr 2027 a CBSA primary states that the Remote Areas Co
- mmercial Reporting Interim Program (RACRIP) has closed\, o... | URL: https
- ://register.sovereignrealism.ca/#row-CBSA-RACRIP-SUNSET-20270401
-URL:https://register.sovereignrealism.ca/#row-CBSA-RACRIP-SUNSET-20270401
-END:VEVENT
-BEGIN:VEVENT
 UID:FBBAN-NEWHOME-REG-20270331@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20270401
@@ -2019,6 +1941,21 @@ DESCRIPTION:State: Open | Owner: PMO / Finance / GAC / DND | Section: CANAD
 URL:https://register.sovereignrealism.ca/#row-SINGLE-TAB-FY
 END:VEVENT
 BEGIN:VEVENT
+UID:CBSA-RACRIP-SUNSET-20270401-C20261229@register.sovereignrealism.ca
+DTSTAMP:20261229T180000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:CBSA-RACRIP-SUNSET-20270401-C20261229: on 8 Apr 2027 Customs Notice
+  26-34 stands and no CBSA or CFIA primary shows RACRIP extended or still o
+ perating after...
+DESCRIPTION:State: Open | Owner: Canada Border Services Agency | Section: C
+ ANADA | Test: on 8 Apr 2027 Customs Notice 26-34 stands and no CBSA or CFI
+ A primary shows RACRIP extended or still operating after... | URL: https:/
+ /register.sovereignrealism.ca/#row-CBSA-RACRIP-SUNSET-20270401-C20261229
+URL:https://register.sovereignrealism.ca/#row-CBSA-RACRIP-SUNSET-20270401-C
+ 20261229
+END:VEVENT
+BEGIN:VEVENT
 UID:DGR-CLOSE-15JAN@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20270415
@@ -2033,17 +1970,15 @@ DESCRIPTION:State: Open | Owner: Privy Council (Governor in Council) / Majo
 URL:https://register.sovereignrealism.ca/#row-DGR-CLOSE-15JAN
 END:VEVENT
 BEGIN:VEVENT
-UID:NUCH-SCC@register.sovereignrealism.ca
+UID:NUCH-SCC-C20261229@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
-SUMMARY:NUCH-SCC: the SCC 42379 docket (BC v. Nuchatlaht) shows a hearing d
- ate set by 16 Apr 2027
+SUMMARY:NUCH-SCC-C20261229: RECORDED\, not scored as PASS or
 DESCRIPTION:State: Open | Owner: SCC\; Attorney General of BC (appellant) |
-  Section: CANADA | Test: the SCC 42379 docket (BC v. Nuchatlaht) shows a h
- earing date set by 16 Apr 2027 | URL: https://register.sovereignrealism.ca
- /#row-NUCH-SCC
-URL:https://register.sovereignrealism.ca/#row-NUCH-SCC
+  Section: CANADA | Test: RECORDED\, not scored as PASS or | URL: https://r
+ egister.sovereignrealism.ca/#row-NUCH-SCC-C20261229
+URL:https://register.sovereignrealism.ca/#row-NUCH-SCC-C20261229
 END:VEVENT
 BEGIN:VEVENT
 UID:LIM-REBUILD-C20261022@register.sovereignrealism.ca
@@ -2182,6 +2117,24 @@ DESCRIPTION:State: Open | Owner: European Commission (DG HOME) and member-s
  bout end March 2027) show returns to third countries... | URL: https://reg
  ister.sovereignrealism.ca/#row-EU-RETURN
 URL:https://register.sovereignrealism.ca/#row-EU-RETURN
+END:VEVENT
+BEGIN:VEVENT
+UID:GEB-TOPUP-JAN2027-C20261229@register.sovereignrealism.ca
+DTSTAMP:20261229T180000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:GEB-TOPUP-JAN2027-C20261229: by 30 Apr 2027 a Canada Revenue Agency
+  or Department of Finance primary states that the one-time Canada Grocerie
+ s and...
+DESCRIPTION:State: Open | Owner: Government of Canada\; Bill C-42 sponsor t
+ he Minister of Housing and Infrastructure and Minister responsible for Pac
+ ific Economic Development Canada (as printed on the bill)\; Minister of Fi
+ nance and National Revenue for the benefit\; Canada Revenue Agency pays\; 
+ Parliament for royal assent | Section: CANADA | Test: by 30 Apr 2027 a Can
+ ada Revenue Agency or Department of Finance primary states that the one-ti
+ me Canada Groceries and... | URL: https://register.sovereignrealism.ca/#ro
+ w-GEB-TOPUP-JAN2027-C20261229
+URL:https://register.sovereignrealism.ca/#row-GEB-TOPUP-JAN2027-C20261229
 END:VEVENT
 BEGIN:VEVENT
 UID:PRIVACY-JOIN@register.sovereignrealism.ca
@@ -2446,19 +2399,20 @@ DESCRIPTION:State: Open | Owner: Government of Canada\, Global Affairs Cana
 URL:https://register.sovereignrealism.ca/#row-RAISINA-CANADA-202705
 END:VEVENT
 BEGIN:VEVENT
-UID:FIREARMS-PROTORDER-20270603@register.sovereignrealism.ca
+UID:FIREARMS-PROTORDER-20270603-C20261229@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
-SUMMARY:FIREARMS-PROTORDER-20270603: on 3 Jun 2027 the named provisions are
-  in force\, shown by this Order remaining unamended and by the Justice Law
- s cons...
+SUMMARY:FIREARMS-PROTORDER-20270603-C20261229: on 3 Jun 2027 section 15\, s
+ ubsection 38(2) and sections 40 and 41 of S.C. 2023\, c. 32 (the definitio
+ n of protection o...
 DESCRIPTION:State: Open | Owner: Minister of Public Safety and Emergency Pr
- eparedness / Governor in Council | Section: CANADA | Test: on 3 Jun 2027 t
- he named provisions are in force\, shown by this Order remaining unamended
-  and by the Justice Laws cons... | URL: https://register.sovereignrealism.
- ca/#row-FIREARMS-PROTORDER-20270603
-URL:https://register.sovereignrealism.ca/#row-FIREARMS-PROTORDER-20270603
+ eparedness / Governor in Council | Section: CANADA | Test: on 3 Jun 2027 s
+ ection 15\, subsection 38(2) and sections 40 and 41 of S.C. 2023\, c. 32 (
+ the definition of protection o... | URL: https://register.sovereignrealism
+ .ca/#row-FIREARMS-PROTORDER-20270603-C20261229
+URL:https://register.sovereignrealism.ca/#row-FIREARMS-PROTORDER-20270603-C
+ 20261229
 END:VEVENT
 BEGIN:VEVENT
 UID:AB-CI-SPRING2027@register.sovereignrealism.ca
@@ -2566,20 +2520,6 @@ DESCRIPTION:State: Open | Owner: Minister of Innovation\, Science and Indus
  ement\, or a statement by Stellantis\, Unifor or the Minister of Innovatio
  n... | URL: https://register.sovereignrealism.ca/#row-BRAMP-FT-20270630
 URL:https://register.sovereignrealism.ca/#row-BRAMP-FT-20270630
-END:VEVENT
-BEGIN:VEVENT
-UID:BROADBAND-98-2026@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20270630
-DTEND;VALUE=DATE:20270701
-SUMMARY:BROADBAND-98-2026: by 30 Jun 2027\, ISED's own published household 
- availability figure for 2026 shows at least 98 per cent of Canadian ho...
-DESCRIPTION:State: Open | Owner: Innovation\, Science and Economic Developm
- ent Canada (ISED) | Section: CANADA | Test: by 30 Jun 2027\, ISED's own pu
- blished household availability figure for 2026 shows at least 98 per cent 
- of Canadian ho... | URL: https://register.sovereignrealism.ca/#row-BROADBA
- ND-98-2026
-URL:https://register.sovereignrealism.ca/#row-BROADBAND-98-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:C10-CMTI-APPT-20270630@register.sovereignrealism.ca
@@ -3263,36 +3203,6 @@ DESCRIPTION:State: Open | Owner: BC Office of the Comptroller General (Mini
 URL:https://register.sovereignrealism.ca/#row-PA-NOTE28-27
 END:VEVENT
 BEGIN:VEVENT
-UID:QC-LHLF-TUNNEL-20270831@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20270831
-DTEND;VALUE=DATE:20270901
-SUMMARY:QC-LHLF-TUNNEL-20270831: by 31 Aug 2027 the Quebec infrastructure d
- ashboard lists project 114 as En service\, or a Quebec primary states that
-  t...
-DESCRIPTION:State: Open | Owner: Ministere des Transports et de la Mobilite
-  durable\, with the Societe quebecoise des infrastructures | Section: CANA
- DA | Test: by 31 Aug 2027 the Quebec infrastructure dashboard lists projec
- t 114 as En service\, or a Quebec primary states that t... | URL: https://
- register.sovereignrealism.ca/#row-QC-LHLF-TUNNEL-20270831
-URL:https://register.sovereignrealism.ca/#row-QC-LHLF-TUNNEL-20270831
-END:VEVENT
-BEGIN:VEVENT
-UID:QC-VAUDREUIL-HOSP-20270831@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20270831
-DTEND;VALUE=DATE:20270901
-SUMMARY:QC-VAUDREUIL-HOSP-20270831: by 31 Aug 2027 the Quebec infrastructur
- e dashboard lists project 92 as En service\, or a Quebec or Sante Quebec p
- rimar...
-DESCRIPTION:State: Open | Owner: Sante Quebec Monteregie-Ouest (Minister of
-  Health)\, managed by the Societe quebecoise des infrastructures | Section
- : CANADA | Test: by 31 Aug 2027 the Quebec infrastructure dashboard lists 
- project 92 as En service\, or a Quebec or Sante Quebec primar... | URL: ht
- tps://register.sovereignrealism.ca/#row-QC-VAUDREUIL-HOSP-20270831
-URL:https://register.sovereignrealism.ca/#row-QC-VAUDREUIL-HOSP-20270831
-END:VEVENT
-BEGIN:VEVENT
 UID:CLFNS-JR@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20270901
@@ -3516,19 +3426,6 @@ DESCRIPTION:State: Open | Owner: Pacific Link proponents (development led b
 URL:https://register.sovereignrealism.ca/#row-PL-EARLYWORK
 END:VEVENT
 BEGIN:VEVENT
-UID:PROG-GDP@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20271031
-DTEND;VALUE=DATE:20271101
-SUMMARY:PROG-GDP: program expenses for 2026-27 are at or below 13.0 per cen
- t of GDP in the Fiscal Reference Tables published in fall 2027
-DESCRIPTION:State: Open | Owner: Minister of Finance | Section: CANADA | Te
- st: program expenses for 2026-27 are at or below 13.0 per cent of GDP in t
- he Fiscal Reference Tables published in fall 2027 | URL: https://register.
- sovereignrealism.ca/#row-PROG-GDP
-URL:https://register.sovereignrealism.ca/#row-PROG-GDP
-END:VEVENT
-BEGIN:VEVENT
 UID:DNG-CAP-28@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20271105
@@ -3624,6 +3521,19 @@ DESCRIPTION:State: Open | Owner: Minister of National Defence / Department
  that are servic... | URL: https://register.sovereignrealism.ca/#row-DND-AE
  RO-SERV-NEXT-DRR
 URL:https://register.sovereignrealism.ca/#row-DND-AERO-SERV-NEXT-DRR
+END:VEVENT
+BEGIN:VEVENT
+UID:PROG-GDP-C20261229@register.sovereignrealism.ca
+DTSTAMP:20261229T180000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:PROG-GDP-C20261229: program expenses for 2026-27 are at or below 13
+ .0 per cent of GDP in the Fiscal Reference Tables published in fall 20...
+DESCRIPTION:State: Open | Owner: Minister of Finance | Section: CANADA | Te
+ st: program expenses for 2026-27 are at or below 13.0 per cent of GDP in t
+ he Fiscal Reference Tables published in fall 20... | URL: https://register
+ .sovereignrealism.ca/#row-PROG-GDP-C20261229
+URL:https://register.sovereignrealism.ca/#row-PROG-GDP-C20261229
 END:VEVENT
 BEGIN:VEVENT
 UID:C22-LAWFUL-ACCESS-P2-CIF-20271216@register.sovereignrealism.ca
@@ -4156,36 +4066,6 @@ DESCRIPTION:State: Open | Owner: Parliament of Canada / Privy Council Offic
 URL:https://register.sovereignrealism.ca/#row-PUB-REGISTER
 END:VEVENT
 BEGIN:VEVENT
-UID:QC-A19-EXT-20271231@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20271231
-DTEND;VALUE=DATE:20280101
-SUMMARY:QC-A19-EXT-20271231: by 31 Dec 2027 the Quebec infrastructure dashb
- oard lists project 143 as En service\, or a Quebec primary states that t..
- .
-DESCRIPTION:State: Open | Owner: Ministere des Transports et de la Mobilite
-  durable | Section: CANADA | Test: by 31 Dec 2027 the Quebec infrastructur
- e dashboard lists project 143 as En service\, or a Quebec primary states t
- hat t... | URL: https://register.sovereignrealism.ca/#row-QC-A19-EXT-20271
- 231
-URL:https://register.sovereignrealism.ca/#row-QC-A19-EXT-20271231
-END:VEVENT
-BEGIN:VEVENT
-UID:QC-OLYMPIC-ROOF-20271231@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20271231
-DTEND;VALUE=DATE:20280101
-SUMMARY:QC-OLYMPIC-ROOF-20271231: by 31 Dec 2027 the Quebec infrastructure 
- dashboard lists project 53 as En service\, or a Quebec or Parc olympique p
- rim...
-DESCRIPTION:State: Open | Owner: Parc olympique (Minister of Tourism)\, in 
- association with the Societe quebecoise des infrastructures | Section: CAN
- ADA | Test: by 31 Dec 2027 the Quebec infrastructure dashboard lists proje
- ct 53 as En service\, or a Quebec or Parc olympique prim... | URL: https:/
- /register.sovereignrealism.ca/#row-QC-OLYMPIC-ROOF-20271231
-URL:https://register.sovereignrealism.ca/#row-QC-OLYMPIC-ROOF-20271231
-END:VEVENT
-BEGIN:VEVENT
 UID:QC-REM-YUL-20271231@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20271231
@@ -4214,21 +4094,6 @@ DESCRIPTION:State: Open | Owner: Parliament of Canada / Minister of Immigra
 URL:https://register.sovereignrealism.ca/#row-QC-STANDARD
 END:VEVENT
 BEGIN:VEVENT
-UID:QC-TOURTES-BRIDGE-20271231@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20271231
-DTEND;VALUE=DATE:20280101
-SUMMARY:QC-TOURTES-BRIDGE-20271231: by 31 Dec 2027 the Quebec infrastructur
- e dashboard lists project 99 as En service\, or a Quebec primary states th
- at th...
-DESCRIPTION:State: Open | Owner: Ministere des Transports et de la Mobilite
-  durable\, with the Societe quebecoise des infrastructures | Section: CANA
- DA | Test: by 31 Dec 2027 the Quebec infrastructure dashboard lists projec
- t 99 as En service\, or a Quebec primary states that th... | URL: https://
- register.sovereignrealism.ca/#row-QC-TOURTES-BRIDGE-20271231
-URL:https://register.sovereignrealism.ca/#row-QC-TOURTES-BRIDGE-20271231
-END:VEVENT
-BEGIN:VEVENT
 UID:TIGER-UKMFG@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20271231
@@ -4253,19 +4118,6 @@ DESCRIPTION:State: Open | Owner: BC Ministry of Indigenous Relations and Re
  tified in BC in 2... | URL: https://register.sovereignrealism.ca/#row-TITL
  E-MAP
 URL:https://register.sovereignrealism.ca/#row-TITLE-MAP
-END:VEVENT
-BEGIN:VEVENT
-UID:TR-PR-200K-2027@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20271231
-DTEND;VALUE=DATE:20280101
-SUMMARY:TR-PR-200K-2027: by 31 Dec 2027 an IRCC primary states the time-lim
- ited measure processed or allocated the printed cohort spaces (up t...
-DESCRIPTION:State: Open | Owner: Minister of Immigration\, Refugees and Cit
- izenship | Section: CANADA | Test: by 31 Dec 2027 an IRCC primary states t
- he time-limited measure processed or allocated the printed cohort spaces (
- up t... | URL: https://register.sovereignrealism.ca/#row-TR-PR-200K-2027
-URL:https://register.sovereignrealism.ca/#row-TR-PR-200K-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:UK-CH-NEARZERO-20271231@register.sovereignrealism.ca
@@ -4411,18 +4263,19 @@ DESCRIPTION:State: Open | Owner: CMHC / Housing\, Infrastructure and Commun
 URL:https://register.sovereignrealism.ca/#row-HOUSING-STARTS
 END:VEVENT
 BEGIN:VEVENT
-UID:CAP-RATIO-27@register.sovereignrealism.ca
+UID:CAP-RATIO-27-C20261229@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20280331
 DTEND;VALUE=DATE:20280401
-SUMMARY:CAP-RATIO-27: 2027 national housing completions divided by the 2027
-  population increase (1 Jan 2027 to 1 Jan 2028) is higher than t...
+SUMMARY:CAP-RATIO-27-C20261229: 2027 housing completions in Canada (CMHC St
+ arts and Completions Survey\, all areas\, four quarters) divided by the 20
+ 27...
 DESCRIPTION:State: Open | Owner: Minister of Housing\, Infrastructure and C
- ommunities / CMHC | Section: CANADA | Test: 2027 national housing completi
- ons divided by the 2027 population increase (1 Jan 2027 to 1 Jan 2028) is 
- higher than t... | URL: https://register.sovereignrealism.ca/#row-CAP-RATI
- O-27
-URL:https://register.sovereignrealism.ca/#row-CAP-RATIO-27
+ ommunities / CMHC | Section: CANADA | Test: 2027 housing completions in Ca
+ nada (CMHC Starts and Completions Survey\, all areas\, four quarters) divi
+ ded by the 2027... | URL: https://register.sovereignrealism.ca/#row-CAP-RA
+ TIO-27-C20261229
+URL:https://register.sovereignrealism.ca/#row-CAP-RATIO-27-C20261229
 END:VEVENT
 BEGIN:VEVENT
 UID:FSS-ACCEL-AGREE-20280331@register.sovereignrealism.ca
@@ -4511,6 +4364,86 @@ DESCRIPTION:State: Open | Owner: Trans Mountain Corporation / Pembina\; Gov
 URL:https://register.sovereignrealism.ca/#row-PL-FID
 END:VEVENT
 BEGIN:VEVENT
+UID:QC-A19-EXT-20271231-C20261229@register.sovereignrealism.ca
+DTSTAMP:20261229T180000Z
+DTSTART;VALUE=DATE:20280430
+DTEND;VALUE=DATE:20280501
+SUMMARY:QC-A19-EXT-20271231-C20261229: by 30 Apr 2028 a Quebec primary show
+ s that the Autoroute 19 extension between Laval and Bois-des-Filion was co
+ mmissio...
+DESCRIPTION:State: Open | Owner: Ministere des Transports et de la Mobilite
+  durable | Section: CANADA | Test: by 30 Apr 2028 a Quebec primary shows t
+ hat the Autoroute 19 extension between Laval and Bois-des-Filion was commi
+ ssio... | URL: https://register.sovereignrealism.ca/#row-QC-A19-EXT-202712
+ 31-C20261229
+URL:https://register.sovereignrealism.ca/#row-QC-A19-EXT-20271231-C20261229
+END:VEVENT
+BEGIN:VEVENT
+UID:QC-LHLF-TUNNEL-20270831-C20261229@register.sovereignrealism.ca
+DTSTAMP:20261229T180000Z
+DTSTART;VALUE=DATE:20280430
+DTEND;VALUE=DATE:20280501
+SUMMARY:QC-LHLF-TUNNEL-20270831-C20261229: by 30 Apr 2028 a Quebec primary 
+ shows that the Louis-Hippolyte-La Fontaine tunnel refurbishment was commis
+ sioned on o...
+DESCRIPTION:State: Open | Owner: Ministere des Transports et de la Mobilite
+  durable\, with the Societe quebecoise des infrastructures | Section: CANA
+ DA | Test: by 30 Apr 2028 a Quebec primary shows that the Louis-Hippolyte-
+ La Fontaine tunnel refurbishment was commissioned on o... | URL: https://r
+ egister.sovereignrealism.ca/#row-QC-LHLF-TUNNEL-20270831-C20261229
+URL:https://register.sovereignrealism.ca/#row-QC-LHLF-TUNNEL-20270831-C2026
+ 1229
+END:VEVENT
+BEGIN:VEVENT
+UID:QC-OLYMPIC-ROOF-20271231-C20261229@register.sovereignrealism.ca
+DTSTAMP:20261229T180000Z
+DTSTART;VALUE=DATE:20280430
+DTEND;VALUE=DATE:20280501
+SUMMARY:QC-OLYMPIC-ROOF-20271231-C20261229: by 30 Apr 2028 a Quebec or Parc
+  olympique primary shows that the Olympic Stadium roof reconstruction was 
+ commissioned...
+DESCRIPTION:State: Open | Owner: Parc olympique (Minister of Tourism)\, in 
+ association with the Societe quebecoise des infrastructures | Section: CAN
+ ADA | Test: by 30 Apr 2028 a Quebec or Parc olympique primary shows that t
+ he Olympic Stadium roof reconstruction was commissioned... | URL: https://
+ register.sovereignrealism.ca/#row-QC-OLYMPIC-ROOF-20271231-C20261229
+URL:https://register.sovereignrealism.ca/#row-QC-OLYMPIC-ROOF-20271231-C202
+ 61229
+END:VEVENT
+BEGIN:VEVENT
+UID:QC-TOURTES-BRIDGE-20271231-C20261229@register.sovereignrealism.ca
+DTSTAMP:20261229T180000Z
+DTSTART;VALUE=DATE:20280430
+DTEND;VALUE=DATE:20280501
+SUMMARY:QC-TOURTES-BRIDGE-20271231-C20261229: by 30 Apr 2028 a Quebec prima
+ ry shows that the new Ile-aux-Tourtes bridge was commissioned on or before
+  31 Dec 2027....
+DESCRIPTION:State: Open | Owner: Ministere des Transports et de la Mobilite
+  durable\, with the Societe quebecoise des infrastructures | Section: CANA
+ DA | Test: by 30 Apr 2028 a Quebec primary shows that the new Ile-aux-Tour
+ tes bridge was commissioned on or before 31 Dec 2027.... | URL: https://re
+ gister.sovereignrealism.ca/#row-QC-TOURTES-BRIDGE-20271231-C20261229
+URL:https://register.sovereignrealism.ca/#row-QC-TOURTES-BRIDGE-20271231-C2
+ 0261229
+END:VEVENT
+BEGIN:VEVENT
+UID:QC-VAUDREUIL-HOSP-20270831-C20261229@register.sovereignrealism.ca
+DTSTAMP:20261229T180000Z
+DTSTART;VALUE=DATE:20280430
+DTEND;VALUE=DATE:20280501
+SUMMARY:QC-VAUDREUIL-HOSP-20270831-C20261229: by 30 Apr 2028 a Quebec or Sa
+ nte Quebec primary shows that the Vaudreuil-Soulanges hospital was commiss
+ ioned on or be...
+DESCRIPTION:State: Open | Owner: Sante Quebec Monteregie-Ouest (Minister of
+  Health)\, managed by the Societe quebecoise des infrastructures | Section
+ : CANADA | Test: by 30 Apr 2028 a Quebec or Sante Quebec primary shows tha
+ t the Vaudreuil-Soulanges hospital was commissioned on or be... | URL: htt
+ ps://register.sovereignrealism.ca/#row-QC-VAUDREUIL-HOSP-20270831-C2026122
+ 9
+URL:https://register.sovereignrealism.ca/#row-QC-VAUDREUIL-HOSP-20270831-C2
+ 0261229
+END:VEVENT
+BEGIN:VEVENT
 UID:A3@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20280630
@@ -4521,6 +4454,21 @@ DESCRIPTION:State: Open | Owner: Provinces / Internal Trade | Section: CANA
  DA | Test: interprovincial mutual recognition for goods with a measured ba
  rrier cut | URL: https://register.sovereignrealism.ca/#row-A3
 URL:https://register.sovereignrealism.ca/#row-A3
+END:VEVENT
+BEGIN:VEVENT
+UID:BROADBAND-98-2026-C20261229@register.sovereignrealism.ca
+DTSTAMP:20261229T180000Z
+DTSTART;VALUE=DATE:20280630
+DTEND;VALUE=DATE:20280701
+SUMMARY:BROADBAND-98-2026-C20261229: ISED's confirmed actual figure for 202
+ 6 shows at least 98 per cent of Canadian households with access to downloa
+ d of...
+DESCRIPTION:State: Open | Owner: Innovation\, Science and Economic Developm
+ ent Canada (ISED) | Section: CANADA | Test: ISED's confirmed actual figure
+  for 2026 shows at least 98 per cent of Canadian households with access to
+  download of... | URL: https://register.sovereignrealism.ca/#row-BROADBAND
+ -98-2026-C20261229
+URL:https://register.sovereignrealism.ca/#row-BROADBAND-98-2026-C20261229
 END:VEVENT
 BEGIN:VEVENT
 UID:ESDC-EI-ADOPT-COUNT-20280630@register.sovereignrealism.ca
@@ -4578,15 +4526,17 @@ DESCRIPTION:State: Open | Owner: Telesat Corporation | Section: CANADA | Te
 URL:https://register.sovereignrealism.ca/#row-LIGHTSPEED-GLOBAL-20280630
 END:VEVENT
 BEGIN:VEVENT
-UID:N3@register.sovereignrealism.ca
+UID:N3-C20261229@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20280630
 DTEND;VALUE=DATE:20280701
-SUMMARY:N3: the industrial carbon price is confined in statute
+SUMMARY:N3-C20261229: by 30 Jun 2028 a federal statute confines the industr
+ ial carbon price to named trade-exposed sectors and bars the net...
 DESCRIPTION:State: Open | Owner: ECCC / Parliament | Section: CANADA | Test
- : the industrial carbon price is confined in statute | URL: https://regist
- er.sovereignrealism.ca/#row-N3
-URL:https://register.sovereignrealism.ca/#row-N3
+ : by 30 Jun 2028 a federal statute confines the industrial carbon price to
+  named trade-exposed sectors and bars the net... | URL: https://register.s
+ overeignrealism.ca/#row-N3-C20261229
+URL:https://register.sovereignrealism.ca/#row-N3-C20261229
 END:VEVENT
 BEGIN:VEVENT
 UID:NNBI-3SITES-RFP-20280630@register.sovereignrealism.ca
@@ -4645,17 +4595,15 @@ DESCRIPTION:State: Open | Owner: Minister of Immigration\, Refugees and Cit
 URL:https://register.sovereignrealism.ca/#row-RCIP-5500-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:OP-BAL-2728@register.sovereignrealism.ca
+UID:TR-PR-200K-2027-C20261229@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20281130
-DTEND;VALUE=DATE:20281201
-SUMMARY:OP-BAL-2728: a Finance Canada primary shows day-to-day operating sp
- ending balanced by revenues (operating balance zero or better)...
-DESCRIPTION:State: Open | Owner: Minister of Finance / Department of Financ
- e Canada | Section: CANADA | Test: a Finance Canada primary shows day-to-d
- ay operating spending balanced by revenues (operating balance zero or bett
- er)... | URL: https://register.sovereignrealism.ca/#row-OP-BAL-2728
-URL:https://register.sovereignrealism.ca/#row-OP-BAL-2728
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+SUMMARY:TR-PR-200K-2027-C20261229: RECORDED\, not scored as PASS or
+DESCRIPTION:State: Open | Owner: Minister of Immigration\, Refugees and Cit
+ izenship | Section: CANADA | Test: RECORDED\, not scored as PASS or | URL:
+  https://register.sovereignrealism.ca/#row-TR-PR-200K-2027-C20261229
+URL:https://register.sovereignrealism.ca/#row-TR-PR-200K-2027-C20261229
 END:VEVENT
 BEGIN:VEVENT
 UID:STUDY-ARR-2027@register.sovereignrealism.ca
@@ -4866,6 +4814,21 @@ DESCRIPTION:State: Open | Owner: UK Government (Defra and Department for Bu
 URL:https://register.sovereignrealism.ca/#row-UK-SPS-EXPORTS-20290331
 END:VEVENT
 BEGIN:VEVENT
+UID:OP-BAL-2728-C20261229@register.sovereignrealism.ca
+DTSTAMP:20261229T180000Z
+DTSTART;VALUE=DATE:20290531
+DTEND;VALUE=DATE:20290601
+SUMMARY:OP-BAL-2728-C20261229: the first budget or fiscal update reporting 
+ the actual 2027-28 operating balance shows it at zero or better on the Bu.
+ ..
+DESCRIPTION:State: Open | Owner: Minister of Finance / Department of Financ
+ e Canada | Section: CANADA | Test: the first budget or fiscal update repor
+ ting the actual 2027-28 operating balance shows it at zero or better on th
+ e Bu... | URL: https://register.sovereignrealism.ca/#row-OP-BAL-2728-C2026
+ 1229
+URL:https://register.sovereignrealism.ca/#row-OP-BAL-2728-C20261229
+END:VEVENT
+BEGIN:VEVENT
 UID:PS-330@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20290630
@@ -4988,19 +4951,6 @@ DESCRIPTION:State: Open | Owner: European Commission (Commissioner for impl
 URL:https://register.sovereignrealism.ca/#row-EU-SIMPL-375
 END:VEVENT
 BEGIN:VEVENT
-UID:FRANCO-12PCT-2029@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20291231
-DTEND;VALUE=DATE:20300101
-SUMMARY:FRANCO-12PCT-2029: an IRCC levels plan or annual report for 2029 sh
- ows Francophone permanent resident admissions outside Quebec at 12 pe...
-DESCRIPTION:State: Open | Owner: Minister of Immigration\, Refugees and Cit
- izenship | Section: CANADA | Test: an IRCC levels plan or annual report fo
- r 2029 shows Francophone permanent resident admissions outside Quebec at 1
- 2 pe... | URL: https://register.sovereignrealism.ca/#row-FRANCO-12PCT-2029
-URL:https://register.sovereignrealism.ca/#row-FRANCO-12PCT-2029
-END:VEVENT
-BEGIN:VEVENT
 UID:MEGA-TEST@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20291231
@@ -5038,19 +4988,6 @@ DESCRIPTION:State: Open | Owner: US Navy / RTX (Raytheon) | Section: WATCH
   Navy contract\, shown in a Navy budget justification... | URL: https://re
  gister.sovereignrealism.ca/#row-US-TOMAHAWK-2029
 URL:https://register.sovereignrealism.ca/#row-US-TOMAHAWK-2029
-END:VEVENT
-BEGIN:VEVENT
-UID:UKR-REPAY@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20300331
-DTEND;VALUE=DATE:20300401
-SUMMARY:UKR-REPAY: Finance or the Public Accounts record a Ukraine debt ser
- vice payment to Canada due after February 2030\, by 31 Mar 2030
-DESCRIPTION:State: Open | Owner: Minister of Finance | Section: CANADA | Te
- st: Finance or the Public Accounts record a Ukraine debt service payment t
- o Canada due after February 2030\, by 31 Mar 2030 | URL: https://register.
- sovereignrealism.ca/#row-UKR-REPAY
-URL:https://register.sovereignrealism.ca/#row-UKR-REPAY
 END:VEVENT
 BEGIN:VEVENT
 UID:REVIEW-BCA-24@register.sovereignrealism.ca
@@ -5093,6 +5030,21 @@ DESCRIPTION:State: Open | Owner: Prime Minister / Privy Council Office | Se
 URL:https://register.sovereignrealism.ca/#row-NSS-UPDATE-4Y
 END:VEVENT
 BEGIN:VEVENT
+UID:FRANCO-12PCT-2029-C20261229@register.sovereignrealism.ca
+DTSTAMP:20261229T180000Z
+DTSTART;VALUE=DATE:20301101
+DTEND;VALUE=DATE:20301102
+SUMMARY:FRANCO-12PCT-2029-C20261229: IRCC data show that Francophone admiss
+ ions were 12 per cent or more of actual permanent resident admissions outs
+ ide Q...
+DESCRIPTION:State: Open | Owner: Minister of Immigration\, Refugees and Cit
+ izenship | Section: CANADA | Test: IRCC data show that Francophone admissi
+ ons were 12 per cent or more of actual permanent resident admissions outsi
+ de Q... | URL: https://register.sovereignrealism.ca/#row-FRANCO-12PCT-2029
+ -C20261229
+URL:https://register.sovereignrealism.ca/#row-FRANCO-12PCT-2029-C20261229
+END:VEVENT
+BEGIN:VEVENT
 UID:CN-EXP50-2030@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20301231
@@ -5118,20 +5070,6 @@ DESCRIPTION:State: Open | Owner: ISED / CDEV / Cohere | Section: CANADA | T
   least 1\,000 new high-paying Canadian technical... | URL: https://registe
  r.sovereignrealism.ca/#row-COHERE-JOBS-2030
 URL:https://register.sovereignrealism.ca/#row-COHERE-JOBS-2030
-END:VEVENT
-BEGIN:VEVENT
-UID:DEF-4PCT-2030@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20301231
-DTEND;VALUE=DATE:20310101
-SUMMARY:DEF-4PCT-2030: NATO's published 2030 defence expenditure figure for
-  Canada\, or a Department of National Defence primary for fiscal y...
-DESCRIPTION:State: Open | Owner: Minister of National Defence / Department 
- of National Defence | Section: CANADA | Test: NATO's published 2030 defenc
- e expenditure figure for Canada\, or a Department of National Defence prim
- ary for fiscal y... | URL: https://register.sovereignrealism.ca/#row-DEF-4
- PCT-2030
-URL:https://register.sovereignrealism.ca/#row-DEF-4PCT-2030
 END:VEVENT
 BEGIN:VEVENT
 UID:GC-CDR-10M-2030@register.sovereignrealism.ca
@@ -5246,32 +5184,19 @@ DESCRIPTION:State: Open | Owner: Employment and Social Development Canada /
 URL:https://register.sovereignrealism.ca/#row-TEAM-RS-100K-2031
 END:VEVENT
 BEGIN:VEVENT
-UID:BROADBAND-100-2030@register.sovereignrealism.ca
+UID:DEF-4PCT-2030-C20261229@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20310630
-DTEND;VALUE=DATE:20310701
-SUMMARY:BROADBAND-100-2030: by 30 Jun 2031\, ISED's own published household
-  availability figure for 2030 shows 100 per cent of Canadian households...
-DESCRIPTION:State: Open | Owner: Innovation\, Science and Economic Developm
- ent Canada (ISED) | Section: CANADA | Test: by 30 Jun 2031\, ISED's own pu
- blished household availability figure for 2030 shows 100 per cent of Canad
- ian households... | URL: https://register.sovereignrealism.ca/#row-BROADBA
- ND-100-2030
-URL:https://register.sovereignrealism.ca/#row-BROADBAND-100-2030
-END:VEVENT
-BEGIN:VEVENT
-UID:CLIM-13B@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20310630
-DTEND;VALUE=DATE:20310701
-SUMMARY:CLIM-13B: government reporting for 2026-27 to 2030-31 shows more th
- an $13 billion delivered\, with the share from new direct fun...
-DESCRIPTION:State: Open | Owner: Minister of Environment and Climate Change
-  / Minister responsible for International Development | Section: CANADA | 
- Test: government reporting for 2026-27 to 2030-31 shows more than $13 bill
- ion delivered\, with the share from new direct fun... | URL: https://regis
- ter.sovereignrealism.ca/#row-CLIM-13B
-URL:https://register.sovereignrealism.ca/#row-CLIM-13B
+DTSTART;VALUE=DATE:20311231
+DTEND;VALUE=DATE:20320101
+SUMMARY:DEF-4PCT-2030-C20261229: the first reported outturn for 2030-31 fro
+ m NATO or the Government of Canada shows core defence plus defence- and se
+ c...
+DESCRIPTION:State: Open | Owner: Minister of National Defence / Department 
+ of National Defence | Section: CANADA | Test: the first reported outturn f
+ or 2030-31 from NATO or the Government of Canada shows core defence plus d
+ efence- and sec... | URL: https://register.sovereignrealism.ca/#row-DEF-4P
+ CT-2030-C20261229
+URL:https://register.sovereignrealism.ca/#row-DEF-4PCT-2030-C20261229
 END:VEVENT
 BEGIN:VEVENT
 UID:OP-REASSURE-2031@register.sovereignrealism.ca
@@ -5319,6 +5244,19 @@ DESCRIPTION:State: Open | Owner: Public Services and Procurement Canada (Mi
 URL:https://register.sovereignrealism.ca/#row-TSTS-SUBCOMP-2031
 END:VEVENT
 BEGIN:VEVENT
+UID:UKR-REPAY-C20261229@register.sovereignrealism.ca
+DTSTAMP:20261229T180000Z
+DTSTART;VALUE=DATE:20311231
+DTEND;VALUE=DATE:20320101
+SUMMARY:UKR-REPAY-C20261229: Finance Canada or the Public Accounts show tha
+ t a scheduled debt service payment from Ukraine was received in 2030-31
+DESCRIPTION:State: Open | Owner: Minister of Finance | Section: CANADA | Te
+ st: Finance Canada or the Public Accounts show that a scheduled debt servi
+ ce payment from Ukraine was received in 2030-31 | URL: https://register.so
+ vereignrealism.ca/#row-UKR-REPAY-C20261229
+URL:https://register.sovereignrealism.ca/#row-UKR-REPAY-C20261229
+END:VEVENT
+BEGIN:VEVENT
 UID:CAF-STRENGTH-2032@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
 DTSTART;VALUE=DATE:20320331
@@ -5331,6 +5269,21 @@ DESCRIPTION:State: Open | Owner: Minister of National Defence / Chief of th
  31 Mar 2032\, on DND's... | URL: https://register.sovereignrealism.ca/#row
  -CAF-STRENGTH-2032
 URL:https://register.sovereignrealism.ca/#row-CAF-STRENGTH-2032
+END:VEVENT
+BEGIN:VEVENT
+UID:BROADBAND-100-2030-C20261229@register.sovereignrealism.ca
+DTSTAMP:20261229T180000Z
+DTSTART;VALUE=DATE:20320630
+DTEND;VALUE=DATE:20320701
+SUMMARY:BROADBAND-100-2030-C20261229: ISED's confirmed actual figure for 20
+ 30 shows 100 per cent of Canadian households with access to download of at
+  least...
+DESCRIPTION:State: Open | Owner: Innovation\, Science and Economic Developm
+ ent Canada (ISED) | Section: CANADA | Test: ISED's confirmed actual figure
+  for 2030 shows 100 per cent of Canadian households with access to downloa
+ d of at least... | URL: https://register.sovereignrealism.ca/#row-BROADBAN
+ D-100-2030-C20261229
+URL:https://register.sovereignrealism.ca/#row-BROADBAND-100-2030-C20261229
 END:VEVENT
 BEGIN:VEVENT
 UID:PS-330-HOLD@register.sovereignrealism.ca
@@ -5357,6 +5310,20 @@ DESCRIPTION:State: Open | Owner: Pacific Link proponents | Section: CANADA
  roponent or CER record) | URL: https://register.sovereignrealism.ca/#row-P
  L-INSVC
 URL:https://register.sovereignrealism.ca/#row-PL-INSVC
+END:VEVENT
+BEGIN:VEVENT
+UID:CLIM-13B-C20261229@register.sovereignrealism.ca
+DTSTAMP:20261229T180000Z
+DTSTART;VALUE=DATE:20330331
+DTEND;VALUE=DATE:20330401
+SUMMARY:CLIM-13B-C20261229: the first government report covering the full f
+ ive-year period (2026-27 to 2030-31\, or calendar years 2026 to 2030) s...
+DESCRIPTION:State: Open | Owner: Minister of Environment and Climate Change
+  / Minister responsible for International Development | Section: CANADA | 
+ Test: the first government report covering the full five-year period (2026
+ -27 to 2030-31\, or calendar years 2026 to 2030) s... | URL: https://regis
+ ter.sovereignrealism.ca/#row-CLIM-13B-C20261229
+URL:https://register.sovereignrealism.ca/#row-CLIM-13B-C20261229
 END:VEVENT
 BEGIN:VEVENT
 UID:HMCS-FRASER-DELIVERY-20340331@register.sovereignrealism.ca
@@ -5403,31 +5370,18 @@ DESCRIPTION:State: Open | Owner: NRCan / Government of Canada | Section: CA
 URL:https://register.sovereignrealism.ca/#row-A4
 END:VEVENT
 BEGIN:VEVENT
-UID:NONUS-2X-2035@register.sovereignrealism.ca
+UID:NONUS-2X-2035-C20261229@register.sovereignrealism.ca
 DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20351231
-DTEND;VALUE=DATE:20360101
-SUMMARY:NONUS-2X-2035: Government of Canada or Statistics Canada data for 2
- 035 show Canada's exports to non-U.S. markets at least double the...
+DTSTART;VALUE=DATE:20360531
+DTEND;VALUE=DATE:20360601
+SUMMARY:NONUS-2X-2035-C20261229: Statistics Canada data show nominal goods 
+ and services exports to non-U.S. markets of at least $600 billion in 2035
 DESCRIPTION:State: Open | Owner: Government of Canada (no owner named in th
- e release) | Section: CANADA | Test: Government of Canada or Statistics Ca
- nada data for 2035 show Canada's exports to non-U.S. markets at least doub
- le the... | URL: https://register.sovereignrealism.ca/#row-NONUS-2X-2035
-URL:https://register.sovereignrealism.ca/#row-NONUS-2X-2035
-END:VEVENT
-BEGIN:VEVENT
-UID:NSS-DEF-5PCT-2035@register.sovereignrealism.ca
-DTSTAMP:20261229T180000Z
-DTSTART;VALUE=DATE:20351231
-DTEND;VALUE=DATE:20360101
-SUMMARY:NSS-DEF-5PCT-2035: NATO's published defence expenditure figure for 
- Canada for 2035 (or a Department of National Defence primary for fisc...
-DESCRIPTION:State: Open | Owner: Minister of National Defence / Department 
- of National Defence | Section: CANADA | Test: NATO's published defence exp
- enditure figure for Canada for 2035 (or a Department of National Defence p
- rimary for fisc... | URL: https://register.sovereignrealism.ca/#row-NSS-DE
- F-5PCT-2035
-URL:https://register.sovereignrealism.ca/#row-NSS-DEF-5PCT-2035
+ e release) | Section: CANADA | Test: Statistics Canada data show nominal g
+ oods and services exports to non-U.S. markets of at least $600 billion in 
+ 2035 | URL: https://register.sovereignrealism.ca/#row-NONUS-2X-2035-C20261
+ 229
+URL:https://register.sovereignrealism.ca/#row-NONUS-2X-2035-C20261229
 END:VEVENT
 BEGIN:VEVENT
 UID:HOMELESS-10Y-20361231@register.sovereignrealism.ca
@@ -5445,6 +5399,21 @@ DESCRIPTION:State: Open | Owner: Prime Minister of Canada (Prime Minister's
  using\, Infrastructure and Communities Canada (HICC) show a susta... | URL
  : https://register.sovereignrealism.ca/#row-HOMELESS-10Y-20361231
 URL:https://register.sovereignrealism.ca/#row-HOMELESS-10Y-20361231
+END:VEVENT
+BEGIN:VEVENT
+UID:NSS-DEF-5PCT-2035-C20261229@register.sovereignrealism.ca
+DTSTAMP:20261229T180000Z
+DTSTART;VALUE=DATE:20361231
+DTEND;VALUE=DATE:20370101
+SUMMARY:NSS-DEF-5PCT-2035-C20261229: the first reported outturn for 2035-36
+  from NATO or the Government of Canada shows core defence plus defence- an
+ d sec...
+DESCRIPTION:State: Open | Owner: Minister of National Defence / Department 
+ of National Defence | Section: CANADA | Test: the first reported outturn f
+ or 2035-36 from NATO or the Government of Canada shows core defence plus d
+ efence- and sec... | URL: https://register.sovereignrealism.ca/#row-NSS-DE
+ F-5PCT-2035-C20261229
+URL:https://register.sovereignrealism.ca/#row-NSS-DEF-5PCT-2035-C20261229
 END:VEVENT
 BEGIN:VEVENT
 UID:LNG-100MT-2040@register.sovereignrealism.ca

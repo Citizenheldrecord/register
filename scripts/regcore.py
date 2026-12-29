@@ -119,6 +119,12 @@ def validate(header, rows):
                     errs.append(where + ": a DELIVERED LATE row needs follows_id naming the original promise")
                 elif not any(x.get("supersedes_id") == fid and FAILED_SCORE.match((x.get("status") or "").strip()) for x in rows):
                     errs.append(where + ": DELIVERED LATE follows %s, which has no FAILED score" % fid)
+            elif corrects(r) or retired_for(r):
+                prior = [x for x in rows[:n - 2] if sid and x.get("supersedes_id") == sid]
+                if corrects(r) and (not prior or prior[-1]["id"] != corrects(r) or not is_resolved(prior[-1]) or retired_for(prior[-1])):
+                    errs.append(where + ": a correcting entry must name the latest result for the same promise")
+                if retired_for(r) and (not sid or prior or retired_for(r) == sid or retired_for(r) not in {x["id"] for x in rows}):
+                    errs.append(where + ": a RETIRED entry closes an open entry and names the other entry that continues")
             elif not sid:
                 errs.append(where + ": a scoring entry must cite the scored entry (supersedes_id and supersedes_hash)")
     return errs
@@ -332,6 +338,36 @@ def is_baseline(r):
     return (r.get("test") or "").lstrip().startswith(BASELINE_PREFIXES)
 
 
+# Correction and retirement entries (public rule of 29 December 2026).
+CORRECTS = re.compile(r"^SCORED \d{1,2} [A-Z][a-z]{2} \d{4}: (?:PASS|FAILED|RECORDED)\b.*\(corrects ([^()\s]+)\)$")
+RETIRED = re.compile(r"^SCORED \d{1,2} [A-Z][a-z]{2} \d{4}: RETIRED \(continues as ([^()\s]+)\)$")
+
+
+def corrects(r):
+    m = CORRECTS.match((r.get("status") or "").strip())
+    return m.group(1) if m else ""
+
+
+def retired_for(r):
+    m = RETIRED.match((r.get("status") or "").strip())
+    return m.group(1) if m else ""
+
+
+def all_scorers(rows):
+    return {r["id"] for r in rows if (r.get("supersedes_id") or "").strip() and r["status"].upper().startswith("SCORED")}
+
+
+def corrected_away(rows):
+    """Promise ids whose FAILED result was later corrected to something else."""
+    last, was = {}, set()
+    for r in rows:
+        sup = (r.get("supersedes_id") or "").strip()
+        if sup and r["status"].upper().startswith("SCORED"):
+            last[sup] = r
+            if re.match(r"^SCORED [^:]+: FAILED\b", r["status"].strip()): was.add(sup)
+    return {i for i in was if corrects(last[i]) and "FAIL" not in last[i]["status"].upper()}
+
+
 def count_states(rows, iso):
     """Returns {"total", "promises", "scoring_entries", "state": {id: state}, "due_days": {id: days}}."""
     today = _dt.date.fromisoformat(iso)
@@ -340,7 +376,7 @@ def count_states(rows, iso):
         sup = r.get("supersedes_id", "").strip()
         if sup:
             (scorers if r["status"].upper().startswith("SCORED") else redated)[sup] = r
-    scoring_ids = {r["id"] for r in scorers.values()}
+    scoring_ids = all_scorers(rows)
     # R3.11: a DELIVERED LATE row (follows_id, no supersedes_id) is a scoring entry, not a promise.
     scoring_ids |= {r["id"] for r in rows if is_late_row(r) and not r.get("supersedes_id", "").strip()}
     state, due_days = {}, {}
@@ -348,7 +384,7 @@ def count_states(rows, iso):
         rid, st = r["id"], r["status"].strip().upper()
         if rid in scoring_ids:
             continue
-        if rid in redated:
+        if rid in redated or (rid in scorers and retired_for(scorers[rid])):
             state[rid] = "Replaced"; continue
         res = scorers[rid]["status"].upper() if rid in scorers else (st if st.startswith("SCORED") else None)
         if res is not None:
@@ -409,3 +445,4 @@ def pending_reason(rid, iso, pending=None):
     pending = read_pending() if pending is None else pending
     ok = sorted([p for p in pending if p["id"] == rid and p["recheck_by"] >= iso], key=lambda p: p["noted"])
     return ok[-1] if ok else None
+# fix-pack-2026-12-29 (go t6251s30746)

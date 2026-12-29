@@ -681,3 +681,36 @@ QC-REM-YUL-20271231,2026-12-26,not recorded (existing row; method side-file boot
 QC-A19-EXT-20271231,2026-12-26,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
 QC-OLYMPIC-ROOF-20271231,2026-12-26,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
 QC-BALANCE-202930,2026-12-26,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+GX-AGINT-SCORED-20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
+GX-REPLY-1218-SCORED-20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
+GX4-SCORED-20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
+GX-ON-FACTUM-20270119-SCORED-20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+BDN-FID-2027-SCORED-20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
+COVID-RESIDUE-SCORED-20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+EU-WASTE-LIST-1121-LATE-20261215,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
+US-EUR-POSTURE-2026-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+GEB-TOPUP-JAN2027-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
+BROADBAND-98-2026-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+BROADBAND-100-2030-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+QC-LHLF-TUNNEL-20270831-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
+QC-A19-EXT-20271231-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
+QC-OLYMPIC-ROOF-20271231-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
+QC-VAUDREUIL-HOSP-20270831-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
+QC-TOURTES-BRIDGE-20271231-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
+CLIM-13B-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+MRNA-OS-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+NUCH-SCC-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+MI-MISSING-MIDDLE-2027-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
+CBSA-RACRIP-SUNSET-20270401-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
+FIREARMS-PROTORDER-20270603-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
+NSS-DEF-5PCT-2035-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
+DEF-4PCT-2030-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
+OP-BAL-2728-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
+PROG-GDP-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+NONUS-2X-2035-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
+FRANCO-12PCT-2029-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
+TR-PR-200K-2027-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+UKR-REPAY-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
+N3-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+CAP-RATIO-27-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+C4-FILL-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),statutory,,scripts/build_row_method.py from data/entries.csv date_source

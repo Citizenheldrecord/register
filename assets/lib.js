@@ -134,6 +134,20 @@ function isBaseline(r) {
   return t.startsWith("RECORDED, not scored") || t.startsWith("RECORDED, not PASS/FAILED");
 }
 
+function isRetired(r) { return /^SCORED [^:]+: RETIRED \(continues as /.test((r.status || "").trim()); }
+
+function currentResults(rows) {
+  const last = {};
+  for (const r of rows) if ((r.supersedes_id || "").trim() && /^SCORED/i.test(r.status || "")) last[r.supersedes_id.trim()] = r.id;
+  return rows.filter(r => /^SCORED/i.test(r.status || "") && !isRetired(r) && (!(r.supersedes_id || "").trim() || last[r.supersedes_id.trim()] === r.id));
+}
+
+function liveFailures(rows, failures) {
+  const last = {};
+  for (const r of currentResults(rows)) if ((r.supersedes_id || "").trim()) last[r.supersedes_id.trim()] = r.status;
+  return failures.filter(f => !(last[f.id] && /\(corrects [^()\s]+\)$/.test(last[f.id]) && !last[f.id].toUpperCase().includes("FAIL")));
+}
+
 function countStates(rows, iso) {
   const scorers = {}, redated = {};
   for (const r of rows) {
@@ -143,7 +157,7 @@ function countStates(rows, iso) {
       else redated[sup] = r;
     }
   }
-  const scoringIds = new Set(Object.values(scorers).map(r => r.id));
+  const scoringIds = new Set(rows.filter(r => (r.supersedes_id || "").trim() && (r.status || "").toUpperCase().startsWith("SCORED")).map(r => r.id));
   for (const r of rows) {
     if (isLateRow(r) && !(r.supersedes_id || "").trim()) scoringIds.add(r.id);
   }
@@ -151,7 +165,7 @@ function countStates(rows, iso) {
   for (const r of rows) {
     const rid = r.id, st = (r.status || "").trim().toUpperCase();
     if (scoringIds.has(rid)) continue;
-    if (redated[rid]) { state[rid] = "Replaced"; continue; }
+    if (redated[rid] || (scorers[rid] && isRetired(scorers[rid]))) { state[rid] = "Replaced"; continue; }
     const res = scorers[rid] ? scorers[rid].status.toUpperCase() : (st.startsWith("SCORED") ? st : null);
     if (res != null) {
       state[rid] = isBaseline(r) ? "Recorded" : (res.includes("PASS") ? "PASS" : (res.includes("FAIL") ? "FAILED" : "Recorded"));
@@ -307,7 +321,7 @@ async function loadRegisterData() {
   return {
     entriesText, rows, essays, annotations, groups,
     notes: rowsFromCSV(notesText),
-    failures: rowsFromCSV(failText),
+    failures: liveFailures(rows, rowsFromCSV(failText)),
     lastChecked: latestChecked(checkedText),
     lastCheckedAll: checkedText,
     methods,
@@ -318,7 +332,8 @@ async function loadRegisterData() {
 
 window.CHR = {
   parseCSV, rowsFromCSV, fetchText, sha256Hex, esc, linkify, todayISO, addDaysISO, longDate,
-  plainDateISO, rowDateISO, daysBetween, countStates, closersOf, displayStatus, pillInfo, pillHTML,
+  plainDateISO, rowDateISO, daysBetween, countStates, currentResults, closersOf, displayStatus, pillInfo, pillHTML,
   dueSoonIds, applyTheme, initTheme, themeLabel, cycleTheme, loadRegisterData,
   SECTION_NAMES, GROUP_NAMES, SETBY_NAMES, STATE_ORDER, COLUMNS, COL_LABELS
 };
+// fix-pack-2026-12-29

@@ -201,6 +201,13 @@ def main(argv=None):
                 if (k.get("status") or "").strip().upper().startswith("SCORED") or _chain_scored(kid, seen):
                     return True
             return False
+        def _chain_end(rid, seen):
+            # go t6251s30746: a replaced row takes the date and hold of the newest entry in its chain.
+            for k in reversed(_repl.get(rid, [])):
+                kid = (k.get("id") or "").strip()
+                if kid and kid not in seen:
+                    seen.add(kid); return _chain_end(kid, seen)
+            return rid
         for _rid in list(_repl):
             if _rid not in scored_by and _chain_scored(_rid, {_rid}):
                 scored_by.add(_rid)
@@ -250,7 +257,8 @@ def main(argv=None):
         reason = sec_fail
         if cov == "promise" and derived != "MISSING RECORD":
             r0 = meta.get(rid, {})
-            sd = scoring_date(r0.get("scoring_date", ""))
+            end = _chain_end(rid, {rid})
+            sd = scoring_date(meta.get(end, r0).get("scoring_date", ""))
             test = r0.get("test", "")
             scored = (r0.get("status", "").strip().upper().startswith("SCORED")) or rid in scored_by
             backed = fu > 0 or derived == "SECONDARY-SOURCED"
@@ -259,7 +267,7 @@ def main(argv=None):
                     derived = PROMISE_SCORED
                 elif sd >= today:  # Barry go t3827s18670: expiry from the day AFTER the scoring date
                     derived = PROMISE
-                elif held(rid, sd, today):  # Barry go t4424u (28 Nov 2026): a current dated HOLD (C5) keeps the level
+                elif held(rid, sd, today) or held(end, sd, today):  # Barry go t4424u (28 Nov 2026): a current dated HOLD (C5) keeps the level
                     derived = PROMISE
                 else:
                     reason = (reason + "; " if reason else "") + "SCORING DATE PASSED, NOT SCORED (%s; promise-sourced level expired)" % sd.isoformat()
@@ -553,3 +561,4 @@ def selftest(staging):
 
 if __name__ == "__main__":
     sys.exit(main())
+# fix-pack-2026-12-29 (go t6251s30746)

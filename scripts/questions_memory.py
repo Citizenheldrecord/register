@@ -36,7 +36,7 @@ def posted_date(line_time, result):
 
 def scored_info(rows_by_id, rows, rid):
     """(state, scoring row or None) for promise rid."""
-    for r in rows:
+    for r in reversed(rows):
         if r.get("supersedes_id", "").strip() == rid and r["status"].upper().startswith("SCORED"):
             return r
     return None
@@ -45,7 +45,7 @@ def scored_info(rows_by_id, rows, rid):
 def result_text(state, scorer, rid):
     if scorer is not None:
         m = re.match(r"SCORED (\d{1,2} [A-Z][a-z]{2} \d{4}):\s*([A-Z]+)", scorer["status"])
-        word = {"PASS": "Passed", "FAILED": "Failed", "RECORDED": "Recorded"}.get(m.group(2) if m else "", m.group(2) if m else "Scored")
+        word = {"PASS": "Passed", "FAILED": "Failed", "RECORDED": "Recorded", "RETIRED": "Retired"}.get(m.group(2) if m else "", m.group(2) if m else "Scored")
         d = dt.datetime.strptime(m.group(1), "%d %b %Y").date() if m else None
         return "%s, scored %s" % (word, counts.long_date(d.isoformat()) if d else "date not read"), scorer["id"]
     if state in ("PASS", "FAILED", "Recorded"):
@@ -141,3 +141,4 @@ def main(argv=None):
 
 if __name__ == "__main__":
     sys.exit(main())
+# fix-pack-2026-12-29 (go t6251s30746)

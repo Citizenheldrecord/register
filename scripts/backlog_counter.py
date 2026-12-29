@@ -38,7 +38,7 @@ def block(rows, iso, pending=None):
         o.append("- **Due:** 0.")
     over = [r for r, k in dd.items() if k > 14]
     o.append("- **More than 14 days past due:** %d. %s" % (len(over), "No new promises are added until these are scored." if over else "New promises can be added."))
-    o.append("- **Replaced by a later entry (a new date or a correction):** %d%s The old entry stays in the record; its newer entry is counted above." % (n["Replaced"], " (%s)." % ", ".join(ids("Replaced")) if n["Replaced"] else "."))
+    o.append("- **Replaced by a later entry (a new date, a correction or a retirement):** %d%s The old entry stays in the record; the entry that continues it is counted above." % (n["Replaced"], " (%s)." % ", ".join(ids("Replaced")) if n["Replaced"] else "."))
     o.append("- **Proposed, not yet live:** %d%s" % (n["Proposed"], " (%s)." % ", ".join(ids("Proposed")) if n["Proposed"] else "."))
     o.append("- **Repeating, with no single scoring day:** %d%s" % (n["Repeating"], " (%s)." % ", ".join(ids("Repeating")) if n["Repeating"] else "."))
     o += ["", "Check: %d promises = %s." % (c["promises"], " + ".join("%d %s" % (n[s], s.lower() if s not in ("PASS", "FAILED") else s) for s in rc.STATE_ORDER)), "",
@@ -71,3 +71,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+# fix-pack-2026-12-29 (go t6251s30746)

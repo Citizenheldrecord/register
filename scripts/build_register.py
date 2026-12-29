@@ -270,7 +270,8 @@ def failure_rows():
     p = os.path.join(os.path.dirname(NOTES), "failure-log.csv")
     if not os.path.exists(p):
         return []
-    return list(_c.DictReader(open(p, encoding="utf-8")))
+    gone = rc.corrected_away(rc.read_source(os.path.join(os.path.dirname(NOTES), "entries.csv"))[1])
+    return [r for r in _c.DictReader(open(p, encoding="utf-8")) if r["id"] not in gone]
 
 
 FL_KEYS = ["id", "original_deadline", "date_failed", "test", "layer", "cost", "chosen_instead"]
@@ -1155,3 +1156,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+# fix-pack-2026-12-29 (go t6251s30746)

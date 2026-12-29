@@ -270,6 +270,7 @@ def stamp_page(name: str, text: str, live: dict, built: str, update_id: str = ''
             % (live["short"], live["method_total"]),
             name="method counts-on-this-page line",
         )
+        text = re.sub(r"None of the \d+ desk dates in this file", "None of the %d desk dates in this file" % m["desk-default"], text)
     if name == "scored.html":
         # "20 most recent results" list (Barry go t5731u): rebuilt from
         # data/entries.csv on every stamp, before the section table is placed.
@@ -478,3 +479,4 @@ def main(argv=None):
 
 if __name__ == "__main__":
     sys.exit(main())
+# fix-pack-2026-12-29 (go t6251s30746)

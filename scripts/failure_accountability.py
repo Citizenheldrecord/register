@@ -72,6 +72,8 @@ def mode_rows(rows, today, root: Path):
     with (root / "data" / "failure-log.csv").open(encoding="utf-8-sig", newline="") as fh:
         for rec in csv.DictReader(fh):
             log_ids.append(rec["id"])
+    gone = counts.corrected_away(rows)
+    log_ids = [i for i in log_ids if i not in gone]
     if sorted(log_ids) != failed:
         raise SystemExit("failure_accountability: failure-log.csv ids do not match the FAILED promises")
     assigned = {}
@@ -79,7 +81,7 @@ def mode_rows(rows, today, root: Path):
         for rid in ids:
             if rid in assigned:
                 raise SystemExit("failure_accountability: %s assigned twice" % rid)
-            assigned[rid] = mode
+            if rid not in gone: assigned[rid] = mode
     unknown = sorted(set(assigned) - set(failed))
     if unknown:
         raise SystemExit("failure_accountability: assigned ids are not FAILED: %s" % ", ".join(unknown))
@@ -104,6 +106,8 @@ def csv_text(mode_list):
 
 def scoring_entry(rows, rid):
     hits = [r for r in rows if r["id"].startswith(rid + "-SCORED")]
+    if len(hits) > 1 and all(counts.corrects(h) for h in hits[1:]):
+        return hits[-1]
     if len(hits) != 1:
         raise SystemExit("failure_accountability: expected one scoring entry for %s, found %d" % (rid, len(hits)))
     return hits[0]
@@ -290,3 +294,4 @@ def main(argv=None):
 
 if __name__ == "__main__":
     raise SystemExit(main())
+# fix-pack-2026-12-29 (go t6251s30746)

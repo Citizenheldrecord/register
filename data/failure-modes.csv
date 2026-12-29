@@ -32,8 +32,6 @@ FA3-MVH-DEC,silence,"The required item was not published, issued or confirmed by
 FA3b,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."
 FIR1,missed_target,The published record missed a stated number or date.
 FIR2,docket_absence,The official court docket or parliamentary journal records that the step was not taken.
-GX-AGINT,docket_absence,The official court docket or parliamentary journal records that the step was not taken.
-GX-REPLY-1218,docket_absence,The official court docket or parliamentary journal records that the step was not taken.
 GX1b,docket_absence,The official court docket or parliamentary journal records that the step was not taken.
 IRV1,silence,"The required item was not published, issued or confirmed by the scoring date."
 LIM-ORIGIN-C20261022,published_shortfall,"A published record fell short, deferred the step, or showed the contrary."

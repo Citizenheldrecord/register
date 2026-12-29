@@ -723,3 +723,30 @@ QC-REM-YUL-20271231,also_watched,"Desk-set scoring date (31 Dec 2027, end of 202
 QC-A19-EXT-20271231,government_promise,Quebec Secretariat du Conseil du tresor dashboard project 143 prints Mise en service complete prevue decembre 2027; scoring date 31 Dec 2027 is the end of December 2027; file section CANADA.
 QC-OLYMPIC-ROOF-20271231,government_promise,Quebec Secretariat du Conseil du tresor dashboard project 53 prints Mise en service complete prevue decembre 2027; scoring date 31 Dec 2027 is the end of December 2027; file section CANADA.
 QC-BALANCE-202930,also_watched,"Desk-set scoring date (31 Dec 2030, margin after fall 2030 publication of Quebec 2029-30 Public Accounts); display group also_watched because date_source is DESK-SET; file section CANADA."
+EU-WASTE-LIST-1121-LATE-20261215,recorded,DELIVERED LATE result entry for EU-WASTE-LIST-1121; not a promise.
+US-EUR-POSTURE-2026-C20261229,also_watched,Replaces US-EUR-POSTURE-2026. Same group as the entry it replaces.
+GEB-TOPUP-JAN2027-C20261229,government_promise,Replaces GEB-TOPUP-JAN2027. Same group as the entry it replaces.
+BROADBAND-98-2026-C20261229,also_watched,Replaces BROADBAND-98-2026. Same group as the entry it replaces.
+BROADBAND-100-2030-C20261229,also_watched,Replaces BROADBAND-100-2030. Same group as the entry it replaces.
+QC-LHLF-TUNNEL-20270831-C20261229,government_promise,Replaces QC-LHLF-TUNNEL-20270831. Same group as the entry it replaces.
+QC-A19-EXT-20271231-C20261229,government_promise,Replaces QC-A19-EXT-20271231. Same group as the entry it replaces.
+QC-OLYMPIC-ROOF-20271231-C20261229,government_promise,Replaces QC-OLYMPIC-ROOF-20271231. Same group as the entry it replaces.
+QC-VAUDREUIL-HOSP-20270831-C20261229,government_promise,Replaces QC-VAUDREUIL-HOSP-20270831. Same group as the entry it replaces.
+QC-TOURTES-BRIDGE-20271231-C20261229,government_promise,Replaces QC-TOURTES-BRIDGE-20271231. Same group as the entry it replaces.
+CLIM-13B-C20261229,also_watched,Replaces CLIM-13B. Same group as the entry it replaces.
+MRNA-OS-C20261229,also_watched,Replaces MRNA-OS. Same group as the entry it replaces.
+NUCH-SCC-C20261229,also_watched,Replaces NUCH-SCC. Test or date set by the register.
+MI-MISSING-MIDDLE-2027-C20261229,government_promise,Replaces MI-MISSING-MIDDLE-2027. Same group as the entry it replaces.
+CBSA-RACRIP-SUNSET-20270401-C20261229,also_watched,Replaces CBSA-RACRIP-SUNSET-20270401. Same group as the entry it replaces.
+FIREARMS-PROTORDER-20270603-C20261229,government_promise,Replaces FIREARMS-PROTORDER-20270603. Same group as the entry it replaces.
+NSS-DEF-5PCT-2035-C20261229,government_promise,Replaces NSS-DEF-5PCT-2035. Same group as the entry it replaces.
+DEF-4PCT-2030-C20261229,government_promise,Replaces DEF-4PCT-2030. Same group as the entry it replaces.
+OP-BAL-2728-C20261229,government_promise,Replaces OP-BAL-2728. Same group as the entry it replaces.
+PROG-GDP-C20261229,also_watched,Replaces PROG-GDP. Same group as the entry it replaces.
+NONUS-2X-2035-C20261229,government_promise,Replaces NONUS-2X-2035. Same group as the entry it replaces.
+FRANCO-12PCT-2029-C20261229,government_promise,Replaces FRANCO-12PCT-2029. Same group as the entry it replaces.
+TR-PR-200K-2027-C20261229,also_watched,Replaces TR-PR-200K-2027. Test or date set by the register.
+UKR-REPAY-C20261229,government_promise,Replaces UKR-REPAY. Same group as the entry it replaces.
+N3-C20261229,also_watched,Replaces N3. Same group as the entry it replaces.
+CAP-RATIO-27-C20261229,also_watched,Replaces CAP-RATIO-27. Same group as the entry it replaces.
+C4-FILL-C20261229,also_watched,Replaces C4-FILL. Same group as the entry it replaces.
