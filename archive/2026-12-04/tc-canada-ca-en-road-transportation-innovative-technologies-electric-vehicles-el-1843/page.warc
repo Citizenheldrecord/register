@@ -1,0 +1,822 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-05T00:43:32Z
+WARC-Record-ID: <urn:uuid:c9b12ff9-2989-4f5e-a959-4799976f5090>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:7DTZUEKO2L6LPBQJT4VWY4M63OMT5IG2
+Content-Length: 550
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://tc.canada.ca/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/electric-vehicle-affordability-program-overview" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://tc.canada.ca/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/electric-vehicle-affordability-program-overview>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-05T00:43:32Z
+WARC-Record-ID: <urn:uuid:1d09e30b-55d7-4a07-b8b0-bc7a2919c7fd>
+WARC-IP-Address: 198.18.0.1
+WARC-Warcinfo-ID: <urn:uuid:c9b12ff9-2989-4f5e-a959-4799976f5090>
+WARC-Block-Digest: sha1:ADOHBSFTALRWZAURYESNPU5JNACM5S5K
+Content-Length: 340
+
+GET /en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/electric-vehicle-affordability-program-overview HTTP/1.1
+Host: tc.canada.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:3788f092-0222-4a64-8a33-1f59bbb90825>
+WARC-Warcinfo-ID: <urn:uuid:c9b12ff9-2989-4f5e-a959-4799976f5090>
+WARC-Concurrent-To: <urn:uuid:1d09e30b-55d7-4a07-b8b0-bc7a2919c7fd>
+WARC-Target-URI: <https://tc.canada.ca/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/electric-vehicle-affordability-program-overview>
+WARC-Date: 2026-12-05T00:43:32Z
+WARC-IP-Address: 198.18.0.1
+WARC-Block-Digest: sha1:E4V4OM5Y77KIDR4KSQTU5CQKLLCJ5BIL
+WARC-Payload-Digest: sha1:ZFFY7CLN6XLKD3REZPDG2FR55DLZ3QAI
+Content-Type: application/http;msgtype=response
+Content-Length: 1383
+
+HTTP/1.1 307 Temporary Redirect
+Date: Sat, 05 Dec 2026 00:43:32 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 698
+Connection: keep-alive
+Server: nginx
+X-Redirect-ID: 27604
+Cache-Control: max-age=2764800, public
+Location: /en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/overview
+Content-language: en
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+Last-Modified: Thu, 03 Dec 2026 16:28:34 GMT
+ETag: "1796315314"
+Vary: Cookie
+X-Drupal-Cache: HIT
+Age: 5714
+Cache-Tags: HIT
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="refresh" content="0;url='/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/overview'" />
+
+        <title>Redirecting to /en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/overview</title>
+    </head>
+    <body>
+        Redirecting to <a href="/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/overview">/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/overview</a>.
+    </body>
+</html>
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://tc.canada.ca/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/overview>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-05T00:43:32Z
+WARC-Record-ID: <urn:uuid:fa47015f-b028-4b74-8c59-ff519b206d12>
+WARC-IP-Address: 198.18.0.1
+WARC-Warcinfo-ID: <urn:uuid:c9b12ff9-2989-4f5e-a959-4799976f5090>
+WARC-Block-Digest: sha1:PD6SJCY6MDXD7VFNMRKL6GZVWO6BQ6QT
+Content-Length: 301
+
+GET /en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/overview HTTP/1.1
+Host: tc.canada.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:d770e3b8-6c6b-4568-b35e-bd4d46db3e1d>
+WARC-Warcinfo-ID: <urn:uuid:c9b12ff9-2989-4f5e-a959-4799976f5090>
+WARC-Concurrent-To: <urn:uuid:fa47015f-b028-4b74-8c59-ff519b206d12>
+WARC-Target-URI: <https://tc.canada.ca/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/overview>
+WARC-Date: 2026-12-05T00:43:32Z
+WARC-IP-Address: 198.18.0.1
+WARC-Block-Digest: sha1:7YXACG7AUNMQZ4XXGXLJ3DDM5NEQ24JO
+WARC-Payload-Digest: sha1:72JST44NIMTHM6B6NPSMM77C47ZECLKT
+Content-Type: application/http;msgtype=response
+Content-Length: 48414
+
+HTTP/1.1 200 OK
+Date: Sat, 05 Dec 2026 00:43:32 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 47817
+Connection: keep-alive
+Server: nginx
+Cache-Control: max-age=2764800, public
+X-Drupal-Dynamic-Cache: MISS
+Content-language: en
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+Last-Modified: Fri, 04 Dec 2026 21:42:13 GMT
+ETag: W/"1796420533"
+X-Drupal-Cache: MISS
+Vary: Cookie, Accept-Encoding
+Age: 10879
+Cache-Tags: HIT
+Accept-Ranges: bytes
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+
+<!DOCTYPE html>
+<!--[if lt IE 9]><html lang="en" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# " class="no-js"><![endif]-->
+<!--[if gt IE 8]><!-->
+<html lang="en" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# " class="no-js">
+<!--<![endif]-->
+  <head>
+    <meta charset="utf-8" />
+<meta name="description" content="Details on available incentives, how to get them, and specific information for carsharing companies." />
+<link rel="canonical" href="https://tc.canada.ca/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/overview" />
+<meta property="og:site_name" content="Transport Canada" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://tc.canada.ca/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/overview" />
+<meta property="og:title" content="Electric Vehicle Affordability Program: Overview" />
+<meta property="og:description" content="Details on available incentives, how to get them, and specific information for carsharing companies." />
+<meta name="dcterms.title" content="Electric Vehicle Affordability Program: Overview" />
+<meta name="dcterms.creator" content="Transport Canada" />
+<meta name="dcterms.description" content="Details on available incentives, how to get them, and specific information for carsharing companies." />
+<meta name="dcterms.source" content="" />
+<meta name="dcterms.language" content="en-CA" title="ISO639-2/T" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:description" content="Details on available incentives, how to get them, and specific information for carsharing companies." />
+<meta name="twitter:title" content="Electric Vehicle Affordability Program: Overview" />
+<meta name="twitter:site" content="@Transport_gc" />
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/sites/default/files/favicon.ico" type="image/vnd.microsoft.icon" />
+<link rel="alternate" hreflang="en" href="https://tc.canada.ca/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/overview" />
+<link rel="alternate" hreflang="fr" href="https://tc.canada.ca/fr/transport-routier/technologies-novatrices/vehicules-electriques/programme-abordabilite-vehicules-electriques/apercu" />
+
+    <title>Electric Vehicle Affordability Program: Overview</title>
+    <link rel="stylesheet" media="all" href="/core/assets/vendor/jquery.ui/themes/base/core.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/assets/vendor/jquery.ui/themes/base/controlgroup.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/assets/vendor/jquery.ui/themes/base/checkboxradio.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/assets/vendor/jquery.ui/themes/base/resizable.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/assets/vendor/jquery.ui/themes/base/button.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/assets/vendor/jquery.ui/themes/base/dialog.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/misc/components/progress.module.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/misc/components/ajax-progress.module.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/align.module.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/fieldgroup.module.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/container-inline.module.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/clearfix.module.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/details.module.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/hidden.module.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/item-list.module.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/js.module.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/nowrap.module.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/position-container.module.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/reset-appearance.module.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/resize.module.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-counter.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-counters.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-general-info.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/tablesort.module.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/ckeditor5/css/ckeditor5.dialog.fix.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/views/css/views.module.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/assets/vendor/jquery.ui/themes/base/theme.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/modules/custom/invitation_manager/assets/css/Overlay.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/core/modules/layout_discovery/layouts/onecol/onecol.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/modules/contrib/webform/modules/webform_bootstrap/css/webform_bootstrap.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/libraries/theme-gcweb/css/theme.min.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/themes/contrib/wxt_bootstrap/css/style.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/themes/custom/op_wxt/css/style.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/themes/custom/op_wxt/css/gcweb-compat.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/sites/default/files/asset_injector/css/drupal_override_colours-54831d74d8c020c52a92a4512548f69b.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/sites/default/files/asset_injector/css/extra_space_below_book_title-ff602ad0c9ba3580222f8114a3a4f229.css?tp6etz" />
+<link rel="stylesheet" media="all" href="/sites/default/files/asset_injector/css/tc_custom_css-3cbff5da5ffa19a80e906e84315123b1.css?tp6etz" />
+
+
+          <noscript><link rel="stylesheet" href="/libraries/wet-boew/css/noscript.min.css"></noscript>
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"en\/","currentPath":"node\/40001","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"gtag":{"tagId":"","consentMode":false,"otherIds":[],"events":[],"additionalConfigInfo":[]},"ajaxPageState":{"libraries":"eJyFkeuSwyAIhV_IxEdiUIk11eAISZq3X9u99Laz-wfh8A1zEBQhhbTM5JWb9SJjaGvFDLxRaykQeM68NjH4jtJFG4JU9ASOMu_gmM-gSTP9xqsHv4pygV69AvOtPxEFh_5s-iSVPr7anwxqo84nfWgqc9ZUjedG9tP62B1nrEJm4kVxJ-FC9iEfZYt_9UY5pWIic8wEitHGHl7rEWe8PIvFpGVLipp4gYILRmr2Lg2z_AOIHpnEZDx4VQhJ_PUKh-WF-k6GKy01r2IDKg6K7grLIUrFOuz7bol2sbc4Fg5rv8JObuJW7Nc7hoSZ47cM9498U8x-UcjJNewO9ESFhug79aTvpINj2j8ANN7nUQ","theme":"op_wxt","theme_token":null},"ajaxTrustedUrl":{"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM":true},"gtm":{"tagId":null,"settings":{"data_layer":"dataLayer","include_environment":false},"tagIds":["GTM-N9BGJ2H"]},"webform":{"dialog":{"options":{"narrow":{"title":"Narrow","width":600},"normal":{"title":"Normal","width":800},"wide":{"title":"Wide","width":1000}},"entity_type":"node","entity_id":"40001"}},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","tooltip_enabled":1,"tooltip_animation":1,"tooltip_container":"body","tooltip_delay":"0","tooltip_html":0,"tooltip_placement":"auto left","tooltip_selector":"","tooltip_trigger":"hover"},"user":{"uid":0,"permissionsHash":"caf209a0a35d2d232c7a4c745aa7704c7e728de0e2bcbc44f1c62bf3464da2c6"},"ajax":[]}</script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.6.16"></script>
+<script src="https://use.fontawesome.com/releases/v6.4.0/js/all.js" defer crossorigin="anonymous"></script>
+<script src="https://use.fontawesome.com/releases/v6.4.0/js/v4-shims.js" defer crossorigin="anonymous"></script>
+<script src="/modules/contrib/google_tag/js/gtag.js?tp6etz"></script>
+<script src="/modules/contrib/google_tag/js/gtm.js?tp6etz"></script>
+
+  </head>
+  <body class="path-node page-node-type-tcpage has-glyphicons op-wxt theme-gcweb">
+    <nav>
+      <ul id="wb-tphp">
+        <li class="wb-slc">
+          <a class="wb-sl" href="#wb-cont">
+            Skip to main content
+          </a>
+        </li>
+        <li class="wb-slc">
+          <a class="wb-sl" href="#wb-info">
+            Skip to "About this site"
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N9BGJ2H"
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+  
+        <header class="navbar navbar-default" id="navbar">
+      <div id="wb-bnr" class="container">
+        <div class="row">
+          <section id="wb-lng" class="col-xs-3 col-sm-12 pull-right text-right ">
+            <h2 class="wb-inv">Language selection</h2>
+              <div class="region region-language-toggle">
+    <section class="language-switcher-language-url block block-wxt-library block-wxt-language-blocklanguage-interface clearfix" id="block-op-wxt-languageswitcher" data-block-plugin-id="wxt_language_block:language_interface">
+  
+      <h2 class="wb-inv">WxT Language switcher</h2>
+    
+
+      <ul class="links list-inline mrgn-bttm-none">                    <li hreflang="fr" data-drupal-link-system-path="node/40001" class="fr"><a href="/fr/transport-routier/technologies-novatrices/vehicules-electriques/programme-abordabilite-vehicules-electriques/apercu" class="language-link" lang="fr" hreflang="fr" data-drupal-link-system-path="node/40001"><span class="hidden-xs">Français</span><abbr title="Français" class="visible-xs h3 mrgn-tp-sm mrgn-bttm-0 text-uppercase">fr</abbr></a></li></ul>
+  </section>
+
+  </div>
+
+          </section>
+            <div class="region col-xs-9 col-sm-5 col-md-4 region-banner">
+      <div class="brand" property="publisher" typeof="GovernmentOrganization">
+    <a href="https://canada.ca/en.html" property="url">
+      <img id="header-logo" src='/libraries/theme-gcweb/assets/sig-blk-en.svg' alt="Government of Canada" property="logo" />
+      <span class="wb-inv"> /
+        <span lang="fr">Gouvernement du Canada</span>
+      </span>
+    </a>
+    <meta property="name" content="Government of Canada">
+    <meta property="areaServed" typeof="Country" content="Canada">
+    <link property="logo" href="/libraries/theme-gcweb/assets/wmms-blk.svg">
+  </div>
+
+  </div>
+
+                      <div class="region col-lg-offset-2 col-md-offset-2 col-sm-offset-0 col-xs-12 col-sm-7 col-md-6 region-search">
+    <section  class="custom-search-block-form wxt-search-block-form block clearfix text-right" role="search" data-drupal-selector="custom-search-block-form" id="wb-srch" data-block-plugin-id="custom_search">
+  
+    
+
+      <form action="/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/overview" method="post" id="custom-search-block-form" accept-charset="UTF-8" class="search-form search-block-form form-inline" role="search">
+  <div class="form-item js-form-item form-type-search js-form-type-search form-item-keys js-form-item-keys form-no-label form-group">
+      <label for="edit-keys" class="control-label sr-only">Search this site</label>
+  
+  
+  <input title="Enter the terms you wish to search for." class="custom_search-keys form-search form-control" data-drupal-selector="edit-keys" placeholder="Search website" type="search" id="edit-keys" name="keys" value="" size="15" maxlength="128" />
+
+  
+  
+  </div>
+<input data-drupal-selector="form-zvjjb17kgjo6wr36nruteq1tflb2hoed-9qc-ncnbya" type="hidden" name="form_build_id" value="form-ZVjJb17kgjo6wR36NRUtEQ1tflB2hOeD-9qC_NCnByA" /><input data-drupal-selector="edit-custom-search-block-form" type="hidden" name="form_id" value="custom_search_block_form" /><div class="form-item js-form-item form-type-select js-form-type-select form-item-paths js-form-item-paths form-group">
+      <label for="edit-paths" class="control-label">Customize your search</label>
+  
+  
+  <div class="select-wrapper"><select data-drupal-selector="edit-paths" class="form-select form-control" id="edit-paths" name="paths"><option
+            value="search/site?key=[key]" selected="selected">tc.canada.ca</option><option
+            value="https://www.canada.ca/en/sr/srb.html?cdn=canada&amp;st=s&amp;num=10&amp;langs=en&amp;st1rt=1&amp;s5bm3ts21rch=x&amp;q=[key]&amp;_charset_=UTF-8&amp;wb-srch-sub=">canada.ca</option></select></div>
+
+  
+  
+  </div>
+<div data-drupal-selector="edit-actions" class="form-actions form-group js-form-wrapper form-wrapper" id="edit-actions"><button class="btn-primary button js-form-submit form-submit btn icon-before" data-drupal-selector="wb-srch-sub" type="submit" id="wb-srch-sub" name="op" value="" title="Search"><span class="icon glyphicon glyphicon-search" aria-hidden="true"></span><span class="wb-inv">Search</span></button></div>
+
+</form>
+
+  </section>
+
+  </div>
+
+        </div>
+      </div>
+              <nav aria-labelledby="gcweb-main-menu" class="gcweb-menu" data-trgt="mb-pnl" typeof="SiteNavigationElement">
+          <div class="container">
+            <h2 id="gcweb-main-menu" class="wb-inv">Menu</h2>
+            <button type="button" aria-haspopup="true" aria-expanded="false"><span class="wb-inv">Main </span>Menu <span class="expicon glyphicon glyphicon-chevron-down"></span></button>
+                
+                      <ul role="menu" aria-orientation="vertical" data-ajax-replace="https://www.canada.ca/content/dam/canada/sitemenu/sitemenu-v2-en.html">
+                                  <li role="presentation">
+        <a href="/en" role="menuitem" data-drupal-link-system-path="&lt;front&gt;">Home</a>
+                  </li>
+                        <li role="presentation">
+        <a href="https://www.canada.ca/en/services/jobs.html" role="menuitem">Jobs and the workplace</a>
+                  </li>
+                        <li role="presentation">
+        <a href="https://www.canada.ca/en/services/immigration-citizenship.html" role="menuitem">Immigration and citizenship</a>
+                  </li>
+                        <li role="presentation">
+        <a href="https://travel.gc.ca/" role="menuitem">Travel and tourism</a>
+                  </li>
+                        <li role="presentation">
+        <a href="https://www.canada.ca/en/services/business.html" role="menuitem">Business and industry</a>
+                  </li>
+                        <li class="slflnk expanded dropdown" role="presentation">
+        <a href="https://www.canada.ca/en/services/health.html" class="dropdown-toggle item" data-toggle="dropdown" role="menuitem">Health</a>
+                                  <ul class="sm list-unstyled">
+                            <li role="presentation">
+        <a href="https://www.canada.ca/en/services/benefits.html" role="menuitem">Benefits</a>
+                  </li>
+                        <li class="slflnk expanded dropdown" role="presentation">
+        <a href="https://www.canada.ca/en/services/health.html" role="menuitem">Health – More</a>
+                  </li>
+        </ul>
+  
+            </li>
+                        <li role="presentation">
+        <a href="https://www.canada.ca/en/services/taxes.html" role="menuitem">Taxes</a>
+                  </li>
+                        <li role="presentation">
+        <a href="https://www.canada.ca/en/services/environment.html" role="menuitem">Environment and natural resources</a>
+                  </li>
+                        <li role="presentation">
+        <a href="https://www.canada.ca/en/services/defence.html" role="menuitem">National security and defence</a>
+                  </li>
+                        <li role="presentation">
+        <a href="https://www.canada.ca/en/services/culture.html" role="menuitem">Culture, history and sport</a>
+                  </li>
+                        <li role="presentation">
+        <a href="https://www.canada.ca/en/services/policing.html" role="menuitem">Policing, justice and emergencies</a>
+                  </li>
+                        <li role="presentation">
+        <a href="https://www.canada.ca/en/services/transport.html" role="menuitem">Transport and infrastructure</a>
+                  </li>
+                        <li role="presentation">
+        <a href="http://international.gc.ca/world-monde/index.aspx?lang=eng" role="menuitem">Canada and the world</a>
+                  </li>
+                        <li role="presentation">
+        <a href="https://www.canada.ca/en/services/finance.html" role="menuitem">Money and finances</a>
+                  </li>
+                        <li role="presentation">
+        <a href="https://www.canada.ca/en/services/finance.html" role="menuitem">Science and innovation</a>
+                  </li>
+        </ul>
+  
+
+
+
+
+          </div>
+        </nav>
+              <div class="region region-breadcrumb">
+        <nav id="wb-bc" property="breadcrumb" aria-labelledby="breadcrumbTitle">
+    <h2 id="breadcrumbTitle">You are here</h2>
+    <div class="container">
+      <ol class="breadcrumb">
+                  <li >
+                          <a href="https://www.canada.ca/en.html">Canada.ca</a>
+                      </li>
+                  <li >
+                          <a href="/en">Transport Canada</a>
+                      </li>
+                  <li >
+                          <a href="/en/road-transportation">Road transportation</a>
+                      </li>
+                  <li >
+                          <a href="/en/road-transportation/innovative-technologies">Innovative technologies</a>
+                      </li>
+                  <li >
+                          <a href="/en/road-transportation/innovative-technologies/electric-vehicles">Electric vehicles</a>
+                      </li>
+                  <li >
+                          <a href="/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program">Electric Vehicle Affordability Program (EVAP)</a>
+                      </li>
+              </ol>
+  </div>
+</nav>
+
+
+  </div>
+
+    </header>
+  
+
+  <div class="container">
+    <div class="row">
+
+                              <div class="highlighted col-md-12">  <div class="region region-highlighted">
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+  </div>
+</div>
+              
+                  <main property="mainContentOfPage"  class="col-sm-12 main-container container js-quickedit-main-content">
+
+                                <div class="region region-header">
+      
+  <h1 id="wb-cont">
+<span>Electric Vehicle Affordability Program: Overview</span>
+</h1>
+
+
+  </div>
+
+              
+      <section>
+
+                
+                
+                
+                          <a id="main-content"></a>
+            <div class="region region-content">
+    
+<div id="block-op-wxt-evapincentivedrop" data-block-plugin-id="block_content:88a11336-2f10-46ca-995e-0db62d079a65" class="block block-block-content block-block-content88a11336-2f10-46ca-995e-0db62d079a65 clearfix">
+  
+    
+
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><div class="alert alert-info mrgn-bttm-0"><p>The 2026 EVAP incentive amounts have been extended through 2027. Get up to $5,000 toward the purchase or lease of an eligible electric vehicle.</p></div></div>
+      
+  </div>
+  <article data-history-node-id="40001" class="tcpage full clearfix">
+
+  
+    
+
+  
+  <div class="content">
+      <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+<div class="views-element-container block block-views block-views-blocknavigation-buttons-block-1 clearfix" data-block-plugin-id="views_block:navigation_buttons-block_1">
+  
+    
+
+      <div class="form-group"><div class="view view-navigation-buttons view-id-navigation_buttons view-display-id-block_1 js-view-dom-id-1f18d63bd60d654093fad18459253a03f9338df91fac0e3542e7d0d15a3bd7dd">
+  
+    
+      
+      <div class="view-content">
+      <div class="item-list">
+  
+  <ul class="toc lst-spcd col-md-12">
+
+          <li class="col-md-4 col-sm-6"><div class="views-field views-field-field-navigation"><div class="field-content"></div></div></li>
+    
+  </ul>
+
+</div>
+
+    </div>
+  
+          </div>
+</div>
+
+  </div>
+
+<div data-block-plugin-id="field_block:node:tcpage:body" class="block block-layout-builder block-field-blocknodetcpagebody clearfix">
+  
+    
+
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><h2 class="mrgn-tp-0">On this page</h2><ul><li data-list-item-id="ef8df030abe0ee36fa9389266eed8fa79"><a href="#about">About the incentives</a><ul><li data-list-item-id="ec4d3111e72a4faa56fcfdff7d59352df"><a href="#leased">Incentives for leased vehicles</a></li><li data-list-item-id="eee1059cf01b5e54ddf61933dbe7e3e4e"><a href="#levels-incentives">Levels of incentives</a></li><li data-list-item-id="edf34c3f33be6d7cb81c13e2cb1e56ed6"><a href="#incentive-limits">Incentive limits</a></li></ul></li><li data-list-item-id="ebfdbfdd54fcfbe7950b465f2d428d0ad"><a href="#eligibility">Eligibility criteria</a></li><li data-list-item-id="e9857c5068ba7a91d0c96b610d17130f0"><a href="#how">How to get the incentive</a></li><li data-list-item-id="e89edad48d4c184492653f8355a3abd60"><a href="#information">Information for carsharing companies</a></li></ul><h2 id="about">About the incentives</h2><p>The Electric Vehicle Affordability Program (EVAP) offers point-of-sale incentives for Canadians, Canadian organizations and businesses who buy or lease an eligible electric vehicle. Incentives are available to Canadians who buy or lease (12 months or more) new eligible electric vehicles between February 16, 2026, and March 31, 2031, or earlier if available funding is fully used.</p><h3 id="leased">Incentives for leased vehicles</h3><p>The incentive amount depends on the length of the lease. Only leases of 12+ months are eligible for an incentive. If the lease is 48 months or more, the full incentive amount will be issued. If the lease is shorter, <a href="/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/questions-answers#q-eligibility-are-leased-vehicle-transactions-eligible-for-an-incentive" data-entity-type="node" data-entity-uuid="c8438568-29ca-44bd-be3a-2fa6116ef2ee" data-entity-substitution="canonical" title="Electric Vehicle Affordability Program: Questions and answers">the incentive will be prorated (adjusted)</a> based on the length of the lease.</p><h3 id="levels-incentives">Levels of incentives</h3><p>There are two levels of incentives that will decrease over the program’s 5-year lifespan:</p><ul><li data-list-item-id="e67cb6f10f7fddfd6f7782a2253be8f42">battery electric vehicles and hydrogen fuel cell vehicles are eligible for up to $5,000</li><li data-list-item-id="edf31caadb53e831e3f6f09a70d388fe4">plug-in hybrid electric vehicles are eligible for up to $2,500</li></ul><p>Between 2026 and 2031, incentive amounts will gradually decrease for all eligible vehicle types. During this period, incentives for battery-electric and fuel cell electric vehicles will decrease from up to $5,000 to up to $2,000, and incentives for plug-in hybrid vehicles will decrease from up to $2,500 to up to $1,000, as detailed in the table below:</p><table class="table table-bordered"><caption class="text-left">Incentive amount per calendar year</caption><thead><tr class="active"><th scope="col"><strong>Type of vehicle</strong></th><th class="text-right" scope="col"><strong>2026</strong></th><th class="text-right" scope="col"><strong>2027</strong></th><th class="text-right" scope="col"><strong>2028</strong></th><th class="text-right" scope="col"><strong>2029</strong></th><th class="text-right" scope="col"><strong>2030</strong></th><th class="text-right" scope="col"><strong>2031</strong></th></tr></thead><tbody><tr><td><strong>Battery-electric and fuel cell electric vehicles</strong></td><td class="text-right">$5,000</td><td class="text-right">$5,000</td><td class="text-right">$3,000</td><td class="text-right">$3,000</td><td class="text-right">$2,000</td><td class="text-right">$2,000</td></tr><tr><td><strong>Plug-in hybrid vehicles</strong></td><td class="text-right">$2,500</td><td class="text-right">$2,500</td><td class="text-right">$1,500</td><td class="text-right">$1,500</td><td class="text-right">$1,000</td><td class="text-right">$1,000</td></tr></tbody></table><p><strong>Note: </strong>The incentive amount is based on the date (year) the dealership or authorized seller submits the <a href="/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/resources-dealerships#toc_2a" data-entity-type="node" data-entity-uuid="46a9c4c3-9e2f-4100-964b-da6050d95863" data-entity-substitution="canonical" title="Electric Vehicle Affordability Program: Resources for dealerships">eligibility assessment</a> through the program portal. It is not based on the vehicle model year. As incentive levels decrease over time, the amount you receive will depend on when the assessment is submitted, not the date (year) you bought or leased the vehicle.</p><h3 id="incentive-limits">Incentive limits</h3><p>There are different limits for different recipients:</p><ul><li data-list-item-id="e001a42b7a06c5354b90bdbf3b6ef0ffe"><strong>Individuals</strong> can receive 1 EVAP incentive over the 5-year program</li><li data-list-item-id="eb633580ebbf03064bd9b8977c84d55eb"><strong>Organizations and businesses</strong> can receive up to 10 EVAP incentives over the 5-year program. Organizations and businesses that are owned by the same people (except when the ownership comes from being a publicly traded company) will be treated as one single organization. Together, they can use the program to buy 10 vehicles in total. This limit applies to the whole organization, not just to one department or division</li><li data-list-item-id="ec2b4e187c71f2e4f11598992687cfc13"><strong>Provincial, territorial and municipal governments </strong>can receive up to 10 EVAP incentives over the 5-year program</li><li data-list-item-id="e3d9205cf4c889eb1de8328f03e6a91f1"><strong>Eligible carsharing companies </strong>approved by Transport Canada can receive up to 50 EVAP incentives per calendar year</li></ul><p>Transport Canada closely monitors how incentives are used and will recover the incentive amount from the dealership or authorized seller if it’s determined that a person or business:</p><ul><li data-list-item-id="e8943c8d3029f991686a2212ccaa46ef0">didn’t meet the eligibility rules</li><li data-list-item-id="e1931039648cec57f1e774fe8da4a3887">received more incentives than allowed, or</li><li data-list-item-id="ebd238159194f8144fb2710c8106c0af1">gave false or misleading information</li></ul><p>Under the <a href="/sites/default/files/2026-08/evap-attestation-form.pdf">Attestation Form (PDF, 193 KB)</a>, the recipient has agreed to reimburse the dealership or authorized seller, which can take steps to get the money back.</p><h2 id="eligibility">Eligibility criteria</h2><p>To be eligible for an incentive, a vehicle must:</p><ul><li data-list-item-id="ef72be88e315d81acef2a430e1c6a5d5e">be bought or leased on or after February 16, 2026 (transactions initiated prior to&nbsp;February 16, 2026, do not qualify for an incentive, regardless of the delivery date)</li><li data-list-item-id="e6be0e60095b958dc066439c3d69c40de">have a <a href="/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/questions-answers#q-eligibility-what-does-final-transaction-value-mean" data-entity-type="node" data-entity-uuid="c8438568-29ca-44bd-be3a-2fa6116ef2ee" data-entity-substitution="canonical" title="Electric Vehicle Affordability Program: Questions and answers">final transaction value</a> of $50,000 or less, unless it’s made in Canada, then there’s no cap</li><li data-list-item-id="e0db3e498954833668847f84758434ed2">be made in Canada or in countries that have a free-trade agreement with Canada</li><li data-list-item-id="eba3c3ed286b8c87ec3d680299cf3c589">be a light-duty vehicle (under 8,500 pounds)</li><li data-list-item-id="ede2f3bcda73009df959eb9b99438f544">meet all of Canada’s Motor Vehicle Safety Standards</li><li data-list-item-id="ed17abe5fee70b9906d61d4bb6c70f484">be highway-capable (no low-speed vehicles) and meant for use on public roads</li><li data-list-item-id="e93f865d4f5f3268941fa84351152bee6">have at least 4 functioning wheels, and</li><li data-list-item-id="e1a9346001529dd8363981243fee98be7">be a new vehicle, meaning the vehicle is being registered for the first time<ul><li data-list-item-id="e2a7e41eadf67ab71ecd45da1614deb54">Demonstrator vehicles with an odometer with less than 10,000 km are eligible</li></ul></li></ul><h2 id="how">How to get the incentive</h2><p>The incentive will be applied at the point-of-sale by a dealership or authorized seller once they have confirmed both you and the vehicle qualify.</p><p>To check if you qualify, the dealership or the authorized seller will have you complete the <a href="/sites/default/files/2026-08/evap-consumer-consent-form.pdf">Consumer Consent Form (PDF, 220 KB)</a>, and then, they will send it to Transport Canada.</p><p>If you qualify, you will need to review and sign the <a href="/sites/default/files/2026-08/evap-attestation-form.pdf">Attestation Form (PDF, 193 KB)</a>. After that, the incentive will be applied directly to your bill of sale or lease agreement.</p><p>The dealership or authorized seller will apply taxes and fees first, then apply the incentive.</p><p>The dealership or authorized seller must submit the required documents to be reimbursed. Consumers can’t apply to get the incentive themselves. Only enrolled dealerships and authorized sellers can do that.</p><h2 id="information">Information for carsharing companies</h2><p>To be eligible under the EVAP, a carsharing company must:</p><ul><li data-list-item-id="e43ec2d6bd3b9bf31db33c120899dd6df">be a non-profit or for-profit organization, registered as a carsharing company in Canada with its own business number</li><li data-list-item-id="ef5dea977fb3696452b93aace82b6259f">offer a membership or subscription-based program, where members or subscribers have 24/7 self-service access to a fleet for use at regular intervals (usually with a per-minute or per-hour fee), and</li><li data-list-item-id="e1b68a754c47c6a4b24df9c3d1990c96a">offer the service to all Canadians and Canadian residents (and not just to specific groups) and have a website or application for enrolment/registration</li></ul><p>To apply to be considered an eligible carsharing company under the EVAP, please email <a href="mailto:TC.EVaffordability-abordabiliteVE.TC@tc.gc.ca">TC.EVaffordability-abordabiliteVE.TC@tc.gc.ca</a>.</p><p>Only carsharing companies approved by Transport Canada can receive up to 50 incentives per calendar year for eligible transactions bought or leased on or after February 16, 2026. Transport Canada decides who qualifies and can also choose to end or change a company’s eligibility at any time.</p></div>
+      
+  </div>
+
+    </div>
+  </div>
+
+  </div>
+
+</article>
+
+
+  </div>
+
+          <div class="pagedetails-wrapper">
+            
+  <div class="pagedetails region region-content-footer">
+    <div class="row">
+      
+<div id="block-datemodifiedfield-date-publishedblock-2" class="col-sm-12 col-md-12 col-lg-12 block block-openplus block-op-date-modified clearfix" data-block-plugin-id="op_date_modified">
+  
+    
+
+      <div class="datemod mrgn-bttm-lg"><dl id="wb-dtmd">
+<dt>Date modified:</dt>
+<dd><time property="dateModified">2026-12-03</time></dd></dl></div>
+  </div>
+
+<div id="block-op-wxt-pagehelpful" class="col-lg-12 col-md-12 col-sm-12 block block-block-content block-block-contentf8dc88b2-f382-4260-98e5-2a3473d927e2 clearfix" data-block-plugin-id="block_content:f8dc88b2-f382-4260-98e5-2a3473d927e2">
+  
+    
+
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><div id="tc-message"><!-- Text will be injected via jQuery --></div>
+</div>
+      
+  </div>
+
+    </div>
+  </div>
+
+          </div>
+              </section>
+
+      </main>
+
+                        
+                        
+    </div>
+  </div>
+
+
+
+            <footer id="wb-info">
+        <h2 class="wb-inv">About this site</h2>
+        <div class="landscape">
+            <div class="region region-footer">
+    <div class="gc-contextual">
+  <nav id="block-op-wxt-footer-contextual" data-block-plugin-id="system_menu_block:footer-contextual" class="container wb-navcurr" aria-labelledby="gc-department-menu">
+    
+          <h3 id="gc-department-menu">Transport Canada</h3>
+        
+          <ul class="list-unstyled colcount-sm-2 colcount-md-3">
+      
+    
+                        <li >
+        <a href="/en/corporate-services/contact-transport-canada" title="Contact Transport Canada" data-drupal-link-system-path="node/28209">Contact us</a>
+                          </li>
+                              <li >
+        <a href="/en/corporate-services/jobs-transport-canada" title="Job opportunities" data-drupal-link-system-path="node/25780">Job opportunities</a>
+                          </li>
+          
+  
+
+
+      </ul>
+      </nav>
+</div>
+<div class="gc-main-footer-top">
+  <nav id="block-op-wxt-footer-top" data-block-plugin-id="system_menu_block:footer-top" class="container wb-navcurr" aria-labelledby="gcweb-menu-footertop">
+    
+    <h3 id="gcweb-menu-footertop">Government of Canada</h3>
+    
+          <ul class="list-unstyled colcount-sm-2 colcount-md-3">
+      
+    
+                        <li >
+        <a href="https://www.canada.ca/en/contact.html" title="All Contacts section.">All contacts</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/government/dept.html" title="Departments and agencies section.">Departments and agencies</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/government/system.html" title="About government section.">About government</a>
+                          </li>
+          
+  
+
+
+      </ul>
+      </nav>
+</div>
+<div class="gc-main-footer-body">
+  <nav id="block-op-wxt-footer" data-block-plugin-id="system_menu_block:footer" class="container wb-navcurr pad-tp-0" aria-labelledby="themes-and-topics">
+    
+    <h4 id="themes-and-topics">
+      <span class="wb-inv">Themes and topics</span>
+    </h4>
+    
+          <ul class="list-unstyled colcount-sm-2 colcount-md-3">
+      
+                                    <li >
+        <a href="https://www.canada.ca/en/services/jobs.html">Jobs</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/services/immigration-citizenship.html">Immigration and citizenship</a>
+                          </li>
+                              <li >
+        <a href="https://travel.gc.ca/">Travel and tourism</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/services/business.html">Business</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/services/benefits.html">Benefits</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/services/health.html">Health</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/services/taxes.html">Taxes</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/services/environment.html">Environment and natural resources</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/services/defence.html">National security and defence</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/services/culture.html" title="Culture, history and sport section.">Culture, history and sport</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/services/policing.html" title="Policing, justice and emergencies section.">Policing, justice and emergencies</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/services/transport.html" title="Transport and infrastructure section.">Transport and infrastructure</a>
+                          </li>
+                              <li >
+        <a href="https://international.gc.ca/world-monde/index.aspx?lang=eng" title="Canada and the world section.">Canada and the world</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/services/finance.html" title="Money and finance section.">Money and finances</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/services/science.html" title="Science and innovation section.">Science and innovation</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/services/indigenous-peoples.html" title="Indigenous peoples section.">Indigenous Peoples</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/services/veterans.html" title="Veterans and military section.">Veterans and military</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/services/youth.html" title="Youth section.">Youth</a>
+                          </li>
+                              <li >
+        <a href="https://www.canada.ca/en/services/life-events.html">Manage life events</a>
+                          </li>
+                    
+
+
+      </ul>
+      </nav>
+</div>
+
+  </div>
+
+        </div>
+        <div class="brand">
+          <div class="container">
+            <div class="row">
+                <div class="region region-branding">
+    <nav role="navigation" aria-labelledby="block-op-wxt-brand-menu" id="block-op-wxt-brand" data-block-plugin-id="system_menu_block:brand" class="col-md-10 ftr-urlt-lnk">
+      
+  <h2 class="wb-inv" id="block-op-wxt-brand-menu">Brand</h2>
+  
+
+        
+        <ul role="menu">
+                        <li role="presentation">
+        <a href="https://www.canada.ca/en/social.html" title="Social media section." role="menuitem">Social media</a>
+                  </li>
+                        <li role="presentation">
+        <a href="https://www.canada.ca/en/mobile.html" title="Mobile applications section." role="menuitem">Mobile applications</a>
+                  </li>
+                        <li role="presentation">
+        <a href="https://www.canada.ca/en/government/about-canada-ca.html" title="About Canada.ca section." role="menuitem">About Canada.ca</a>
+                  </li>
+                        <li role="presentation">
+        <a href="https://www.canada.ca/en/transparency/terms.html" title="Terms and conditions section." role="menuitem">Terms and conditions</a>
+                  </li>
+                        <li role="presentation">
+        <a href="https://www.canada.ca/en/transparency/privacy.html" title="Privacy section." role="menuitem">Privacy</a>
+                  </li>
+        </ul>
+  
+
+
+  </nav>
+
+  </div>
+
+              <div class="col-xs-6 visible-sm visible-xs tofpg">
+                <a href="#wb-cont">Top of Page<span class="glyphicon glyphicon-chevron-up"></span></a>
+              </div>
+              <div class="col-xs-6 col-md-2 text-right">
+                <img src='/libraries/theme-gcweb/assets/wmms-blk.svg' alt='Symbol of the Government of Canada' />
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+      
+  </div>
+
+    
+    <script src="/core/assets/vendor/jquery/jquery.min.js?v=3.7.1"></script>
+<script src="/core/assets/vendor/underscore/underscore-min.js?v=1.13.8"></script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/core/misc/drupal.js?v=10.6.16"></script>
+<script src="/core/misc/drupal.init.js?v=10.6.16"></script>
+<script src="/core/misc/debounce.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/version-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/data-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/unique-id-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/plugin-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widget-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/labels-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/controlgroup-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/form-reset-mixin-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/mouse-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/checkboxradio-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/resizable-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/button-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/dialog-min.js?v=10.6.16"></script>
+<script src="/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0"></script>
+<script src="/core/assets/vendor/tua-body-scroll-lock/tua-bsl.umd.min.js?v=10.6.16"></script>
+<script src="/libraries/wet-boew/js/wet-boew.min.js?tp6etz"></script>
+<script src="/sites/default/files/asset_injector/js/tc_feedback-73acafa0cb65c1020018da50917a982d.js?tp6etz"></script>
+<script src="/themes/contrib/bootstrap/js/bootstrap-pre-init.js?tp6etz"></script>
+<script src="/themes/contrib/wxt_bootstrap/js/bootstrap/alert.js?tp6etz"></script>
+<script src="/themes/contrib/wxt_bootstrap/js/bootstrap/collapse.js?tp6etz"></script>
+<script src="/themes/contrib/wxt_bootstrap/js/bootstrap/dropdown.js?tp6etz"></script>
+<script src="/themes/contrib/wxt_bootstrap/js/bootstrap/modal.js?tp6etz"></script>
+<script src="/themes/contrib/wxt_bootstrap/js/bootstrap/tooltip.js?tp6etz"></script>
+<script src="/themes/contrib/wxt_bootstrap/js/bootstrap/popover.js?tp6etz"></script>
+<script src="/themes/contrib/wxt_bootstrap/js/drupal.wxt_bootstrap.js?tp6etz"></script>
+<script src="/themes/contrib/bootstrap/js/drupal.bootstrap.js?tp6etz"></script>
+<script src="/themes/contrib/bootstrap/js/attributes.js?tp6etz"></script>
+<script src="/themes/contrib/bootstrap/js/theme.js?tp6etz"></script>
+<script src="/themes/contrib/bootstrap/js/tooltip.js?tp6etz"></script>
+<script src="/core/misc/form.js?v=10.6.16"></script>
+<script src="/themes/contrib/bootstrap/js/misc/form.js?tp6etz"></script>
+<script src="/core/misc/details-summarized-content.js?v=10.6.16"></script>
+<script src="/core/misc/details-aria.js?v=10.6.16"></script>
+<script src="/core/misc/details.js?v=10.6.16"></script>
+<script src="/core/misc/progress.js?v=10.6.16"></script>
+<script src="/themes/contrib/bootstrap/js/misc/progress.js?tp6etz"></script>
+<script src="/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0"></script>
+<script src="/core/misc/announce.js?v=10.6.16"></script>
+<script src="/core/misc/message.js?v=10.6.16"></script>
+<script src="/themes/contrib/bootstrap/js/misc/message.js?tp6etz"></script>
+<script src="/core/misc/ajax.js?v=10.6.16"></script>
+<script src="/themes/contrib/bootstrap/js/misc/ajax.js?tp6etz"></script>
+<script src="/modules/contrib/google_tag/js/gtag.ajax.js?tp6etz"></script>
+<script src="/modules/custom/invitation_manager/assets/js/Overlay.js?tp6etz"></script>
+<script src="/modules/custom/invitation_manager/assets/js/InvitationManager.js?tp6etz"></script>
+<script src="/core/misc/displace.js?v=10.6.16"></script>
+<script src="/core/misc/jquery.tabbable.shim.js?v=10.6.16"></script>
+<script src="/core/misc/position.js?v=10.6.16"></script>
+<script src="/themes/contrib/bootstrap/js/modal.js?tp6etz"></script>
+<script src="/themes/contrib/bootstrap/js/dialog.js?tp6etz"></script>
+<script src="/core/misc/dialog/dialog-deprecation.js?v=10.6.16"></script>
+<script src="/core/misc/dialog/dialog.js?v=10.6.16"></script>
+<script src="/core/misc/dialog/dialog.position.js?v=10.6.16"></script>
+<script src="/core/misc/dialog/dialog.jquery-ui.js?v=10.6.16"></script>
+<script src="/core/modules/ckeditor5/js/ckeditor5.dialog.fix.js?v=10.6.16"></script>
+<script src="/core/misc/dialog/dialog.ajax.js?v=10.6.16"></script>
+<script src="/themes/contrib/bootstrap/js/misc/dialog.ajax.js?tp6etz"></script>
+<script src="/modules/contrib/webform/js/webform.drupal.dialog.js?tp6etz"></script>
+<script src="/modules/contrib/webform/js/webform.dialog.js?tp6etz"></script>
+<script src="/modules/contrib/webform/js/webform.behaviors.js?tp6etz"></script>
+<script src="/core/misc/states.js?v=10.6.16"></script>
+<script src="/themes/contrib/bootstrap/js/misc/states.js?tp6etz"></script>
+<script src="/modules/contrib/webform/js/webform.states.js?tp6etz"></script>
+<script src="/modules/contrib/webform/modules/webform_bootstrap/js/webform_bootstrap.states.js?tp6etz"></script>
+<script src="/libraries/theme-gcweb/js/theme.min.js?tp6etz"></script>
+
+  </body>
+</html>
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:66c0f74a-977c-4cbd-a742-6c62ede8c687>
+WARC-Warcinfo-ID: <urn:uuid:c9b12ff9-2989-4f5e-a959-4799976f5090>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-05T00:43:33Z
+WARC-Block-Digest: sha1:OTR2MCCFNKAI4W3UEQFRVBWB5745DZ5D
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:c9b12ff9-2989-4f5e-a959-4799976f5090>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:c914375e-b6ae-4e34-ab6f-adab701ffd47>
+WARC-Warcinfo-ID: <urn:uuid:c9b12ff9-2989-4f5e-a959-4799976f5090>
+WARC-Concurrent-To: <urn:uuid:66c0f74a-977c-4cbd-a742-6c62ede8c687>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-05T00:43:33Z
+WARC-Block-Digest: sha1:CEXN6SQ3Y4J2OVEXY36RAAMXP3YNRLL5
+Content-Type: text/plain
+Content-Length: 370
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://tc.canada.ca/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/electric-vehicle-affordability-program-overview" 
+
+
