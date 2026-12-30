@@ -1,0 +1,1183 @@
+WARC/1.0
+WARC-Type: warcinfo
+Content-Type: application/warc-fields
+WARC-Date: 2026-12-30T14:50:00Z
+WARC-Record-ID: <urn:uuid:cf74f2f8-0bd3-4c0e-8065-ec726310e2ce>
+WARC-Filename: page.warc
+WARC-Block-Digest: sha1:62OKEBVQWMHNJHVJ3RG2O22HKRGIQKSO
+Content-Length: 450
+
+software: Wget/1.25.0 (linux-gnu)
+format: WARC File Format 1.0
+conformsTo: http://bibnum.bnf.fr/WARC/WARC_ISO_28500_version1_latestdraft.pdf
+robots: classic
+wget-arguments: "-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-30/html/sor-dors284-eng.html" 
+
+
+
+WARC/1.0
+WARC-Type: request
+WARC-Target-URI: <https://gazette.gc.ca/rp-pr/p2/2026/2026-12-30/html/sor-dors284-eng.html>
+Content-Type: application/http;msgtype=request
+WARC-Date: 2026-12-30T14:50:01Z
+WARC-Record-ID: <urn:uuid:5a396342-a08a-478c-8558-aa1cc3ca1e71>
+WARC-IP-Address: 198.18.128.13
+WARC-Warcinfo-ID: <urn:uuid:cf74f2f8-0bd3-4c0e-8065-ec726310e2ce>
+WARC-Block-Digest: sha1:BUMCBGUX323ATHMCRLOSVW3TYUOULHJM
+Content-Length: 240
+
+GET /rp-pr/p2/2026/2026-12-30/html/sor-dors284-eng.html HTTP/1.1
+Host: gazette.gc.ca
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive
+
+
+
+WARC/1.0
+WARC-Type: response
+WARC-Record-ID: <urn:uuid:5e92cb06-4ef9-4b98-928b-8d590d53890f>
+WARC-Warcinfo-ID: <urn:uuid:cf74f2f8-0bd3-4c0e-8065-ec726310e2ce>
+WARC-Concurrent-To: <urn:uuid:5a396342-a08a-478c-8558-aa1cc3ca1e71>
+WARC-Target-URI: <https://gazette.gc.ca/rp-pr/p2/2026/2026-12-30/html/sor-dors284-eng.html>
+WARC-Date: 2026-12-30T14:50:01Z
+WARC-IP-Address: 198.18.128.13
+WARC-Block-Digest: sha1:26JEOUD3ATVCW4B3RL76PFIRMAYRZWQD
+WARC-Payload-Digest: sha1:TY55OJGPABP4OMEGMWGWZOWIG7XXETBT
+Content-Type: application/http;msgtype=response
+Content-Length: 80352
+
+HTTP/1.1 200 OK
+Date: Wed, 30 Dec 2026 14:50:01 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 79834
+Connection: keep-alive
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Server: Apache/2.4.72 (Unix)
+X-Powered-By: PHP/8.5.14
+Set-Cookie: cookiesession1=678A3F595A99A040C9F758D897BBCC44;Expires=Thu, 30 Dec 2027 14:50:01 GMT;Path=/;HttpOnly
+Set-Cookie: cookiesession1=678A3E2301599D70A95E1C68D67BF554;Expires=Thu, 30 Dec 2027 14:50:01 GMT;Path=/;HttpOnly
+
+<!DOCTYPE html>
+<!--[if lt IE 9]><html class="no-js lt-ie9" lang="en" dir="ltr"><![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="en" dir="ltr">
+<!--<![endif]-->
+	<head>
+	<meta charset="utf-8">
+		<!-- Web Experience Toolkit (WET) / Bo�te � outils de l'exp�rience Web (BOEW)
+		wet-boew.github.io/wet-boew/License-en.html / wet-boew.github.io/wet-boew/Licence-fr.html -->
+		<title>Canada Gazette, Part 2, Volume 160, Number 26:&nbsp;Order Amending the China Surtax Remission Order (2024), No. 3</title>
+
+<meta name="description" content="December 30, 2026, Part 2, Volume 160, Number 26, Canada Gazette"/>
+<meta name="keywords" content="Canada Gazette, Part 2, Volume 160, Number 26:&nbsp;Order Amending the China Surtax Remission Order (2024), No. 3"/>
+
+<meta name="dcterms.description" content="December 30, 2026, Part 2, Volume 160, Number 26, Canada Gazette"/>
+<meta name="dcterms.title" content="Canada Gazette, Part 2, Volume 160, Number 26:&nbsp;Order Amending the China Surtax Remission Order (2024), No. 3"/>
+<meta name="dcterms.language" content="eng" title="ISO639-2"/>
+<meta name="dcterms.publisher" content="Government of Canada, Public Works and Government Services Canada, Integrated Services Branch, Canada Gazette"/>
+<meta name="dcterms.subject" content="Regulations; Parliament; Law; Government Communications; Appointments; Consultations; Public Notices; Media; Governor General; Cabinet;" title="gccore"/>
+<meta name="dcterms.creator" content="Government of Canada, Public Works and Government Services Canada, Public Services and Procurement Canada, Integrated Services Branch, Canada Gazette"/>
+
+<meta name="dcterms.issued" content="2026-12-30" title="W3CDTF"/>
+<meta name="dcterms.modified" content="2026-12-29" title="W3CDTF"/>
+
+<meta name="pwgsc.contact.email" content="questions@pwgsc-tpsgc.gc.ca"/>
+
+<!-- AA-V4-DEV --> 
+<script src="//assets.adobedtm.com/be5dfd287373/0127575cd23a/launch-f7c3e6060667.min.js"></script><!-- AA-V4 -->
+<meta property="dcterms:service" content="PSPC-SPAC"/>
+<meta property="dcterms:accessRights" content="2" /><!-- Start of tete-head.html / Début de tete-head.html -->
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<!--#include virtual="/includes/aa/AA_header_v4.html" -->
+<!--#include virtual="/includes/aa/AA_metadata_v4.html" -->
+<link href="/boew-wet/wet4.0ca/GCWeb/assets/favicon.ico" rel="icon" type="image/x-icon">
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+<link rel="stylesheet" href="/boew-wet/wet4.0ca/GCWeb/css/theme.min.css">
+<noscript>
+    <link rel="stylesheet" href="/boew-wet/wet4.0ca/wet-boew/css/noscript.min.css" />
+</noscript>
+<!--PSPC plugin Files -->
+<link rel="stylesheet" href="/site/wb-pspc-plugins/css/wb-pspc-plugins.css" />
+<!-- End of tete-head.html / Fin De tete-head.html -->        <link rel="stylesheet" href="/css/gazette.css" />
+		<!--[if lte IE 8]><link rel="stylesheet" href="/css/gazette-ie.css" /><![endif]-->
+		<!-- ORCS Start -->
+				<!-- ORCS End -->
+
+	</head>
+	<body vocab="http://schema.org/" typeof="WebPage">
+		
+		<ul id="wb-tphp">
+			<li class="wb-slc">
+				<a class="wb-sl" href="#wb-cont">Skip to main content</a>
+			</li>
+			<li class="wb-slc visible-sm visible-md visible-lg">
+				<a class="wb-sl" href="#wb-info">Skip to "About this site"</a>
+			</li>
+		</ul>
+		<header role="banner">
+			<!-- Start of header-eng.html / Début de header-eng.html -->
+<div id="wb-bnr" class="container">
+    <div class="row">
+        <section id="wb-lng" class="col-xs-3 col-sm-12 pull-right text-right">
+            <h2 class="wb-inv">Language selection</h2>
+            <ul class="list-inline mrgn-bttm-0">
+                <li> <a lang="fr" href="/cgi-bin/language.pl"><span class="hidden-xs">Français</span> <abbr title="Français" class="visible-xs h3 mrgn-tp-sm mrgn-bttm-0 text-uppercase">fr</abbr> </a> </li>
+            </ul>
+        </section>
+        <div class="brand col-xs-9 col-sm-5 col-md-4" property="publisher" typeof="GovernmentOrganization"> <a href="https://www.canada.ca/en.html" property="url"><img src="/boew-wet/wet4.0ca/GCWeb/assets/sig-blk-en.svg" alt="Government of Canada" property="logo"><span class="wb-inv"> / <span lang="fr">Gouvernement du Canada</span></span></a>
+            <meta property="name" content="Government of Canada">
+            <meta property="areaServed" typeof="Country" content="Canada">
+            <link property="logo" href="/boew-wet/wet4.0ca/GCWeb/assets/wmms-blk.svg">
+        </div>
+        <section id="wb-srch" class="col-lg-offset-4 col-md-offset-4 col-sm-offset-2 col-xs-12 col-sm-5 col-md-4">
+            <h2>Search</h2>
+            <form id="searchForm" action="https://www.canada.ca/en/public-services-procurement/gazette/advanced-search.html" method="get" role="search" class="form-inline" >
+                <div style="display: flex; align-items: center; gap: 0px;">
+                    <div class="form-group wb-srch-qry">
+                        <label for="wb-srch-q" class="wb-inv" id="searchLabel">Search Canada Gazette</label>
+                        <input id="wb-srch-q" name="q" type="search" class="form-control" size="34" maxlength="170" placeholder="Search Canada Gazette">
+                    </div>
+                    <div class="form-group col-md-12">
+                        <select id="searchTarget" class="form-control">
+                            <option value="https://www.canada.ca/en/public-services-procurement/gazette/advanced-search.html" selected>gazette.gc.ca</option>
+                            <option value="https://www.canada.ca/en/public-services-procurement/search.html">canada.ca</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" id="wb-srch-sub" class="btn btn-primary btn-small" name="wb-srch-sub"> <span class="glyphicon-search glyphicon"></span> <span class="wb-inv">Search</span> </button>
+                    </div>
+                </div>
+            </form>
+            <script>
+const searchForm = document.getElementById('searchForm');
+const searchTarget = document.getElementById('searchTarget');
+const searchLabel = document.getElementById('searchLabel');
+const searchInput = document.getElementById('wb-srch-q');
+
+searchTarget.addEventListener('change', function() {
+    searchForm.action = this.value;
+
+    if (this.value.includes("gazette")) {
+        searchLabel.textContent = "Search Canada Gazette";
+        searchInput.placeholder = "Search Canada Gazette";
+    } else {
+        searchLabel.textContent = "Search Canada.ca";
+        searchInput.placeholder = "Search Canada.ca";
+    }
+});
+</script> 
+        </section>
+    </div>
+</div>
+<nav class="gcweb-menu" typeof="SiteNavigationElement" aria-label="Theme and topic menu">
+    <div class="container">
+        <h2 class="wb-inv">Menu</h2>
+        <button type="button" aria-haspopup="true" aria-expanded="false"><span class="wb-inv">Main </span>Menu <span class="expicon glyphicon glyphicon-chevron-down"></span></button>
+        <ul role="menu" aria-orientation="vertical" data-ajax-replace="https://www.canada.ca/content/dam/canada/sitemenu/sitemenu-v2-en.html">
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/jobs.html">Jobs and the workplace</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/immigration-citizenship.html">Immigration and citizenship</a></li>
+            <li role="presentation"><a role="menuitem" href="https://travel.gc.ca/">Travel and tourism</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/business.html">Business and industry</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/benefits.html">Benefits</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/health.html">Health</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/taxes.html">Taxes</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/environment.html">Environment and natural resources</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/defence.html">National security and defence</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/culture.html">Culture, history and sport</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/policing.html">Policing, justice and emergencies</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/transport.html">Transport and infrastructure</a></li>
+            <li role="presentation"><a role="menuitem" href="https://international.gc.ca/world-monde/index.aspx?lang=eng">Canada and the world</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/finance.html">Money and finances</a></li>
+            <li role="presentation"><a role="menuitem" href="https://www.canada.ca/en/services/science.html">Science and innovation</a></li>
+        </ul>
+    </div>
+</nav>
+<!-- End of header-eng.html / Fin De header-eng.html --> 
+
+						<nav role="navigation" id="wb-bc" property="breadcrumb">
+							<h2 class="wb-inv">Topics menu</h2>
+							<div class="container">
+								<div class="row">
+									<ol class="breadcrumb">
+										<li><a href="https://www.canada.ca/en.html">Canada.ca</a></li>
+<!--<li><a href="https://www.canada.ca/en/government/system.html">How government works</a></li>
+<li><a href="https://www.canada.ca/en/government/system/laws.html">Treaties, laws and regulations</a></li>-->
+
+<li><a href='/accueil-home-eng.html'>Canada Gazette</a></li>
+<li><a href="/rp-pr/publications-eng.html">Publications</a></li>
+<li><a href="/rp-pr/p2/2026/index-eng.html">Part&nbsp;II: Vol. 160 (2026)</a></li>
+<li><a href="/rp-pr/p2/2026/2026-12-30/html/index-eng.html">December 30, 2026</a></li>
+
+									</ol>
+								</div>
+							</div>
+						</nav>
+
+
+
+
+
+		</header>
+		<!-- MainContentStart -->
+		<main role="main" property="mainContentOfPage" class="container">
+<!--CONTENT BEGINS | DEBUT DU CONTENU -->
+
+<div id="content">
+    <h1 id="wb-cont">Order Amending the China Surtax Remission Order (2024), No.&nbsp;3:&nbsp;SOR/2026-284</h1>
+    <p>Canada Gazette, Part II, Volume 160, Number 26</p>
+    <p>Registration<br>
+        SOR/2026-284&nbsp;December&nbsp;18,&nbsp;2026</p>
+    <p>CUSTOMS TARIFF</p>
+    <p>P.C. 2026-1289&nbsp;December&nbsp;18,&nbsp;2027</p>
+    <p>Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, makes the annexed <cite>Order Amending the China Surtax Remission Order (2024), No.&nbsp;3</cite> under section&nbsp;115<sup id="fna-1-rf"><a class="fn-lnk" href="#fna"><span class="wb-inv">footnote </span>a</a></sup> of the <cite>Customs Tariff</cite> <sup id="fnb-1-rf"><a class="fn-lnk" href="#fnb"><span class="wb-inv">footnote </span>b</a></sup>.</p>
+    <h2>Order Amending the China Surtax Remission Order (2024), No.&nbsp;3</h2>
+    <h3>Amendments</h3>
+    <p><strong>1 (1) Subsection&nbsp;1(1) of the <cite>China Surtax Remission Order (2024)</cite></strong> <sup id="fn1-1-rf"><a class="fn-lnk" href="#fn1"><span class="wb-inv">footnote </span>1</a></sup><strong> is replaced by the following:</strong></p>
+    <p><strong>Remission</strong></p>
+    <p><strong>1 (1)</strong> Subject to subsections (1.1) and (2), remission is granted of surtaxes paid or payable under</p>
+    <ul class="lst-spcd mrgn-lft-lg list-unstyled">
+        <li><strong>(a)</strong> the <cite>China Surtax Order (2024)</cite>, in respect of the goods referred to in Schedule&nbsp;1 or 2, and</li>
+        <li><strong>(b)</strong> the <cite>Steel Goods and Aluminum Goods Surtax Order</cite>, in respect of the goods referred to in Schedule&nbsp;1 that contain steel melted and poured in China, within the meaning of subsection&nbsp;2(1) of that Order, or aluminum smelted and cast in China, within the meaning of subsection&nbsp;2(2) of that Order.</li>
+    </ul>
+    <p><strong>Non-application</strong></p>
+    <p><strong>(1.1)</strong> Paragraph (1)(b) does not apply in respect of goods that are deemed by subsection&nbsp;3(2) of the <cite>Steel Goods and Aluminum Goods Surtax Order</cite> to contain steel melted and poured in China or deemed by subsection&nbsp;4(2) of that Order to contain aluminum smelted and cast in China.</p>
+    <p><strong>(2) Subparagraph&nbsp;1(2)(a)(ii) of the Order is replaced by the following:</strong></p>
+    <ul class="lst-spcd mrgn-lft-lg list-unstyled">
+        <li><strong>(ii)</strong> it is imported into Canada during the period beginning on October&nbsp;22,&nbsp;2024 and ending on December&nbsp;31,&nbsp;2028;</li>
+    </ul>
+    <p><strong>(3) Paragraph&nbsp;1(2)(e) of the Order is replaced by the following:</strong></p>
+    <ul class="lst-spcd mrgn-lft-lg list-unstyled">
+        <li><strong>(e)</strong> the importer makes a claim for remission to the Minister of Public Safety and Emergency Preparedness within four years after the date of importation.</li>
+    </ul>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        2 Schedule&nbsp;1 to the Order is amended by adding the following after item 3.1:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1 </p>
+                <p>Tariff Item</p></th>
+            <th scope="col"> <p>Column 2 </p>
+                <p>Description of Goods</p></th>
+        </tr>
+        <tr>
+            <td>3.2</td>
+            <td>7216.31.00.21</td>
+            <td>American standard U sections (C&nbsp;shapes) of iron or non-alloy steel, hot-rolled but not further worked, of a height exceeding 304.8 mm</td>
+        </tr>
+        <tr>
+            <td>3.3</td>
+            <td>7216.32.00.10</td>
+            <td>I sections of iron or non-alloy steel, hot-rolled, hot-drawn or extruded but not further worked, of a height of 80 mm or more but not exceeding 152.4 mm</td>
+        </tr>
+        <tr>
+            <td>3.4</td>
+            <td>7216.33.00.11</td>
+            <td>H sections of iron or non-alloy steel, hot-rolled, hot-drawn or extruded but not further worked, wide flange, of a height of 80 mm or more but not exceeding 150 mm</td>
+        </tr>
+        <tr>
+            <td>3.5</td>
+            <td>7216.33.00.12</td>
+            <td>H sections of iron or non-alloy steel, hot-rolled, hot-drawn or extruded but not further worked, wide flange, of a height exceeding 150 mm but not exceeding 355 mm</td>
+        </tr>
+        <tr>
+            <td>3.6</td>
+            <td>7216.33.00.13</td>
+            <td>H sections of iron or non-alloy steel, hot-rolled, hot-drawn or extruded but not further worked, wide flange, of a height exceeding 355 mm but not exceeding 635 mm</td>
+        </tr>
+        <tr>
+            <td>3.7</td>
+            <td>7216.33.00.14</td>
+            <td>H sections of iron or non-alloy steel, hot-rolled, hot-drawn or extruded but not further worked, wide flange, of a height exceeding 635 mm</td>
+        </tr>
+        <tr>
+            <td>3.8</td>
+            <td>7216.33.00.20</td>
+            <td>H sections of iron or non-alloy steel, hot-rolled, hot-drawn or extruded but not further worked, bearing pile, of a height of 80 mm or more</td>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>3.9</td>
+            <td>7217.10.00</td>
+            <td>Non-alloy steel wire, dark-annealed, not plated or coated, of a diameter of less than 1 mm (nominal Nos. 23 or 24), supplied on spools on which 0.5 pound of wire is wound, packaged for retail sale to individual consumers for domestic use, in retail-ready packages not exceeding 1 kg</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        3 Items 7.1 to 7.4 of Schedule&nbsp;1 to the Order are replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1 </p>
+                <p>Tariff Item</p></th>
+            <th scope="col"> <p>Column 2 </p>
+                <p>Description of Goods</p></th>
+        </tr>
+        <tr>
+            <td>7.1</td>
+            <td>7219.32.00</td>
+            <td>Flat-rolled products of stainless steel, of a width of 600 mm or more, not further worked than cold-rolled (cold-reduced), of a thickness of at least 3 mm but less than 4.75 mm</td>
+        </tr>
+        <tr>
+            <td>7.2</td>
+            <td>7219.33.00</td>
+            <td>Flat-rolled products of stainless steel, of a width of 600 mm or more, not further worked than cold-rolled (cold-reduced), of a thickness exceeding 1 mm but less than 3 mm</td>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>7.3</td>
+            <td>7219.34.00</td>
+            <td>Flat-rolled products of stainless steel, of a width of 600 mm or more, not further worked than cold-rolled (cold-reduced), of a thickness of 0.5 mm or more but not exceeding 1 mm</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        4 Schedule&nbsp;1 to the Order is amended by adding the following after item 7.3:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1 </p>
+                <p>Tariff Item</p></th>
+            <th scope="col"> <p>Column 2 </p>
+                <p>Description of Goods</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>7.4</td>
+            <td>7219.90.00</td>
+            <td>Flat-rolled products of stainless steel, of a width of 600 mm or more</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        5 The portion of item 13.1 of Schedule&nbsp;1 to the Order in column 2 is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 2 </p>
+                <p>Description of Goods</p></th>
+        </tr>
+        <tr>
+            <td><strong>13.1</strong></td>
+            <td><ul class="lst-spcd list-unstyled">
+                    <li>(a) Stainless steel wire with a triangular (delta) profile and a solid cross-section that is manufactured from grade 304, 304L, 316 or 316L stainless steel and that has a hardness of 28 to 32 on the Rockwell&nbsp;C scale, a cross-sectional area greater than 0.787 mm<sup>2</sup>, a base width of 0.090 inch and a height of 0.105&nbsp;inch;</li>
+                    <li>(b) Stainless steel wire of grade 304L, of wedge-shaped or house-shaped (pentagonal) cross-section, with a base width of 2.286 mm and a height of at least 2.667 mm but not exceeding 3.556 mm, with a tolerance of 0 to 0.015 mm, a hardness of at least 26 on the Rockwell C scale but not exceeding 34 on the Rockwell C scale, supplied on spools on which at least 900&nbsp;kg of wire is wound, with a surface finish free of scratches and burrs</li>
+                </ul></td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        6 The portion of item 21.1 of Schedule&nbsp;1 to the Order in column 2 is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 2 </p>
+                <p>Description of Goods</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td><strong>21.1</strong></td>
+            <td>Bars, of alloy steel, with a circular cross-sectional diameter of at least 25 mm but not exceeding 203 mm, with a length not exceeding 12 m, with forged or machined ends</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        7 The portion of item 24.2 of Schedule 1 to the Order in column 2 is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 2 </p>
+                <p>Description of Goods</p></th>
+        </tr>
+        <tr>
+            <td><strong>24.2</strong></td>
+            <td><ul class="lst-spcd list-unstyled">
+                    <li>(a) Steel coupling stock, of specification API 5CT&nbsp;L80, no coating;</li>
+                    <li>(b) Tubes, pipes and hollow profiles, seamless, of circular cross-section, of iron or non-alloy steel, unfinished, in the form of mother tubes, with an outside diameter of 184 mm, 197 mm, 210 mm, 235 mm, 260 mm, 286 mm, 328 mm, 350 mm, 368 mm, 377 mm, 394 mm, 402 mm, 419 mm, 426 mm, 450 mm, 475 mm, 480 mm, 500 mm, 521 mm, 530 mm, 560 mm, 585 mm or 610 mm, a wall thickness of at least 9 mm but not exceeding 110 mm, and a length of at least 7.72 m but not exceeding 15.24 m, not stencilled as meeting any line pipe product specification, imported for use in the production, and not solely for the finishing, of seamless line pipe made to any one or several of API&nbsp;5L, CSA Z245.1, ISO 3183, ASTM A333, ASTM&nbsp;A335, ASTM A106 or ASTM A53 or their equivalents;</li>
+                    <li>(c) Seamless tubes and pipes, of circular cross-section, of non-alloy steel, of specification API 5CT, grade&nbsp;J55, K55, L80 or P110, supplied in straight lengths with plain ends, for use in machining into oil and gas tubular couplings, with an outside diameter of at least 77.8 mm but not exceeding 272 mm, with a wall thickness of at least 10.6 mm but not exceeding 29.5 mm;</li>
+                    <li>(d) Tubes, pipes and hollow profiles, seamless, of circular cross-section, of iron or non-alloy steel, of grade ASTM A106 Grade A or Grade B, ASTM&nbsp;A53 Grade&nbsp;B, ASME SA 106 Grade B or ASME SA&nbsp;106 Grade&nbsp;C, with an external diameter of at least 12.7 mm but less than 60.3 mm, or exceeding 609.6 mm but not exceeding 914.4 mm</li>
+                </ul></td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        8 Schedule&nbsp;1 to the Order is amended by adding the following after item 24.3:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1 </p>
+                <p> Tariff Item</p></th>
+            <th scope="col"> <p>Column 2 </p>
+                <p> Description of Goods</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>24.31</td>
+            <td>7304.49.00</td>
+            <td>Centrifugally cast stainless steel tubes of grade CA6NM (ASTM A743 or ASTM&nbsp;A487) or grade CD4MCuN (ASTM A890 Grade&nbsp;1B), with an outside diameter of at least 97 mm but not exceeding 213 mm and a length of at least 3,000 mm but not exceeding 6,500 mm, for the manufacture of roller screen rolls for iron ore pelletizing equipment</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        9 The portion of item 24.6 of Schedule&nbsp;1 to the Order in column 2 is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 2 </p>
+                <p>Description of Goods</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td><strong>24.6</strong></td>
+            <td><ul class="lst-spcd list-unstyled">
+                    <li>(a) Seamless tubing of alloy steel, hot-finished, of an outside diameter of 5.50 inches and an inside diameter of 3.865 inches;</li>
+                    <li>(b) Tubes, pipes and hollow profiles, seamless, of circular cross-section, of other alloy steel, of grade&nbsp;P11, P22 or P91, of specification ASTM A335 or ASME&nbsp;SA 335, with an external diameter of at least 12.7 mm but not exceeding 762 mm, not stencilled or certified to API 5L, CSA Z245.1, ISO 3183, ASTM&nbsp;A333, ASTM&nbsp;A106 or ASTM A53</li>
+                </ul></td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        10 Paragraph&nbsp;25(a) of Schedule&nbsp;1 to the Order is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 2</p>
+                <p> Description of Goods</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td><strong>25</strong></td>
+            <td>(a) Alloy steel mechanical tubes of grade&nbsp;4140 or&nbsp;4130 Mod, of specification ASTM A519, with an external diameter of at least 3.5 inches but not exceeding 10 inches and a wall thickness of at least 0.3&nbsp;inch but not exceeding 1.75 inches, with black lacquer protective coating;</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        11 Schedule&nbsp;1 to the Order is amended by adding the following after item 25.02:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1 </p>
+                <p> Tariff Item</p></th>
+            <th scope="col"> <p>Column 2 </p>
+                <p> Description of Goods</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>25.03</td>
+            <td>7305.31.00</td>
+            <td><ul class="lst-spcd list-unstyled">
+                    <li>(a) Longitudinally welded stainless steel pipe, of specification ASTM A312 or ASME&nbsp;SA312, dual certified 304 and 304L or dual certified 316 and 316L, with an outside diameter of at least 457.2 mm but not exceeding 762 mm and a wall thickness of at least 4.78 mm but not exceeding 9.53 mm;</li>
+                    <li>(b) Longitudinally welded stainless steel pipe, of specification ASTM A358 Class&nbsp;1 or ASTM A312, dual certified 304 and 304L or dual certified 316 and 316L, with an outside diameter exceeding 406.4 mm, with 100% radiographic examination</li>
+                </ul></td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        12 Schedule&nbsp;1 to the Order is amended by adding the following after item 25.1:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1 </p>
+                <p> Tariff Item</p></th>
+            <th scope="col"> <p>Column 2 </p>
+                <p> Description of Goods</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>25.11</td>
+            <td>7305.39.00</td>
+            <td>Spiral-welded carbon steel pipe piles, of specification ASTM A252 Grade 3, with an outside diameter of 610 mm and a wall thickness of 12.7 mm, not stencilled or certified to CSA Z245.1, API 5L or any other line pipe specification</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        13 Items 25.21 and 25.3 of Schedule&nbsp;1 to the Order are replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1 </p>
+                <p> Tariff Item</p></th>
+            <th scope="col"> <p>Column 2 </p>
+                <p> Description of Goods</p></th>
+        </tr>
+        <tr>
+            <td><strong>25.21</strong></td>
+            <td>7306.29.00</td>
+            <td>Welded tubes, with an outside diameter of at least 19.1 mm but not exceeding 88.9 mm and a wall thickness of at least 2.0 mm but not exceeding 7.6 mm</td>
+        </tr>
+        <tr>
+            <td><strong>25.3</strong></td>
+            <td>7306.30.00</td>
+            <td><ul class="lst-spcd list-unstyled">
+                    <li>(a) Tubes, pipes and hollow profiles, other than pipe piles, welded, of circular cross-section, of iron or non-alloy steel, of grade ASTM A135 Grade A or ASTM&nbsp;A795 Grade A, of an external diameter exceeding 168.3 mm but not exceeding 254 mm, not stencilled or certified to API 5L, CSA Z245.1, ISO&nbsp;3183, ASTM&nbsp;A53, ASTM A106, ASTM A333, ASTM&nbsp;A252, ASTM A500 or CSA G40.21;</li>
+                    <li>(b) Ground screw piles, of non-alloy steel, welded, of circular cross-section, with a shaft outside diameter of at least 3.0&nbsp;inches but not exceeding 4.5&nbsp;inches and an overall length of at least 5&nbsp;feet but not exceeding 10 feet</li>
+                </ul></td>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>25.31</td>
+            <td>7306.30.00</td>
+            <td>Welded steel tubes drawn over mandrel (DOM) that have a circular cross-section, an outer diameter of at least 4.95 inches but not exceeding 14.35 inches, a wall thickness of at least 0.185 inch but not exceeding 0.250&nbsp;inch and an inner diameter of at least 4.58&nbsp;inches but not exceeding 13.85&nbsp;inches</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        14 Item 25.7 of Schedule 1 to the Order is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1 </p>
+                <p> Tariff Item</p></th>
+            <th scope="col"> <p>Column 2 </p>
+                <p> Description of Goods</p></th>
+        </tr>
+        <tr>
+            <td><strong>25.7</strong></td>
+            <td>7306.40.00</td>
+            <td><ul class="lst-spcd list-unstyled">
+                    <li>(a) Stainless steel of grade 304L flared tubes;</li>
+                    <li>(b) Welded tubes of stainless steel, in coils or straight lengths, of a kind known as "capillary line", cold-drawn or cold-rolled but not further worked, with an outside diameter not exceeding 12 mm, of specification ASTM A269, ASTM&nbsp;A213 or equivalent;</li>
+                    <li>(c) Tubes, pipes and hollow profiles, welded, of circular cross-section, of stainless steel, of grade ASTM A312 or ASME&nbsp;SA 312 TP304, TP304L, TP304H, TP316, TP316L or TP316H, ASTM&nbsp;A790 UNS S31803, S32205 or S32750, ASTM&nbsp;A269 TP316, ASTM A213 TP316, or ASTM B88, with an external diameter of at least 6.35 mm but not exceeding 1,524 mm</li>
+                </ul></td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        15 Schedule&nbsp;1 to the Order is amended by adding the following after item 27:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1 </p>
+                <p> Tariff Item</p></th>
+            <th scope="col"> <p>Column 2 </p>
+                <p> Description of Goods</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>27.01</td>
+            <td>7306.40.00.30</td>
+            <td>Welded tubes and pipes of stainless steel, of circular cross-section, of specification ASTM A312 or ASME&nbsp;SA312, dual certified 304 and 304L or dual certified 316 and 316L, with an outside diameter of at least 457 mm but not exceeding 762 mm and a wall thickness of at least 4.78 mm but not exceeding&nbsp;9.53 mm</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        16 The portion of item 30 of Schedule&nbsp;1 to the Order in column 2 is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 2 </p>
+                <p>Description of Goods</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td><strong>30</strong></td>
+            <td><ul class="lst-spcd list-unstyled">
+                    <li>(a) Aluminum alloy bars, rods and profiles: Die #C300X110, Die #C410X110 or Die #1693;</li>
+                    <li>(b) Aluminum alloy extruded profiles of alloy&nbsp;6005-T6 or 6005-T61, with a width of at least 519 mm but not exceeding 615 mm and a length of at least 1,524 mm but not exceeding 6,096 mm, supplied in straight lengths</li>
+                </ul></td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        17 Schedule&nbsp;1 to the Order is amended by adding the following after item 30.1:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1</p>
+                <p> Tariff Item</p></th>
+            <th scope="col"> <p>Column 2 </p>
+                <p>Description of Goods</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>30.2</td>
+            <td>7604.29.00.30</td>
+            <td>Aluminum profiles, extruded, with a cross-sectional dimension exceeding 254 mm, supplied in straight lengths</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        18 The portion of item 31 of Schedule&nbsp;1 to the Order in column 2 is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 2 </p>
+                <p>Description of Goods</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td><strong>31</strong></td>
+            <td>Non-alloyed aluminum wire, with a maximum cross-sectional dimension not exceeding 7 mm</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        19 The portion of item 32 of Schedule&nbsp;1 to the Order in column 2 is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 2 </p>
+                <p>Description of Goods</p></th>
+        </tr>
+        <tr>
+            <td><strong>32</strong></td>
+            <td><ul class="lst-spcd list-unstyled">
+                    <li>(a) Non-alloyed aluminum plates, sheets and strip, with a thickness exceeding 0.2 mm, rectangular, compliant with specification ASTM B209 or an equivalent industry specification, flat 2 mm per metre in all directions, with diagonals that do not measure a difference of more than 4 mm, no visible ripples on any sheet and no scratches, gouges or residual oils;</li>
+                    <li>(b) Non-alloyed aluminum plates, sheets and strip, with a thickness exceeding 0.2 mm, rectangular, used as cathode sheets in zinc electrowinning processes;</li>
+                    <li>(c) Non-alloyed aluminum plates, sheets and strip, rectangular, of grade 1050 Aluminum "O"&nbsp;Coil or grade&nbsp;1350 Aluminum "O" Coil, compliant with the chemical requirements of specification ASTM&nbsp;B233-97, with a thickness of at least 0.020&nbsp;inch but not exceeding 0.060 inch and a width of at least 2&nbsp;inches but not exceeding 33.5 inches, with a mill finish;</li>
+                    <li>(d) Non-alloyed aluminum plates, sheets and strip, in coils, with a thickness exceeding 0.2 mm but not exceeding 0.125 inch and a width of at least 2 inches but not exceeding 48.375 inches</li>
+                </ul></td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        20 Items 33 and 34 of Schedule&nbsp;1 to the Order are replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1</p>
+                <p> Tariff Item</p></th>
+            <th scope="col"> <p>Column 2 </p>
+                <p>Description of Goods</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>33</td>
+            <td>7606.11.00.90</td>
+            <td><ul class="lst-spcd list-unstyled">
+                    <li>(a) Non-alloyed aluminum plates and sheets, flat-rolled but not further worked, with a thickness of at least 3 mm but not exceeding 6 mm, with a width of at least 1,219 mm but not exceeding 1,524 mm, with a length of at least 2,438 mm but not exceeding 3,658 mm, with a mill, brushed, painted or coated finish;</li>
+                    <li>(b) Aluminum composite panels consisting of two sheets of non-alloyed aluminum bonded to a polyethylene core, with a total thickness of at least 3 mm but not exceeding 6 mm, a width of at least 1,219 mm but not exceeding 1,524 mm, and a length of at least 2,438 mm but not exceeding 3,658 mm, with a mill, brushed, painted or coated finish</li>
+                </ul></td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        21 The portion of item 38.2 of Schedule&nbsp;1 to the Order in column 1 is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1 </p>
+                <p>Tariff Item</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td><strong>38.2</strong></td>
+            <td>7606.91.00</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        22 The portion of item 38.21 of Schedule&nbsp;1 to the Order in column 2 is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 2</p>
+                <p> Description of Goods</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td><strong>38.21</strong></td>
+            <td><ul class="lst-spcd list-unstyled">
+                    <li>(a) Non-rectangular aluminum sheets that are manufactured from alloy AA3105, meet specification ASTM B209 and are coated in polyester paint;</li>
+                    <li>(b) Aluminum plates, sheets and strip, of a thickness exceeding 0.2 mm, other than rectangular, of aluminum alloys</li>
+                </ul></td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        23 The portion of item 38.3 of Schedule&nbsp;1 to the Order in column 2 is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 2 </p>
+                <p>Description of Goods</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td><strong>38.3</strong></td>
+            <td><ul class="lst-spcd list-unstyled">
+                    <li>(a) Aluminum foil, rolled but not further worked, not backed, in coils or reels, with a thickness of at least 0.004 inch but not exceeding 0.2 mm and a width of at least 0.98 inch but not exceeding 22 inches, whether or not surface treated;</li>
+                    <li>(b) Aluminum foil, not backed, rolled but not further worked, of alloy 1100, 3003, 8006, 8011 or 8111, of a thickness not exceeding 0.2 mm, in coils or master rolls;</li>
+                    <li>(c) Aluminum foil, rolled, with a thickness of at least 0.005 mm but less than 0.127 mm</li>
+                </ul></td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        24 Item 39 of Schedule&nbsp;1 to the Order is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1</p>
+                <p> Tariff Item</p></th>
+            <th scope="col"> <p>Column 2</p>
+                <p> Description of Goods</p></th>
+        </tr>
+        <tr>
+            <td><strong>39</strong></td>
+            <td>7607.19.00</td>
+            <td><ul class="lst-spcd list-unstyled">
+                    <li>(a) Aluminum foil, with a thickness not exceeding 0.2 mm, not backed, other than rolled but not further worked, of alloy 3003, 3004, 3104, 8011 or 8111;</li>
+                    <li>(b) Aluminum foil, in precut sheets or rolls, of alloy 1145, 1235, 8011, 8079 or 8066, of a thickness of at least 0.013 mm but not exceeding 0.017 mm and a width of at least 5 inches, of a length not exceeding 16 inches if in precut sheets or 1600 feet if in rolls, including foil that is embossed, printed or coloured;</li>
+                    <li>(c) Aluminum foil, not backed, of alloy 1100-H18, other than rolled but not further worked, with a thickness of at least 0.17 mm but not exceeding 0.2 mm, in sheet or panel form, with a degreased surface finish;</li>
+                    <li>(d) Aluminum foil, not backed, other than rolled but not further worked, etched, of a kind used in the manufacture of electrolytic capacitors</li>
+                </ul></td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        25 The portion of item 39.1 of Schedule&nbsp;1 to the Order in column 2 is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 2</p>
+                <p> Description of Goods</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>39.1</td>
+            <td><ul class="lst-spcd list-unstyled">
+                    <li>(a) Rigid aluminum conduit, threaded, in 10-foot&nbsp;lengths, in trade sizes of at least 0.5 inch but not exceeding 6 inches, with coupling on one end;</li>
+                    <li>(b) Tubes and pipes of aluminum alloys, of grade&nbsp;AA&nbsp;6061, with an outside diameter of at least 10.5 inches and a length of at least 240 inches</li>
+                </ul></td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        26 Schedule&nbsp;1 to the Order is amended by adding the following after item 40:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1</p>
+                <p> Tariff Item</p></th>
+            <th scope="col"> <p>Column 2</p>
+                <p> Description of Goods</p></th>
+        </tr>
+        <tr>
+            <td>41</td>
+            <td>8704.60.00</td>
+            <td>Electric golf bag carts, designed solely for transporting golf bags and equipment and not for the conveyance of persons, with an electric motor and a rechargeable battery, with a frame of aluminum or steel</td>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>42</td>
+            <td>8704.90.00</td>
+            <td>Electric golf bag carts, designed solely for transporting golf bags and equipment and not for the conveyance of persons, with an electric motor and a rechargeable battery, with a frame of aluminum or steel</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        27 The portion of item 5 of Schedule&nbsp;2 to the Order in column 4 is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 4</p>
+                <p> Period</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td><strong>5</strong></td>
+            <td>From October&nbsp;22,&nbsp;2024 to December&nbsp;31,&nbsp;2028</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        28 (1) The portion of item 5.1 of Schedule&nbsp;2 to the Order in column 4 opposite the tariff item &ldquo;7305.39.00.20&rdquo; is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 4</p>
+                <p> Period</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>5.1</td>
+            <td>From October&nbsp;22,&nbsp;2024 to December&nbsp;31,&nbsp;2028</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        (2) The portion of item 5.1 of Schedule&nbsp;2 to the Order in column 4 opposite the tariff item&nbsp;&ldquo;7305.31.00.19&rdquo; is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 4</p>
+                <p> Period</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>5.1</td>
+            <td>From October&nbsp;22,&nbsp;2024 to December&nbsp;31,&nbsp;2028</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        (3) Item 5.1 of Schedule&nbsp;2 to the Order is amended by adding, in columns 2 to 5, the following before tariff item 7305.39.00.20:
+        </caption>
+        <tr>
+            <th id="tbl000_C001_R001"> Item</th>
+            <th id="tbl000_C002_R001"> <p>Column 2</p>
+                <p> Tariff Item</p></th>
+            <th id="tbl000_C003_R001"> <p>Column 3 </p>
+                <p>Description of Goods</p></th>
+            <th id="tbl000_C004_R001"> <p>Column 4 </p>
+                <p>Period</p></th>
+            <th id="tbl000_C005_R001"> <p>Column 5</p>
+                <p>Conditions</p></th>
+        </tr>
+        <tr>
+            <th id="tbl000_C001_R002" headers="tbl000_C001_R001" rowspan="2">5.1</th>
+            <th id="tbl000_C002_R002" headers="tbl000_C001_R001 tbl000_C001_R002 tbl000_C002_R001" rowspan="2">7305.39.00</th>
+            <td headers="tbl000_C001_R001 tbl000_C001_R002 tbl000_C002_R001 tbl000_C002_R002 tbl000_C003_R001">(a) Spiral-welded steel pipe piles, of specification ASTM&nbsp;A252, with an outside diameter of 48 inches or 72 inches, of a length of at least 25 feet but not exceeding 75 feet;</td>
+            <td headers="tbl000_C001_R001 tbl000_C001_R002 tbl000_C002_R001 tbl000_C002_R002 tbl000_C004_R001">From December&nbsp;18,&nbsp;2024 to February&nbsp;28,&nbsp;2025</td>
+            <td headers="tbl000_C001_R001 tbl000_C001_R002 tbl000_C002_R001 tbl000_C002_R002 tbl000_C005_R001">Imported for use in the construction of the R.W. Bruhn Bridge and Approaches Project in Sicamous, British Columbia</td>
+        </tr>
+        <tr class="brdr-bttm">
+            <td headers="tbl000_C001_R001 tbl000_C001_R002 tbl000_C002_R001 tbl000_C002_R002 tbl000_C003_R001">(b) Welded steel pipes, of circular cross-section, of grade API 5L Grade X46 or ASTM&nbsp;A252 Grade 3, with an external diameter exceeding 406.4 mm, in straight lengths of at least 12,000 mm but not exceeding 25,000 mm, of a kind used as foundation piles</td>
+            <td headers="tbl000_C001_R001 tbl000_C001_R002 tbl000_C002_R001 tbl000_C002_R002 tbl000_C004_R001">From April&nbsp;1,&nbsp;2025 to October&nbsp;31,&nbsp;2025</td>
+            <td headers="tbl000_C001_R001 tbl000_C001_R002 tbl000_C002_R001 tbl000_C002_R002 tbl000_C005_R001">Imported for use in the construction of the Surrey Langley SkyTrain Project in British Columbia</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        29 Schedule&nbsp;2 to the Order is amended by adding the following after item 9.1:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1</p>
+                <p> Business Number</p></th>
+            <th scope="col"> <p>Column 2</p>
+                <p> Tariff Item</p></th>
+            <th scope="col"> <p>Column 3 </p>
+                <p>Description of Goods</p></th>
+            <th scope="col"> <p>Column 4 </p>
+                <p>Period</p></th>
+            <th scope="col"> <p>Column 5</p>
+                <p> Conditions</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>9.11</td>
+            <td>753753540</td>
+            <td>7606.12.00</td>
+            <td>Pre-painted aluminum coil, of alloy&nbsp;3003 or&nbsp;3105, with a thickness of 0.012 inch, 0.017 inch, 0.0234 inch, 0.027 inch or 0.032 inch</td>
+            <td>From October&nbsp;22,&nbsp;2024 to December&nbsp;31,&nbsp;2028</td>
+            <td>Imported for sale to company with business number&nbsp;100980127</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        30 Schedule&nbsp;2 to the Order is amended by adding the following after item 15.1:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1</p>
+                <p> Business Number</p></th>
+            <th scope="col"> <p>Column 2</p>
+                <p> Tariff Item</p></th>
+            <th scope="col"> <p>Column 3</p>
+                <p> Description of Goods</p></th>
+            <th scope="col"> <p>Column 4</p>
+                <p> Period</p></th>
+            <th scope="col"> <p>Column 5 </p>
+                <p>Conditions</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>15.2</td>
+            <td>814738951</td>
+            <td>7305.39.00</td>
+            <td>Spiral-welded steel pipe piles, of specification ASTM A252 Grade&nbsp;3, with an outside diameter of at least 609 mm but not exceeding 610 mm, with a wall thickness of 12.7 mm, of a length not exceeding 20 m, not stencilled or certified to CSA Z245.1, API 5L or any other line pipe specification</td>
+            <td>From October&nbsp;22,&nbsp;2024 to December&nbsp;31,&nbsp;2024</td>
+            <td>Imported for use in the construction of the Fraser Foreshore East Pier Structure Replacement Project in Burnaby, British Columbia</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        31 Schedule&nbsp;2 to the Order is amended by adding the following after item 16:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1</p>
+                <p> Business Number</p></th>
+            <th scope="col"> <p>Column 2</p>
+                <p> Tariff Item</p></th>
+            <th scope="col"> <p>Column 3</p>
+                <p> Description of Goods</p></th>
+            <th scope="col"> <p>Column 4</p>
+                <p> Period</p></th>
+            <th scope="col"> <p>Column 5</p>
+                <p> Conditions</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>16.1</td>
+            <td>843701509</td>
+            <td>7217.90.00.20</td>
+            <td>Iron or steel wire, formed into continuous double-loop configurations, with a loop pitch of 2:1 or 3:1, with a loop diameter of at least 6.35 mm but no more than 31.75 mm, supplied on continuous spools or cut to length, with a surface finish that is plain, painted or coated</td>
+            <td>From October&nbsp;22,&nbsp;2024 to December&nbsp;31,&nbsp;2027</td>
+            <td>&nbsp;</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        32 Schedule&nbsp;2 to the Order is amended by adding the following after item 20:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1</p>
+                <p> Business Number</p></th>
+            <th scope="col"> <p>Column 2 </p>
+                <p>Tariff Item</p></th>
+            <th scope="col"> <p>Column 3</p>
+                <p> Description of Goods</p></th>
+            <th scope="col"> <p>Column 4 </p>
+                <p>Period</p></th>
+            <th scope="col"> <p>Column 5</p>
+                <p> Conditions</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>20.1</td>
+            <td>871571907</td>
+            <td>7304.39.00</td>
+            <td>Tubes, pipes and hollow profiles, seamless, of circular cross-section, of iron or non-alloy steel, of grade ASTM A106 Grade&nbsp;A or Grade B, ASTM A53 Grade&nbsp;B, ASME SA 106 Grade&nbsp;B or ASME SA 106 Grade C, of an external diameter of at least 12.7 mm but not exceeding 457.2 mm, or exceeding 609.6 mm but not exceeding 914.4 mm</td>
+            <td>From October&nbsp;22,&nbsp;2024 to December&nbsp;31,&nbsp;2028</td>
+            <td>&nbsp;</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        33 The portion of item 24 of Schedule&nbsp;2 to the Order in column 4 is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 4</p>
+                <p> Period</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td><strong>24</strong></td>
+            <td>From October&nbsp;22,&nbsp;2024 to December&nbsp;31,&nbsp;2028</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        34 Schedule&nbsp;2 to the Order is amended by adding the following after item 24:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 1</p>
+                <p> Business Number</p></th>
+            <th scope="col"> <p>Column 2</p>
+                <p> Tariff Item</p></th>
+            <th scope="col"> <p>Column 3 </p>
+                <p>Description of Goods</p></th>
+            <th scope="col"> <p>Column 4</p>
+                <p> Period</p></th>
+            <th scope="col"> <p>Column 5 </p>
+                <p>Conditions</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td>24.001</td>
+            <td>891165441</td>
+            <td>7304.39.00</td>
+            <td>Tubes, pipes and hollow profiles, seamless, of circular cross-section, of iron or non-alloy steel, of grade ASTM A106 Grade&nbsp;A or Grade B, ASTM A53 Grade B, ASME SA 106 Grade&nbsp;B or ASME&nbsp;SA 106 Grade C, of an external diameter of at least 12.7 mm but not exceeding 457.2 mm, or exceeding 609.6 mm but not exceeding 914.4 mm</td>
+            <td>From October&nbsp;22,&nbsp;2024 to December&nbsp;31,&nbsp;2028</td>
+            <td>Imported for sale to company with business number 871571907RM0001</td>
+        </tr>
+    </table>
+    <table class="table table-striped table-hover table-bordered">
+        <caption class="text-left">
+        35 The portion of item 26 of Schedule&nbsp;2 to the Order in columns 3 and 4 is replaced by the following:
+        </caption>
+        <tr>
+            <th scope="col"> Item</th>
+            <th scope="col"> <p>Column 3 </p>
+                <p>Description of Goods</p></th>
+            <th scope="col"> <p>Column 4 </p>
+                <p> Period</p></th>
+        </tr>
+        <tr class="brdr-bttm">
+            <td><strong>26</strong></td>
+            <td>Pre-painted aluminum coil, of alloy 3003 or 3105, with a thickness of 0.012 inch, 0.017 inch, 0.0234 inch, 0.027 inch or 0.032 inch</td>
+            <td>From October&nbsp;22,&nbsp;2024 to December&nbsp;31,&nbsp;2028</td>
+        </tr>
+    </table>
+    <p><strong>36 Schedule&nbsp;2 to the Order is amended by replacing &ldquo;December&nbsp;31,&nbsp;2026&rdquo; with &ldquo;December&nbsp;31,&nbsp;2028&rdquo; in the following provisions:</strong></p>
+    <ul class="lst-spcd mrgn-lft-lg list-unstyled">
+        <li><strong>(a) the portion of items 1 to 1.2 in column 4;</strong></li>
+        <li><strong>(b) the portion of items 2 to 4.1 in column 4;</strong></li>
+        <li><strong>(c) the portion of items 8 to 9.01 in column 4;</strong></li>
+        <li><strong>(d) the portion of items 9.2 to 15.1 in column 4;</strong></li>
+        <li><strong>(e) the portion of item 16 in column 4;</strong></li>
+        <li><strong>(f) the portion of items 17 to 20 in column 4;</strong></li>
+        <li><strong>(g) the portion of items 21 to 23 in column 4;</strong></li>
+        <li><strong>(h) the portion of item 24.01 in column 4; and</strong></li>
+        <li><strong>(i) the portion of item 24.2 in column 4.</strong></li>
+    </ul>
+    <h3>Coming into Force</h3>
+    <p><strong>37 This Order comes into force on the day on which it is registered.</strong></p>
+    <h2 id="a1">REGULATORY IMPACT ANALYSIS STATEMENT</h2>
+    <p>(<cite>This statement is not part of the orders.</cite>)</p>
+    <h3>Issues</h3>
+    <p>The Government of Canada has imposed surtaxes on certain Chinese-made goods and indicated it would consider remission requests related to these surtaxes. In extraordinary circumstances, the Government also considers requests for remission of trade remedy duties that would otherwise be owing due to an anti-dumping or countervailing duty measure in force pursuant to the <cite>Special Import Measures Act</cite> (SIMA).</p>
+    <h3>Background</h3>
+    <h4><cite>Order Amending the China Surtax Remission Order (2024), No.&nbsp;3</cite></h4>
+    <p>The Government of Canada imposed a 100% surtax on Chinese-made electric vehicles (EV) on October&nbsp;1,&nbsp;2024, and a 25% surtax on Chinese-made steel and aluminum products on October&nbsp;22,&nbsp;2024. These measures, implemented through the&nbsp;<cite>China Surtax Order (2024)</cite>, were introduced in response to concerns about unfair trade practices.</p>
+    <p>On October&nbsp;18,&nbsp;2024, the Government outlined a <a href="https://www.canada.ca/en/department-finance/news/2024/10/canada-announces-tariff-remission-process-for-canadian-businesses-importing-certain-chinese-goods.html">framework and process</a> for considering remission requests related to these surtaxes on Chinese-made goods. Following an initial assessment of remission requests, the <cite>China Surtax Remission Order (2024)</cite> entered into force on January&nbsp;31,&nbsp;2025, providing targeted relief from surtaxes on imports of certain steel, aluminum, and electric vehicles in cases of short supply, contractual obligations, or other exceptional circumstances. The <cite>China Surtax Remission Order (2024)</cite> was amended on March&nbsp;23,&nbsp;2025, June&nbsp;26,&nbsp;2025, October&nbsp;15,&nbsp;2025, and January&nbsp;30,&nbsp;2026, expanding the scope of steel and aluminum goods eligible for remission to further address the challenges faced by Canadian businesses.</p>
+    <p>Remission granted under the <cite>China Surtax Remission Order (2024)</cite> is time-limited and set to expire no later than December&nbsp;31,&nbsp;2026. New remission requests continue to be received by the Department of Finance.</p>
+    <p>On July&nbsp;30,&nbsp;2025, the Government implemented the <cite>Steel Goods and Aluminum Goods Surtax Order</cite>, which, since July&nbsp;31,&nbsp;2025, has applied a 25% surtax on certain goods that contain steel melted and poured in China or aluminum smelted and cast in China, regardless of the country of export, other than the United States (U.S.). The surtax does not apply to goods that are subject to a surtax under the <cite>China Surtax Order (2024)</cite>. No remission framework has yet been established with respect to this Order.</p>
+    <p>On March&nbsp;1,&nbsp;2026, the 100% surtax on EV imports from China was repealed and replaced with a tariff rate quota.</p>
+    <h4><cite>Double-Loop Binding Wire Anti-Dumping Duties Remission Order, 2026</cite></h4>
+    <p>Dumping occurs when a manufacturer exports a product to another country at a price either below the price charged in its home market or below its cost of production. Anti-dumping duties address instances where unfair trade is injuring Canadian producers by increasing the prices of imported goods to a level that reflects non-dumped prices. In Canada, pursuant to SIMA, anti-dumping duties may be imposed following investigations by the Canada Border Services Agency (CBSA) and the Canadian International Trade Tribunal (CITT), which are conducted in an independent, impartial, and transparent manner.</p>
+    <p>Canada has imposed provisional anti-dumping duties on imports of certain carbon and alloy steel wire goods (&ldquo;subject goods&rdquo;) originating in or exported from the People’s Republic of China since September&nbsp;2025; final duties came into force in January&nbsp;2026. These duties were imposed following determinations by the CBSA and the CITT that the dumping of the subject goods had caused injury to domestic producers.</p>
+    <p>Remission of anti-dumping duties is typically only granted in extraordinary circumstances, such as pursuant to a public interest inquiry by the CITT (where it has been determined that application of the duties in their full amount would not be in the public interest) or if domestic producers confirm that there was short supply domestically at the time of importation. In the case of goods that are not produced domestically in general (i.e. not just at the time of importation), but may otherwise be subject to a finding or an order, the CITT has the discretion to review product exclusion requests as part of injury inquiries under section&nbsp;42 of SIMA, expiry reviews under section&nbsp;76.03 of SIMA, and interim reviews under section&nbsp;76.01 of SIMA.</p>
+    <h3>Objective</h3>
+    <p>The objective of the <cite>Order Amending the China Surtax Remission Order (2024), No.&nbsp;3</cite> is to amend the <cite>China Surtax Remission Order (2024)</cite> to</p>
+    <ul class="lst-spcd">
+        <li>expand and refine the scope of remission provided;</li>
+        <li>extend the duration of remission expiring December&nbsp;31,&nbsp;2026, by two years, to December&nbsp;31,&nbsp;2028;</li>
+        <li>extend the period for claiming remission from two years to four years after importation; and</li>
+        <li>extend product-specific remissions to surtaxes paid or payable under the <cite>Steel Goods and Aluminum Goods Surtax Order</cite>.</li>
+    </ul>
+    <p>The objective of the <cite>Double-Loop Binding Wire Anti-Dumping Duties Remission Order, 2026</cite>, is to grant remission of anti-dumping duties on a time-limited basis for one product that has been determined not to be made in Canada.</p>
+    <h3>Description</h3>
+    <p>Pursuant to section&nbsp;115 of the <cite>Customs Tariff</cite>, these Orders remit surtaxes or anti-dumping duties paid or payable on certain imported goods.</p>
+    <p>The <cite>China Surtax Remission Order (2024)</cite> is amended to</p>
+    <ul class="lst-spcd">
+        <li>add 38 entries to Schedule&nbsp;1, which remits surtaxes to any importer in respect of goods that have been determined to be in short supply. These include 2&nbsp;entries for electric golf bag carriers, which cover imports made before the surtax on electric vehicles was repealed on March&nbsp;1,&nbsp;2026;</li>
+        <li>amend 7 existing Schedule&nbsp;1 entries to clarify product descriptions and classifications, make corrections, and in several cases, expand coverage;</li>
+        <li>extend the duration of remission under Schedule&nbsp;1 from December&nbsp;31,&nbsp;2026, to December&nbsp;31,&nbsp;2028;</li>
+        <li>add 7&nbsp;entries for six importers, to Schedule&nbsp;2, which remits surtaxes in respect of specific companies;</li>
+        <li>extend the duration of remission for eligible Schedule&nbsp;2 entries under Schedule&nbsp;2 to December&nbsp;31,&nbsp;2028;</li>
+        <li>extend the period for claiming remission from two years to four years after importation. Eligibility would remain subject to the applicable import periods and other conditions of the Order; and</li>
+        <li>extend remission granted under Schedule&nbsp;1 of the <cite>China Surtax Remission Order (2024)</cite> to surtaxes paid or payable under the <cite>Steel Goods and Aluminum Goods Surtax Order</cite>.</li>
+    </ul>
+    <p>The <cite>Double-Loop Binding Wire Anti-Dumping Duties Remission Order, 2026</cite>, remits anti-dumping duties on a company-specific and time-limited basis for a specific double-loop steel wire that has been determined not to be made in Canada. Remission applies to goods imported during the period beginning on September&nbsp;4,&nbsp;2025, when provisional duties began to apply, and ending on December&nbsp;17,&nbsp;2027.</p>
+    <h3>Regulatory development</h3>
+    <h4><cite>Consultation</cite></h4>
+    <p>The Government previously held public consultations between July&nbsp;2 and August&nbsp;1,&nbsp;2024, on potential policy responses to unfair Chinese trade practices in electric vehicles, including on the imposition of surtaxes on Chinese electric vehicles pursuant to section&nbsp;53 of the <cite>Customs Tariff</cite>. In addition, a comment period was held between August&nbsp;26 and September&nbsp;20,&nbsp;2024, following the issuance of a <a href="https://www.canada.ca/en/department-finance/programs/consultations/2024/notice-of-intent-to-impose-surtaxes-on-chinese-steel-and-aluminum-in-response-to-unfair-chinese-trade-practices.html">Notice of Intent</a> to apply a surtax on Chinese-made steel and aluminum products. As with U.S. surtaxes, a framework and process under which remission could be provided were published on the Department of Finance’s website.</p>
+    <p>Further, Canadian producers were consulted on supply conditions in Canada in respect to the goods claimed to be in short supply by the remission requestors. These consultations were conducted between 2024 and 2026 through periodic web-based consultation processes related to specific goods for which remission has been requested. The views of domestic producers informed the short-supply determinations made with respect to goods in Schedule&nbsp;1 of the <cite>China Surtax Remission Order (2024)</cite> for which remission has now been extended, as well as for those products being added. As with earlier rounds of remission, not all requests were approved; applicants whose requests were not approved will be notified separately.</p>
+    <p>Consultations on the SIMA remission were conducted with the complainants who requested the anti-dumping measure, as well as the Canadian Steel Producers Association, to assess the domestic availability of the good in question.</p>
+    <h4><cite>Indigenous engagement, consultation and modern treaty obligations</cite></h4>
+    <p>Following an assessment of modern treaty implications, no adverse impacts on potential or established Indigenous or treaty rights, which are recognized and affirmed in section&nbsp;35 of the <cite>Constitution Act, 1982</cite>, were identified in these orders.</p>
+    <h4><cite>Instrument choice</cite></h4>
+    <p>Section&nbsp;115 of the <cite>Customs Tariff</cite> provides the authority for the Governor in Council to remit surtaxes and SIMA duties on the recommendation of the Minister of Finance.</p>
+    <h3>Regulatory analysis</h3>
+    <h4><cite>Benefits and costs</cite></h4>
+    <h5><cite>Order Amending the China Surtax Remission Order (2024), No.&nbsp;3</cite></h5>
+    <p>The<cite> Order Amending the China Surtax Remission Order (2024), No.&nbsp;3</cite> (the amending Order) expands and extends targeted relief to Canadian industries affected by the China surtaxes. Administrative costs for businesses to claim remission are expected to be limited, as the process relies on existing customs documentation requirements.</p>
+    <p>In accordance with the criteria that have been set out in the remission framework, remission is provided only where warranted by conditions of short supply, pre-existing contractual obligations, or other exceptional circumstances requiring additional time for Canadian businesses to adjust their supply chains.</p>
+    <p>Goods listed in Schedule&nbsp;1 of the <cite>China Surtax Remission Order (2024)</cite> are inputs used for further manufacturing and processing in Canada and are not reasonably available domestically or from alternative global suppliers. In the absence of remission, Canadian businesses that use these goods would be required to pay the applicable surtaxes, which would increase production costs. Depending on the product, these costs could ultimately be passed on to Canadian consumers or downstream producers. Schedule&nbsp;1 mitigates these impacts by providing remission to all importers of these goods, subject to the conditions set out in the Order.</p>
+    <p>Goods listed in Schedule&nbsp;2 of the <cite>China Surtax Remission Order (2024)</cite> have been identified as items for which company-specific relief is warranted, such as where contractual obligations require the continued use of Chinese inputs for a defined period, or where exceptional circumstances limit the feasibility of immediately switching suppliers without significant adverse economic impacts. In these cases, remission provides affected companies with additional time to fulfil existing contracts or transition to alternative suppliers without bearing undue financial burden.</p>
+    <p>This amending Order also extends remission under Schedule&nbsp;1 of the <cite>China Surtax Remission Order (2024)</cite> to surtaxes imposed under the <cite>Steel Goods and Aluminum Goods Surtax Order</cite>. This amendment ensures consistent treatment of steel and aluminum products that have been determined to be in short supply, regardless of whether the surtaxes are imposed under the <cite>China Surtax Order (2024)</cite> or the <cite>Steel Goods and Aluminum Goods Surtax Order</cite>.</p>
+    <p>For applicable goods imported after the date of entry into force of this amending Order, remission may be claimed by including the applicable special authorization code on standard customs documentation. Importers must maintain the usual supporting records (e.g. relating to tariff classification, entitlement to a tariff preference or entitlement to the remission). As the process relies on existing documentation requirements, administrative costs for importers are minimal, and incremental costs for the Government to process such claims are expected to be limited.</p>
+    <p>For applicable goods imported prior to the coming into force of this amending Order, importers may request refunds from the Canada Border Services Agency (CBSA) within four years after the date of importation, with supporting documentation establishing entitlement to remission. The incremental costs for industry to supply this documentation, and for the Government to process these claims, are expected to be minimal.</p>
+    <h5><cite>Double-Loop Binding Wire Anti-Dumping Duties Remission Order, 2026</cite></h5>
+    <p>This Order covers both specific previous importations and importations on a go-forward basis until December&nbsp;17,&nbsp;2027.</p>
+    <p>The CBSA will incur some minimal incremental costs to administer and enforce the Order. The Order may also result in additional administrative burden on the requestor, as the company may be required, upon request by the CBSA, to provide evidence to demonstrate eligibility for remission. However, any such administrative burden is expected to require minimal incremental effort.</p>
+    <h4><cite>Small business lens</cite></h4>
+    <p>Analysis under the small business lens concluded that the <cite>Order Amending the China Surtax Remission Order (2024), No.&nbsp;3</cite> and the <cite>Double-Loop Binding Wire Anti-Dumping Duties Remission Order, 2026</cite>, will impact small businesses. With respect to the former, some of the importers meet the definition of &ldquo;small business&rdquo; in the&nbsp;<cite>Policy on Limiting Regulatory Burden on Business</cite>, and the process to claim remission of duties paid meets the definition of &ldquo;administrative burden&rdquo; set out in the Policy. With respect to the latter Order, the requestor is a small business.</p>
+    <p>No additional flexibility is necessary for small businesses claiming remission, as all eligible importers already possess the original customs forms required to justify remission and will benefit from the remitted funds.</p>
+    <h4><cite>One-for-one rule</cite></h4>
+    <p>These orders relate to tax administration and are exempt from the requirement to offset administrative burden and regulatory titles under the one-for-one rule. The requirement for Canadian importers to submit claims for remission meets the&nbsp;<cite>Red Tape Reduction Act</cite>’s&nbsp;definition of administrative burden on businesses. However, duties are considered to be &ldquo;taxes&rdquo; for the purpose of the one-for-one rule and have been exempted from the offset requirement.</p>
+    <h4><cite>Regulatory cooperation and alignment</cite></h4>
+    <p>There is no regulatory cooperation and alignment component associated with these orders.</p>
+    <h4><cite>Effects on the environment</cite></h4>
+    <p>In accordance with the <cite>Cabinet Directive on Strategic Environmental and Economic Assessment</cite>, a preliminary scan concluded that these orders would not result in positive or negative environmental effects. Therefore, a strategic environmental and economic assessment is not required.</p>
+    <h4><cite>Gender-based analysis plus</cite></h4>
+    <p>No impacts based on gender and other identity factors have been identified for these orders.</p>
+    <h3>Implementation, compliance and enforcement, and service standards</h3>
+    <p>These orders come into force on the day they are registered. The CBSA will assess any claims for remission made pursuant to the orders and will ensure compliance with their terms and conditions in the normal course of its administration of customs and tariff-related legislation and regulations. In doing so, the existing administrative framework will be leveraged to ensure that costs can be managed within existing resources. Any refund issued pursuant to this amending Order will be administered by the CBSA. Depending on the volumes and complexity of refund submissions, the CBSA strives to achieve a 90-day processing standard.</p>
+    <h3 id="contact">Contact</h3>
+    <p>Laura Bourns<br>
+        Director<br>
+        Domestic Tariff Policy<br>
+        International Trade Policy Division<br>
+        Department of Finance Canada<br>
+        Ottawa, Ontario<br>
+        K1A&nbsp;0G5<br>
+        Email: <a href="mailto:laura.bourns@fin.gc.ca">laura.bourns@fin.gc.ca</a></p>
+    <aside class="wb-fnote" role="note">
+        <h2 id="fn">Footnotes</h2>
+        <dl>
+            <dt>Footnote a</dt>
+            <dd id="fna">
+                <p>S.C. 2005, c. 38, par. 145(2)(j)</p>
+                <p class="fn-rtn"><a href="#fna-1-rf"> <span class="wb-inv">Return to footnote </span>a <span class="wb-inv"> referrer</span></a></p>
+            </dd>
+            <dt>Footnote b</dt>
+            <dd id="fnb">
+                <p>S.C. 1997, c. 36</p>
+                <p class="fn-rtn"><a href="#fnb-1-rf"> <span class="wb-inv">Return to footnote </span>b <span class="wb-inv"> referrer</span></a></p>
+            </dd>
+            <dt>Footnote 1</dt>
+            <dd id="fn1">
+                <p>SOR/2025-12</p>
+                <p class="fn-rtn"><a href="#fn1-1-rf"> <span class="wb-inv">Return to footnote </span>1 <span class="wb-inv"> referrer</span></a></p>
+            </dd>
+        </dl>
+    </aside>
+</div>
+<!-- CONTENT ENDS | FIN DU CONTENU -->
+
+			<!-- MainContentEnd -->
+		</main>
+		<!-- Start of footer-eng.html / Début de footer-eng.html -->
+<footer id="wb-info">
+	<div class="landscape">
+		<nav class="container wb-navcurr">
+			<h2 class="wb-inv">About government</h2>
+			<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+				<li><a href="https://www.canada.ca/en/contact.html">Contact us</a></li>
+				<li><a href="https://www.canada.ca/en/government/dept.html">Departments and agencies</a></li>
+				<li><a href="https://www.canada.ca/en/government/publicservice.html">Public service and military</a></li>
+				<li><a href="https://www.canada.ca/en/news.html">News</a></li>
+				<li><a href="https://www.canada.ca/en/government/system/laws.html">Treaties, laws and regulations</a></li>
+				<li><a href="https://www.canada.ca/en/transparency/reporting.html">Government-wide reporting</a></li>
+				<li><a href="https://pm.gc.ca/en">Prime Minister</a></li>
+				<li><a href="https://www.canada.ca/en/government/system.html">How government works</a></li>
+				<li><a href="https://open.canada.ca/en/">Open government</a></li>
+			</ul>
+		</nav>
+	</div>
+	<div class="brand">
+		<div class="container">
+			<div class="row">
+				<nav class="col-md-9 col-lg-10 ftr-urlt-lnk" aria-label="footer">
+					<h2 class="wb-inv">About this site</h2>
+					<ul>
+						<li><a href="https://www.canada.ca/en/social.html">Social media</a></li>
+						<li><a href="https://www.canada.ca/en/mobile.html">Mobile applications</a></li>
+						<li><a href="https://www1.canada.ca/en/newsite.html">About Canada.ca</a></li>
+						<li><a href="https://www.canada.ca/en/transparency/terms.html">Terms and conditions</a></li>
+						<li><a href="https://www.canada.ca/en/transparency/privacy.html">Privacy</a></li>
+					</ul>
+				</nav>
+				<div class="col-xs-6 visible-sm visible-xs tofpg"> <a href="#wb-cont">Top of page <span class="glyphicon glyphicon-chevron-up"></span></a> </div>
+				<div class="col-xs-6 col-md-3 col-lg-2 text-right"> <img src="/boew-wet/wet4.0ca/GCWeb/assets/wmms-blk.svg" alt="Symbol of the Government of Canada"> </div>
+			</div>
+		</div>
+	</div>
+</footer>
+<!-- End of footer-eng.html / Fin De footer-eng.html --> 
+
+<!-- AA-V4 --> <script type="text/javascript">_satellite.pageBottom();</script><!-- Start of script_pied-script_footer.html / Début de script_pied-script_footer.html -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.js"></script>
+<script src="/boew-wet/wet4.0ca/wet-boew/js/wet-boew.min.js"></script>
+<script src="/boew-wet/wet4.0ca/GCWeb/js/theme.min.js"></script>
+<!--#include virtual="/includes/aa/AA_footer_v4.html" -->
+<!-- PSPC Wet-Boew Plugins -->
+<script src="/site/wb-pspc-plugins/wb-pspc-plugins.min.js"></script>
+<!-- End PSPC Wet-Boew Plugins -->
+<!-- End of script_pied-script_footer.html / Fin De script_pied-script_footer.html -->
+
+	</body>
+</html>
+
+
+WARC/1.0
+WARC-Type: metadata
+WARC-Record-ID: <urn:uuid:313e15ea-a356-4103-a603-9177b73b2c86>
+WARC-Warcinfo-ID: <urn:uuid:cf74f2f8-0bd3-4c0e-8065-ec726310e2ce>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/MANIFEST.txt>
+WARC-Date: 2026-12-30T14:50:01Z
+WARC-Block-Digest: sha1:OUQGZTCAMMGDKFWWTUXJSTVXTJJZDVFI
+Content-Type: text/plain
+Content-Length: 48
+
+<urn:uuid:cf74f2f8-0bd3-4c0e-8065-ec726310e2ce>
+
+
+WARC/1.0
+WARC-Type: resource
+WARC-Record-ID: <urn:uuid:e3725683-e433-453c-9494-36f44f2c1b89>
+WARC-Warcinfo-ID: <urn:uuid:cf74f2f8-0bd3-4c0e-8065-ec726310e2ce>
+WARC-Concurrent-To: <urn:uuid:313e15ea-a356-4103-a603-9177b73b2c86>
+WARC-Target-URI: <metadata://gnu.org/software/wget/warc/wget_arguments.txt>
+WARC-Date: 2026-12-30T14:50:01Z
+WARC-Block-Digest: sha1:G6HSXLUHZSYDDPGGN65NWNV5O4H63EHM
+Content-Type: text/plain
+Content-Length: 270
+
+"-q" "--timeout=60" "--tries=2" "-U" "Mozilla/5.0 (X11; Linux x86_64) citizen-held-record-desk archive_self/1.0" "--warc-file=page" "--no-warc-compression" "--no-warc-keep-log" "-O" "page.html" "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-30/html/sor-dors284-eng.html" 
+
+

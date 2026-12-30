@@ -98,20 +98,6 @@ DESCRIPTION:State: Open | Owner: Minister of International Trade / Global A
 URL:https://register.sovereignrealism.ca/#row-CA-CN-AQUATIC-20261231
 END:VEVENT
 BEGIN:VEVENT
-UID:CA-CN-REMISSION-2028@register.sovereignrealism.ca
-DTSTAMP:20261230T180000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:CA-CN-REMISSION-2028: a remission order extending these measures to
-  the end of 2028 is published in Canada Gazette Part II by 31 Dec 2026
-DESCRIPTION:State: Open | Owner: Minister of Finance (remission order under
-  Customs Tariff s.115)\; announced by the Minister of International Trade 
- | Section: CANADA | Test: a remission order extending these measures to th
- e end of 2028 is published in Canada Gazette Part II by 31 Dec 2026 | URL:
-  https://register.sovereignrealism.ca/#row-CA-CN-REMISSION-2028
-URL:https://register.sovereignrealism.ca/#row-CA-CN-REMISSION-2028
-END:VEVENT
-BEGIN:VEVENT
 UID:CA-UA-100Y-20261231@register.sovereignrealism.ca
 DTSTAMP:20261230T180000Z
 DTSTART;VALUE=DATE:20261231

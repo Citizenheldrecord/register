@@ -714,3 +714,4 @@ UKR-REPAY-C20261229,2026-12-29,not recorded (existing row; method side-file boot
 N3-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 CAP-RATIO-27-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 C4-FILL-C20261229,2026-12-29,not recorded (existing row; method side-file bootstrapped mechanically),statutory,,scripts/build_row_method.py from data/entries.csv date_source
+CA-CN-REMISSION-2028-SCORED-20261230,2026-12-30,not recorded (existing row; method side-file bootstrapped mechanically),statutory,,scripts/build_row_method.py from data/entries.csv date_source
