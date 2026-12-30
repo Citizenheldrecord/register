@@ -422,3 +422,5 @@ Last checked: 2026-12-29, 12:53 CST. rows 682; FAILED 63 (as counted on the page
 Last checked: 2026-12-29, 14:26 CST. rows 715; FAILED 61 (as counted on the page; a recorded baseline is not FAILED)
 Last checked: 2026-12-29, 15:30 CST. rows 715; FAILED 61 (as counted on the page; a recorded baseline is not FAILED)
 Last checked: 2026-12-29, 16:49 CST. rows 715; FAILED 61 (as counted on the page; a recorded baseline is not FAILED)
+Last checked: 2026-12-29, 21:17 CST. rows 715; sourced 291; promise pending 195; scored 43; partly 186; unsourced 0; failed entries 64; passed-not-scored 0
+Last checked: 2026-12-30, 00:29 CST. rows 715; FAILED 61 (as counted on the page; a recorded baseline is not FAILED)
