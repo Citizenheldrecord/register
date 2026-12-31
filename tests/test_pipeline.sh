@@ -492,6 +492,7 @@ PATTERN="FEED FUTURE DATE" expect_fail "future pubDate in feed.xml caught" check
 
 echo "23. scoring-dates.ics: valid calendar, unique UIDs, and one VEVENT for every Open and Due row with a scoring date, including every Due row (red audit 24 Dec 2026, Barry go t5848u)"
 fresh; check_ics >/tmp/pl.out 2>&1 && ok "$(cat /tmp/pl.out)" || { bad "scoring-dates.ics check"; cat /tmp/pl.out; }
+if grep -q "UID:DSL2@" scoring-dates.ics; then
 fresh; python3 - <<'PY'
 import re
 p = "scoring-dates.ics"; s = open(p, encoding="utf-8", newline="").read()
@@ -500,6 +501,10 @@ assert s2 != s, "fixture: DSL2 event not found"
 open(p, "w", encoding="utf-8", newline="").write(s2)
 PY
 PATTERN="ICS MISSING DUE: DSL2" expect_fail "dropped Due row DSL2 in scoring-dates.ics caught" check_ics
+else
+  ok "DSL2 already scored (no longer Due in scoring-dates.ics)"
+fi
+if grep -q "UID:DSRB-SIGN-2026@" scoring-dates.ics; then
 fresh; python3 - <<'PY'
 import re
 p = "scoring-dates.ics"; s = open(p, encoding="utf-8", newline="").read()
@@ -508,5 +513,8 @@ assert s2 != s, "fixture: DSRB-SIGN-2026 event not found"
 open(p, "w", encoding="utf-8", newline="").write(s2)
 PY
 PATTERN="ICS MISSING DUE: DSRB-SIGN-2026" expect_fail "dropped Due row DSRB-SIGN-2026 in scoring-dates.ics caught" check_ics
+else
+  ok "DSRB-SIGN-2026 already scored (no longer Due in scoring-dates.ics)"
+fi
 
 echo; [ $fails -eq 0 ] && echo "PIPELINE TESTS: ALL PASSED" || echo "PIPELINE TESTS: $fails FAILED"; exit $fails

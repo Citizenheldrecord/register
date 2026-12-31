@@ -7,34 +7,6 @@ X-WR-CALNAME:Sovereign Realism Register Scoring Dates
 X-WR-CALDESC:Due and upcoming scoring dates from https://register.sovereign
  realism.ca/
 BEGIN:VEVENT
-UID:DSL2@register.sovereignrealism.ca
-DTSTAMP:20261231T180000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[DUE] DSL2: PMO\, NRCan or CER publishes the method or source for t
- he figure "well over a million barrels of diesel per day"
-DESCRIPTION:State: Due | Owner: PMO | Section: CANADA | Test: PMO\, NRCan o
- r CER publishes the method or source for the figure "well over a million b
- arrels of diesel per day" | URL: https://register.sovereignrealism.ca/#row
- -DSL2
-URL:https://register.sovereignrealism.ca/#row-DSL2
-END:VEVENT
-BEGIN:VEVENT
-UID:DSRB-SIGN-2026@register.sovereignrealism.ca
-DTSTAMP:20261231T180000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:[DUE] DSRB-SIGN-2026: by 4 Dec 2026\, a government primary (Finance
-  Canada\, PMO\, Luxembourg government\, or the DSRB itself) states that Ca
- na...
-DESCRIPTION:State: Due | Owner: Minister of Finance and National Revenue / 
- Department of Finance Canada | Section: CANADA | Test: by 4 Dec 2026\, a g
- overnment primary (Finance Canada\, PMO\, Luxembourg government\, or the D
- SRB itself) states that Cana... | URL: https://register.sovereignrealism.c
- a/#row-DSRB-SIGN-2026
-URL:https://register.sovereignrealism.ca/#row-DSRB-SIGN-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:BEC1@register.sovereignrealism.ca
 DTSTAMP:20261231T180000Z
 DTSTART;VALUE=DATE:20261231
@@ -112,19 +84,6 @@ DESCRIPTION:State: Open | Owner: Minister of Foreign Affairs / Minister of
 URL:https://register.sovereignrealism.ca/#row-CA-UA-100Y-20261231
 END:VEVENT
 BEGIN:VEVENT
-UID:CAN2@register.sovereignrealism.ca
-DTSTAMP:20261231T180000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:CAN2: a written extension or replacement of China's suspension of 1
- 00 per cent tariffs on Canadian canola meal and peas (an...
-DESCRIPTION:State: Open | Owner: China Customs Tariff Commission / MOFCOM\;
-  GAC / AAFC | Section: CANADA | Test: a written extension or replacement o
- f China's suspension of 100 per cent tariffs on Canadian canola meal and p
- eas (an... | URL: https://register.sovereignrealism.ca/#row-CAN2
-URL:https://register.sovereignrealism.ca/#row-CAN2
-END:VEVENT
-BEGIN:VEVENT
 UID:CDRC-CIF@register.sovereignrealism.ca
 DTSTAMP:20261231T180000Z
 DTSTART;VALUE=DATE:20261231
@@ -152,21 +111,6 @@ DESCRIPTION:State: Open | Owner: Minister of Public Safety\; RCMP Commissio
 URL:https://register.sovereignrealism.ca/#row-CN-PS-MOU-PUB
 END:VEVENT
 BEGIN:VEVENT
-UID:CN-SEAFOOD-PORK-RELIEF-2027@register.sovereignrealism.ca
-DTSTAMP:20261231T180000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:CN-SEAFOOD-PORK-RELIEF-2027: by 31 Dec 2026 China's Customs Tariff 
- Commission or MOFCOM publishes a written announcement suspending its 25 pe
- r cen...
-DESCRIPTION:State: Open | Owner: China Customs Tariff Commission of the Sta
- te Council / MOFCOM\; announced by PMO and GAC | Section: CANADA | Test: b
- y 31 Dec 2026 China's Customs Tariff Commission or MOFCOM publishes a writ
- ten announcement suspending its 25 per cen... | URL: https://register.sove
- reignrealism.ca/#row-CN-SEAFOOD-PORK-RELIEF-2027
-URL:https://register.sovereignrealism.ca/#row-CN-SEAFOOD-PORK-RELIEF-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:CPLOAN-SCHED@register.sovereignrealism.ca
 DTSTAMP:20261231T180000Z
 DTSTART;VALUE=DATE:20261231
@@ -178,89 +122,6 @@ DESCRIPTION:State: Open | Owner: Minister of Finance\; PSPC\; Canada Post |
  or PSPC) or Canada Post publishes a dated repayment schedule\, or rev... |
   URL: https://register.sovereignrealism.ca/#row-CPLOAN-SCHED
 URL:https://register.sovereignrealism.ca/#row-CPLOAN-SCHED
-END:VEVENT
-BEGIN:VEVENT
-UID:DUALUSE-PAGE@register.sovereignrealism.ca
-DTSTAMP:20261231T180000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:DUALUSE-PAGE: one Government of Canada release or page dated by 31 
- Dec states both Ukraine assistance and Chinese dual use supply t...
-DESCRIPTION:State: Open | Owner: Global Affairs Canada | Section: CANADA | 
- Test: one Government of Canada release or page dated by 31 Dec states both
-  Ukraine assistance and Chinese dual use supply t... | URL: https://regist
- er.sovereignrealism.ca/#row-DUALUSE-PAGE
-URL:https://register.sovereignrealism.ca/#row-DUALUSE-PAGE
-END:VEVENT
-BEGIN:VEVENT
-UID:ETH-SCREEN-TSAT-20261231@register.sovereignrealism.ca
-DTSTAMP:20261231T180000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:ETH-SCREEN-TSAT-20261231: by 31 Dec 2026 the Conflict of Interest a
- nd Ethics Commissioner's public registry shows a conflict-of-interest scre
- en...
-DESCRIPTION:State: Open | Owner: Prime Minister / Conflict of Interest and 
- Ethics Commissioner | Section: CANADA | Test: by 31 Dec 2026 the Conflict 
- of Interest and Ethics Commissioner's public registry shows a conflict-of-
- interest screen... | URL: https://register.sovereignrealism.ca/#row-ETH-SC
- REEN-TSAT-20261231
-URL:https://register.sovereignrealism.ca/#row-ETH-SCREEN-TSAT-20261231
-END:VEVENT
-BEGIN:VEVENT
-UID:EU-ICSU-MFF-20261231@register.sovereignrealism.ca
-DTSTAMP:20261231T180000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:EU-ICSU-MFF-20261231: the Council regulation amending Regulation (E
- U\, Euratom) 2020/2093 (MFF 2021-2027) to let the EU budget guarantee the.
- ..
-DESCRIPTION:State: Open | Owner: Council of the EU (unanimity\, Article 312
-  TFEU)\, European Parliament consent\; Commission as proposer. | Section: 
- WATCH | Test: the Council regulation amending Regulation (EU\, Euratom) 20
- 20/2093 (MFF 2021-2027) to let the EU budget guarantee the... | URL: https
- ://register.sovereignrealism.ca/#row-EU-ICSU-MFF-20261231
-URL:https://register.sovereignrealism.ca/#row-EU-ICSU-MFF-20261231
-END:VEVENT
-BEGIN:VEVENT
-UID:EU-ICSU-OJ-20261231@register.sovereignrealism.ca
-DTSTAMP:20261231T180000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:EU-ICSU-OJ-20261231: the regulation establishing the Instrument for
-  Coordinated Support to Ukraine for 2027 (procedure 2026/0363 (COD)) is...
-DESCRIPTION:State: Open | Owner: European Parliament and Council (co-legisl
- ators)\; Commission as proposer. | Section: WATCH | Test: the regulation e
- stablishing the Instrument for Coordinated Support to Ukraine for 2027 (pr
- ocedure 2026/0363 (COD)) is... | URL: https://register.sovereignrealism.ca
- /#row-EU-ICSU-OJ-20261231
-URL:https://register.sovereignrealism.ca/#row-EU-ICSU-OJ-20261231
-END:VEVENT
-BEGIN:VEVENT
-UID:EU-SANC22-ADOPTED-20261231@register.sovereignrealism.ca
-DTSTAMP:20261231T180000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:EU-SANC22-ADOPTED-20261231: the Council of the EU adopts the EU's 2
- 2nd sanctions package against Russia\, shown by its publication in the Off
- icial...
-DESCRIPTION:State: Open | Owner: Council of the EU / High Representative | 
- Section: WATCH | Test: the Council of the EU adopts the EU's 22nd sanction
- s package against Russia\, shown by its publication in the Official... | U
- RL: https://register.sovereignrealism.ca/#row-EU-SANC22-ADOPTED-20261231
-URL:https://register.sovereignrealism.ca/#row-EU-SANC22-ADOPTED-20261231
-END:VEVENT
-BEGIN:VEVENT
-UID:FA1@register.sovereignrealism.ca
-DTSTAMP:20261231T180000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:FA1: MPO roster re-stamp. Never a C1 PASS. Recorded\, not scored PA
- SS or
-DESCRIPTION:State: Open | Owner: Major Projects Office | Section: RECORDED 
- | Test: MPO roster re-stamp. Never a C1 PASS. Recorded\, not scored PASS o
- r | URL: https://register.sovereignrealism.ca/#row-FA1
-URL:https://register.sovereignrealism.ca/#row-FA1
 END:VEVENT
 BEGIN:VEVENT
 UID:FA6-FID-2026@register.sovereignrealism.ca
@@ -301,45 +162,6 @@ DESCRIPTION:State: Open | Owner: CENTCOM (blockade enforcement)\; confirmed
  after 25 Aug 2026 has cleared the US... | URL: https://register.sovereignr
  ealism.ca/#row-IRAN-CRUDE-BLOCKADE-20261231
 URL:https://register.sovereignrealism.ca/#row-IRAN-CRUDE-BLOCKADE-20261231
-END:VEVENT
-BEGIN:VEVENT
-UID:KSM-SSD-DEC@register.sovereignrealism.ca
-DTSTAMP:20261231T180000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:KSM-SSD-DEC: by 31 Dec 2026 the BC Environmental Assessment Office 
- or the Province of BC issues a dated decision on the KSM Substa...
-DESCRIPTION:State: Open | Owner: BC Environmental Assessment Office / Provi
- nce of British Columbia | Section: WATCH | Test: by 31 Dec 2026 the BC Env
- ironmental Assessment Office or the Province of BC issues a dated decision
-  on the KSM Substa... | URL: https://register.sovereignrealism.ca/#row-KSM
- -SSD-DEC
-URL:https://register.sovereignrealism.ca/#row-KSM-SSD-DEC
-END:VEVENT
-BEGIN:VEVENT
-UID:MD1@register.sovereignrealism.ca
-DTSTAMP:20261231T180000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:MD1: the Productivity Mega Deduction is in the Act: Royal Assent wi
- th the class list
-DESCRIPTION:State: Open | Owner: Finance Canada\; Parliament | Section: CAN
- ADA | Test: the Productivity Mega Deduction is in the Act: Royal Assent wi
- th the class list | URL: https://register.sovereignrealism.ca/#row-MD1
-URL:https://register.sovereignrealism.ca/#row-MD1
-END:VEVENT
-BEGIN:VEVENT
-UID:OTMA-S6-STRATH@register.sovereignrealism.ca
-DTSTAMP:20261231T180000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:OTMA-S6-STRATH: by 31 Dec 2026 the Minister of Transport publishes 
- an Oil Tanker Moratorium Act s.6(1) exemption order for an identif...
-DESCRIPTION:State: Open | Owner: Minister of Transport | Section: CANADA | 
- Test: by 31 Dec 2026 the Minister of Transport publishes an Oil Tanker Mor
- atorium Act s.6(1) exemption order for an identif... | URL: https://regist
- er.sovereignrealism.ca/#row-OTMA-S6-STRATH
-URL:https://register.sovereignrealism.ca/#row-OTMA-S6-STRATH
 END:VEVENT
 BEGIN:VEVENT
 UID:P4@register.sovereignrealism.ca
@@ -394,19 +216,6 @@ DESCRIPTION:State: Open | Owner: PMO / Finance / GAC / DND | Section: CANAD
  ) is published\, plus a dated use of it | URL: https://register.sovereignr
  ealism.ca/#row-SINGLE-TAB
 URL:https://register.sovereignrealism.ca/#row-SINGLE-TAB
-END:VEVENT
-BEGIN:VEVENT
-UID:TEAM-RS-BCAS-20261231@register.sovereignrealism.ca
-DTSTAMP:20261231T180000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:TEAM-RS-BCAS-20261231: by 31 Dec 2026 an ESDC primary states that t
- he Build Canada Apprenticeship Service is open to employers
-DESCRIPTION:State: Open | Owner: Employment and Social Development Canada |
-  Section: CANADA | Test: by 31 Dec 2026 an ESDC primary states that the Bu
- ild Canada Apprenticeship Service is open to employers | URL: https://regi
- ster.sovereignrealism.ca/#row-TEAM-RS-BCAS-20261231
-URL:https://register.sovereignrealism.ca/#row-TEAM-RS-BCAS-20261231
 END:VEVENT
 BEGIN:VEVENT
 UID:TR-CANDU-DEC@register.sovereignrealism.ca
