@@ -445,3 +445,4 @@ Last checked: 2026-12-31, 12:43 CST. rows 717; FAILED 61 (as counted on the page
 Last checked: 2026-12-31, 15:27 CST. rows 717; FAILED 61 (as counted on the page; a recorded baseline is not FAILED). Staging holds FISCAL-MONITOR-LENDING-LOSSES, not live.
 Last checked: 2026-12-31, 16:07 CST. rows 730; FAILED 66 (as counted by check_public_page_counts.py; early 31 Dec 2026 scoring pass 2026-12-31o, 14 settled rows scored plus 3 Carney Beijing X links).
 Last checked: 2026-12-31, 19:53 CST. rows 730; FAILED 66 (as counted on the page; a recorded baseline is not FAILED)
+Last checked: 2026-12-31, 20:18 CST. rows 730; FAILED 66 (as counted on the page; a recorded baseline is not FAILED)
