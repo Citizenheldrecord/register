@@ -497,7 +497,9 @@ def coming_up_timeline(rows, iso):
             m = 1
             y += 1
     last_win_y, last_win_m = month_keys[-1]
-    next_single_y = last_win_y + 1 if last_win_m == 12 else last_win_y + 1
+    # The first later column takes whatever is left of the year the window ends in (Barry go t6094u),
+    # so months after the window are never counted under a later year.
+    next_single_y = last_win_y + 1 if last_win_m == 12 else last_win_y
 
     buckets = [("Past due", "due", 0)]
     ym_to_idx = {}
@@ -513,7 +515,8 @@ def coming_up_timeline(rows, iso):
     idx_beyond = len(buckets)
     buckets.append([f"{next_single_y + 1}+", "later", 0])
 
-    cur_month_end_day = 31 if d0.month in (1, 3, 5, 7, 8, 10, 12) else (30 if d0.month in (4, 6, 9, 11) else 28)
+    import calendar
+    cur_month_end_day = calendar.monthrange(d0.year, d0.month)[1]
     cur_month_end_iso = f"{d0.year:04d}-{d0.month:02d}-{cur_month_end_day:02d}"
     cur_month_end_count = 0
 

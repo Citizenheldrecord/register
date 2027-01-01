@@ -6,13 +6,62 @@
     <atom:link href="https://register.sovereignrealism.ca/feed.xml" rel="self" type="application/rss+xml" />
     <description>Latest PASS and FAILED verdicts scored against the official record by the Citizen Held Record register.</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:00:00 -0600</lastBuildDate>
+    <item>
+      <title>[FAILED] WDG-VET - by 31 Dec 2026 at least one major poll aggregator (NYT, Silver Bulletin, DDHQ, FiftyPlusOne or VoteHub) publishes a written rul...</title>
+      <link>https://register.sovereignrealism.ca/#row-WDG-VET</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-WDG-VET</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: layer not shown by a primary source). Owner: The poll aggregators (NYT, Silver Bulletin, DDHQ, FiftyPlusOne, VoteHub). Test: by 31 Dec 2026 at least one major poll aggregator (NYT, Silver Bulletin, DDHQ, FiftyPlusOne or VoteHub) publishes a written rul.... Primary source: https://fiftyplusone.news/methodology</description>
+    </item>
+    <item>
+      <title>[FAILED] UA-CN-ONE-PAGE - by 31 Dec 2026 the Government of Canada publishes one public page, updated at least weekly, placing Canadian Ukraine commitment...</title>
+      <link>https://register.sovereignrealism.ca/#row-UA-CN-ONE-PAGE</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-UA-CN-ONE-PAGE</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: executive choice (no such page published; layer not shown by a primary source)). Owner: Minister of Foreign Affairs (Global Affairs Canada), with the Department of Finance. Test: by 31 Dec 2026 the Government of Canada publishes one public page, updated at least weekly, placing Canadian Ukraine commitment.... Primary source: https://international.canada.ca/en/global-affairs/consultations/trade/2026-04-07-electric-vehicules</description>
+    </item>
+    <item>
+      <title>[FAILED] TR-CANDU-DEC - by 31 Dec 2026 Türkiye's Ministry of Energy and Natural Resources or AtkinsRéalis publishes a selection, signed agreement or ex...</title>
+      <link>https://register.sovereignrealism.ca/#row-TR-CANDU-DEC</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-TR-CANDU-DEC</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: political choice (Turkiye has not selected a vendor; feasibility stage only)). Owner: Türkiye Ministry of Energy and Natural Resources and AtkinsRéalis. Test: by 31 Dec 2026 Türkiye's Ministry of Energy and Natural Resources or AtkinsRéalis publishes a selection, signed agreement or ex.... Primary source: https://www.canada.ca/en/natural-resources-canada/news/2026/10/minister-hodgson-meets-with-turkiyes-minister-of-energy-and-natural-resources-alparslan-bayraktar.html</description>
+    </item>
     <item>
       <title>[FAILED] TEAM-RS-BCAS-20261231 - by 31 Dec 2026 an ESDC primary states that the Build Canada Apprenticeship Service is open to employers</title>
       <link>https://register.sovereignrealism.ca/#row-TEAM-RS-BCAS-20261231</link>
       <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-TEAM-RS-BCAS-20261231</guid>
       <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
       <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: Federal program delivery (ESDC deferred launch to early 2027)). Owner: Employment and Social Development Canada. Test: by 31 Dec 2026 an ESDC primary states that the Build Canada Apprenticeship Service is open to employers. Primary source: https://www.canada.ca/en/employment-social-development/campaigns/skilled-trades/skilled-trades-journey.html</description>
+    </item>
+    <item>
+      <title>[FAILED] SINGLE-TAB - a single table annex (Ukraine, China, dual use, domestic KPIs) is published, plus a dated use of it</title>
+      <link>https://register.sovereignrealism.ca/#row-SINGLE-TAB</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-SINGLE-TAB</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: layer not shown by a primary source). Owner: PMO / Finance / GAC / DND. Test: a single table annex (Ukraine, China, dual use, domestic KPIs) is published, plus a dated use of it. Primary source: https://www.international.gc.ca/world-monde/issues_development-enjeux_developpement/response_conflict-reponse_conflits/crisis-crises/ukraine.aspx?lang=eng</description>
+    </item>
+    <item>
+      <title>[FAILED] RWC-SHERRITT-SHIP - a Sherritt release or filing dated by 31 Dec 2026 states the first OFAC-licensed fuel shipment to Moa Nickel has shipped or arr...</title>
+      <link>https://register.sovereignrealism.ca/#row-RWC-SHERRITT-SHIP</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-RWC-SHERRITT-SHIP</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: layer not shown by a primary source (restart financing and further OFAC licences outstanding per company)). Owner: Sherritt International (licensee; licence issued by U.S. Treasury OFAC). Test: a Sherritt release or filing dated by 31 Dec 2026 states the first OFAC-licensed fuel shipment to Moa Nickel has shipped or arr.... Primary source: https://sherritt.com/news/</description>
+    </item>
+    <item>
+      <title>[FAILED] ROSHEL-CLOSE-20261231 - by 31 Dec 2026 a primary (a Stellantis or Roshel release, a securities filing, or a dated court or government record) states th...</title>
+      <link>https://register.sovereignrealism.ca/#row-ROSHEL-CLOSE-20261231</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-ROSHEL-CLOSE-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: political choice (governments and Unifor funded Stellantis to keep the plant; the sale did not close)). Owner: Stellantis / Roshel. Test: by 31 Dec 2026 a primary (a Stellantis or Roshel release, a securities filing, or a dated court or government record) states th.... Primary source: https://media.stellantisnorthamerica.com/</description>
+    </item>
+    <item>
+      <title>[FAILED] P4 - precursor, forced labour and investment screening hardened, shown by a statute or guidance URL</title>
+      <link>https://register.sovereignrealism.ca/#row-P4</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-P4</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: layer not shown by a primary source). Owner: Public Safety / CBSA / ISED. Test: precursor, forced labour and investment screening hardened, shown by a statute or guidance URL. Primary source: https://www.parl.ca/legisinfo/en/bill/45-1/c-35</description>
     </item>
     <item>
       <title>[FAILED] MD1 - the Productivity Mega Deduction is in the Act: Royal Assent with the class list</title>
@@ -27,6 +76,20 @@
       <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-KSM-SSD-DEC</guid>
       <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
       <description>Verdict: SCORED 31 Dec 2026: PASS. Owner: BC Environmental Assessment Office / Province of British Columbia. Test: by 31 Dec 2026 the BC Environmental Assessment Office or the Province of BC issues a dated decision on the KSM Substantially St.... Primary source: https://news.gov.bc.ca/releases/2026ENV0043-001204</description>
+    </item>
+    <item>
+      <title>[FAILED] FB9 - a Ukraine, China and munitions annex is published (scored with C3/O2)</title>
+      <link>https://register.sovereignrealism.ca/#row-FB9</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-FB9</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: layer not shown by a primary source). Owner: PMO / GAC / DND. Test: a Ukraine, China and munitions annex is published (scored with C3/O2). Primary source: https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-new-sanctions-targeting-russias-missile-program.html</description>
+    </item>
+    <item>
+      <title>[FAILED] FA6-FID-2026 - Ksi Lisims LNG or its partners (Western LNG, Rockies LNG, Nisga'a Lisims Government) publicly announce a positive final investm...</title>
+      <link>https://register.sovereignrealism.ca/#row-FA6-FID-2026</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-FA6-FID-2026</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: financing (offtake contracted 7 of 12 Mtpa per trade press; no FID; layer not shown by a primary source)). Owner: Ksi Lisims LNG / Nisga'a Lisims Government. Test: Ksi Lisims LNG or its partners (Western LNG, Rockies LNG, Nisga'a Lisims Government) publicly announce a positive final investm.... Primary source: https://www.ksilisimslng.com/news</description>
     </item>
     <item>
       <title>[PASS] EU-SANC22-ADOPTED-20261231 - the Council of the EU adopts the EU's 22nd sanctions package against Russia, shown by its publication in the Official Journal...</title>
@@ -78,6 +141,13 @@
       <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: Executive / PMO transparency (no published method or data source)). Owner: PMO. Test: PMO, NRCan or CER publishes the method or source for the figure "well over a million barrels of diesel per day". Primary source: https://www.pm.gc.ca/en/news/readouts/2026/10/11/prime-minister-carney-speaks-president-united-states-donald-j-trump</description>
     </item>
     <item>
+      <title>[FAILED] CPLOAN-SCHED - by 31 Dec 2026 the Government of Canada (Finance or PSPC) or Canada Post publishes a dated repayment schedule, or revised MOU t...</title>
+      <link>https://register.sovereignrealism.ca/#row-CPLOAN-SCHED</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-CPLOAN-SCHED</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: financing / executive choice (no repayment terms published by Finance, PSPC or Canada Post; layer not shown by a primary source)). Owner: Minister of Finance; PSPC; Canada Post. Test: by 31 Dec 2026 the Government of Canada (Finance or PSPC) or Canada Post publishes a dated repayment schedule, or revised MOU t.... Primary source: https://search.open.canada.ca/qpnotes/record/pwgsc-tpsgc%2CPSPC-2026-QP-00014</description>
+    </item>
+    <item>
       <title>[PASS] CN-SEAFOOD-PORK-RELIEF-2027 - by 31 Dec 2026 China's Customs Tariff Commission or MOFCOM publishes a written announcement suspending its 25 per cent anti-dis...</title>
       <link>https://register.sovereignrealism.ca/#row-CN-SEAFOOD-PORK-RELIEF-2027</link>
       <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-CN-SEAFOOD-PORK-RELIEF-2027</guid>
@@ -85,11 +155,60 @@
       <description>Verdict: SCORED 31 Dec 2026: PASS. Owner: China Customs Tariff Commission of the State Council / MOFCOM; announced by PMO and GAC. Test: by 31 Dec 2026 China's Customs Tariff Commission or MOFCOM publishes a written announcement suspending its 25 per cent anti-dis.... Primary source: http://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm</description>
     </item>
     <item>
+      <title>[FAILED] CN-PS-MOU-PUB - by 31 Dec 2026 the Government of Canada or the RCMP publishes the full text of the 16 January 2026 Memorandum of Understanding...</title>
+      <link>https://register.sovereignrealism.ca/#row-CN-PS-MOU-PUB</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-CN-PS-MOU-PUB</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: executive choice (RCMP / Public Safety confidentiality, reported as conditioned on Beijing's consent; not shown by an RCMP primary)). Owner: Minister of Public Safety; RCMP Commissioner. Test: by 31 Dec 2026 the Government of Canada or the RCMP publishes the full text of the 16 January 2026 Memorandum of Understanding.... Primary source: https://www.pm.gc.ca/en/news/statements/2026/01/16/joint-statement-canada-china-leaders-meeting</description>
+    </item>
+    <item>
       <title>[PASS] CAN2 - a written extension or replacement of China's suspension of 100 per cent tariffs on Canadian canola meal and peas (and 25 per c...</title>
       <link>https://register.sovereignrealism.ca/#row-CAN2</link>
       <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-CAN2</guid>
       <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
       <description>Verdict: SCORED 31 Dec 2026: PASS. Owner: China Customs Tariff Commission / MOFCOM; GAC / AAFC. Test: a written extension or replacement of China's suspension of 100 per cent tariffs on Canadian canola meal and peas (and 25 per c.... Primary source: http://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm</description>
+    </item>
+    <item>
+      <title>[FAILED] CA-UA-100Y-20261231 - by 31 Dec 2026 a PMO or GAC primary states that negotiations on the Canada-Ukraine 100-Year Partnership Agreement have conclude...</title>
+      <link>https://register.sovereignrealism.ca/#row-CA-UA-100Y-20261231</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-CA-UA-100Y-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: executive negotiation not concluded (political choice / negotiation timetable)). Owner: Minister of Foreign Affairs / Minister of National Defence (Global Affairs Canada). Test: by 31 Dec 2026 a PMO or GAC primary states that negotiations on the Canada-Ukraine 100-Year Partnership Agreement have conclude.... Primary source: https://www.canada.ca/en/global-affairs/news/2026/12/ministers-anand-and-mcguinty-and-ukraines-minister-of-foreign-affairs-sybiha-and-minister-of-defence-khmara-meet-for-the-first-canada-ukraine-22-st.html</description>
+    </item>
+    <item>
+      <title>[FAILED] CA-CN-AQUATIC-20261231 - by 31 Dec 2026 a Government of Canada primary (GAC, CFIA or AAFC) or a Chinese government primary (GACC or MOFCOM) records that...</title>
+      <link>https://register.sovereignrealism.ca/#row-CA-CN-AQUATIC-20261231</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-CA-CN-AQUATIC-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: layer not shown by a primary source). Owner: Minister of International Trade / Global Affairs Canada (announced); CFIA as Canadian signatory if named in the text. Test: by 31 Dec 2026 a Government of Canada primary (GAC, CFIA or AAFC) or a Chinese government primary (GACC or MOFCOM) records that.... Primary source: https://www.international.gc.ca/country_news-pays_nouvelles/2026-11-16-china-chine.aspx?lang=eng</description>
+    </item>
+    <item>
+      <title>[FAILED] C4 - by 31 Dec 2026, a dated cap on the 49,000 EV quota held with a plant FID, or an expansion with audited content</title>
+      <link>https://register.sovereignrealism.ca/#row-C4</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-C4</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: political choice (quota set without a plant FID or audited-content condition; layer not shown by a primary source beyond the quota te.... Owner: GAC / Finance. Test: by 31 Dec 2026, a dated cap on the 49,000 EV quota held with a plant FID, or an expansion with audited content. Primary source: https://www.eics-scei.gc.ca/report-rapport/Imports_of_electric_vehicles_from_China.htm</description>
+    </item>
+    <item>
+      <title>[FAILED] C3/O2 - Ukraine and China columns on one public table</title>
+      <link>https://register.sovereignrealism.ca/#row-C3/O2</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-C3/O2</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: layer not shown by a primary source). Owner: PMO / GAC / DND. Test: Ukraine and China columns on one public table. Primary source: https://www.international.gc.ca/world-monde/issues_development-enjeux_developpement/response_conflict-reponse_conflits/crisis-crises/ukraine.aspx?lang=eng</description>
+    </item>
+    <item>
+      <title>[FAILED] C2/S3 - an official published minerals principal screen</title>
+      <link>https://register.sovereignrealism.ca/#row-C2/S3</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-C2/S3</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: layer not shown by a primary source). Owner: ISED / Public Safety (Investment Canada Act). Test: an official published minerals principal screen. Primary source: https://ised-isde.canada.ca/site/investment-canada-act/en/policy-regarding-foreign-investments-state-owned-enterprises-critical-minerals-under-investment</description>
+    </item>
+    <item>
+      <title>[FAILED] BEC1 - a public final investment decision on the Becancour anode plant by 31 Dec 2026</title>
+      <link>https://register.sovereignrealism.ca/#row-BEC1</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-BEC1</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 31 Dec 2026: FAILED (blocking layer: financing (Q3 2026 statements: financing has not yet been obtained; layer as stated by the company, not independently tested)). Owner: Nouveau Monde / Becancour proponents; ISED. Test: a public final investment decision on the Becancour anode plant by 31 Dec 2026. Primary source: https://nmg.com/investors/</description>
     </item>
     <item>
       <title>[PASS] CA-CN-REMISSION-2028 - a remission order extending these measures to the end of 2028 is published in Canada Gazette Part II by 31 Dec 2026</title>
@@ -237,125 +356,6 @@
       <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-C39-366-STATUTE</guid>
       <pubDate>Fri, 11 Dec 2026 12:00:00 -0600</pubDate>
       <description>Verdict: SCORED 11 Dec 2026: FAILED (blocking layer: statute). Owner: Parliament / Government House Leader. Test: the enacted text of Bill C-39 (the Royal Assent text, Canada Gazette Part III, or a Justice Laws consolidation published the sa.... Primary source: https://www.parl.ca/legisinfo/en/bill/45-1/c-39/json</description>
-    </item>
-    <item>
-      <title>[FAILED] TEAM-RS-BONUS-PAY-20261207 - by 7 Dec 2026 an ESDC or Service Canada primary (release, minister statement or Canada.ca page) states that first Red Seal Comp...</title>
-      <link>https://register.sovereignrealism.ca/#row-TEAM-RS-BONUS-PAY-20261207</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-TEAM-RS-BONUS-PAY-20261207</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 8 Dec 2026: FAILED (blocking layer: layer not shown by a primary source). Owner: Employment and Social Development Canada. Test: by 7 Dec 2026 an ESDC or Service Canada primary (release, minister statement or Canada.ca page) states that first Red Seal Comp.... Primary source: https://www.canada.ca/en/employment-social-development/news/2026/11/5000-team-canada-strong-red-seal-completion-bonus-payments-to-start-landing-in-bank-accounts-of-approved-applicants-in-early-december.html</description>
-    </item>
-    <item>
-      <title>[FAILED] SA1 - the Saudi energy ministry, Saudi Aramco or a named wire (Reuters, Bloomberg, AP) reports the converted gas line carrying about...</title>
-      <link>https://register.sovereignrealism.ca/#row-SA1</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-SA1</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 8 Dec 2026: FAILED (blocking layer: layer not shown by a primary source). Owner: Saudi Aramco / Saudi Ministry of Energy. Test: the Saudi energy ministry, Saudi Aramco or a named wire (Reuters, Bloomberg, AP) reports the converted gas line carrying about.... Primary source: https://gcaptain.com/saudi-eyes-10-million-barrels-a-day-of-oil-pipe-capacity/</description>
-    </item>
-    <item>
-      <title>[FAILED] TSAT-GEO-REFI-20261206 - by 6 Dec 2026 a Telesat release or SEC/SEDAR+ filing shows the Telesat GEO Term Loan B and 5.625 per cent 2026 Senior Secured N...</title>
-      <link>https://register.sovereignrealism.ca/#row-TSAT-GEO-REFI-20261206</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-TSAT-GEO-REFI-20261206</guid>
-      <pubDate>Sun, 06 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 6 Dec 2026: FAILED (blocking layer: financing). Owner: Telesat Corporation board (President and CEO Dan Goldberg); Finance Canada for the no-new-public-money leg. Test: by 6 Dec 2026 a Telesat release or SEC/SEDAR+ filing shows the Telesat GEO Term Loan B and 5.625 per cent 2026 Senior Secured N.... Primary source: https://www.telesat.com/press/</description>
-    </item>
-    <item>
-      <title>[FAILED] TR-FTA-R1 - GAC, PMO or Türkiye's trade ministry confirms by 4 Dec 2026 that the first negotiating round took place (dates stated)</title>
-      <link>https://register.sovereignrealism.ca/#row-TR-FTA-R1</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-TR-FTA-R1</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 4 Dec 2026: FAILED (blocking layer: official confirmation by GAC, the PMO or Türkiye's Ministry of Trade that the first round took place, with dates stated). Owner: GAC (Minister of International Trade) / PMO. Test: GAC, PMO or Türkiye's trade ministry confirms by 4 Dec 2026 that the first negotiating round took place (dates stated). Primary source: https://www.pm.gc.ca/en/news/news-releases/2026/10/23/prime-minister-carneys-historic-visit-turkiye-launches-new-strategic</description>
-    </item>
-    <item>
-      <title>[PASS] GX-PRINT-20261127 - for each of the five Attorney General factums present on the 22 Nov 2026 docket read (Canada, Quebec, Saskatchewan, Alberta, an...</title>
-      <link>https://register.sovereignrealism.ca/#row-GX-PRINT-20261127</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-GX-PRINT-20261127</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 4 Dec 2026: PASS. Owner: Supreme Court of Canada Registrar. Test: for each of the five Attorney General factums present on the 22 Nov 2026 docket read (Canada, Quebec, Saskatchewan, Alberta, an.... Primary source: https://www.scc-csc.ca/cases-dossiers/search-recherche/42200/</description>
-    </item>
-    <item>
-      <title>[PASS] CBSA-RABC-CLOSE-20261130 - a CBSA or Canada Gazette primary states that the Remote Area Border Crossing Program closed on 1 Dec 2026, or that it closed at...</title>
-      <link>https://register.sovereignrealism.ca/#row-CBSA-RABC-CLOSE-20261130</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-CBSA-RABC-CLOSE-20261130</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 4 Dec 2026: PASS. Owner: Canada Border Services Agency. Test: a CBSA or Canada Gazette primary states that the Remote Area Border Crossing Program closed on 1 Dec 2026, or that it closed at.... Primary source: https://www.cbsa-asfc.gc.ca/prog/canpass/rabc-pfre/menu-eng.html</description>
-    </item>
-    <item>
-      <title>[PASS] C39-THIRD-20261204 - Bill C-39, the Building Canada Strong Act, passes third reading in the House of Commons by Fri 4 Dec 2026, one week before the...</title>
-      <link>https://register.sovereignrealism.ca/#row-C39-THIRD-20261204</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-C39-THIRD-20261204</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 4 Dec 2026: PASS. Owner: House of Commons / Government House Leader. Test: Bill C-39, the Building Canada Strong Act, passes third reading in the House of Commons by Fri 4 Dec 2026, one week before the.... Primary source: https://www.ourcommons.ca/documentviewer/en/45-1/house/sitting-178/journals</description>
-    </item>
-    <item>
-      <title>[PASS] OE-Q1561 - by 2 Dec 2026 the Government tables a response to Q-1561 in the House that states the Ocean Envoy's mandate and key performance...</title>
-      <link>https://register.sovereignrealism.ca/#row-OE-Q1561</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-OE-Q1561</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 3 Dec 2026: PASS. Owner: Minister of Fisheries (Joanne Thompson) / Fisheries and Oceans Canada. Test: by 2 Dec 2026 the Government tables a response to Q-1561 in the House that states the Ocean Envoy's mandate and key performance.... Primary source: https://www.ourcommons.ca/written-questions/45-1/q-1561/14401802</description>
-    </item>
-    <item>
-      <title>[PASS] FIN-CANNED-VEG-TRQ-20261201 - by 1 Dec 2026 a Finance Canada, CBSA or Canada Gazette primary shows the canned vegetable TRQ (13,000,000 kg, 50 per cent above...</title>
-      <link>https://register.sovereignrealism.ca/#row-FIN-CANNED-VEG-TRQ-20261201</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-FIN-CANNED-VEG-TRQ-20261201</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 2 Dec 2026: PASS. Owner: Finance Canada. Test: by 1 Dec 2026 a Finance Canada, CBSA or Canada Gazette primary shows the canned vegetable TRQ (13,000,000 kg, 50 per cent above.... Primary source: https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/sor-dors238-eng.html</description>
-    </item>
-    <item>
-      <title>[PASS] RBT2-REGISTRY-30D - RBT2 project information is posted on the Building Canada Act Project Registry by 29 Nov 2026 (30 days after the 30 Oct listing...</title>
-      <link>https://register.sovereignrealism.ca/#row-RBT2-REGISTRY-30D</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-RBT2-REGISTRY-30D</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 1 Dec 2026: PASS. Owner: Major Projects Office / Privy Council Office. Test: RBT2 project information is posted on the Building Canada Act Project Registry by 29 Nov 2026 (30 days after the 30 Oct listing.... Primary source: https://www.canada.ca/en/one-canadian-economy/services/building-canada-act-projects-national-interest/registry/roberts-bank.html</description>
-    </item>
-    <item>
-      <title>[FAILED] QC-OATH-OPEN-20261201 - by 1 December 2026 the Quebec National Assembly has opened its session and the members who sit have taken and subscribed the oa...</title>
-      <link>https://register.sovereignrealism.ca/#row-QC-OATH-OPEN-20261201</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-QC-OATH-OPEN-20261201</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 1 Dec 2026: FAILED (blocking layer: National Assembly official record of the sitting and of any s.128 oaths). Owner: Government of Quebec / President of the National Assembly. Test: by 1 December 2026 the Quebec National Assembly has opened its session and the members who sit have taken and subscribed the oa.... Primary source: https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_223709&amp;process=Default&amp;token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe%2FvG7%2FYWzz</description>
-    </item>
-    <item>
-      <title>[FAILED] MTL-DIGID - After Montreal, the exact digital identity and trust services obligations Canada accepts are published with the domestic author...</title>
-      <link>https://register.sovereignrealism.ca/#row-MTL-DIGID</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-MTL-DIGID</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 1 Dec 2026: FAILED (blocking layer: layer not shown by a primary source). Owner: PMO / GAC (summit); ESDC (CDS) and ISED for the MoU. Test: After Montreal, the exact digital identity and trust services obligations Canada accepts are published with the domestic author.... Primary source: https://www.pm.gc.ca/en/news/statements/2026/10/30/joint-statement-canada-and-european-union-building-together-alliance</description>
-    </item>
-    <item>
-      <title>[PASS] MRNA-NEJM-PUB - The New England Journal of Medicine publishes online the peer-reviewed paper reporting the INTerpath-001 trial of intismeran au...</title>
-      <link>https://register.sovereignrealism.ca/#row-MRNA-NEJM-PUB</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-MRNA-NEJM-PUB</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 1 Dec 2026: PASS. Owner: Merck &amp; Co. and Moderna. Test: The New England Journal of Medicine publishes online the peer-reviewed paper reporting the INTerpath-001 trial of intismeran au.... Primary source: https://www.nejm.org/doi/full/10.1056/NEJMoa2609762</description>
-    </item>
-    <item>
-      <title>[FAILED] LIM-ORIGIN-C20261022 - France publishes the persons held in garde a vue or prosecuted over the lycee movement and 17 Oct violence broken down by natio...</title>
-      <link>https://register.sovereignrealism.ca/#row-LIM-ORIGIN-C20261022</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-LIM-ORIGIN-C20261022</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 1 Dec 2026: FAILED (blocking layer: layer not shown by a primary source). Owner: Garde des Sceaux / Ministere de la Justice (DACG); Ministre de l'Interieur (owner named by the register, unverified). Test: France publishes the persons held in garde a vue or prosecuted over the lycee movement and 17 Oct violence broken down by natio.... Primary source: https://www.justice.gouv.fr/sites/default/files/2026-11/etude_mouvement_lyceen_2026.pdf</description>
-    </item>
-    <item>
-      <title>[FAILED] FIR1 - the public Foreign Influence Transparency Registry shows at least 32 entries by 30 Nov</title>
-      <link>https://register.sovereignrealism.ca/#row-FIR1</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-FIR1</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 1 Dec 2026: FAILED (blocking layer: layer not shown by a primary source). Owner: Foreign Influence Transparency Commissioner (Anton Boegman). Test: the public Foreign Influence Transparency Registry shows at least 32 entries by 30 Nov. Primary source: https://www.canada.ca/en/foreign-influence-commissioner/registry.html</description>
-    </item>
-    <item>
-      <title>[PASS] CPL-FREEZE - the Coupling Test design is frozen in public before any data are touched: the full Substack piece is live with URL and archived...</title>
-      <link>https://register.sovereignrealism.ca/#row-CPL-FREEZE</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-CPL-FREEZE</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 1 Dec 2026: PASS. Owner: Barry E. Sharp. Test: the Coupling Test design is frozen in public before any data are touched: the full Substack piece is live with URL and archived.... Primary source: https://barryesharp.substack.com/p/the-coupling-test</description>
-    </item>
-    <item>
-      <title>[FAILED] EU-ICSU-EUCO-20261127 - European Council conclusions (or a European Council President statement for the meeting) dated 26 or 27 Nov 2026, published on...</title>
-      <link>https://register.sovereignrealism.ca/#row-EU-ICSU-EUCO-20261127</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-EU-ICSU-EUCO-20261127</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 28 Nov 2026: FAILED (blocking layer: European Council (the 26-27 Nov 2026 Special European Council recorded a deferral, not an endorsement)). Owner: European Council (President of the European Council); proposal presented by the President of the European Commission.. Test: European Council conclusions (or a European Council President statement for the meeting) dated 26 or 27 Nov 2026, published on.... Primary source: https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/remarks-by-president-antonio-costa-at-the-press-conference-following-the-special-european-council-meeting-of-26-november-2026/</description>
     </item>
   </channel>
 </rss>

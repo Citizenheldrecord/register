@@ -64,10 +64,10 @@ def wire_items(root: Path, today: str, n_scored: int = 4, n_added: int = 4):
     scored_all = recent_results.results(root, today)
     scored = []
     for x in scored_all:
-        if x["kind"] not in ("pass", "failed", "late"):
+        if x["kind"] not in ("passed", "failed", "late"):
             continue
-        tag_cls = "pass" if x["kind"] in ("pass", "late") else "failed"
-        tag_lab = "Passed" if x["kind"] == "pass" else ("Late pass" if x["kind"] == "late" else "Failed")
+        tag_cls = "pass" if x["kind"] in ("passed", "late") else "failed"
+        tag_lab = "Passed" if x["kind"] == "passed" else ("Late pass" if x["kind"] == "late" else "Failed")
         # Use the scored result text, not the annotation summary. The summary is
         # built from the original row and can still say "scored on <future date>.
         # Status: LIVE" beside a Failed verdict (O3, scored early on 18 December 2026).

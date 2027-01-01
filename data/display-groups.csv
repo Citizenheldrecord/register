@@ -750,3 +750,4 @@ UKR-REPAY-C20261229,government_promise,Replaces UKR-REPAY. Same group as the ent
 N3-C20261229,also_watched,Replaces N3. Same group as the entry it replaces.
 CAP-RATIO-27-C20261229,also_watched,Replaces CAP-RATIO-27. Same group as the entry it replaces.
 C4-FILL-C20261229,also_watched,Replaces C4-FILL. Same group as the entry it replaces.
+FISCAL-MONITOR-LENDING-LOSSES,also_watched,test set by the register; scored on the Fiscal Monitor for December 2026; follows CROWN-LOAN-TABLE
