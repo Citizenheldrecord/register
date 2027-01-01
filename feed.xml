@@ -8,6 +8,27 @@
     <language>en-ca</language>
     <lastBuildDate>Fri, 01 Jan 2027 12:00:00 -0600</lastBuildDate>
     <item>
+      <title>[PASS] FBBAN-EXT-20270101 - on or before 31 Dec 2026 an Act of Parliament that extends the Prohibition on the Purchase of Residential Property by Non-Canad...</title>
+      <link>https://register.sovereignrealism.ca/#row-FBBAN-EXT-20270101</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-FBBAN-EXT-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 1 Jan 2027: PASS. Owner: Minister of Finance and National Revenue; Minister of Housing and Infrastructure (named in the 16 Nov release); Parli.... Test: on or before 31 Dec 2026 an Act of Parliament that extends the Prohibition on the Purchase of Residential Property by Non-Canad.... Primary source: https://www.parl.ca/legisinfo/en/bill/45-1/c-42</description>
+    </item>
+    <item>
+      <title>[FAILED] CORRIDOR-FIN-2027 - Barry's test, "whether one energy or minerals corridor is financed twice under a single readable register before 1 January 2027...</title>
+      <link>https://register.sovereignrealism.ca/#row-CORRIDOR-FIN-2027</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-CORRIDOR-FIN-2027</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 1 Jan 2027: FAILED (blocking layer: Finance layer: no corridor project financed by two sources on one public register). Owner: Department of Finance, GAC and Natural Resources Canada, with the EIB or Commission. Test: Barry's test, "whether one energy or minerals corridor is financed twice under a single readable register before 1 January 2027.... Primary source: https://www.eib.org/en/press/all/2026-398-eib-and-canada-open-new-chapter-for-investment-at-eu-canada-summit</description>
+    </item>
+    <item>
+      <title>[PASS] C1/O1 - one corridor with two independent financed or offtake signatures, a named FID plus a second financed or offtake signature on th...</title>
+      <link>https://register.sovereignrealism.ca/#row-C1/O1</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-C1/O1</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 1 Jan 2027: PASS. Owner: Government of Canada (PMO / Major Projects Office) and corridor proponents. Test: one corridor with two independent financed or offtake signatures, a named FID plus a second financed or offtake signature on th.... Primary source: https://www.cedarlng.com/2024/06/25/cedar-lng-announces-positive-final-investment-decision/</description>
+    </item>
+    <item>
       <title>[FAILED] WDG-VET - by 31 Dec 2026 at least one major poll aggregator (NYT, Silver Bulletin, DDHQ, FiftyPlusOne or VoteHub) publishes a written rul...</title>
       <link>https://register.sovereignrealism.ca/#row-WDG-VET</link>
       <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-WDG-VET</guid>
@@ -335,27 +356,6 @@
       <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-SEB-ASSENT-20261211</guid>
       <pubDate>Fri, 11 Dec 2026 12:00:00 -0600</pubDate>
       <description>Verdict: SCORED 11 Dec 2026: FAILED (blocking layer: Senate stage). Owner: Parliament / President of the Treasury Board (Shafqat Ali). Test: the supply bill seeking approval of the Supplementary Estimates (B), 2026-27 voted spending receives Royal Assent by Fri 11 Dec.... Primary source: https://www.parl.ca/legisinfo/en/bill/45-1/c-44</description>
-    </item>
-    <item>
-      <title>[FAILED] FIR2 - the Public Safety Minister has appeared before the Procedure and House Affairs Committee on the registry by 11 Dec</title>
-      <link>https://register.sovereignrealism.ca/#row-FIR2</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-FIR2</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 11 Dec 2026: FAILED (blocking layer: political choice). Owner: Public Safety Minister (Gary Anandasangaree); PROC Chair. Test: the Public Safety Minister has appeared before the Procedure and House Affairs Committee on the registry by 11 Dec. Primary source: https://www.ourcommons.ca/Committees/en/PROC/Meetings</description>
-    </item>
-    <item>
-      <title>[FAILED] C39-ASSENT - Bill C-39, the Building Canada Strong Act, receives Royal Assent by Fri 11 Dec 2026, the last scheduled House sitting day befor...</title>
-      <link>https://register.sovereignrealism.ca/#row-C39-ASSENT</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-C39-ASSENT</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 11 Dec 2026: FAILED (blocking layer: Senate stage). Owner: Parliament / Government House Leader. Test: Bill C-39, the Building Canada Strong Act, receives Royal Assent by Fri 11 Dec 2026, the last scheduled House sitting day befor.... Primary source: https://www.parl.ca/legisinfo/en/bill/45-1/c-39/json</description>
-    </item>
-    <item>
-      <title>[FAILED] C39-366-STATUTE - the enacted text of Bill C-39 (the Royal Assent text, Canada Gazette Part III, or a Justice Laws consolidation published the sa...</title>
-      <link>https://register.sovereignrealism.ca/#row-C39-366-STATUTE</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-C39-366-STATUTE</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 11 Dec 2026: FAILED (blocking layer: statute). Owner: Parliament / Government House Leader. Test: the enacted text of Bill C-39 (the Royal Assent text, Canada Gazette Part III, or a Justice Laws consolidation published the sa.... Primary source: https://www.parl.ca/legisinfo/en/bill/45-1/c-39/json</description>
     </item>
   </channel>
 </rss>

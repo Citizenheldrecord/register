@@ -78,20 +78,6 @@ DESCRIPTION:State: Open | Owner: Government of Canada (PMO / Major Projects
 URL:https://register.sovereignrealism.ca/#row-C1-C20261025
 END:VEVENT
 BEGIN:VEVENT
-UID:C1_O1@register.sovereignrealism.ca
-DTSTAMP:20270101T180000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:C1/O1: one corridor with two independent financed or offtake signat
- ures\, a named FID plus a second financed or offtake signa...
-DESCRIPTION:State: Open | Owner: Government of Canada (PMO / Major Projects
-  Office) and corridor proponents | Section: CANADA | Test: one corridor wi
- th two independent financed or offtake signatures\, a named FID plus a sec
- ond financed or offtake signa... | URL: https://register.sovereignrealism.
- ca/#row-C1/O1
-URL:https://register.sovereignrealism.ca/#row-C1/O1
-END:VEVENT
-BEGIN:VEVENT
 UID:C5_FA8_TM1@register.sovereignrealism.ca
 DTSTAMP:20270101T180000Z
 DTSTART;VALUE=DATE:20270101
@@ -103,20 +89,6 @@ DESCRIPTION:State: Open | Owner: Canada / BC / First Nations treaty tables
  he title map are on record by 1 Jan 2027 | URL: https://register.sovereign
  realism.ca/#row-C5/FA8/TM1
 URL:https://register.sovereignrealism.ca/#row-C5/FA8/TM1
-END:VEVENT
-BEGIN:VEVENT
-UID:CORRIDOR-FIN-2027@register.sovereignrealism.ca
-DTSTAMP:20270101T180000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:CORRIDOR-FIN-2027: Barry's test\, "whether one energy or minerals c
- orridor is financed twice under a single readable register before 1 Ja...
-DESCRIPTION:State: Open | Owner: Department of Finance\, GAC and Natural Re
- sources Canada\, with the EIB or Commission | Section: WATCH | Test: Barry
- 's test\, "whether one energy or minerals corridor is financed twice under
-  a single readable register before 1 Ja... | URL: https://register.soverei
- gnrealism.ca/#row-CORRIDOR-FIN-2027
-URL:https://register.sovereignrealism.ca/#row-CORRIDOR-FIN-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:CPP-BASE-475-2027@register.sovereignrealism.ca
@@ -145,21 +117,6 @@ DESCRIPTION:State: Open | Owner: Environment and Climate Change Canada | Se
  ada emissions projection (progress report or projections release)... | URL
  : https://register.sovereignrealism.ca/#row-EMIS-2030-TRAJ
 URL:https://register.sovereignrealism.ca/#row-EMIS-2030-TRAJ
-END:VEVENT
-BEGIN:VEVENT
-UID:FBBAN-EXT-20270101@register.sovereignrealism.ca
-DTSTAMP:20270101T180000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:FBBAN-EXT-20270101: on or before 31 Dec 2026 an Act of Parliament t
- hat extends the Prohibition on the Purchase of Residential Property by...
-DESCRIPTION:State: Open | Owner: Minister of Finance and National Revenue\;
-  Minister of Housing and Infrastructure (named in the 16 Nov release)\; Pa
- rliament for royal assent | Section: CANADA | Test: on or before 31 Dec 20
- 26 an Act of Parliament that extends the Prohibition on the Purchase of Re
- sidential Property by... | URL: https://register.sovereignrealism.ca/#row-
- FBBAN-EXT-20270101
-URL:https://register.sovereignrealism.ca/#row-FBBAN-EXT-20270101
 END:VEVENT
 BEGIN:VEVENT
 UID:S8@register.sovereignrealism.ca

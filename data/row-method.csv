@@ -749,3 +749,6 @@ P4-SCORED-20261231,2027-01-01,not recorded (existing row; method side-file boots
 RWC-SHERRITT-SHIP-SCORED-20261231,2027-01-01,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
 US-HR8730-NPRM-20270330,2027-01-01,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
 EU-ICSU-EUCO-20270122,2027-01-01,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+FBBAN-EXT-20270101-SCORED-20270101,2027-01-01,not recorded (existing row; method side-file bootstrapped mechanically),statutory,,scripts/build_row_method.py from data/entries.csv date_source
+C1/O1-SCORED-20270101,2027-01-01,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+CORRIDOR-FIN-2027-SCORED-20270101,2027-01-01,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
