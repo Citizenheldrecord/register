@@ -43,9 +43,52 @@ def quote_in_text(quote: str, body: str) -> bool:
     return nq in nb
 
 
+def saved_page_paths(text: str) -> list[str]:
+    """Per source block, the record's own Saved page text path, or empty if none.
+
+    A shared URL cache or quote-page map can hold an older copy of the same URL.
+    When the record names the copy saved at its own read, the quote must be found
+    in that copy. This does not fall back to the shared copy, so a stale shared
+    copy cannot pass a quote that the record's own saved text does not hold.
+    """
+    blocks = []
+    current = None
+    for line in text.splitlines():
+        if line.startswith("## Source "):
+            if current is not None:
+                blocks.append(current)
+            current = ""
+            continue
+        if line.startswith("## "):
+            if current is not None:
+                blocks.append(current)
+                current = None
+            continue
+        if current is None:
+            continue
+        stripped = line.strip()
+        if stripped.startswith("- Saved page text:") and not current:
+            candidate = stripped.split(":", 1)[1].strip().split()[0]
+            # A note such as "(pdftotext of B.pdf)" is not a saved file path.
+            if candidate.startswith("("):
+                continue
+            current = candidate
+    if current is not None:
+        blocks.append(current)
+    return blocks
+
+
+def resolve_saved(path_text: str) -> Path:
+    pth = Path(path_text)
+    if pth.is_absolute():
+        return pth
+    return ROOT / pth
+
+
 def check_record(path: Path, body_by_url: dict[str, str] | None = None) -> list[str]:
     text = path.read_text(encoding="utf-8")
     rec = parse_sources_record(text)
+    saved_paths = saved_page_paths(text)
     fails = []
     for i, b in enumerate(rec["blocks"], 1):
         q = b["exact_line"]
@@ -53,6 +96,22 @@ def check_record(path: Path, body_by_url: dict[str, str] | None = None) -> list[
             continue
         if "full" not in (b["supports"] or "").lower():
             continue
+        saved = saved_paths[i - 1] if i - 1 < len(saved_paths) else ""
+        if saved and not (body_by_url and b["url"] in body_by_url):
+            sp = resolve_saved(saved)
+            if not sp.is_file():
+                fails.append("%s source %d saved page text %s does not exist" % (path.name, i, saved))
+                continue
+            body = sp.read_text(encoding="utf-8", errors="replace")
+            # A saved file that is mostly replacement characters is not readable page text
+            # (PSPC-BUY-STEEL-20270630 source 2). Keep the previous URL lookup for that case only.
+            if body and body.count("�") / len(body) > 0.05:
+                saved = ""
+            elif not quote_in_text(q, body):
+                fails.append("%s source %d quote not found in its saved page text %s" % (path.name, i, saved))
+                continue
+            else:
+                continue
         urls = [b["url"]]
         wb = b.get("wayback") or ""
         # t3058u/t3062u: do not fetch Wayback during the gate. Tests may still supply a Wayback body.
