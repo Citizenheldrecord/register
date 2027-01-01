@@ -492,29 +492,27 @@ PATTERN="FEED FUTURE DATE" expect_fail "future pubDate in feed.xml caught" check
 
 echo "23. scoring-dates.ics: valid calendar, unique UIDs, and one VEVENT for every Open and Due row with a scoring date, including every Due row (red audit 24 Dec 2026, Barry go t5848u)"
 fresh; check_ics >/tmp/pl.out 2>&1 && ok "$(cat /tmp/pl.out)" || { bad "scoring-dates.ics check"; cat /tmp/pl.out; }
-if grep -q "UID:DSL2@" scoring-dates.ics; then
-fresh; python3 - <<'PY'
-import re
-p = "scoring-dates.ics"; s = open(p, encoding="utf-8", newline="").read()
-s2 = re.sub(r"BEGIN:VEVENT\r\nUID:DSL2@.*?END:VEVENT\r\n", "", s, count=1, flags=re.S)
-assert s2 != s, "fixture: DSL2 event not found"
-open(p, "w", encoding="utf-8", newline="").write(s2)
+# Negative fixture: drop one live VEVENT (any Due row first, else the first Open row) and expect the check to catch it.
+# Picked at run time so the test never goes quiet when a named row is scored (fix 31 Dec 2026, replaces the fixed DSL2 and DSRB-SIGN-2026 fixtures).
+fresh; DROP_UID=$(python3 - "$CHECK_TODAY" <<'PY'
+import sys, re, csv, io
+sys.path.insert(0, "scripts")
+import regcore as rc
+today = sys.argv[1]
+s = open("scoring-dates.ics", encoding="utf-8", newline="").read()
+uids = re.findall(r"BEGIN:VEVENT\r\nUID:([^@\r\n]+)@", s)
+rows = list(csv.DictReader(io.StringIO(open("data/entries.csv", encoding="utf-8-sig").read())))
+state = rc.count_states(rows, today)["state"]
+safe = lambda rid: re.sub(r"[^A-Za-z0-9._-]", "_", rid)
+due = [u for u in uids if any(safe(r) == u and st == "Due" for r, st in state.items())]
+pick = (due or uids or [""])[0]
+assert pick, "fixture: no VEVENT found in scoring-dates.ics"
+s2 = re.sub(r"BEGIN:VEVENT\r\nUID:" + re.escape(pick) + r"@.*?END:VEVENT\r\n", "", s, count=1, flags=re.S)
+assert s2 != s, "fixture: event %s not removed" % pick
+open("scoring-dates.ics", "w", encoding="utf-8", newline="").write(s2)
+print(pick)
 PY
-PATTERN="ICS MISSING DUE: DSL2" expect_fail "dropped Due row DSL2 in scoring-dates.ics caught" check_ics
-else
-  ok "DSL2 already scored (no longer Due in scoring-dates.ics)"
-fi
-if grep -q "UID:DSRB-SIGN-2026@" scoring-dates.ics; then
-fresh; python3 - <<'PY'
-import re
-p = "scoring-dates.ics"; s = open(p, encoding="utf-8", newline="").read()
-s2 = re.sub(r"BEGIN:VEVENT\r\nUID:DSRB-SIGN-2026@.*?END:VEVENT\r\n", "", s, count=1, flags=re.S)
-assert s2 != s, "fixture: DSRB-SIGN-2026 event not found"
-open(p, "w", encoding="utf-8", newline="").write(s2)
-PY
-PATTERN="ICS MISSING DUE: DSRB-SIGN-2026" expect_fail "dropped Due row DSRB-SIGN-2026 in scoring-dates.ics caught" check_ics
-else
-  ok "DSRB-SIGN-2026 already scored (no longer Due in scoring-dates.ics)"
-fi
+)
+PATTERN="ICS MISSING" expect_fail "dropped live row ${DROP_UID} in scoring-dates.ics caught" check_ics
 
 echo; [ $fails -eq 0 ] && echo "PIPELINE TESTS: ALL PASSED" || echo "PIPELINE TESTS: $fails FAILED"; exit $fails
