@@ -1,3 +1,4 @@
 id,noted,reason,recheck_by
 CDRC-CIF,2027-01-01,HOLD (PRE-CDRC-CIF-READ-20270102): the printed test says to read this row on 2 January 2027 with the state of the files. Both canada.ca pages read 31 December 2026 state the new directive comes into force 31 December 2026 and replaces the 2018 directive; held for the 2 January 2027 read.,2027-01-02
 IRAN-CRUDE-BLOCKADE-20261231,2027-01-01,"HOLD (PRE-IRAN-CRUDE-BLOCKADE-READ-20270101): the test window ran through the end of 31 December 2026. Held for the 1 January 2027 read of Kpler, Vortexa, TankerTrackers and CENTCOM (firm end date 2 January 2027).",2027-01-01
+IRAN-CRUDE-BLOCKADE-20261231,2027-01-01,"HOLD (PRE-IRAN-CRUDE-BLOCKADE-READ-20270108): the test's PASS limb needs confirmation from Kpler, Vortexa or TankerTrackers that no cargo crossed the blockade, and so far there is only silence. Held for the 8 January 2027 read of Kpler, Vortexa, TankerTrackers and CENTCOM.",2027-01-08

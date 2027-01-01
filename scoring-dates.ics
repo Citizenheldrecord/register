@@ -443,6 +443,21 @@ DESCRIPTION:State: Open | Owner: Supreme Court of Canada (Registrar / Court
 URL:https://register.sovereignrealism.ca/#row-GX-HEARD-20270120
 END:VEVENT
 BEGIN:VEVENT
+UID:EU-ICSU-EUCO-20270122@register.sovereignrealism.ca
+DTSTAMP:20270101T180000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:EU-ICSU-EUCO-20270122: European Council conclusions (or a European 
+ Council President statement for the meeting) dated 21 or 22 Jan 2027\, pub
+ ...
+DESCRIPTION:State: Open | Owner: European Council (President of the Europea
+ n Council) | Section: WATCH | Test: European Council conclusions (or a Eur
+ opean Council President statement for the meeting) dated 21 or 22 Jan 2027
+ \, pub... | URL: https://register.sovereignrealism.ca/#row-EU-ICSU-EUCO-20
+ 270122
+URL:https://register.sovereignrealism.ca/#row-EU-ICSU-EUCO-20270122
+END:VEVENT
+BEGIN:VEVENT
 UID:BC-DRIPA-PET@register.sovereignrealism.ca
 DTSTAMP:20270101T180000Z
 DTSTART;VALUE=DATE:20270126
@@ -829,6 +844,21 @@ DESCRIPTION:State: Open | Owner: Minister of Justice (Sean Fraser)\; Bill C
   before 17 Mar 2027... | URL: https://register.sovereignrealism.ca/#row-MA
  ID-MI-2027
 URL:https://register.sovereignrealism.ca/#row-MAID-MI-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:US-HR8730-NPRM-20270330@register.sovereignrealism.ca
+DTSTAMP:20270101T180000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:US-HR8730-NPRM-20270330: by 30 Mar 2027 the Federal Register publis
+ hes a US Department of Commerce (Bureau of Industry and Security) notice o
+ f...
+DESCRIPTION:State: Open | Owner: US Secretary of Commerce (Bureau of Indust
+ ry and Security) | Section: WATCH | Test: by 30 Mar 2027 the Federal Regis
+ ter publishes a US Department of Commerce (Bureau of Industry and Security
+ ) notice of... | URL: https://register.sovereignrealism.ca/#row-US-HR8730-
+ NPRM-20270330
+URL:https://register.sovereignrealism.ca/#row-US-HR8730-NPRM-20270330
 END:VEVENT
 BEGIN:VEVENT
 UID:AID-CLOSE@register.sovereignrealism.ca

@@ -747,3 +747,5 @@ FB9-SCORED-20261231,2027-01-01,not recorded (existing row; method side-file boot
 SINGLE-TAB-SCORED-20261231,2027-01-01,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 P4-SCORED-20261231,2027-01-01,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 RWC-SHERRITT-SHIP-SCORED-20261231,2027-01-01,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
+US-HR8730-NPRM-20270330,2027-01-01,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
+EU-ICSU-EUCO-20270122,2027-01-01,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
