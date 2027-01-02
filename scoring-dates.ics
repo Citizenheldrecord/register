@@ -90,19 +90,6 @@ DESCRIPTION:State: Open | Owner: Barry E. Sharp | Section: WATCH | Test: by
 URL:https://register.sovereignrealism.ca/#row-REG-CITE
 END:VEVENT
 BEGIN:VEVENT
-UID:SOTF@register.sovereignrealism.ca
-DTSTAMP:20270102T180000Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:SOTF: a state of the files entry listing every register item closed
- \, open or failed\, owners named\, published on 2 Jan 2027
-DESCRIPTION:State: Open | Owner: Barry E. Sharp | Section: DESK | Test: a s
- tate of the files entry listing every register item closed\, open or faile
- d\, owners named\, published on 2 Jan 2027 | URL: https://register.soverei
- gnrealism.ca/#row-SOTF
-URL:https://register.sovereignrealism.ca/#row-SOTF
-END:VEVENT
-BEGIN:VEVENT
 UID:ARCTIC-OILS-IO4-20270101@register.sovereignrealism.ca
 DTSTAMP:20270102T180000Z
 DTSTART;VALUE=DATE:20270104

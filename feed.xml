@@ -15,6 +15,13 @@
       <description>Verdict: SCORED 2 Jan 2027: PASS. Owner: Minister of International Trade / GAC. Test: by 31 Dec 2026 no official text released by GAC, the PMO or Türkiye's Ministry of Trade contains a tariff or services market-ac.... Primary source: https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/turkiye/fta-ale/info.aspx?lang=eng</description>
     </item>
     <item>
+      <title>[PASS] SOTF - a state of the files entry listing every register item closed, open or failed, owners named, published on 2 Jan 2027</title>
+      <link>https://register.sovereignrealism.ca/#row-SOTF</link>
+      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-SOTF</guid>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 -0600</pubDate>
+      <description>Verdict: SCORED 2 Jan 2027: PASS. Owner: Barry E. Sharp. Test: a state of the files entry listing every register item closed, open or failed, owners named, published on 2 Jan 2027. Primary source: https://github.com/citizenheldrecord/register/blob/main/annual/state-of-the-files-2027.html</description>
+    </item>
+    <item>
       <title>[PASS] CDRC-CIF - by 31 December 2026 the Cabinet Directive on Regulatory Competitiveness and Red Tape Reduction is published on canada.ca (TBS)...</title>
       <link>https://register.sovereignrealism.ca/#row-CDRC-CIF</link>
       <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-CDRC-CIF</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-MVH-REGISTRY-30D</guid>
       <pubDate>Sat, 26 Dec 2026 12:00:00 -0600</pubDate>
       <description>Verdict: SCORED 26 Dec 2026: PASS. Owner: Major Projects Office / Privy Council Office. Test: Mackenzie Valley Highway project information is posted on the Building Canada Act Project Registry by 25 Dec 2026 (30 days afte.... Primary source: https://www.canada.ca/en/one-canadian-economy/services/building-canada-act-projects-national-interest/registry/mackenzie.html</description>
-    </item>
-    <item>
-      <title>[FAILED] O3 - a killable pilot default clause in the next major statute</title>
-      <link>https://register.sovereignrealism.ca/#row-O3</link>
-      <guid isPermaLink="true">https://register.sovereignrealism.ca/#row-O3</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 -0600</pubDate>
-      <description>Verdict: SCORED 18 Dec 2026: FAILED (blocking layer: legislative drafting (Parliament)). Owner: Parliament. Test: a killable pilot default clause in the next major statute. Primary source: https://www.parl.ca/documentviewer/en/45-1/bill/C-40/royal-assent</description>
     </item>
   </channel>
 </rss>
