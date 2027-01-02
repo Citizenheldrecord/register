@@ -753,3 +753,5 @@ C4-FILL-C20261229,also_watched,Replaces C4-FILL. Same group as the entry it repl
 FISCAL-MONITOR-LENDING-LOSSES,also_watched,test set by the register; scored on the Fiscal Monitor for December 2026; follows CROWN-LOAN-TABLE
 US-HR8730-NPRM-20270330,also_watched,"Government-set deadline (90 days after enactment of H.R. 8730, 30 Mar 2027); owner is the US Secretary of Commerce, not a Canadian government; file section WATCH."
 EU-ICSU-EUCO-20270122,also_watched,"Desk-set test (agreement at the Special European Council, 21-22 January 2027; the deferral is EUCO 20/26 point 15); file section WATCH; follows EU-ICSU-EUCO-20261218."
+IR1-20270101,recorded,"recorded as fact, no pass line; follows IR1."
+IR1-20270101-SCORED-20270101,recorded,"result entry for IR1-20270101 (RECORDED 1 Jan 2027, White House statement); not a promise."
