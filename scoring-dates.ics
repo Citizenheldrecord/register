@@ -7,20 +7,6 @@ X-WR-CALNAME:Sovereign Realism Register Scoring Dates
 X-WR-CALDESC:Due and upcoming scoring dates from https://register.sovereign
  realism.ca/
 BEGIN:VEVENT
-UID:CDRC-CIF@register.sovereignrealism.ca
-DTSTAMP:20270102T180000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:[DUE] CDRC-CIF: by 31 December 2026 the Cabinet Directive on Regula
- tory Competitiveness and Red Tape Reduction is published on canada...
-DESCRIPTION:State: Due | Owner: President of the Treasury Board (Shafqat Al
- i) / Treasury Board of Canada Secretariat | Section: CANADA | Test: by 31 
- December 2026 the Cabinet Directive on Regulatory Competitiveness and Red 
- Tape Reduction is published on canada... | URL: https://register.sovereign
- realism.ca/#row-CDRC-CIF
-URL:https://register.sovereignrealism.ca/#row-CDRC-CIF
-END:VEVENT
-BEGIN:VEVENT
 UID:IRAN-CRUDE-BLOCKADE-20261231@register.sovereignrealism.ca
 DTSTAMP:20270102T180000Z
 DTSTART;VALUE=DATE:20261231
@@ -115,19 +101,6 @@ DESCRIPTION:State: Open | Owner: Barry E. Sharp | Section: DESK | Test: a s
  d\, owners named\, published on 2 Jan 2027 | URL: https://register.soverei
  gnrealism.ca/#row-SOTF
 URL:https://register.sovereignrealism.ca/#row-SOTF
-END:VEVENT
-BEGIN:VEVENT
-UID:TR-FTA-R1-SCHED@register.sovereignrealism.ca
-DTSTAMP:20270102T180000Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:TR-FTA-R1-SCHED: by 31 Dec 2026 no official text released by GAC\, 
- the PMO or Türkiye's Ministry of Trade contains a tariff or services...
-DESCRIPTION:State: Open | Owner: Minister of International Trade / GAC | Se
- ction: CANADA | Test: by 31 Dec 2026 no official text released by GAC\, th
- e PMO or Türkiye's Ministry of Trade contains a tariff or services... | U
- RL: https://register.sovereignrealism.ca/#row-TR-FTA-R1-SCHED
-URL:https://register.sovereignrealism.ca/#row-TR-FTA-R1-SCHED
 END:VEVENT
 BEGIN:VEVENT
 UID:ARCTIC-OILS-IO4-20270101@register.sovereignrealism.ca
