@@ -471,6 +471,10 @@ def main(argv=None):
     today = a.today or counts.desk_today()
     built = a.built or stamp_text()
     live, written = stamp_tree(Path(a.root), today, built, dry=a.dry_run, force=a.force, update_id=a.update_id)
+    import earlier_evidence
+    for name in earlier_evidence.refresh(Path(a.root), today, dry=a.dry_run):
+        if name not in written:
+            written.append(name)
     print("DOORWAY STAMP %s: %d rows, sha256 %s, built %s, as at %s%s"
           % ("DRY" if a.dry_run else "OK", live["total"], live["file_sha"], built, live["long"],
              "; rewrote " + ", ".join(written) if written else "; already current"))

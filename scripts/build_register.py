@@ -1049,6 +1049,12 @@ def build(uid, out_dir, source, allow_overwrite=False):
                 plain = plain.replace(anchor, ob + anchor, 1)
         elif "<!-- OVERLAPS -->" in plain:
             plain = one(r"<!-- OVERLAPS -->.*?<!-- /OVERLAPS -->\n", lambda m: "", plain, "plain-english.html", re.S)
+    import earlier_evidence
+    if os.path.isfile(os.path.join(ROOT, "data", "earlier-evidence-passes.csv")):
+        _earlier = earlier_evidence.collect(ROOT, iso)
+        index = earlier_evidence.apply("index.html", index, _earlier)
+        if plain is not None:
+            plain = earlier_evidence.apply("plain-english.html", plain, _earlier)
     json_text = json.dumps(rows, ensure_ascii=False, indent=1)
     for name, text in (("README.md", readme), ("index.html", index), (csv_name, csv_text), (json_name, json_text)) + ((("plain-english.html", plain),) if plain else ()):
         errs += rc.grammar_check_text(name, text)
