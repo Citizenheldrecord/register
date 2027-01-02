@@ -2771,6 +2771,19 @@ DESCRIPTION:State: Open | Owner: Prime Minister / Privy Council Office | Se
 URL:https://register.sovereignrealism.ca/#row-NSS-LEGIS-1Y
 END:VEVENT
 BEGIN:VEVENT
+UID:AI2-NEXT-20271031@register.sovereignrealism.ca
+DTSTAMP:20270102T180000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:AI2-NEXT-20271031: by 31 Oct 2027 OpenAI publishes a written access
+  charter giving a named outside tester access
+DESCRIPTION:State: Open | Owner: OpenAI | Section: WATCH | Test: by 31 Oct 
+ 2027 OpenAI publishes a written access charter giving a named outside test
+ er access | URL: https://register.sovereignrealism.ca/#row-AI2-NEXT-202710
+ 31
+URL:https://register.sovereignrealism.ca/#row-AI2-NEXT-20271031
+END:VEVENT
+BEGIN:VEVENT
 UID:MCM-USV-PROTO-20271031@register.sovereignrealism.ca
 DTSTAMP:20270102T180000Z
 DTSTART;VALUE=DATE:20271031
@@ -2784,6 +2797,21 @@ DESCRIPTION:State: Open | Owner: Minister of National Defence / Defence Inv
  y release... | URL: https://register.sovereignrealism.ca/#row-MCM-USV-PROT
  O-20271031
 URL:https://register.sovereignrealism.ca/#row-MCM-USV-PROTO-20271031
+END:VEVENT
+BEGIN:VEVENT
+UID:MIL-QUESTURA-NEXT-20271031@register.sovereignrealism.ca
+DTSTAMP:20270102T180000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:MIL-QUESTURA-NEXT-20271031: by 31 Oct 2027 the Questura di Milano o
+ r the Ministero dell'Interno publishes a breakdown of those detained on 17
+  Oct...
+DESCRIPTION:State: Open | Owner: Questura di Milano (Ministero dell'Interno
+ ) (owner named by the register\, unverified) | Section: WATCH | Test: by 3
+ 1 Oct 2027 the Questura di Milano or the Ministero dell'Interno publishes 
+ a breakdown of those detained on 17 Oct... | URL: https://register.soverei
+ gnrealism.ca/#row-MIL-QUESTURA-NEXT-20271031
+URL:https://register.sovereignrealism.ca/#row-MIL-QUESTURA-NEXT-20271031
 END:VEVENT
 BEGIN:VEVENT
 UID:PBO-DEBT-BASE@register.sovereignrealism.ca
@@ -2813,6 +2841,35 @@ DESCRIPTION:State: Open | Owner: Pacific Link proponents (development led b
 URL:https://register.sovereignrealism.ca/#row-PL-EARLYWORK
 END:VEVENT
 BEGIN:VEVENT
+UID:RBT2-FAA-NEXT-20271101@register.sovereignrealism.ca
+DTSTAMP:20270102T180000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:RBT2-FAA-NEXT-20271101: by 1 Nov 2027 Fisheries and Oceans Canada i
+ ssues or refuses the Species at Risk Act-compliant Fisheries Act Authoriza
+ ...
+DESCRIPTION:State: Open | Owner: Fisheries and Oceans Canada (Minister of F
+ isheries) | Section: CANADA | Test: by 1 Nov 2027 Fisheries and Oceans Can
+ ada issues or refuses the Species at Risk Act-compliant Fisheries Act Auth
+ oriza... | URL: https://register.sovereignrealism.ca/#row-RBT2-FAA-NEXT-20
+ 271101
+URL:https://register.sovereignrealism.ca/#row-RBT2-FAA-NEXT-20271101
+END:VEVENT
+BEGIN:VEVENT
+UID:BNT122-NEXT-20271103@register.sovereignrealism.ca
+DTSTAMP:20270102T180000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:BNT122-NEXT-20271103: by 3 Nov 2027 BioNTech gives an update on its
+  analysis of the terminated BNT122-01 trial\, or names when or where the..
+ .
+DESCRIPTION:State: Open | Owner: BioNTech SE (with Genentech) | Section: WA
+ TCH | Test: by 3 Nov 2027 BioNTech gives an update on its analysis of the 
+ terminated BNT122-01 trial\, or names when or where the... | URL: https://
+ register.sovereignrealism.ca/#row-BNT122-NEXT-20271103
+URL:https://register.sovereignrealism.ca/#row-BNT122-NEXT-20271103
+END:VEVENT
+BEGIN:VEVENT
 UID:DNG-CAP-28@register.sovereignrealism.ca
 DTSTAMP:20270102T180000Z
 DTSTART;VALUE=DATE:20271105
@@ -2839,6 +2896,61 @@ DESCRIPTION:State: Open | Owner: Minister of Immigration\, Refugees and Cit
  set in the 20... | URL: https://register.sovereignrealism.ca/#row-HCAP-LVL
  -28
 URL:https://register.sovereignrealism.ca/#row-HCAP-LVL-28
+END:VEVENT
+BEGIN:VEVENT
+UID:AI4-NEXT-20271109@register.sovereignrealism.ca
+DTSTAMP:20270102T180000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:AI4-NEXT-20271109: METR publishes its cyber incident review of Anth
+ ropic (report URL) by 9 Nov 2027
+DESCRIPTION:State: Open | Owner: METR / Anthropic | Section: WATCH | Test: 
+ METR publishes its cyber incident review of Anthropic (report URL) by 9 No
+ v 2027 | URL: https://register.sovereignrealism.ca/#row-AI4-NEXT-20271109
+URL:https://register.sovereignrealism.ca/#row-AI4-NEXT-20271109
+END:VEVENT
+BEGIN:VEVENT
+UID:IRV1-NEXT-20271118@register.sovereignrealism.ca
+DTSTAMP:20270102T180000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:IRV1-NEXT-20271118: by 18 Nov 2027 Irving Oil reports that Saint Jo
+ hn refinery operations resumed after the fall turnaround (Operation Os...
+DESCRIPTION:State: Open | Owner: Irving Oil | Section: CANADA | Test: by 18
+  Nov 2027 Irving Oil reports that Saint John refinery operations resumed a
+ fter the fall turnaround (Operation Os... | URL: https://register.sovereig
+ nrealism.ca/#row-IRV1-NEXT-20271118
+URL:https://register.sovereignrealism.ca/#row-IRV1-NEXT-20271118
+END:VEVENT
+BEGIN:VEVENT
+UID:CN-XI-TEXT-NEXT-20271120@register.sovereignrealism.ca
+DTSTAMP:20270102T180000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:CN-XI-TEXT-NEXT-20271120: by 20 Nov 2027 a primary (a PMO or GAC re
+ lease\, a joint statement\, or a Chinese government counterpart text) publ
+ ishe...
+DESCRIPTION:State: Open | Owner: Prime Minister (PMO) / Global Affairs Cana
+ da | Section: CANADA | Test: by 20 Nov 2027 a primary (a PMO or GAC releas
+ e\, a joint statement\, or a Chinese government counterpart text) publishe
+ ... | URL: https://register.sovereignrealism.ca/#row-CN-XI-TEXT-NEXT-20271
+ 120
+URL:https://register.sovereignrealism.ca/#row-CN-XI-TEXT-NEXT-20271120
+END:VEVENT
+BEGIN:VEVENT
+UID:RBT2-CONSOL-NEXT-20271120@register.sovereignrealism.ca
+DTSTAMP:20270102T180000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:RBT2-CONSOL-NEXT-20271120: by 20 Nov 2027 the Justice Laws consolid
+ ation of the Building Canada Act (B-9.89) Schedule 1 names Roberts Bank Te
+ rmi...
+DESCRIPTION:State: Open | Owner: Justice Canada (Legislative Services Branc
+ h) | Section: CANADA | Test: by 20 Nov 2027 the Justice Laws consolidation
+  of the Building Canada Act (B-9.89) Schedule 1 names Roberts Bank Termi..
+ . | URL: https://register.sovereignrealism.ca/#row-RBT2-CONSOL-NEXT-202711
+ 20
+URL:https://register.sovereignrealism.ca/#row-RBT2-CONSOL-NEXT-20271120
 END:VEVENT
 BEGIN:VEVENT
 UID:PHARA-TRIAL@register.sovereignrealism.ca
@@ -2877,6 +2989,20 @@ DESCRIPTION:State: Open | Owner: Minister of Immigration\, Refugees and Cit
  at or below 385\,000 | URL: https://register.sovereignrealism.ca/#row-TRAR
  R-2026
 URL:https://register.sovereignrealism.ca/#row-TRARR-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:TR-FTA-R1-NEXT-20271204@register.sovereignrealism.ca
+DTSTAMP:20270102T180000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:TR-FTA-R1-NEXT-20271204: by 4 Dec 2027 GAC\, PMO or Turkiye's trade
+  ministry confirms that the first Canada and Turkiye FTA negotiating round
+  t...
+DESCRIPTION:State: Open | Owner: GAC (Minister of International Trade) / PM
+ O | Section: CANADA | Test: by 4 Dec 2027 GAC\, PMO or Turkiye's trade min
+ istry confirms that the first Canada and Turkiye FTA negotiating round t..
+ . | URL: https://register.sovereignrealism.ca/#row-TR-FTA-R1-NEXT-20271204
+URL:https://register.sovereignrealism.ca/#row-TR-FTA-R1-NEXT-20271204
 END:VEVENT
 BEGIN:VEVENT
 UID:CRMA-CA8-SIGN-20271208@register.sovereignrealism.ca
@@ -2937,6 +3063,21 @@ DESCRIPTION:State: Open | Owner: Governor in Council\; Minister of Public S
  2-CIF-20271216
 URL:https://register.sovereignrealism.ca/#row-C22-LAWFUL-ACCESS-P2-CIF-2027
  1216
+END:VEVENT
+BEGIN:VEVENT
+UID:DSRB-TABLED-NEXT-20271217@register.sovereignrealism.ca
+DTSTAMP:20270102T180000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:DSRB-TABLED-NEXT-20271217: by 17 Dec 2027 the Minister of Foreign A
+ ffairs tables the signed DSRB Articles of Agreement in the House of Common
+ s w...
+DESCRIPTION:State: Open | Owner: Minister of Foreign Affairs / Global Affai
+ rs Canada (treaty tabling in the House of Commons) | Section: CANADA | Tes
+ t: by 17 Dec 2027 the Minister of Foreign Affairs tables the signed DSRB A
+ rticles of Agreement in the House of Commons w... | URL: https://register.
+ sovereignrealism.ca/#row-DSRB-TABLED-NEXT-20271217
+URL:https://register.sovereignrealism.ca/#row-DSRB-TABLED-NEXT-20271217
 END:VEVENT
 BEGIN:VEVENT
 UID:ON-GARDINER-DVP-20271221@register.sovereignrealism.ca
@@ -3580,6 +3721,49 @@ DESCRIPTION:State: Open | Owner: WHO\; the missing data is held by China\,
  /#row-WHO-COVID-ORIGINS-DATA-20271231
 URL:https://register.sovereignrealism.ca/#row-WHO-COVID-ORIGINS-DATA-202712
  31
+END:VEVENT
+BEGIN:VEVENT
+UID:CORRIDOR-FIN-NEXT-20280101@register.sovereignrealism.ca
+DTSTAMP:20270102T180000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:CORRIDOR-FIN-NEXT-20280101: by 1 Jan 2028 one named Canadian energy
+  or minerals corridor project shows financing from two sources (for exampl
+ e\, C...
+DESCRIPTION:State: Open | Owner: Department of Finance\, GAC and Natural Re
+ sources Canada\, with the EIB or Commission | Section: WATCH | Test: by 1 
+ Jan 2028 one named Canadian energy or minerals corridor project shows fina
+ ncing from two sources (for example\, C... | URL: https://register.soverei
+ gnrealism.ca/#row-CORRIDOR-FIN-NEXT-20280101
+URL:https://register.sovereignrealism.ca/#row-CORRIDOR-FIN-NEXT-20280101
+END:VEVENT
+BEGIN:VEVENT
+UID:EMIS-2030-NEXT-20280101@register.sovereignrealism.ca
+DTSTAMP:20270102T180000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:EMIS-2030-NEXT-20280101: the next official Environment and Climate 
+ Change Canada emissions projection published after 1 Jan 2027 shows a 2030
+ ...
+DESCRIPTION:State: Open | Owner: Environment and Climate Change Canada | Se
+ ction: CANADA | Test: the next official Environment and Climate Change Can
+ ada emissions projection published after 1 Jan 2027 shows a 2030... | URL:
+  https://register.sovereignrealism.ca/#row-EMIS-2030-NEXT-20280101
+URL:https://register.sovereignrealism.ca/#row-EMIS-2030-NEXT-20280101
+END:VEVENT
+BEGIN:VEVENT
+UID:STRATH-TERM-NEXT-20280101@register.sovereignrealism.ca
+DTSTAMP:20270102T180000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:STRATH-TERM-NEXT-20280101: by 1 Jan 2028 a named counterparty and i
+ nstrument (term sheet\, offtake agreement or lender commitment) for the St
+ rath...
+DESCRIPTION:State: Open | Owner: Strathcona Resources | Section: WATCH | Te
+ st: by 1 Jan 2028 a named counterparty and instrument (term sheet\, offtak
+ e agreement or lender commitment) for the Strath... | URL: https://registe
+ r.sovereignrealism.ca/#row-STRATH-TERM-NEXT-20280101
+URL:https://register.sovereignrealism.ca/#row-STRATH-TERM-NEXT-20280101
 END:VEVENT
 BEGIN:VEVENT
 UID:CEPA-INDIA-SIGN-2027@register.sovereignrealism.ca
@@ -4377,6 +4561,19 @@ DESCRIPTION:State: Open | Owner: US Navy / RTX (Raytheon) | Section: WATCH
 URL:https://register.sovereignrealism.ca/#row-US-TOMAHAWK-2029
 END:VEVENT
 BEGIN:VEVENT
+UID:S8-NEXT-20300531@register.sovereignrealism.ca
+DTSTAMP:20270102T180000Z
+DTSTART;VALUE=DATE:20300531
+DTEND;VALUE=DATE:20300601
+SUMMARY:S8-NEXT-20300531: by 31 May 2030 the EU methane importer rule is in
+  force with a dated Canadian equivalence path
+DESCRIPTION:State: Open | Owner: European Commission\; NRCan / ECCC | Secti
+ on: CANADA | Test: by 31 May 2030 the EU methane importer rule is in force
+  with a dated Canadian equivalence path | URL: https://register.sovereignr
+ ealism.ca/#row-S8-NEXT-20300531
+URL:https://register.sovereignrealism.ca/#row-S8-NEXT-20300531
+END:VEVENT
+BEGIN:VEVENT
 UID:REVIEW-BCA-24@register.sovereignrealism.ca
 DTSTAMP:20270102T180000Z
 DTSTART;VALUE=DATE:20300626
@@ -4525,6 +4722,21 @@ DESCRIPTION:State: Open | Owner: Ministere des Finances du Quebec | Section
  et or surplus for 2029-30 after deposits to the Generations... | URL: http
  s://register.sovereignrealism.ca/#row-QC-BALANCE-202930
 URL:https://register.sovereignrealism.ca/#row-QC-BALANCE-202930
+END:VEVENT
+BEGIN:VEVENT
+UID:SOV-COMPUTE-NEXT-20301231@register.sovereignrealism.ca
+DTSTAMP:20270102T180000Z
+DTSTART;VALUE=DATE:20301231
+DTEND;VALUE=DATE:20310101
+SUMMARY:SOV-COMPUTE-NEXT-20301231: by 31 Dec 2030 the Government of Canada 
+ or Cohere publishes a staged progress report under the federal equity inve
+ stm...
+DESCRIPTION:State: Open | Owner: Innovation\, Science and Economic Developm
+ ent Canada / Cohere | Section: WATCH | Test: by 31 Dec 2030 the Government
+  of Canada or Cohere publishes a staged progress report under the federal 
+ equity investm... | URL: https://register.sovereignrealism.ca/#row-SOV-COM
+ PUTE-NEXT-20301231
+URL:https://register.sovereignrealism.ca/#row-SOV-COMPUTE-NEXT-20301231
 END:VEVENT
 BEGIN:VEVENT
 UID:TC-QUEBEC-PORT-2030@register.sovereignrealism.ca

@@ -770,3 +770,18 @@ TR-FTA-R1-SCHED-SCORED-20270102,2027-01-02,not recorded (existing row; method si
 SOTF-SCORED-20270102,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 READING-ANNUAL-SCORED-20270102,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 IND5-CORRIDOR-SCORED-20270102,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+AI2-NEXT-20271031,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+MIL-QUESTURA-NEXT-20271031,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+RBT2-FAA-NEXT-20271101,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+BNT122-NEXT-20271103,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+AI4-NEXT-20271109,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+IRV1-NEXT-20271118,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+RBT2-CONSOL-NEXT-20271120,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+CN-XI-TEXT-NEXT-20271120,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+TR-FTA-R1-NEXT-20271204,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+DSRB-TABLED-NEXT-20271217,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+STRATH-TERM-NEXT-20280101,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+CORRIDOR-FIN-NEXT-20280101,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+EMIS-2030-NEXT-20280101,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+S8-NEXT-20300531,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
+SOV-COMPUTE-NEXT-20301231,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),not recorded,,scripts/build_row_method.py from data/entries.csv date_source
