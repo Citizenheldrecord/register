@@ -768,3 +768,5 @@ PL-MPO-SUBMIT-20270131,2027-01-02,not recorded (existing row; method side-file b
 CDRC-CIF-SCORED-20270102,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
 TR-FTA-R1-SCHED-SCORED-20270102,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 SOTF-SCORED-20270102,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+READING-ANNUAL-SCORED-20270102,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+IND5-CORRIDOR-SCORED-20270102,2027-01-02,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source

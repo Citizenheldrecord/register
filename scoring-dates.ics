@@ -51,32 +51,6 @@ DESCRIPTION:State: Open | Owner: Government of British Columbia\, Ministry
 URL:https://register.sovereignrealism.ca/#row-BC-ROYALTY-NRF-20270101
 END:VEVENT
 BEGIN:VEVENT
-UID:IND5-CORRIDOR@register.sovereignrealism.ca
-DTSTAMP:20270102T180000Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:IND5-CORRIDOR: the corridor full path table is restated and the cou
- nt of corridors at realized capacity with two independent signatu...
-DESCRIPTION:State: Open | Owner: Major Projects Office | Section: CANADA | 
- Test: the corridor full path table is restated and the count of corridors 
- at realized capacity with two independent signatu... | URL: https://regist
- er.sovereignrealism.ca/#row-IND5-CORRIDOR
-URL:https://register.sovereignrealism.ca/#row-IND5-CORRIDOR
-END:VEVENT
-BEGIN:VEVENT
-UID:READING-ANNUAL@register.sovereignrealism.ca
-DTSTAMP:20270102T180000Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:READING-ANNUAL: the second annual reading of five indicators (debt 
- per working age person\, CIS median income\, Tax Freedom Day share...
-DESCRIPTION:State: Open | Owner: Barry E. Sharp | Section: DESK | Test: the
-  second annual reading of five indicators (debt per working age person\, C
- IS median income\, Tax Freedom Day share... | URL: https://register.sovere
- ignrealism.ca/#row-READING-ANNUAL
-URL:https://register.sovereignrealism.ca/#row-READING-ANNUAL
-END:VEVENT
-BEGIN:VEVENT
 UID:REG-CITE@register.sovereignrealism.ca
 DTSTAMP:20270102T180000Z
 DTSTART;VALUE=DATE:20270102
