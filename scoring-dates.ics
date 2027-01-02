@@ -460,6 +460,22 @@ URL:https://register.sovereignrealism.ca/#row-MI-MISSING-MIDDLE-2027-C20261
  229
 END:VEVENT
 BEGIN:VEVENT
+UID:PL-MPO-SUBMIT-20270131@register.sovereignrealism.ca
+DTSTAMP:20270101T180000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:PL-MPO-SUBMIT-20270131: by 31 Jan 2027 a Pacific Link\, Trans Mount
+ ain\, Government of Alberta or Major Projects Office primary shows the Pac
+ if...
+DESCRIPTION:State: Open | Owner: Pacific Link proponents (development led b
+ y Trans Mountain Corporation\, Pembina as investor)\; Government of Albert
+ a as proponent of record | Section: CANADA | Test: by 31 Jan 2027 a Pacifi
+ c Link\, Trans Mountain\, Government of Alberta or Major Projects Office p
+ rimary shows the Pacif... | URL: https://register.sovereignrealism.ca/#row
+ -PL-MPO-SUBMIT-20270131
+URL:https://register.sovereignrealism.ca/#row-PL-MPO-SUBMIT-20270131
+END:VEVENT
+BEGIN:VEVENT
 UID:US-REMIT-HZ-2027@register.sovereignrealism.ca
 DTSTAMP:20270101T180000Z
 DTSTART;VALUE=DATE:20270201

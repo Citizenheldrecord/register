@@ -764,3 +764,4 @@ AB-CAREFIRST-20270101-SCORED-20270101,2027-01-01,not recorded (existing row; met
 CPP-BASE-475-2027-SCORED-20270101,2027-01-01,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
 IR1-20270101,2027-01-01,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
 IR1-20270101-SCORED-20270101,2027-01-01,not recorded (existing row; method side-file bootstrapped mechanically),desk-default,,scripts/build_row_method.py from data/entries.csv date_source
+PL-MPO-SUBMIT-20270131,2027-01-01,not recorded (existing row; method side-file bootstrapped mechanically),government,,scripts/build_row_method.py from data/entries.csv date_source
